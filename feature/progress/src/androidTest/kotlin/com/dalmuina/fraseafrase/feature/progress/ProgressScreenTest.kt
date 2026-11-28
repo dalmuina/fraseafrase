@@ -45,12 +45,24 @@ class ProgressScreenTest {
         Level(value) to if (value == 0) levelZero else 0
     }
 
+    private fun aContent(
+        totalAvailable: Int,
+        cefrLevel: CefrLevel,
+        byLevel: Map<Level, Int>,
+        activeTargetLocale: LanguageTag = LanguageTag("pt-PT"),
+    ) = ProgressUiState.Content(
+        totalAvailable = totalAvailable,
+        cefrLevel = cefrLevel,
+        byLevel = byLevel,
+        activeTargetLocale = activeTargetLocale,
+    )
+
     // Scenario: El total coincide con la suma de los niveles (spec: progress-overview)
     @Test
     fun givenACatalogWithPhrasesInSeveralLevels_whenShowingTheScreen_thenTheFeaturedCardShowsTheTotalAndTheCefrLevel() {
         // Given/When: la tarjeta destacada muestra 10 frases disponibles y el nivel CEFR B1
         setScreen(
-            ProgressUiState.Content(
+            aContent(
                 totalAvailable = 10,
                 cefrLevel = CefrLevel.B1,
                 byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(5) to 1),
@@ -70,12 +82,12 @@ class ProgressScreenTest {
     fun givenTheFeaturedCard_whenShowingTheScreen_thenItsTextUsesOnPrimaryColor() {
         // Given: se captura el color onPrimary esperado del tema actual
         var expectedColor: Color = Color.Unspecified
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 expectedColor = MaterialTheme.colorScheme.onPrimary
                 // When: se muestra la pantalla con un catálogo con frases disponibles
                 ProgressScreen(
-                    uiState = ProgressUiState.Content(
+                    uiState = aContent(
                         totalAvailable = 10,
                         cefrLevel = CefrLevel.B1,
                         byLevel = allLevels(levelZero = 10),
@@ -102,12 +114,12 @@ class ProgressScreenTest {
     fun givenACatalogWithPhrasesAvailable_whenShowingTheScreen_thenTitleUsesHeadlineLargeTypography() {
         // Given: se captura el tamaño de fuente esperado para headlineLarge del tema actual
         var expectedFontSize: TextUnit = TextUnit.Unspecified
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 expectedFontSize = MaterialTheme.typography.headlineLarge.fontSize
                 // When: se muestra la pantalla con un catálogo con frases disponibles
                 ProgressScreen(
-                    uiState = ProgressUiState.Content(
+                    uiState = aContent(
                         totalAvailable = 10,
                         cefrLevel = CefrLevel.B1,
                         byLevel = allLevels(levelZero = 10),
@@ -135,7 +147,7 @@ class ProgressScreenTest {
     fun givenACatalogWithPhrasesAvailable_whenShowingTheScreen_thenTheFeaturedCardHasADistinctBackground() {
         // Given/When: la tarjeta destacada muestra 10 frases disponibles y el nivel CEFR B1
         setScreen(
-            ProgressUiState.Content(
+            aContent(
                 totalAvailable = 10,
                 cefrLevel = CefrLevel.B1,
                 byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(5) to 1),
@@ -165,7 +177,7 @@ class ProgressScreenTest {
     fun givenACatalogWithPhrasesAvailable_whenShowingTheScreen_thenTheFeaturedCardIsDisplayed() {
         // Given/When: la tarjeta destacada muestra 10 frases disponibles y el nivel CEFR B1
         setScreen(
-            ProgressUiState.Content(
+            aContent(
                 totalAvailable = 10,
                 cefrLevel = CefrLevel.B1,
                 byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(5) to 1),
@@ -181,7 +193,7 @@ class ProgressScreenTest {
     fun givenNoActiveBatch_whenShowingTheScreen_thenItShowsTheTotalAvailableTheCefrLevelAndTheTotalByLevel() {
         // Given/When: no hay tanda activa, un catálogo de seis frases sin progreso y el nivel CEFR B1
         setScreen(
-            ProgressUiState.Content(
+            aContent(
                 totalAvailable = 6,
                 cefrLevel = CefrLevel.B1,
                 byLevel = allLevels(levelZero = 6),
@@ -211,7 +223,7 @@ class ProgressScreenTest {
     fun givenACatalogWithPhrasesInLevelThree_whenShowingTheScreen_thenTheGoldBadgeIsDisplayed() {
         // Given/When: el nivel 3 tiene 3 frases
         setScreen(
-            ProgressUiState.Content(
+            aContent(
                 totalAvailable = 3,
                 cefrLevel = CefrLevel.A1,
                 byLevel = (0..Level.MAX_LEVEL).associate { value ->
@@ -231,7 +243,7 @@ class ProgressScreenTest {
     fun givenACatalogWithPhrasesInLevelZero_whenShowingTheScreen_thenTheNoRankBadgeIsDisplayedForThatRow() {
         // Given/When: el catálogo tiene frases en nivel 0
         setScreen(
-            ProgressUiState.Content(
+            aContent(
                 totalAvailable = 6,
                 cefrLevel = CefrLevel.A1,
                 byLevel = allLevels(levelZero = 6),
@@ -250,7 +262,7 @@ class ProgressScreenTest {
     fun givenACatalogWithPhrasesInEveryLevel_whenShowingTheScreen_thenNoRowShowsTheWordNivel() {
         // Given/When: el catálogo tiene frases repartidas entre varios niveles
         setScreen(
-            ProgressUiState.Content(
+            aContent(
                 totalAvailable = (0..Level.MAX_LEVEL).sum(),
                 cefrLevel = CefrLevel.A1,
                 byLevel = (0..Level.MAX_LEVEL).associate { value -> Level(value) to value },
@@ -268,7 +280,7 @@ class ProgressScreenTest {
     fun givenACatalogWithPhrasesInSeveralLevels_whenShowingTheScreen_thenEachLevelRowShowsAProportionalProgressBar() {
         // Given/When: total disponible 10, nivel 2 con 3 frases (proporción 0.3)
         setScreen(
-            ProgressUiState.Content(
+            aContent(
                 totalAvailable = 10,
                 cefrLevel = CefrLevel.B1,
                 byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(5) to 1),
@@ -288,7 +300,7 @@ class ProgressScreenTest {
     fun givenACatalogWithPhrasesInLevelThree_whenShowingTheScreen_thenTheGoldRowBarUsesTheGoldExactColor() {
         // Given/When: el nivel 3 (Oro) tiene todas las frases disponibles (proporción 1.0)
         setScreen(
-            ProgressUiState.Content(
+            aContent(
                 totalAvailable = 3,
                 cefrLevel = CefrLevel.A1,
                 byLevel = (0..Level.MAX_LEVEL).associate { value ->
@@ -311,7 +323,7 @@ class ProgressScreenTest {
     fun givenACatalogWithPhrasesInLevelThree_whenShowingTheScreen_thenTheCountUsesBoldEighteenSp() {
         // Given/When: el nivel 3 tiene 3 frases
         setScreen(
-            ProgressUiState.Content(
+            aContent(
                 totalAvailable = 3,
                 cefrLevel = CefrLevel.A1,
                 byLevel = (0..Level.MAX_LEVEL).associate { value ->
@@ -339,7 +351,7 @@ class ProgressScreenTest {
     fun givenACatalogWithPhrasesAvailable_whenShowingTheScreen_thenTheFeaturedCardShowsTheDecorativeHexagons() {
         // Given/When: la tarjeta destacada muestra 10 frases disponibles y el nivel CEFR B1
         setScreen(
-            ProgressUiState.Content(
+            aContent(
                 totalAvailable = 10,
                 cefrLevel = CefrLevel.B1,
                 byLevel = allLevels(levelZero = 10),
@@ -356,7 +368,7 @@ class ProgressScreenTest {
     fun givenActiveTargetLocaleEnGb_whenShowingTheScreen_thenTheLanguageBadgeIsDisplayed() {
         // Given/When: la cabecera muestra el idioma destino activo en-GB
         setScreen(
-            ProgressUiState.Content(
+            aContent(
                 totalAvailable = 6,
                 cefrLevel = CefrLevel.A1,
                 byLevel = allLevels(levelZero = 6),
@@ -373,10 +385,10 @@ class ProgressScreenTest {
     fun givenProgressContentState_whenTappingTheLanguageBadge_thenOnNavigateToSettingsIsInvoked() {
         // Given: la pantalla de Progreso abierta, con un callback de navegación a Ajustes
         var navigatedToSettings = false
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 ProgressScreen(
-                    uiState = ProgressUiState.Content(
+                    uiState = aContent(
                         totalAvailable = 6,
                         cefrLevel = CefrLevel.A1,
                         byLevel = allLevels(levelZero = 6),
@@ -393,8 +405,40 @@ class ProgressScreenTest {
         assertTrue(navigatedToSettings)
     }
 
+    // Scenario: Una sola frase en un nivel (spec: interface-localization)
+    @Test
+    fun givenSpanishInterfaceAndLevelOneWithOnePhrase_whenShowingTheScreen_thenTheRowSaysOnePhraseInSingular() {
+        // Given/When: la interfaz en español y un nivel de consolidación 1 con 1 frase
+        setScreen(
+            aContent(
+                totalAvailable = 1,
+                cefrLevel = CefrLevel.A1,
+                byLevel = allLevels(levelZero = 0) + (Level(1) to 1),
+            ),
+        )
+
+        // Then: la fila indica "1 frase"
+        composeTestRule.onNodeWithText("1 frase").assertIsDisplayed()
+    }
+
+    // Scenario: Una sola frase en un nivel (spec: interface-localization), fila sin rango (nivel 0)
+    @Test
+    fun givenSpanishInterfaceAndLevelZeroWithOnePhrase_whenShowingTheScreen_thenTheNoRankRowSaysSingular() {
+        // Given/When: la interfaz en español y el nivel 0 con 1 frase
+        setScreen(
+            aContent(
+                totalAvailable = 1,
+                cefrLevel = CefrLevel.A1,
+                byLevel = allLevels(levelZero = 1),
+            ),
+        )
+
+        // Then: la fila indica "Sin rango: 1 frase"
+        composeTestRule.onNodeWithText("Sin rango: 1 frase").assertIsDisplayed()
+    }
+
     private fun setScreen(uiState: ProgressUiState) {
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 ProgressScreen(uiState = uiState)
             }

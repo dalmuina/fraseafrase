@@ -4,6 +4,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.PreviewLightDark
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
+import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 
 @PreviewLightDark
@@ -30,6 +31,7 @@ private fun ProgressScreenWithActiveBatchPreview() {
                     Level(4) to 0,
                     Level(5) to 1,
                 ),
+                activeTargetLocale = LanguageTag("pt-PT"),
             ),
         )
     }
@@ -51,6 +53,7 @@ private fun ProgressScreenWithoutActiveBatchPreview() {
                     Level(4) to 0,
                     Level(5) to 0,
                 ),
+                activeTargetLocale = LanguageTag("pt-PT"),
             ),
         )
     }

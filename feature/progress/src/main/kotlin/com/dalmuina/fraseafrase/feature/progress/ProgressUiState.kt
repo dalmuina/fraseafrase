@@ -24,7 +24,7 @@ sealed interface ProgressUiState {
         val totalAvailable: Int,
         val cefrLevel: CefrLevel,
         val byLevel: Map<Level, Int>,
-        val activeTargetLocale: LanguageTag = LanguageTag("pt-PT"),
+        val activeTargetLocale: LanguageTag,
     ) : ProgressUiState
 
     /** El catálogo no se pudo leer: no hay ningún número que mostrar (spec `progress-overview`). */

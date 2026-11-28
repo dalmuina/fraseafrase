@@ -28,9 +28,9 @@ Nombres abreviados: IL = `specs/interface-localization/spec.md`, LB = `specs/lev
 
 ## 5. Plurales y estado de progreso (`:feature:progress`)
 
-- [ ] 5.1 Fijar `es-ES` en los tests del módulo y escribir en rojo el de "1 frase" (IL "Una sola frase en un nivel").
-- [ ] 5.2 Pasar los dos formatos de cantidad a `plurals`.
-- [ ] 5.3 Refactor sin comportamiento: quitar el `pt-PT` por defecto de `ProgressUiState.Content` y actualizar los tests (design D5).
+- [x] 5.1 Fijar `es-ES` en los tests del módulo y escribir en rojo el de "1 frase" (IL "Una sola frase en un nivel").
+- [x] 5.2 Pasar los dos formatos de cantidad a `plurals`.
+- [x] 5.3 Refactor sin comportamiento: quitar el `pt-PT` por defecto de `ProgressUiState.Content` y actualizar los tests (design D5).
 
 ## 6. Tests de ajustes (`:feature:settings`)
 

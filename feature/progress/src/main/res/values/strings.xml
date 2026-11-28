@@ -3,7 +3,13 @@
     <string name="progress_title">Progreso</string>
     <string name="progress_available_label">Frases disponibles</string>
     <string name="progress_cefr_level_format">Nivel actual: %1$s</string>
-    <string name="progress_phrases_count_format">%1$d frases</string>
-    <string name="progress_no_rank_format">Sin rango: %1$d frases</string>
+    <plurals name="progress_phrases_count_format">
+        <item quantity="one">%1$d frase</item>
+        <item quantity="other">%1$d frases</item>
+    </plurals>
+    <plurals name="progress_no_rank_format">
+        <item quantity="one">Sin rango: %1$d frase</item>
+        <item quantity="other">Sin rango: %1$d frases</item>
+    </plurals>
     <string name="progress_catalog_error">El progreso no está disponible</string>
 </resources>
