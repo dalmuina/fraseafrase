@@ -61,8 +61,8 @@ para que no falle en un emulador `en-US` entre grupos; el escenario "Navegación
 
 ## 10. Escenarios por idioma de ajustes (`:feature:settings`)
 
-- [ ] 10.1 Francés, `en-US`, `pt-BR` y `ja-JP` (IL "Ajustes en francés" y escenarios de "Idioma de la interfaz según el dispositivo").
-- [ ] 10.2 Nombres de idiomas sin traducir (IL "Los nombres de los idiomas no se traducen").
+- [x] 10.1 Francés, `en-US`, `pt-BR` y `ja-JP` (IL "Ajustes en francés" y escenarios de "Idioma de la interfaz según el dispositivo").
+- [x] 10.2 Nombres de idiomas sin traducir (IL "Los nombres de los idiomas no se traducen").
 
 ## 11. Escenarios por idioma de la app (`:app`)
 

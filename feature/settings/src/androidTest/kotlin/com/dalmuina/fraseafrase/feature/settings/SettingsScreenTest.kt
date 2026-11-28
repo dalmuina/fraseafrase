@@ -404,8 +404,68 @@ class SettingsScreenTest {
         assertTrue(navigatedToSettings)
     }
 
-    private fun setScreen(uiState: SettingsUiState) {
-        composeTestRule.setLocalizedContent {
+    // Scenario: Ajustes en francés (spec: interface-localization)
+    @Test
+    fun givenFrenchInterface_whenShowingTheScreen_thenCefrLevelLabelIsInFrench() {
+        // Given/When: la pantalla se muestra con la interfaz en francés
+        setScreen(loaded(), languageTag = "fr-FR")
+
+        // Then: la etiqueta del nivel es "Niveau CECRL"
+        composeTestRule.onNodeWithText("Niveau CECRL").assertIsDisplayed()
+    }
+
+    // Scenario: Inglés de otra región (spec: interface-localization)
+    @Test
+    fun givenEnUsDevice_whenShowingTheScreen_thenTitleIsInEnglish() {
+        // Given/When: el único idioma es en-US
+        setScreen(loaded(), languageTag = "en-US")
+
+        // Then: el título es "Settings"
+        composeTestRule.onNodeWithText("Settings").assertIsDisplayed()
+    }
+
+    // Scenario: Portugués de Brasil (spec: interface-localization)
+    @Test
+    fun givenPtBrDevice_whenShowingTheScreen_thenTitleIsInPortuguese() {
+        // Given/When: el único idioma es pt-BR
+        setScreen(loaded(), languageTag = "pt-BR")
+
+        // Then: el título es "Definições"
+        composeTestRule.onNodeWithText("Definições").assertIsDisplayed()
+    }
+
+    // Scenario: Idioma sin traducción (spec: interface-localization)
+    @Test
+    fun givenUntranslatedLanguageDevice_whenShowingTheScreen_thenTitleIsInSpanish() {
+        // Given/When: el único idioma es ja-JP, sin traducción
+        setScreen(loaded(), languageTag = "ja-JP")
+
+        // Then: el título es "Ajustes"
+        composeTestRule.onNodeWithText("Ajustes").assertIsDisplayed()
+    }
+
+    // Scenario: Los nombres de los idiomas no se traducen (spec: interface-localization)
+    @Test
+    fun givenGermanInterface_whenOpeningTheDropdown_thenPortugueseKeepsItsNativeName() {
+        // Given: la interfaz en alemán, con en-GB activo y pt-PT entre los disponibles
+        setScreen(
+            loaded(
+                activeTargetLocale = LanguageTag("en-GB"),
+                availableTargetLocales = listOf(LanguageTag("pt-PT"), LanguageTag("en-GB")),
+            ),
+            languageTag = "de-DE",
+        )
+        composeTestRule.onNodeWithText("Einstellungen").assertIsDisplayed()
+
+        // When: se muestra el selector de idioma destino
+        composeTestRule.onNodeWithText("English (UK)").performClick()
+
+        // Then: la opción de portugués muestra su nombre sin traducir
+        composeTestRule.onNodeWithText("Português (Portugal)").assertIsDisplayed()
+    }
+
+    private fun setScreen(uiState: SettingsUiState, languageTag: String = "es-ES") {
+        composeTestRule.setLocalizedContent(languageTag) {
             AppTheme {
                 SettingsScreen(uiState = uiState, onAction = {})
             }
