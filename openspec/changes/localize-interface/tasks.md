@@ -24,7 +24,7 @@ Nombres abreviados: IL = `specs/interface-localization/spec.md`, LB = `specs/lev
 
 ## 4. Limpieza del design system (`:core:designsystem`)
 
-- [ ] 4.1 Borrar `levelBadgeLabel` y su test JVM; en `DsLevelBadgeChangeTest` sustituir sus usos por los literales en español (idioma fijado en 1.3) y compilar con `:core:designsystem:compileDebugAndroidTestKotlin` (design D2).
+- [x] 4.1 Borrar `levelBadgeLabel` y su test JVM; en `DsLevelBadgeChangeTest` sustituir sus usos por los literales en español (idioma fijado en 1.3) y compilar con `:core:designsystem:compileDebugAndroidTestKotlin` (design D2).
 
 ## 5. Plurales y estado de progreso (`:feature:progress`)
 

@@ -121,17 +121,6 @@ fun levelBadgeLabelRes(level: Int): Int? = when (level) {
     else -> null
 }
 
-/** Nombre de insignia de un nivel de consolidación de 0 a 5, o `null` fuera de rango (design D3). */
-fun levelBadgeLabel(level: Int): String? = when (level) {
-    LEVEL_SIN_RANGO -> "Sin rango"
-    LEVEL_BRONCE -> "Bronce"
-    LEVEL_PLATA -> "Plata"
-    LEVEL_ORO -> "Oro"
-    LEVEL_PLATINO -> "Platino"
-    LEVEL_DIAMANTE -> "Diamante"
-    else -> null
-}
-
 /**
  * Colores exterior/interior exactos de la insignia de un nivel de consolidación de 0 a 5, según la
  * tabla "Rangos" de `design/mock/design-tokens.md` (adopt-reference-mock-ui, design - decisión 2).
