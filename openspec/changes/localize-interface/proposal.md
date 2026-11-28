@@ -10,6 +10,8 @@ De paso se retiran los `pt-PT` fijos del estado de las features (fila A9), que d
 
 - La interfaz se traduce a español, portugués, inglés, francés, alemán, italiano y ruso, según el idioma del
   dispositivo. El español sigue siendo el idioma por defecto (`values/`).
+- Si ningún idioma del dispositivo está entre los siete, la Activity se configura en `es-ES` para que plurales y
+  números coincidan con los textos.
 - Los nombres de las insignias de nivel pasan de estar fijos en `:core:designsystem` a recursos traducidos.
 - Los textos con cantidad usan plurales: "Te faltan N aciertos para la insignia X" deja de componerse con dos trozos
   y desaparece "1 frases".

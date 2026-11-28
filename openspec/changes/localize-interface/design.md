@@ -98,6 +98,22 @@ Textos fijados por la spec: "Settings" / "Definições" / "Ajustes" (`settings_t
 (`practice_reveal`, de), "Niveau CECRL" (`settings_cefr_level_label`, fr), "Frasi disponibili"
 (`progress_available_label`, it), "Practice", "Progress", "Settings" (navegación, en).
 
+### D8. Sin idioma traducido en el dispositivo, la Activity se configura en `es-ES`
+
+Android elige la categoría plural con el idioma de la configuración, no con el de los recursos que resuelve
+(`ResourcesImpl.getPluralRule`). Con `ja-JP` como único idioma, los textos salen de `values/` (español) pero la regla
+es la japonesa: "1 frases".
+
+`:app` aplica `es-ES` en `MainActivity.attachBaseContext` (con `createConfigurationContext`) cuando **ningún** idioma
+de la configuración está entre los siete (comparando solo el subtag de idioma). Así textos, plurales y dígitos usan el
+mismo idioma. Si alguno está entre los siete, no se toca nada.
+
+- La decisión es una función pura de `:app`, probada en JVM con `ja-JP`, `[ja-JP, ko-KR]`, `[ja-JP, en-US]` y
+  `eu-ES`.
+- Solo se cambia el idioma: el resto de la configuración del dispositivo (tamaño de fuente, modo oscuro) se conserva.
+- No se toca `LocaleList.getDefault()`: `AndroidDeviceLocaleProvider` sigue viendo los idiomas reales (ADR-0032).
+- Alternativa descartada: aceptar la limitación y acotar la spec. Cambiar los XML no lo arregla.
+
 ## Estrategia de test
 
 | Pieza | Test |
@@ -108,6 +124,8 @@ Textos fijados por la spec: "Settings" / "Definições" / "Ajustes" (`settings_t
 | `nextLevel` en el estado | Unitario de ViewModel (tests existentes adaptados) |
 | Pantallas y plurales | Instrumentado con idioma fijado |
 | Cobertura de traducciones | Android lint en `check` |
+| Elección de `es-ES` (D8) | Unitario JVM en `:app` |
+| Plural con idioma sin traducción (D8) | Instrumentado en `:app` con un `Context` en `ja-JP` |
 
 ## Risks / Trade-offs
 

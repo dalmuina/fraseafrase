@@ -74,3 +74,13 @@ para que no falle en un emulador `en-US` entre grupos; el escenario "Navegación
 - [x] 12.2 Tests instrumentados de las clases tocadas, filtrados por clase.
 - [x] 12.3 Búsqueda de textos y etiquetas de idioma fijos en `src/main` de las features (fuera de previews), excluido el mapeo de nombres de idioma de `:feature:settings` (fuera de alcance).
 - [x] 12.4 Revisión en dispositivo: alemán y ruso (cortes y fuente) y listas `[es-MX, en-US]`, `[eu-ES, en-US]` y `[ja-JP, en-US]` (design, Risks).
+
+## 13. Español completo sin idioma traducido (`:app`, bloqueante B1 de la revisión)
+
+- [ ] 13.1 En rojo, test JVM de la función que decide si hay que forzar `es-ES`: `ja-JP` y `[ja-JP, ko-KR]` y `eu-ES` sí; `[ja-JP, en-US]` y `es-MX` no (design D8).
+- [ ] 13.2 En rojo, test instrumentado: con un `Context` en `ja-JP` adaptado como lo hace la Activity, el plural de 1 frase de `:feature:progress` es "1 frase" (IL "Plural con un idioma de dispositivo sin traducción").
+- [ ] 13.3 Implementar la función y aplicarla en `MainActivity.attachBaseContext`, conservando el resto de la configuración y sin tocar `LocaleList.getDefault()`.
+
+## 14. Verificación de B1 (sesión principal)
+
+- [ ] 14.1 `./gradlew check`, `./gradlew koverVerify` y las clases instrumentadas de `:app`, de una en una.

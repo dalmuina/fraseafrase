@@ -95,6 +95,12 @@ corresponde a esa cantidad en el idioma de la interfaz.
 - **WHEN** se muestra Progreso
 - **THEN** la fila indica "1 frase"
 
+#### Scenario: Plural con un idioma de dispositivo sin traducción
+
+- **GIVEN** un dispositivo con `ja-JP` como único idioma y un nivel de consolidación 1 con 1 frase
+- **WHEN** se muestra Progreso
+- **THEN** la fila indica "1 frase"
+
 #### Scenario: Formas plurales del ruso
 
 - **GIVEN** la interfaz en ruso y niveles con 1, 2, 5 y 21 frases
