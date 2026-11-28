@@ -10,8 +10,7 @@ y del idioma de origen de las frases.
 ### Requirement: Idioma de la interfaz según el dispositivo
 
 La interfaz MUST mostrarse en español, portugués, inglés, francés, alemán, italiano o ruso según el idioma del
-dispositivo, sea cual sea su región. Con un único idioma de dispositivo que no esté entre los siete, MUST mostrarse
-en español.
+dispositivo, sea cual sea su región. Si ningún idioma del dispositivo está entre los siete, MUST mostrarse en inglés.
 
 #### Scenario: Inglés de otra región
 
@@ -28,6 +27,12 @@ en español.
 #### Scenario: Idioma sin traducción
 
 - **GIVEN** un dispositivo con `ja-JP` como único idioma
+- **WHEN** se muestra Ajustes
+- **THEN** el título es "Settings"
+
+#### Scenario: Español de otra región
+
+- **GIVEN** un dispositivo con `es-MX` como único idioma
 - **WHEN** se muestra Ajustes
 - **THEN** el título es "Ajustes"
 
@@ -99,7 +104,7 @@ corresponde a esa cantidad en el idioma de la interfaz.
 
 - **GIVEN** un dispositivo con `ja-JP` como único idioma y un nivel de consolidación 1 con 1 frase
 - **WHEN** se muestra Progreso
-- **THEN** la fila indica "1 frase"
+- **THEN** la fila indica "1 phrase"
 
 #### Scenario: Formas plurales del ruso
 

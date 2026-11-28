@@ -81,6 +81,27 @@ para que no falle en un emulador `en-US` entre grupos; el escenario "Navegación
 - [x] 13.2 En rojo, test instrumentado: con un `Context` en `ja-JP` adaptado como lo hace la Activity, el plural de 1 frase de `:feature:progress` es "1 frase" (IL "Plural con un idioma de dispositivo sin traducción").
 - [x] 13.3 Implementar la función y aplicarla en `MainActivity.attachBaseContext`, conservando el resto de la configuración y sin tocar `LocaleList.getDefault()`.
 
-## 14. Verificación de B1 (sesión principal)
+## 14. Inglés como recursos por defecto (contenido, sesión principal)
 
-- [ ] 14.1 `./gradlew check`, `./gradlew koverVerify` y las clases instrumentadas de `:app`, de una en una.
+PC = `specs/phrase-catalog/spec.md`.
+
+Decisión del usuario posterior a la revisión (design D1). Sustituye lo que los grupos 7, 10 y 13 dan por supuesto
+sobre el español como valor por defecto.
+
+- [ ] 14.1 En rojo, en `:feature:settings`: el test de `ja-JP` pasa a esperar "Settings" (y se renombra, hoy `...thenTitleIsInSpanish`). Añadir el de `es-MX` con "Ajustes", que es de no regresión y no tiene fase roja (IL "Idioma sin traducción", "Español de otra región").
+- [ ] 14.2 En los cinco módulos con textos, mover `values/strings.xml` a `values-es/` y `values-en/strings.xml` a `values/` (design D1). En `values-es` de `:feature:session` y `:feature:progress`, añadir `many` (mismo texto que `other`) a los tres plurales.
+- [ ] 14.3 `check` de los cinco módulos sin avisos de traducción ni de plurales.
+
+## 15. `en-GB` como idioma por defecto (`:app`)
+
+- [ ] 15.1 En rojo, adaptar los tests de D8: la función fuerza `en-GB` y el plural de 1 frase con `ja-JP` es "1 phrase" (IL "Plural con un idioma de dispositivo sin traducción").
+- [ ] 15.2 Aplicar `en-GB` en `InterfaceLocale.kt`, renombrando lo que mencione el español (design D8).
+- [ ] 15.3 En rojo, `PersistenceWiringTest` espera `en-GB` como origen por defecto (PC "La app usa en-GB como idioma de origen por defecto").
+- [ ] 15.4 Cambiar `provideDefaultSourceLocale` a `en-GB` (design D9).
+
+## 16. Documentación y verificación (sesión principal)
+
+- [ ] 16.1 `docs/plan-mvp.md`: actualizar D2 y la fila A8 con el inglés como valor por defecto.
+- [ ] 16.2 `./gradlew check` y `./gradlew koverVerify`.
+- [ ] 16.3 Clases instrumentadas de `:app`, de `:core:designsystem` y de las features con textos, de una en una.
+- [ ] 16.4 Revisión en dispositivo: `[ja-JP]` (interfaz y frases en inglés), `[es-MX]` (en español) y `[en-US, es-ES]` (en inglés).

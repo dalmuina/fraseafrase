@@ -22,15 +22,17 @@ idioma del dispositivo.
 
 ### D1. Carpetas de recursos por idioma, sin región
 
-`values/` (español, por defecto) más `values-{pt,en,fr,de,it,ru}` en cada módulo con textos. Sin región, para que
+`values/` (inglés, por defecto) más `values-{es,pt,fr,de,it,ru}` en cada módulo con textos. Sin región, para que
 `en-US` o `pt-BR` encuentren traducción. El portugués es europeo y el inglés británico, como el catálogo.
-No se crea `values-es`. Sin librerías nuevas.
+No se crea `values-en`: Android da por soportado el inglés en `values/`. Sin librerías nuevas.
+
+El inglés como valor por defecto es decisión del usuario (2026-11-28): sustituye al español de la fila A8 y de la
+decisión D2 de `docs/plan-mvp.md`.
 
 `:app` declara `androidResources { localeFilters += listOf("es", "pt", "en", "fr", "de", "it", "ru") }`. Android
 elige el idioma de la interfaz con todos los idiomas del APK, también los de las librerías (p. ej. `values-eu` de
-AppCompat). Sin el filtro, `[eu-ES, en-US]` elegiría `eu` y nuestros textos caerían a `values/` (español), mientras
-que el origen sería `en-GB` (ADR-0032). Con el filtro, la elección de Android coincide con la regla del origen.
-El español sigue resolviéndose para `es-MX` gracias a los `values-es` de las librerías, que el filtro conserva.
+AppCompat). Sin el filtro, `[eu-ES, es-ES]` elegiría `eu` y nuestros textos caerían a `values/` (inglés), mientras
+que el origen sería `es-ES` (ADR-0032). Con el filtro, la elección de Android coincide con la regla del origen.
 
 ### D2. Las insignias exponen un recurso, no un texto
 
@@ -98,13 +100,13 @@ Textos fijados por la spec: "Settings" / "Definições" / "Ajustes" (`settings_t
 (`practice_reveal`, de), "Niveau CECRL" (`settings_cefr_level_label`, fr), "Frasi disponibili"
 (`progress_available_label`, it), "Practice", "Progress", "Settings" (navegación, en).
 
-### D8. Sin idioma traducido en el dispositivo, la Activity se configura en `es-ES`
+### D8. Sin idioma traducido en el dispositivo, la Activity se configura en `en-GB`
 
 Android elige la categoría plural con el idioma de la configuración, no con el de los recursos que resuelve
-(`ResourcesImpl.getPluralRule`). Con `ja-JP` como único idioma, los textos salen de `values/` (español) pero la regla
-es la japonesa: "1 frases".
+(`ResourcesImpl.getPluralRule`). Con `ja-JP` como único idioma, los textos salen de `values/` (inglés) pero la regla
+es la japonesa: "1 phrases".
 
-`:app` aplica `es-ES` en `MainActivity.attachBaseContext` (con `createConfigurationContext`) cuando **ningún** idioma
+`:app` aplica `en-GB` en `MainActivity.attachBaseContext` (con `createConfigurationContext`) cuando **ningún** idioma
 de la configuración está entre los siete (comparando solo el subtag de idioma). Así textos, plurales y dígitos usan el
 mismo idioma. Si alguno está entre los siete, no se toca nada.
 
@@ -113,6 +115,13 @@ mismo idioma. Si alguno está entre los siete, no se toca nada.
 - Solo se cambia el idioma: el resto de la configuración del dispositivo (tamaño de fuente, modo oscuro) se conserva.
 - No se toca `LocaleList.getDefault()`: `AndroidDeviceLocaleProvider` sigue viendo los idiomas reales (ADR-0032).
 - Alternativa descartada: aceptar la limitación y acotar la spec. Cambiar los XML no lo arregla.
+
+### D9. El idioma de origen por defecto es `en-GB`
+
+`PersistenceModule.provideDefaultSourceLocale` pasa de `es-ES` a `en-GB`, el mismo idioma que la interfaz por
+defecto: un dispositivo en un idioma sin traducción ve menús y frases en inglés. La regla de ADR-0032 y el dominio no
+cambian; los tests de dominio declaran su propio valor por defecto y se mantienen. Si el destino activo es `en-GB`,
+actúa la regla vigente "origen ≠ destino".
 
 ## Estrategia de test
 
@@ -124,8 +133,9 @@ mismo idioma. Si alguno está entre los siete, no se toca nada.
 | `nextLevel` en el estado | Unitario de ViewModel (tests existentes adaptados) |
 | Pantallas y plurales | Instrumentado con idioma fijado |
 | Cobertura de traducciones | Android lint en `check` |
-| Elección de `es-ES` (D8) | Unitario JVM en `:app` |
+| Elección de `en-GB` (D8) | Unitario JVM en `:app` |
 | Plural con idioma sin traducción (D8) | Instrumentado en `:app` con un `Context` en `ja-JP` |
+| Origen por defecto (D9) | Instrumentado en `:app` (`PersistenceWiringTest`) |
 
 ## Risks / Trade-offs
 
