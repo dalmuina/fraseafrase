@@ -34,7 +34,7 @@ Nombres abreviados: IL = `specs/interface-localization/spec.md`, LB = `specs/lev
 
 ## 6. Tests de ajustes (`:feature:settings`)
 
-- [ ] 6.1 Fijar `es-ES` en los tests de textos del módulo (design D6).
+- [x] 6.1 Fijar `es-ES` en los tests de textos del módulo (design D6).
 
 ## 7. Traducciones (contenido, sin TDD, sesión principal)
 

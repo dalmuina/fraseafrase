@@ -98,7 +98,7 @@ class SettingsScreenTest {
     fun givenBatchSizeAboveMinimum_whenTypingAValue_thenDecreaseButtonIsEnabled() {
         // Given: la pantalla muestra el tamaño de tanda en el mínimo (10)
         var uiState: SettingsUiState by mutableStateOf(loaded(batchSizeText = "10"))
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 SettingsScreen(
                     uiState = uiState,
@@ -146,7 +146,7 @@ class SettingsScreenTest {
     fun givenCefrLevelSelector_whenShowingTheScreen_thenEachButtonUsesTheSettingsControlHeight() {
         // Given: se captura la altura de control esperada para los ajustes del tema actual
         var expectedHeightDp = 0f
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 expectedHeightDp = AppTheme.dimensions.settingsControlHeight.value
                 // When: se muestra la pantalla con el nivel B1 seleccionado
@@ -167,7 +167,7 @@ class SettingsScreenTest {
     fun givenCefrLevelChip_whenShowingTheScreen_thenLabelUsesLabelMediumTypography() {
         // Given: se captura el tamaño de fuente esperado para labelMedium del tema actual
         var expectedFontSize: TextUnit = TextUnit.Unspecified
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 expectedFontSize = MaterialTheme.typography.labelMedium.fontSize
                 // When: se muestra la pantalla con el nivel CEFR B1 seleccionado
@@ -231,7 +231,7 @@ class SettingsScreenTest {
     fun givenLoadedSettings_whenShowingTheScreen_thenLanguageSelectorHasTheSameCardBackgroundAsCefrCard() {
         // Given: la pantalla muestra los ajustes cargados, con el fondo de tarjeta del tema actual
         var expectedCardColor: Color = Color.Unspecified
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 expectedCardColor = MaterialTheme.colorScheme.surface
                 // When: se muestra la pantalla
@@ -268,7 +268,7 @@ class SettingsScreenTest {
     fun givenLoadedSettings_whenShowingTheScreen_thenTitleUsesHeadlineLargeTypography() {
         // Given: se captura el tamaño de fuente esperado para headlineLarge del tema actual
         var expectedFontSize: TextUnit = TextUnit.Unspecified
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 expectedFontSize = MaterialTheme.typography.headlineLarge.fontSize
                 // When: se muestra la pantalla con ajustes cargados
@@ -387,7 +387,7 @@ class SettingsScreenTest {
     fun givenSettingsLoaded_whenTappingTheLanguageBadge_thenOnNavigateToSettingsIsInvoked() {
         // Given: la pantalla de Ajustes abierta, con un callback de navegación a Ajustes
         var navigatedToSettings = false
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 SettingsScreen(
                     uiState = loaded(),
@@ -405,7 +405,7 @@ class SettingsScreenTest {
     }
 
     private fun setScreen(uiState: SettingsUiState) {
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 SettingsScreen(uiState = uiState, onAction = {})
             }
