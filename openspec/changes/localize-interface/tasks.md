@@ -1,0 +1,75 @@
+# Tasks
+
+Nombres abreviados: IL = `specs/interface-localization/spec.md`, LB = `specs/level-badges/spec.md`.
+
+## 1. Insignias como recursos (`:core:designsystem`)
+
+- [ ] 1.1 Test JVM en rojo: `levelBadgeLabelRes` devuelve un recurso por nivel 0-5 y `null` fuera de rango (LB, escenarios de nivel 0-5).
+- [ ] 1.2 Implementar `levelBadgeLabelRes` y las cadenas en español; `levelBadgeLabel` se mantiene de momento (design D2).
+- [ ] 1.3 Test instrumentado en rojo: nivel 2 con la interfaz en inglés muestra "Silver" (LB "Insignia en el idioma de la interfaz"); fijar `es-ES` en los tests de textos del módulo (design D6).
+- [ ] 1.4 `DsLevelBadge` y `DsLevelBadgeChange` usan el recurso; añadir `values-en` con las seis insignias para pasar 1.3.
+
+## 2. Estado de práctica (`:feature:session`)
+
+- [ ] 2.1 Adaptar los tests de ViewModel a `nextLevel: Int` y sin `badgeLabel`; deben fallar al compilar (IL "Faltan varios aciertos en español").
+- [ ] 2.2 Sustituir `nextLevelBadgeLabel` por `nextLevel` y eliminar `BadgeChange.badgeLabel`; la pantalla resuelve el nombre (design D3). Actualizar también las fixtures y los tests de androidTest (`PracticeSessionScreenFixtures`, `PracticeSessionScreenTest`) y compilar con `:feature:session:compileDebugAndroidTestKotlin`.
+- [ ] 2.3 Refactor sin comportamiento: quitar los `pt-PT` por defecto y el campo del ViewModel; actualizar fixtures (design D5).
+
+## 3. Aviso y plurales de práctica (`:feature:session`)
+
+- [ ] 3.1 Test JVM en rojo de `highlightedSegments`, incluido el orden invertido (IL "Destacados según el orden de la traducción").
+- [ ] 3.2 Implementar `highlightedSegments`.
+- [ ] 3.3 Test instrumentado en rojo: "Te falta 1 acierto…" y "Te faltan 2 aciertos…" (IL "Falta un acierto en español", "Faltan varios aciertos en español"); fijar `es-ES` en los tests del módulo.
+- [ ] 3.4 Sustituir las dos cadenas troceadas por un `plurals` y usar `highlightedSegments` (design D4).
+
+## 4. Limpieza del design system (`:core:designsystem`)
+
+- [ ] 4.1 Borrar `levelBadgeLabel` y su test JVM; en `DsLevelBadgeChangeTest` sustituir sus usos por los literales en español (idioma fijado en 1.3) y compilar con `:core:designsystem:compileDebugAndroidTestKotlin` (design D2).
+
+## 5. Plurales y estado de progreso (`:feature:progress`)
+
+- [ ] 5.1 Fijar `es-ES` en los tests del módulo y escribir en rojo el de "1 frase" (IL "Una sola frase en un nivel").
+- [ ] 5.2 Pasar los dos formatos de cantidad a `plurals`.
+- [ ] 5.3 Refactor sin comportamiento: quitar el `pt-PT` por defecto de `ProgressUiState.Content` y actualizar los tests (design D5).
+
+## 6. Tests de ajustes (`:feature:settings`)
+
+- [ ] 6.1 Fijar `es-ES` en los tests de textos del módulo (design D6).
+
+## 7. Traducciones (contenido, sin TDD, sesión principal)
+
+- [ ] 7.1 `values-{pt,en,fr,de,it,ru}` de `:core:designsystem` con la tabla de design D2.
+- [ ] 7.2 `values-{…}` de `:feature:session`, con plurales.
+- [ ] 7.3 `values-{…}` de `:feature:progress`, con plurales.
+- [ ] 7.4 `values-{…}` de `:feature:settings`.
+- [ ] 7.5 `values-{…}` de `:app`.
+- [ ] 7.6 `localeFilters` con los siete idiomas en `:app` (design D1).
+- [ ] 7.7 `check` de los módulos tocados sin `MissingTranslation`, `MissingQuantity` ni `StringFormatMatches` (IL "Ningún idioma tiene textos sin traducir"). Comprobar con una mutación (quitar una cadena de un `values-xx` de un módulo de librería y verificar que `:<módulo>:lint` falla) y dejar la evidencia aquí.
+
+## 8. Escenarios por idioma de práctica (`:feature:session`)
+
+Nota (grupos 8 a 11): son pruebas de aceptación sobre las traducciones del grupo 7, así que no tienen fase roja previa.
+Nota (grupo 11): la parte de `FraseAFraseAppTest` con textos leídos por `getString` conviene hacerla antes del grupo 7,
+para que no falle en un emulador `en-US` entre grupos; el escenario "Navegación en inglés" sí va después.
+
+- [ ] 8.1 Práctica en alemán (IL "Práctica en alemán").
+
+## 9. Escenarios por idioma de progreso (`:feature:progress`)
+
+- [ ] 9.1 Progreso en italiano y plurales en ruso (IL "Progreso en italiano", "Formas plurales del ruso").
+
+## 10. Escenarios por idioma de ajustes (`:feature:settings`)
+
+- [ ] 10.1 Francés, `en-US`, `pt-BR` y `ja-JP` (IL "Ajustes en francés" y escenarios de "Idioma de la interfaz según el dispositivo").
+- [ ] 10.2 Nombres de idiomas sin traducir (IL "Los nombres de los idiomas no se traducen").
+
+## 11. Escenarios por idioma de la app (`:app`)
+
+- [ ] 11.1 Navegación en inglés y `FraseAFraseAppTest` con textos leídos de recursos (IL "Navegación en inglés", design D6).
+
+## 12. Verificación (sesión principal)
+
+- [ ] 12.1 `./gradlew check` y `./gradlew koverVerify`.
+- [ ] 12.2 Tests instrumentados de las clases tocadas, filtrados por clase.
+- [ ] 12.3 Búsqueda de textos y etiquetas de idioma fijos en `src/main` de las features (fuera de previews), excluido el mapeo de nombres de idioma de `:feature:settings` (fuera de alcance).
+- [ ] 12.4 Revisión en dispositivo: alemán y ruso (cortes y fuente) y listas `[es-MX, en-US]`, `[eu-ES, en-US]` y `[ja-JP, en-US]` (design, Risks).
