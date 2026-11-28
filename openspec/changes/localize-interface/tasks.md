@@ -53,7 +53,7 @@ Nota (grupos 8 a 11): son pruebas de aceptación sobre las traducciones del grup
 Nota (grupo 11): la parte de `FraseAFraseAppTest` con textos leídos por `getString` conviene hacerla antes del grupo 7,
 para que no falle en un emulador `en-US` entre grupos; el escenario "Navegación en inglés" sí va después.
 
-- [ ] 8.1 Práctica en alemán (IL "Práctica en alemán").
+- [x] 8.1 Práctica en alemán (IL "Práctica en alemán").
 
 ## 9. Escenarios por idioma de progreso (`:feature:progress`)
 

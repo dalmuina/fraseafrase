@@ -1033,6 +1033,21 @@ class PracticeSessionScreenTest {
         assertSolidColor(expectedPrimary, cornerColor)
     }
 
+    // Scenario: Práctica en alemán (spec: interface-localization)
+    @Test
+    fun givenGermanInterfaceAndHiddenPhrase_whenShowingPractice_thenRevealButtonIsInGerman() {
+        // Given: la interfaz en alemán y una frase sin revelar
+        // When: se muestra Practicar
+        composeTestRule.setLocalizedContent(languageTag = "de-DE") {
+            AppTheme {
+                PracticeSessionScreen(uiState = practicing(revealed = false), onAction = {})
+            }
+        }
+
+        // Then: el botón de revelar muestra "Übersetzung anzeigen"
+        composeTestRule.onNodeWithText("Übersetzung anzeigen").assertIsDisplayed()
+    }
+
     /**
      * Color del píxel diagonal del nodo con [tag], a una distancia de su esquina elegida para
      * distinguir un radio objetivo [targetRadiusDp] de una píldora completa (radio igual a la mitad
