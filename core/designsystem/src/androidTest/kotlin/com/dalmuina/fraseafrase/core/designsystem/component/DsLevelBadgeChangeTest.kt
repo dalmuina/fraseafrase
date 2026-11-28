@@ -4,6 +4,7 @@ import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
+import com.dalmuina.fraseafrase.core.designsystem.LocalizedContent
 import com.dalmuina.fraseafrase.core.designsystem.motion.Motion
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 import org.junit.Rule
@@ -31,8 +32,10 @@ class DsLevelBadgeChangeTest {
     fun givenEmphasizedWhenPaintingThenHaloIsShown() {
         // Given/When: se pinta el cambio de insignia enfatizado (subida)
         composeTestRule.setContent {
-            AppTheme {
-                DsLevelBadgeChange(fromLevel = 1, toLevel = 2, emphasized = true)
+            LocalizedContent {
+                AppTheme {
+                    DsLevelBadgeChange(fromLevel = 1, toLevel = 2, emphasized = true)
+                }
             }
         }
 
@@ -45,8 +48,10 @@ class DsLevelBadgeChangeTest {
     fun givenNotEmphasizedWhenPaintingThenHaloIsAbsent() {
         // Given/When: se pinta el cambio de insignia sin énfasis (bajada)
         composeTestRule.setContent {
-            AppTheme {
-                DsLevelBadgeChange(fromLevel = 2, toLevel = 1, emphasized = false)
+            LocalizedContent {
+                AppTheme {
+                    DsLevelBadgeChange(fromLevel = 2, toLevel = 1, emphasized = false)
+                }
             }
         }
 
@@ -62,14 +67,16 @@ class DsLevelBadgeChangeTest {
 
         // When: se pinta el cambio de insignia de fromLevel a toLevel
         composeTestRule.setContent {
-            AppTheme {
-                DsLevelBadgeChange(fromLevel = 1, toLevel = 2, emphasized = true)
+            LocalizedContent {
+                AppTheme {
+                    DsLevelBadgeChange(fromLevel = 1, toLevel = 2, emphasized = true)
+                }
             }
         }
 
         // Then: en t≈0 se ve la etiqueta de fromLevel y no la de toLevel
-        composeTestRule.onNodeWithText(levelBadgeLabel(1)!!).assertExists()
-        composeTestRule.onNodeWithText(levelBadgeLabel(2)!!).assertDoesNotExist()
+        composeTestRule.onNodeWithText("Bronce").assertExists()
+        composeTestRule.onNodeWithText("Plata").assertDoesNotExist()
     }
 
     // Scenario: Un acierto que certifica muestra el indicador (spec: practice-session)
@@ -78,8 +85,10 @@ class DsLevelBadgeChangeTest {
         // Given: el reloj de composición está pausado, con el cambio de insignia pintado
         composeTestRule.mainClock.autoAdvance = false
         composeTestRule.setContent {
-            AppTheme {
-                DsLevelBadgeChange(fromLevel = 1, toLevel = 2, emphasized = true)
+            LocalizedContent {
+                AppTheme {
+                    DsLevelBadgeChange(fromLevel = 1, toLevel = 2, emphasized = true)
+                }
             }
         }
 
@@ -88,8 +97,8 @@ class DsLevelBadgeChangeTest {
         composeTestRule.waitForIdle()
 
         // Then: se ve la etiqueta de toLevel y ya no la de fromLevel
-        composeTestRule.onNodeWithText(levelBadgeLabel(2)!!).assertExists()
-        composeTestRule.onNodeWithText(levelBadgeLabel(1)!!).assertDoesNotExist()
+        composeTestRule.onNodeWithText("Plata").assertExists()
+        composeTestRule.onNodeWithText("Bronce").assertDoesNotExist()
     }
 
     // Scenario: Un acierto que certifica muestra el indicador (spec: practice-session)
@@ -97,8 +106,10 @@ class DsLevelBadgeChangeTest {
     fun givenEmphasizedWhenPaintedThenHaloIsCenteredOnIcon() {
         // Given/When: se pinta el cambio de insignia enfatizado (subida)
         composeTestRule.setContent {
-            AppTheme {
-                DsLevelBadgeChange(fromLevel = 1, toLevel = 2, emphasized = true)
+            LocalizedContent {
+                AppTheme {
+                    DsLevelBadgeChange(fromLevel = 1, toLevel = 2, emphasized = true)
+                }
             }
         }
 

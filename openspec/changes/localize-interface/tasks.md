@@ -4,10 +4,10 @@ Nombres abreviados: IL = `specs/interface-localization/spec.md`, LB = `specs/lev
 
 ## 1. Insignias como recursos (`:core:designsystem`)
 
-- [ ] 1.1 Test JVM en rojo: `levelBadgeLabelRes` devuelve un recurso por nivel 0-5 y `null` fuera de rango (LB, escenarios de nivel 0-5).
-- [ ] 1.2 Implementar `levelBadgeLabelRes` y las cadenas en español; `levelBadgeLabel` se mantiene de momento (design D2).
-- [ ] 1.3 Test instrumentado en rojo: nivel 2 con la interfaz en inglés muestra "Silver" (LB "Insignia en el idioma de la interfaz"); fijar `es-ES` en los tests de textos del módulo (design D6).
-- [ ] 1.4 `DsLevelBadge` y `DsLevelBadgeChange` usan el recurso; añadir `values-en` con las seis insignias para pasar 1.3.
+- [x] 1.1 Test JVM en rojo: `levelBadgeLabelRes` devuelve un recurso por nivel 0-5 y `null` fuera de rango (LB, escenarios de nivel 0-5).
+- [x] 1.2 Implementar `levelBadgeLabelRes` y las cadenas en español; `levelBadgeLabel` se mantiene de momento (design D2).
+- [x] 1.3 Test instrumentado en rojo: nivel 2 con la interfaz en inglés muestra "Silver" (LB "Insignia en el idioma de la interfaz"); fijar `es-ES` en los tests de textos del módulo (design D6).
+- [x] 1.4 `DsLevelBadge` y `DsLevelBadgeChange` usan el recurso; añadir `values-en` con las seis insignias para pasar 1.3.
 
 ## 2. Estado de práctica (`:feature:session`)
 

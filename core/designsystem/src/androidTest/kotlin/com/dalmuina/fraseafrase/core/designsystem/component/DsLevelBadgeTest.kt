@@ -12,6 +12,7 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.unit.TextUnit
+import com.dalmuina.fraseafrase.core.designsystem.LocalizedContent
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals
@@ -32,8 +33,10 @@ class DsLevelBadgeTest {
     fun givenLevel0WhenPaintingThenSinRangoIsShown() {
         // Given/When: se pinta la insignia de nivel 0
         composeTestRule.setContent {
-            AppTheme {
-                DsLevelBadge(level = 0)
+            LocalizedContent {
+                AppTheme {
+                    DsLevelBadge(level = 0)
+                }
             }
         }
 
@@ -50,8 +53,10 @@ class DsLevelBadgeTest {
     @Test
     fun givenLevel1WhenPaintingThenBronceIsShown() {
         composeTestRule.setContent {
-            AppTheme {
-                DsLevelBadge(level = 1)
+            LocalizedContent {
+                AppTheme {
+                    DsLevelBadge(level = 1)
+                }
             }
         }
 
@@ -62,8 +67,10 @@ class DsLevelBadgeTest {
     @Test
     fun givenLevel2WhenPaintingThenPlataIsShown() {
         composeTestRule.setContent {
-            AppTheme {
-                DsLevelBadge(level = 2)
+            LocalizedContent {
+                AppTheme {
+                    DsLevelBadge(level = 2)
+                }
             }
         }
 
@@ -74,8 +81,10 @@ class DsLevelBadgeTest {
     @Test
     fun givenLevel3WhenPaintingThenOroIsShown() {
         composeTestRule.setContent {
-            AppTheme {
-                DsLevelBadge(level = 3)
+            LocalizedContent {
+                AppTheme {
+                    DsLevelBadge(level = 3)
+                }
             }
         }
 
@@ -86,8 +95,10 @@ class DsLevelBadgeTest {
     @Test
     fun givenLevel4WhenPaintingThenPlatinoIsShown() {
         composeTestRule.setContent {
-            AppTheme {
-                DsLevelBadge(level = 4)
+            LocalizedContent {
+                AppTheme {
+                    DsLevelBadge(level = 4)
+                }
             }
         }
 
@@ -98,12 +109,32 @@ class DsLevelBadgeTest {
     @Test
     fun givenLevel5WhenPaintingThenDiamanteIsShown() {
         composeTestRule.setContent {
-            AppTheme {
-                DsLevelBadge(level = 5)
+            LocalizedContent {
+                AppTheme {
+                    DsLevelBadge(level = 5)
+                }
             }
         }
 
         composeTestRule.onNodeWithText("Diamante").assertExists()
+    }
+
+    // Scenario: Insignia en el idioma de la interfaz (spec: level-badges)
+    @Test
+    fun givenEnglishInterfaceWhenPaintingLevel2ThenSilverIsShown() {
+        // Given/When: se pinta la insignia de nivel 2 con la interfaz en inglés
+        composeTestRule.setContent {
+            LocalizedContent(languageTag = "en-GB") {
+                AppTheme {
+                    DsLevelBadge(level = 2)
+                }
+            }
+        }
+
+        // Then: se muestran el icono de plata y la etiqueta en inglés
+        composeTestRule.onNodeWithTag("ds-level-badge-icon-plata").assertExists()
+        composeTestRule.onNodeWithText("Silver").assertExists()
+        composeTestRule.onNodeWithText("Plata").assertDoesNotExist()
     }
 
     // Scenario: Oro y Plata no comparten representación (spec: level-badges)
@@ -111,9 +142,11 @@ class DsLevelBadgeTest {
     fun givenLevel2AndLevel3WhenPaintingThenIconsDiffer() {
         // Given/When: se pintan las insignias de nivel 2 (Plata) y nivel 3 (Oro)
         composeTestRule.setContent {
-            AppTheme {
-                DsLevelBadge(level = 2, modifier = Modifier.testTag("silver"))
-                DsLevelBadge(level = 3, modifier = Modifier.testTag("gold"))
+            LocalizedContent {
+                AppTheme {
+                    DsLevelBadge(level = 2, modifier = Modifier.testTag("silver"))
+                    DsLevelBadge(level = 3, modifier = Modifier.testTag("gold"))
+                }
             }
         }
 
@@ -137,9 +170,11 @@ class DsLevelBadgeTest {
     fun givenLevel0AndLevel1WhenPaintingThenIconsDiffer() {
         // Given/When: se pintan las insignias de nivel 0 (Sin rango) y nivel 1 (Bronce)
         composeTestRule.setContent {
-            AppTheme {
-                DsLevelBadge(level = 0, modifier = Modifier.testTag("sin-rango"))
-                DsLevelBadge(level = 1, modifier = Modifier.testTag("bronce"))
+            LocalizedContent {
+                AppTheme {
+                    DsLevelBadge(level = 0, modifier = Modifier.testTag("sin-rango"))
+                    DsLevelBadge(level = 1, modifier = Modifier.testTag("bronce"))
+                }
             }
         }
 
@@ -165,10 +200,12 @@ class DsLevelBadgeTest {
         // Given: se captura el tamaño de fuente esperado para labelMedium del tema actual
         var expectedFontSize: TextUnit = TextUnit.Unspecified
         composeTestRule.setContent {
-            AppTheme {
-                expectedFontSize = MaterialTheme.typography.labelMedium.fontSize
-                // When: se pinta la insignia de nivel 1
-                DsLevelBadge(level = 1)
+            LocalizedContent {
+                AppTheme {
+                    expectedFontSize = MaterialTheme.typography.labelMedium.fontSize
+                    // When: se pinta la insignia de nivel 1
+                    DsLevelBadge(level = 1)
+                }
             }
         }
 
