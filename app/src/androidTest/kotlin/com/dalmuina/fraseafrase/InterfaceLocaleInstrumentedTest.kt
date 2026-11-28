@@ -13,7 +13,7 @@ class InterfaceLocaleInstrumentedTest {
 
     // Scenario: Plural con un idioma de dispositivo sin traducción
     @Test
-    fun givenJapaneseAsOnlyLanguage_whenFormattingOnePhrase_thenSpanishSingularIsUsed() {
+    fun givenJapaneseAsOnlyLanguage_whenFormattingOnePhrase_thenEnglishSingularIsUsed() {
         // Given
         val context = contextWithLocale("ja-JP").withTranslatedLocale()
 
@@ -21,12 +21,12 @@ class InterfaceLocaleInstrumentedTest {
         val text = context.resources.getQuantityString(ProgressR.plurals.progress_phrases_count_format, 1, 1)
 
         // Then
-        assertEquals("1 frase", text)
+        assertEquals("1 phrase", text)
     }
 
     // Scenario: Idioma sin traducción (only the language changes, the rest of the device settings stay)
     @Test
-    fun givenLargeFontAndDarkMode_whenApplyingTheSpanishOverride_thenOnlyTheLanguageChanges() {
+    fun givenLargeFontAndDarkMode_whenApplyingTheLanguageOverride_thenOnlyTheLanguageChanges() {
         // Given
         val device = Configuration(InstrumentationRegistry.getInstrumentation().targetContext.resources.configuration)
         device.setLocale(Locale.forLanguageTag("ja-JP"))
@@ -34,12 +34,13 @@ class InterfaceLocaleInstrumentedTest {
         device.uiMode = Configuration.UI_MODE_TYPE_NORMAL or Configuration.UI_MODE_NIGHT_YES
 
         // When
-        val result = Configuration(device).apply { updateFrom(spanishOverrideConfiguration()) }
+        val languageTag = checkNotNull(forcedLanguageTag(listOf("ja-JP")))
+        val result = Configuration(device).apply { updateFrom(languageOverrideConfiguration(languageTag)) }
 
         // Then
         assertEquals(LARGE_FONT_SCALE, result.fontScale)
         assertEquals(device.uiMode, result.uiMode)
-        assertEquals("es-ES", result.locales.toLanguageTags())
+        assertEquals("en-GB", result.locales.toLanguageTags())
         assertEquals(android.view.View.LAYOUT_DIRECTION_LTR, result.layoutDirection)
     }
 

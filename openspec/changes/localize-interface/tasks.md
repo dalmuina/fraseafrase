@@ -94,10 +94,10 @@ sobre el español como valor por defecto.
 
 ## 15. `en-GB` como idioma por defecto (`:app`)
 
-- [ ] 15.1 En rojo, adaptar los tests de D8: la función fuerza `en-GB` y el plural de 1 frase con `ja-JP` es "1 phrase" (IL "Plural con un idioma de dispositivo sin traducción").
-- [ ] 15.2 Aplicar `en-GB` en `InterfaceLocale.kt`, renombrando lo que mencione el español (design D8).
-- [ ] 15.3 En rojo, `PersistenceWiringTest` espera `en-GB` como origen por defecto (PC "La app usa en-GB como idioma de origen por defecto").
-- [ ] 15.4 Cambiar `provideDefaultSourceLocale` a `en-GB` (design D9).
+- [x] 15.1 En rojo, adaptar los tests de D8: la función fuerza `en-GB` y el plural de 1 frase con `ja-JP` es "1 phrase" (IL "Plural con un idioma de dispositivo sin traducción").
+- [x] 15.2 Aplicar `en-GB` en `InterfaceLocale.kt`, renombrando lo que mencione el español (design D8).
+- [x] 15.3 En rojo, `PersistenceWiringTest` espera `en-GB` como origen por defecto (PC "La app usa en-GB como idioma de origen por defecto").
+- [x] 15.4 Cambiar `provideDefaultSourceLocale` a `en-GB` (design D9).
 
 ## 16. Documentación y verificación (sesión principal)
 
