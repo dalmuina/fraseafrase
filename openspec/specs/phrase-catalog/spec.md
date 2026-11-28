@@ -92,7 +92,7 @@ de cualquier otro idioma disponible.
 El idioma de origen MUST ser único para toda la app y MUST NOT elegirse ni guardarse. MUST resolverse con la lista
 ordenada de idiomas del dispositivo: para cada idioma, en orden, el disponible idéntico y, si no, uno disponible con
 el mismo idioma base (el primero por orden alfabético de etiqueta). Gana el primero que case; si ninguno, el idioma
-de origen por defecto de la app, hoy `es-ES`, que MUST NOT fijarse en el dominio. Resolverlo MUST NOT lanzar error.
+de origen por defecto de la app, hoy `en-GB`, que MUST NOT fijarse en el dominio. Resolverlo MUST NOT lanzar error.
 
 #### Scenario: El idioma del dispositivo está disponible
 
@@ -182,6 +182,12 @@ de origen por defecto de la app, hoy `es-ES`, que MUST NOT fijarse en el dominio
 - **GIVEN** `pt-PT`, `en-GB` y `es-ES` disponibles y un dispositivo con la lista de idiomas `[es-ES]`
 - **WHEN** la lista de idiomas del dispositivo pasa a `[en-GB]` y se vuelve a resolver el idioma de origen
 - **THEN** el idioma de origen es `en-GB`
+
+#### Scenario: La app usa en-GB como idioma de origen por defecto
+
+- **GIVEN** la app con su configuración de producción
+- **WHEN** se obtiene el idioma de origen por defecto
+- **THEN** es `en-GB`
 
 ### Requirement: Ids paralelos entre idiomas
 
