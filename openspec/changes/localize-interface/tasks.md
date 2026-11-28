@@ -77,9 +77,9 @@ para que no falle en un emulador `en-US` entre grupos; el escenario "Navegación
 
 ## 13. Español completo sin idioma traducido (`:app`, bloqueante B1 de la revisión)
 
-- [ ] 13.1 En rojo, test JVM de la función que decide si hay que forzar `es-ES`: `ja-JP` y `[ja-JP, ko-KR]` y `eu-ES` sí; `[ja-JP, en-US]` y `es-MX` no (design D8).
-- [ ] 13.2 En rojo, test instrumentado: con un `Context` en `ja-JP` adaptado como lo hace la Activity, el plural de 1 frase de `:feature:progress` es "1 frase" (IL "Plural con un idioma de dispositivo sin traducción").
-- [ ] 13.3 Implementar la función y aplicarla en `MainActivity.attachBaseContext`, conservando el resto de la configuración y sin tocar `LocaleList.getDefault()`.
+- [x] 13.1 En rojo, test JVM de la función que decide si hay que forzar `es-ES`: `ja-JP` y `[ja-JP, ko-KR]` y `eu-ES` sí; `[ja-JP, en-US]` y `es-MX` no (design D8).
+- [x] 13.2 En rojo, test instrumentado: con un `Context` en `ja-JP` adaptado como lo hace la Activity, el plural de 1 frase de `:feature:progress` es "1 frase" (IL "Plural con un idioma de dispositivo sin traducción").
+- [x] 13.3 Implementar la función y aplicarla en `MainActivity.attachBaseContext`, conservando el resto de la configuración y sin tocar `LocaleList.getDefault()`.
 
 ## 14. Verificación de B1 (sesión principal)
 
