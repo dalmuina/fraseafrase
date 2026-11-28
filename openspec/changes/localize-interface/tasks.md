@@ -70,7 +70,7 @@ para que no falle en un emulador `en-US` entre grupos; el escenario "Navegación
 
 ## 12. Verificación (sesión principal)
 
-- [ ] 12.1 `./gradlew check` y `./gradlew koverVerify`.
-- [ ] 12.2 Tests instrumentados de las clases tocadas, filtrados por clase.
-- [ ] 12.3 Búsqueda de textos y etiquetas de idioma fijos en `src/main` de las features (fuera de previews), excluido el mapeo de nombres de idioma de `:feature:settings` (fuera de alcance).
-- [ ] 12.4 Revisión en dispositivo: alemán y ruso (cortes y fuente) y listas `[es-MX, en-US]`, `[eu-ES, en-US]` y `[ja-JP, en-US]` (design, Risks).
+- [x] 12.1 `./gradlew check` y `./gradlew koverVerify`.
+- [x] 12.2 Tests instrumentados de las clases tocadas, filtrados por clase.
+- [x] 12.3 Búsqueda de textos y etiquetas de idioma fijos en `src/main` de las features (fuera de previews), excluido el mapeo de nombres de idioma de `:feature:settings` (fuera de alcance).
+- [x] 12.4 Revisión en dispositivo: alemán y ruso (cortes y fuente) y listas `[es-MX, en-US]`, `[eu-ES, en-US]` y `[ja-JP, en-US]` (design, Risks).
