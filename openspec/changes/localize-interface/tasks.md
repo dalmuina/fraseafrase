@@ -101,7 +101,7 @@ sobre el español como valor por defecto.
 
 ## 16. Documentación y verificación (sesión principal)
 
-- [ ] 16.1 `docs/plan-mvp.md`: actualizar D2 y la fila A8 con el inglés como valor por defecto.
-- [ ] 16.2 `./gradlew check` y `./gradlew koverVerify`.
-- [ ] 16.3 Clases instrumentadas de `:app`, de `:core:designsystem` y de las features con textos, de una en una.
-- [ ] 16.4 Revisión en dispositivo: `[ja-JP]` (interfaz y frases en inglés), `[es-MX]` (en español) y `[en-US, es-ES]` (en inglés).
+- [x] 16.1 `docs/plan-mvp.md`: actualizar D2 y la fila A8 con el inglés como valor por defecto.
+- [x] 16.2 `./gradlew check` y `./gradlew koverVerify`.
+- [x] 16.3 Clases instrumentadas de `:app`, de `:core:designsystem` y de las features con textos, de una en una.
+- [x] 16.4 Revisión en dispositivo: `[ja-JP]` (interfaz y frases en inglés), `[es-MX]` (en español) y `[en-US, es-ES]` (en inglés).
