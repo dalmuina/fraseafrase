@@ -265,7 +265,7 @@ private fun PracticingContent(
                     revealed = state.revealed,
                     enabled = !state.busy,
                     remainingHitsForNextLevel = state.remainingHitsForNextLevel,
-                    nextLevelBadgeLabel = state.nextLevelBadgeLabel,
+                    nextLevel = state.nextLevel,
                     badgeChange = state.badgeChange,
                     onAction = onAction,
                 )

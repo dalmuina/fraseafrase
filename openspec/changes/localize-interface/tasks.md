@@ -11,9 +11,9 @@ Nombres abreviados: IL = `specs/interface-localization/spec.md`, LB = `specs/lev
 
 ## 2. Estado de práctica (`:feature:session`)
 
-- [ ] 2.1 Adaptar los tests de ViewModel a `nextLevel: Int` y sin `badgeLabel`; deben fallar al compilar (IL "Faltan varios aciertos en español").
-- [ ] 2.2 Sustituir `nextLevelBadgeLabel` por `nextLevel` y eliminar `BadgeChange.badgeLabel`; la pantalla resuelve el nombre (design D3). Actualizar también las fixtures y los tests de androidTest (`PracticeSessionScreenFixtures`, `PracticeSessionScreenTest`) y compilar con `:feature:session:compileDebugAndroidTestKotlin`.
-- [ ] 2.3 Refactor sin comportamiento: quitar los `pt-PT` por defecto y el campo del ViewModel; actualizar fixtures (design D5).
+- [x] 2.1 Adaptar los tests de ViewModel a `nextLevel: Int` y sin `badgeLabel`; deben fallar al compilar (IL "Faltan varios aciertos en español").
+- [x] 2.2 Sustituir `nextLevelBadgeLabel` por `nextLevel` y eliminar `BadgeChange.badgeLabel`; la pantalla resuelve el nombre (design D3). Actualizar también las fixtures y los tests de androidTest (`PracticeSessionScreenFixtures`, `PracticeSessionScreenTest`) y compilar con `:feature:session:compileDebugAndroidTestKotlin`.
+- [x] 2.3 Refactor sin comportamiento: quitar los `pt-PT` por defecto y el campo del ViewModel; actualizar fixtures (design D5).
 
 ## 3. Aviso y plurales de práctica (`:feature:session`)
 

@@ -39,8 +39,9 @@ internal fun practicing(
     index = 1,
     total = 1,
     remainingHitsForNextLevel = 0,
-    nextLevelBadgeLabel = "Bronce",
+    nextLevel = 1,
     badgeChange = badgeChange,
+    activeTargetLocale = LanguageTag("pt-PT"),
 )
 
 /** Frase de presentación. */

@@ -481,7 +481,7 @@ class PracticeSessionScreenTest {
     fun givenPhraseWithStreak1WhenShowingItThenTheRemainingHitsCounterIsDisplayed() {
         // Given: una frase de nivel 0 con racha 1, le faltan 2 aciertos para la insignia "Bronce"
         composeTestRule.setScreen(
-            practicing(current = item()).copy(remainingHitsForNextLevel = 2, nextLevelBadgeLabel = "Bronce"),
+            practicing(current = item()).copy(remainingHitsForNextLevel = 2, nextLevel = 1),
         )
 
         // When: la pantalla la muestra (estado dado)
@@ -496,7 +496,7 @@ class PracticeSessionScreenTest {
     fun givenPhraseWithStreak1_whenShowingIt_thenRemainingHitsMessageShowsBadgeIcon() {
         // Given: una frase de nivel 0 con racha 1, le faltan 2 aciertos para la insignia "Bronce"
         composeTestRule.setScreen(
-            practicing(current = item()).copy(remainingHitsForNextLevel = 2, nextLevelBadgeLabel = "Bronce"),
+            practicing(current = item()).copy(remainingHitsForNextLevel = 2, nextLevel = 1),
         )
 
         // When: la pantalla la muestra (estado dado)
@@ -515,7 +515,7 @@ class PracticeSessionScreenTest {
         // al nivel 3 (Oro)
         composeTestRule.setScreen(
             practicing(current = item().copy(level = Level(2)))
-                .copy(remainingHitsForNextLevel = 1, nextLevelBadgeLabel = "Oro"),
+                .copy(remainingHitsForNextLevel = 1, nextLevel = 3),
         )
 
         // When: la pantalla la muestra (estado dado)
@@ -533,7 +533,7 @@ class PracticeSessionScreenTest {
         var uiState: PracticeSessionUiState by mutableStateOf(
             practicing(current = item(), revealed = true).copy(
                 remainingHitsForNextLevel = 2,
-                nextLevelBadgeLabel = "Oro",
+                nextLevel = 3,
             ),
         )
         composeTestRule.setContent {
@@ -545,7 +545,7 @@ class PracticeSessionScreenTest {
                         // El fallo resta 1 a la racha (1 → 0) sin cambiar de nivel (ADR-0024)
                         uiState = practicing(current = item(), revealed = true).copy(
                             remainingHitsForNextLevel = 3,
-                            nextLevelBadgeLabel = "Oro",
+                            nextLevel = 3,
                         )
                     },
                 )
@@ -564,7 +564,7 @@ class PracticeSessionScreenTest {
     fun givenPhraseWithStreak3WhenShowingItThenTheCounterShowsZero() {
         // Given: una frase de nivel 1 con racha 3, le faltan 0 aciertos para la insignia "Plata"
         composeTestRule.setScreen(
-            practicing(current = item()).copy(remainingHitsForNextLevel = 0, nextLevelBadgeLabel = "Plata"),
+            practicing(current = item()).copy(remainingHitsForNextLevel = 0, nextLevel = 2),
         )
 
         // When: la pantalla la muestra (estado dado)
@@ -578,7 +578,7 @@ class PracticeSessionScreenTest {
     fun givenPhraseAtMaxLevelWhenShowingItThenTheCounterStillShows() {
         // Given: una frase de nivel 5 con racha 3, le faltan 0 aciertos para la insignia "Diamante"
         composeTestRule.setScreen(
-            practicing(current = item()).copy(remainingHitsForNextLevel = 0, nextLevelBadgeLabel = "Diamante"),
+            practicing(current = item()).copy(remainingHitsForNextLevel = 0, nextLevel = 5),
         )
 
         // When: la pantalla la muestra (estado dado)
@@ -824,7 +824,7 @@ class PracticeSessionScreenTest {
                 current = item(),
                 revealed = true,
                 busy = true,
-                badgeChange = BadgeChange(BadgeChange.Direction.UP, "Oro", fromLevel = 2, toLevel = 3),
+                badgeChange = BadgeChange(BadgeChange.Direction.UP, fromLevel = 2, toLevel = 3),
             ),
         )
 
@@ -847,7 +847,7 @@ class PracticeSessionScreenTest {
                 current = item(),
                 revealed = true,
                 busy = true,
-                badgeChange = BadgeChange(BadgeChange.Direction.DOWN, "Plata", fromLevel = 3, toLevel = 2),
+                badgeChange = BadgeChange(BadgeChange.Direction.DOWN, fromLevel = 3, toLevel = 2),
             ),
         )
 
@@ -884,7 +884,7 @@ class PracticeSessionScreenTest {
             practicing(
                 current = item(),
                 busy = true,
-                badgeChange = BadgeChange(BadgeChange.Direction.DOWN, "Plata", fromLevel = 3, toLevel = 2),
+                badgeChange = BadgeChange(BadgeChange.Direction.DOWN, fromLevel = 3, toLevel = 2),
             ),
         )
         composeTestRule.setContent {
@@ -921,7 +921,7 @@ class PracticeSessionScreenTest {
             practicing(
                 current = item(),
                 busy = true,
-                badgeChange = BadgeChange(BadgeChange.Direction.UP, "Oro", fromLevel = 2, toLevel = 3),
+                badgeChange = BadgeChange(BadgeChange.Direction.UP, fromLevel = 2, toLevel = 3),
             ),
         )
         composeTestRule.onNodeWithTag("practice_badge_change_indicator").assertExists()
@@ -942,7 +942,7 @@ class PracticeSessionScreenTest {
             practicing(
                 current = item(),
                 busy = true,
-                badgeChange = BadgeChange(BadgeChange.Direction.DOWN, "Plata", fromLevel = 3, toLevel = 2),
+                badgeChange = BadgeChange(BadgeChange.Direction.DOWN, fromLevel = 3, toLevel = 2),
             ),
         )
         composeTestRule.setContent {
@@ -979,7 +979,7 @@ class PracticeSessionScreenTest {
                 current = item(source = "Buenos días", cefrLevel = CefrLevel.B1),
                 revealed = true,
                 busy = true,
-                badgeChange = BadgeChange(BadgeChange.Direction.UP, "Oro", fromLevel = 2, toLevel = 3),
+                badgeChange = BadgeChange(BadgeChange.Direction.UP, fromLevel = 2, toLevel = 3),
             ),
         )
 

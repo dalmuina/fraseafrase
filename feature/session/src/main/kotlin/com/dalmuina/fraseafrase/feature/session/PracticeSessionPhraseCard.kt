@@ -31,6 +31,7 @@ import com.dalmuina.fraseafrase.core.designsystem.component.DsInfoBanner
 import com.dalmuina.fraseafrase.core.designsystem.component.DsInfoBannerSegment
 import com.dalmuina.fraseafrase.core.designsystem.component.DsLevelBadge
 import com.dalmuina.fraseafrase.core.designsystem.component.DsLevelBadgeChange
+import com.dalmuina.fraseafrase.core.designsystem.component.levelBadgeLabelRes
 import com.dalmuina.fraseafrase.core.designsystem.motion.Motion
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppColors
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppCornerShapes
@@ -51,7 +52,7 @@ internal fun PhraseCard(
     revealed: Boolean,
     enabled: Boolean,
     remainingHitsForNextLevel: Int,
-    nextLevelBadgeLabel: String,
+    nextLevel: Int,
     badgeChange: BadgeChange?,
     onAction: (PracticeSessionAction) -> Unit,
 ) {
@@ -76,20 +77,10 @@ internal fun PhraseCard(
                     onAction = onAction,
                 )
                 Text(text = item.source, style = MaterialTheme.typography.headlineSmall)
-                DsInfoBanner(
-                    icon = nextLevelBadgeIcon(item.level),
-                    iconContentDescription = stringResource(
-                        R.string.practice_remaining_hits_icon_description,
-                        nextLevelBadgeLabel,
-                    ),
-                    segments = listOf(
-                        DsInfoBannerSegment(text = stringResource(R.string.practice_remaining_hits_prefix)),
-                        DsInfoBannerSegment(text = remainingHitsForNextLevel.toString(), emphasized = true),
-                        DsInfoBannerSegment(text = stringResource(R.string.practice_remaining_hits_middle)),
-                        DsInfoBannerSegment(text = nextLevelBadgeLabel, emphasized = true),
-                    ),
-                    modifier = Modifier.fillMaxWidth(),
-                    iconTint = Color.Unspecified,
+                RemainingHitsBanner(
+                    level = item.level,
+                    remainingHitsForNextLevel = remainingHitsForNextLevel,
+                    nextLevel = nextLevel,
                 )
             }
         }
@@ -97,6 +88,30 @@ internal fun PhraseCard(
             TranslationCard(target = item.target, onAction = onAction)
         }
     }
+}
+
+/**
+ * Aviso de aciertos que faltan para la insignia del nivel [nextLevel], cuyo nombre se resuelve en el idioma de la
+ * interfaz (design D3 de `localize-interface`). No se pinta si ese nivel no tiene insignia.
+ */
+@Composable
+private fun RemainingHitsBanner(level: Level, remainingHitsForNextLevel: Int, nextLevel: Int) {
+    val nextLevelBadgeLabel = stringResource(levelBadgeLabelRes(nextLevel) ?: return)
+    DsInfoBanner(
+        icon = nextLevelBadgeIcon(level),
+        iconContentDescription = stringResource(
+            R.string.practice_remaining_hits_icon_description,
+            nextLevelBadgeLabel,
+        ),
+        segments = listOf(
+            DsInfoBannerSegment(text = stringResource(R.string.practice_remaining_hits_prefix)),
+            DsInfoBannerSegment(text = remainingHitsForNextLevel.toString(), emphasized = true),
+            DsInfoBannerSegment(text = stringResource(R.string.practice_remaining_hits_middle)),
+            DsInfoBannerSegment(text = nextLevelBadgeLabel, emphasized = true),
+        ),
+        modifier = Modifier.fillMaxWidth(),
+        iconTint = Color.Unspecified,
+    )
 }
 
 /**

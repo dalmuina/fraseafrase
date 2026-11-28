@@ -32,7 +32,7 @@ class PracticeSessionMissCounterTest {
             // Then
             state.current.id.value shouldBe "A"
             state.remainingHitsForNextLevel shouldBe 2
-            state.nextLevelBadgeLabel shouldBe "Oro"
+            state.nextLevel shouldBe 3
         }
 
     // Scenario: Fallo reinicia el contador (spec: practice-session, ADR-0024)
@@ -45,7 +45,7 @@ class PracticeSessionMissCounterTest {
             // Then
             state.current.id.value shouldBe "A"
             state.remainingHitsForNextLevel shouldBe 3
-            state.nextLevelBadgeLabel shouldBe "Oro"
+            state.nextLevel shouldBe 3
         }
 
     // Scenario: Fallo con racha 0 deja la frase a un acierto del nivel que tenía (spec: practice-session, ADR-0024)
@@ -59,7 +59,7 @@ class PracticeSessionMissCounterTest {
             // Then
             state.current.id.value shouldBe "A"
             state.remainingHitsForNextLevel shouldBe 1
-            state.nextLevelBadgeLabel shouldBe "Plata"
+            state.nextLevel shouldBe 2
         }
 
     /** Tanda A (nivel 2) y B: A falla, B acierta y A vuelve a mostrarse revelada. */

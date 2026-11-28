@@ -19,7 +19,7 @@ sealed interface PracticeSessionUiState {
      * `replace-batch-closure-with-session-generation`). [index] es la posición (1-based) de [current] dentro de la
      * vuelta actual a la tanda; [total] es su tamaño (design D1 de `add-practice-batch-indicator`).
      * [remainingHitsForNextLevel] es cuántos aciertos le faltan a [current] para la insignia
-     * [nextLevelBadgeLabel] (spec: practice-session, "Aciertos para el próximo nivel visibles"). [badgeChange] es
+     * del nivel [nextLevel] (spec: practice-session, "Aciertos para el próximo nivel visibles"). [badgeChange] es
      * el cambio de insignia a animar tras la última autoevaluación, o `null` si no hubo cambio de nivel visible
      * o ya se consumió (spec: add-level-change-animation, design D2). [canRevertLastAnswer] indica si hay una
      * autoevaluación reciente que se puede revertir con [PracticeSessionAction.RevertLastAnswer]: es `false`
@@ -40,13 +40,13 @@ sealed interface PracticeSessionUiState {
         val index: Int,
         val total: Int,
         val remainingHitsForNextLevel: Int,
-        val nextLevelBadgeLabel: String,
+        val nextLevel: Int,
         val badgeChange: BadgeChange? = null,
         val canRevertLastAnswer: Boolean = false,
         val hits: Int = 0,
         val misses: Int = 0,
         val levelUps: Int = 0,
-        val activeTargetLocale: LanguageTag = LanguageTag("pt-PT"),
+        val activeTargetLocale: LanguageTag,
     ) : PracticeSessionUiState
 
     /** No hay frases para practicar (ADR-0012). */
@@ -57,12 +57,12 @@ sealed interface PracticeSessionUiState {
 }
 
 /**
- * Cambio de insignia a animar tras una autoevaluación, con su [direction], la etiqueta de la insignia
- * resultante y los niveles numéricos de partida ([fromLevel]) y resultante ([toLevel]) para pintar
+ * Cambio de insignia a animar tras una autoevaluación, con su [direction] y los niveles numéricos de partida
+ * ([fromLevel]) y resultante ([toLevel]) para pintar
  * [com.dalmuina.fraseafrase.core.designsystem.component.DsLevelBadgeChange]
  * (ADR-0010: el design system recibe `Int`, no `Level`; spec: new-badge-animation, design, Decisión 3).
  */
-data class BadgeChange(val direction: Direction, val badgeLabel: String, val fromLevel: Int, val toLevel: Int) {
+data class BadgeChange(val direction: Direction, val fromLevel: Int, val toLevel: Int) {
 
     /** Sentido del cambio de nivel: [UP] si sube, [DOWN] si baja. */
     enum class Direction { UP, DOWN }

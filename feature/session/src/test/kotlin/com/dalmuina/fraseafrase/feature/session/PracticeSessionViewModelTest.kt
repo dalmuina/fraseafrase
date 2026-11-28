@@ -442,7 +442,7 @@ class PracticeSessionViewModelTest {
 
         // Then
         viewModel.practicing().remainingHitsForNextLevel shouldBe 2
-        viewModel.practicing().nextLevelBadgeLabel shouldBe "Bronce"
+        viewModel.practicing().nextLevel shouldBe 1
     }
 
     // Scenario: Racha de tres sigue mostrando el contador en 0 (spec: practice-session)
@@ -470,7 +470,7 @@ class PracticeSessionViewModelTest {
 
         // Then
         viewModel.practicing().remainingHitsForNextLevel shouldBe 0
-        viewModel.practicing().nextLevelBadgeLabel shouldBe "Plata"
+        viewModel.practicing().nextLevel shouldBe 2
     }
 
     // Scenario: Nivel máximo sigue mostrando el contador (spec: practice-session)
@@ -498,7 +498,7 @@ class PracticeSessionViewModelTest {
 
         // Then
         viewModel.practicing().remainingHitsForNextLevel shouldBe 0
-        viewModel.practicing().nextLevelBadgeLabel shouldBe "Diamante"
+        viewModel.practicing().nextLevel shouldBe 5
     }
 
     // Scenario: El contador cambia con la frase mostrada (spec: practice-session)
@@ -531,7 +531,7 @@ class PracticeSessionViewModelTest {
         // Then
         viewModel.practicing().current.id.value shouldBe "B"
         viewModel.practicing().remainingHitsForNextLevel shouldBe 2
-        viewModel.practicing().nextLevelBadgeLabel shouldBe "Oro"
+        viewModel.practicing().nextLevel shouldBe 3
     }
 
     // Scenario: Escuchar reproduce la frase en su locale (spec: phrase-audio)
@@ -658,7 +658,6 @@ class PracticeSessionViewModelTest {
             // Then
             val badgeChange = viewModel.practicing().badgeChange
             badgeChange?.direction shouldBe BadgeChange.Direction.UP
-            badgeChange?.badgeLabel shouldBe "Oro"
             badgeChange?.fromLevel shouldBe 2
             badgeChange?.toLevel shouldBe 3
         }
@@ -688,7 +687,6 @@ class PracticeSessionViewModelTest {
         // Then
         val badgeChange = viewModel.practicing().badgeChange
         badgeChange?.direction shouldBe BadgeChange.Direction.DOWN
-        badgeChange?.badgeLabel shouldBe "Plata"
         badgeChange?.fromLevel shouldBe 3
         badgeChange?.toLevel shouldBe 2
     }
