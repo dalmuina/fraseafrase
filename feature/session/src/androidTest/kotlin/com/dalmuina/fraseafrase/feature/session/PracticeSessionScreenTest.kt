@@ -141,7 +141,7 @@ class PracticeSessionScreenTest {
         var uiState: PracticeSessionUiState by mutableStateOf(
             practicing(current = item(source = "Buenos días", target = "Bom dia")),
         )
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = uiState,
@@ -170,7 +170,7 @@ class PracticeSessionScreenTest {
         var uiState: PracticeSessionUiState by mutableStateOf(
             practicing(current = item(source = "Buenos días", target = "Bom dia"), revealed = true),
         )
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = uiState,
@@ -198,7 +198,7 @@ class PracticeSessionScreenTest {
         var uiState: PracticeSessionUiState by mutableStateOf(
             practicing(current = item(source = "Buenos días", target = "Bom dia")),
         )
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = uiState,
@@ -238,7 +238,7 @@ class PracticeSessionScreenTest {
     fun givenRevealedPhraseWhenActivatingTheListenControlThenOnActionReceivesPlayAudio() {
         // Given: la pantalla muestra la frase A revelada
         var receivedAction: PracticeSessionAction? = null
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = practicing(current = item(), revealed = true),
@@ -314,7 +314,7 @@ class PracticeSessionScreenTest {
     fun givenPracticingState_whenScreenShown_thenCefrLevelPillIsNotFullyRounded() {
         // Given: la pantalla muestra una frase de nivel CEFR B1 sin revelar
         var expectedPrimary: Color = Color.Unspecified
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 expectedPrimary = MaterialTheme.colorScheme.primary
                 PracticeSessionScreen(
@@ -353,7 +353,7 @@ class PracticeSessionScreenTest {
         var uiState: PracticeSessionUiState by mutableStateOf(
             practicing(current = item().copy(level = Level(4)), revealed = false),
         )
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = uiState,
@@ -380,7 +380,7 @@ class PracticeSessionScreenTest {
         var uiState: PracticeSessionUiState by mutableStateOf(
             practicing(current = item().copy(level = Level(1)), revealed = true),
         )
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = uiState,
@@ -409,7 +409,7 @@ class PracticeSessionScreenTest {
         var uiState: PracticeSessionUiState by mutableStateOf(
             practicing(current = item().copy(level = Level(3)), revealed = true),
         )
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = uiState,
@@ -476,12 +476,27 @@ class PracticeSessionScreenTest {
         assertTrue(abs((listenTop - cefrTop).value) <= ROW_ALIGNMENT_TOLERANCE_DP)
     }
 
-    // Scenario: Contador visible tras un acierto (spec: practice-session)
+    // Scenario: Falta un acierto en español (spec: interface-localization)
+    @Test
+    fun givenOneRemainingHit_whenShowingIt_thenTheBannerUsesTheSingularForm() {
+        // Given: la interfaz en español y una frase a la que le falta 1 acierto para la insignia "Plata"
+        composeTestRule.setScreen(
+            practicing(current = item()).copy(remainingHitsForNextLevel = 1, nextLevel = 2),
+        )
+
+        // When: la pantalla la muestra (estado dado)
+
+        // Then: el aviso usa el singular
+        composeTestRule.onNodeWithText("Te falta 1 acierto para la insignia Plata").assertIsDisplayed()
+    }
+
+    // Scenario: Contador visible tras un acierto (spec: practice-session) / Faltan varios aciertos en
+    // español (spec: interface-localization)
     @Test
     fun givenPhraseWithStreak1WhenShowingItThenTheRemainingHitsCounterIsDisplayed() {
         // Given: una frase de nivel 0 con racha 1, le faltan 2 aciertos para la insignia "Bronce"
         composeTestRule.setScreen(
-            practicing(current = item()).copy(remainingHitsForNextLevel = 2, nextLevelBadgeLabel = "Bronce"),
+            practicing(current = item()).copy(remainingHitsForNextLevel = 2, nextLevel = 1),
         )
 
         // When: la pantalla la muestra (estado dado)
@@ -496,7 +511,7 @@ class PracticeSessionScreenTest {
     fun givenPhraseWithStreak1_whenShowingIt_thenRemainingHitsMessageShowsBadgeIcon() {
         // Given: una frase de nivel 0 con racha 1, le faltan 2 aciertos para la insignia "Bronce"
         composeTestRule.setScreen(
-            practicing(current = item()).copy(remainingHitsForNextLevel = 2, nextLevelBadgeLabel = "Bronce"),
+            practicing(current = item()).copy(remainingHitsForNextLevel = 2, nextLevel = 1),
         )
 
         // When: la pantalla la muestra (estado dado)
@@ -515,7 +530,7 @@ class PracticeSessionScreenTest {
         // al nivel 3 (Oro)
         composeTestRule.setScreen(
             practicing(current = item().copy(level = Level(2)))
-                .copy(remainingHitsForNextLevel = 1, nextLevelBadgeLabel = "Oro"),
+                .copy(remainingHitsForNextLevel = 1, nextLevel = 3),
         )
 
         // When: la pantalla la muestra (estado dado)
@@ -533,10 +548,10 @@ class PracticeSessionScreenTest {
         var uiState: PracticeSessionUiState by mutableStateOf(
             practicing(current = item(), revealed = true).copy(
                 remainingHitsForNextLevel = 2,
-                nextLevelBadgeLabel = "Oro",
+                nextLevel = 3,
             ),
         )
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = uiState,
@@ -545,7 +560,7 @@ class PracticeSessionScreenTest {
                         // El fallo resta 1 a la racha (1 → 0) sin cambiar de nivel (ADR-0024)
                         uiState = practicing(current = item(), revealed = true).copy(
                             remainingHitsForNextLevel = 3,
-                            nextLevelBadgeLabel = "Oro",
+                            nextLevel = 3,
                         )
                     },
                 )
@@ -564,7 +579,7 @@ class PracticeSessionScreenTest {
     fun givenPhraseWithStreak3WhenShowingItThenTheCounterShowsZero() {
         // Given: una frase de nivel 1 con racha 3, le faltan 0 aciertos para la insignia "Plata"
         composeTestRule.setScreen(
-            practicing(current = item()).copy(remainingHitsForNextLevel = 0, nextLevelBadgeLabel = "Plata"),
+            practicing(current = item()).copy(remainingHitsForNextLevel = 0, nextLevel = 2),
         )
 
         // When: la pantalla la muestra (estado dado)
@@ -578,7 +593,7 @@ class PracticeSessionScreenTest {
     fun givenPhraseAtMaxLevelWhenShowingItThenTheCounterStillShows() {
         // Given: una frase de nivel 5 con racha 3, le faltan 0 aciertos para la insignia "Diamante"
         composeTestRule.setScreen(
-            practicing(current = item()).copy(remainingHitsForNextLevel = 0, nextLevelBadgeLabel = "Diamante"),
+            practicing(current = item()).copy(remainingHitsForNextLevel = 0, nextLevel = 5),
         )
 
         // When: la pantalla la muestra (estado dado)
@@ -615,7 +630,7 @@ class PracticeSessionScreenTest {
     fun givenPracticingState_whenTappingTheLanguageBadge_thenOnNavigateToSettingsIsInvoked() {
         // Given: la pantalla de Practicar abierta, con un callback de navegación a Ajustes
         var navigatedToSettings = false
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = practicing(),
@@ -680,7 +695,7 @@ class PracticeSessionScreenTest {
     fun givenPracticingState_whenShowingTheScreen_thenCefrLevelLabelUsesLabelMediumTypography() {
         // Given: se captura el tamaño de fuente esperado para labelMedium del tema actual, y una frase de nivel B1
         var expectedFontSize: TextUnit = TextUnit.Unspecified
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 expectedFontSize = MaterialTheme.typography.labelMedium.fontSize
                 // When: la pantalla muestra la frase sin revelar
@@ -824,7 +839,7 @@ class PracticeSessionScreenTest {
                 current = item(),
                 revealed = true,
                 busy = true,
-                badgeChange = BadgeChange(BadgeChange.Direction.UP, "Oro", fromLevel = 2, toLevel = 3),
+                badgeChange = BadgeChange(BadgeChange.Direction.UP, fromLevel = 2, toLevel = 3),
             ),
         )
 
@@ -847,7 +862,7 @@ class PracticeSessionScreenTest {
                 current = item(),
                 revealed = true,
                 busy = true,
-                badgeChange = BadgeChange(BadgeChange.Direction.DOWN, "Plata", fromLevel = 3, toLevel = 2),
+                badgeChange = BadgeChange(BadgeChange.Direction.DOWN, fromLevel = 3, toLevel = 2),
             ),
         )
 
@@ -884,10 +899,10 @@ class PracticeSessionScreenTest {
             practicing(
                 current = item(),
                 busy = true,
-                badgeChange = BadgeChange(BadgeChange.Direction.DOWN, "Plata", fromLevel = 3, toLevel = 2),
+                badgeChange = BadgeChange(BadgeChange.Direction.DOWN, fromLevel = 3, toLevel = 2),
             ),
         )
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = uiState,
@@ -921,7 +936,7 @@ class PracticeSessionScreenTest {
             practicing(
                 current = item(),
                 busy = true,
-                badgeChange = BadgeChange(BadgeChange.Direction.UP, "Oro", fromLevel = 2, toLevel = 3),
+                badgeChange = BadgeChange(BadgeChange.Direction.UP, fromLevel = 2, toLevel = 3),
             ),
         )
         composeTestRule.onNodeWithTag("practice_badge_change_indicator").assertExists()
@@ -942,10 +957,10 @@ class PracticeSessionScreenTest {
             practicing(
                 current = item(),
                 busy = true,
-                badgeChange = BadgeChange(BadgeChange.Direction.DOWN, "Plata", fromLevel = 3, toLevel = 2),
+                badgeChange = BadgeChange(BadgeChange.Direction.DOWN, fromLevel = 3, toLevel = 2),
             ),
         )
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = uiState,
@@ -979,7 +994,7 @@ class PracticeSessionScreenTest {
                 current = item(source = "Buenos días", cefrLevel = CefrLevel.B1),
                 revealed = true,
                 busy = true,
-                badgeChange = BadgeChange(BadgeChange.Direction.UP, "Oro", fromLevel = 2, toLevel = 3),
+                badgeChange = BadgeChange(BadgeChange.Direction.UP, fromLevel = 2, toLevel = 3),
             ),
         )
 
@@ -1002,7 +1017,7 @@ class PracticeSessionScreenTest {
     fun givenHiddenState_whenShowingTheScreen_thenRevealButtonIsNotFullyRounded() {
         // Given: la pantalla muestra una frase sin revelar
         var expectedPrimary: Color = Color.Unspecified
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 expectedPrimary = MaterialTheme.colorScheme.primary
                 PracticeSessionScreen(uiState = practicing(current = item(), revealed = false), onAction = {})
@@ -1016,6 +1031,21 @@ class PracticeSessionScreenTest {
 
         // Then: a esa distancia de la esquina, el botón ya está coloreado
         assertSolidColor(expectedPrimary, cornerColor)
+    }
+
+    // Scenario: Práctica en alemán (spec: interface-localization)
+    @Test
+    fun givenGermanInterfaceAndHiddenPhrase_whenShowingPractice_thenRevealButtonIsInGerman() {
+        // Given: la interfaz en alemán y una frase sin revelar
+        // When: se muestra Practicar
+        composeTestRule.setLocalizedContent(languageTag = "de-DE") {
+            AppTheme {
+                PracticeSessionScreen(uiState = practicing(revealed = false), onAction = {})
+            }
+        }
+
+        // Then: el botón de revelar muestra "Übersetzung anzeigen"
+        composeTestRule.onNodeWithText("Übersetzung anzeigen").assertIsDisplayed()
     }
 
     /**

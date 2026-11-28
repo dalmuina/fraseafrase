@@ -18,7 +18,7 @@ import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
  * `PracticeSessionViewModelTest`/`PracticeSessionRevertTest`).
  */
 internal fun ComposeContentTestRule.setScreen(uiState: PracticeSessionUiState) {
-    setContent {
+    setLocalizedContent {
         AppTheme {
             PracticeSessionScreen(uiState = uiState, onAction = {})
         }
@@ -39,8 +39,9 @@ internal fun practicing(
     index = 1,
     total = 1,
     remainingHitsForNextLevel = 0,
-    nextLevelBadgeLabel = "Bronce",
+    nextLevel = 1,
     badgeChange = badgeChange,
+    activeTargetLocale = LanguageTag("pt-PT"),
 )
 
 /** Frase de presentación. */

@@ -1,5 +1,7 @@
 package com.dalmuina.fraseafrase.ui
 
+import android.content.res.Configuration
+import androidx.annotation.StringRes
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toPixelMap
 import androidx.compose.ui.test.assert
@@ -20,13 +22,18 @@ import androidx.compose.ui.unit.dp
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.dalmuina.fraseafrase.MainActivity
+import com.dalmuina.fraseafrase.R
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppColors
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
+import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
+import java.util.Locale
 import kotlin.math.abs
+import com.dalmuina.fraseafrase.feature.progress.R as ProgressR
+import com.dalmuina.fraseafrase.feature.session.R as SessionR
 
 /**
  * Tests instrumentados de [FraseAFraseApp] (spec `app-navigation`). Usan el grafo de producción
@@ -47,9 +54,23 @@ class FraseAFraseAppTest {
     fun givenAppLaunched_whenLookingAtTheBottomBar_thenAllThreeDestinationsAreShown() {
         // La cabecera de Practicar también pinta el texto "Practicar" (fix-style-pass-two, design
         // D1), así que ese destino se busca dentro de su elemento de la barra, no por texto suelto.
-        composeTestRule.onNodeWithTag(NAV_TAG_PRACTICE).assert(hasText("Practicar"))
-        composeTestRule.onNodeWithText("Progreso").assertExists()
-        composeTestRule.onNodeWithText("Ajustes").assertExists()
+        composeTestRule.onNodeWithTag(NAV_TAG_PRACTICE).assert(hasText(getString(R.string.nav_practice)))
+        composeTestRule.onNodeWithText(getString(R.string.nav_progress)).assertExists()
+        composeTestRule.onNodeWithText(getString(R.string.nav_settings)).assertExists()
+    }
+
+    // Scenario: Navegación en inglés (spec: interface-localization). Resuelve los recursos de `:app`
+    // en inglés sin depender del idioma del emulador y los compara con literales (design D6).
+    @Test
+    fun givenEnglishInterface_whenResolvingTheBottomBarLabels_thenTheyArePracticeProgressAndSettings() {
+        val activity = composeTestRule.activity
+        val englishConfiguration = Configuration(activity.resources.configuration).apply { setLocale(Locale.US) }
+        val englishContext = activity.createConfigurationContext(englishConfiguration)
+
+        val labels = listOf(R.string.nav_practice, R.string.nav_progress, R.string.nav_settings)
+            .map(englishContext::getString)
+
+        assertEquals(listOf("Practice", "Progress", "Settings"), labels)
     }
 
     // Scenario: Los tres destinos están disponibles (spec: app-navigation, new-style delta: icono)
@@ -266,19 +287,26 @@ class FraseAFraseAppTest {
         )
     }
 
+    private fun getString(@StringRes id: Int): String = composeTestRule.activity.getString(id)
+
     private fun waitForPracticeScreen() {
+        val revealLabel = getString(SessionR.string.practice_reveal)
         composeTestRule.waitUntil(timeoutMillis = WAIT_TIMEOUT_MILLIS) {
-            composeTestRule.onAllNodesWithText("Mostrar traducción").fetchSemanticsNodes().isNotEmpty()
+            composeTestRule.onAllNodesWithText(revealLabel).fetchSemanticsNodes().isNotEmpty()
         }
     }
 
-    // La fila de nivel 0 ("Sin rango: N frases") existe siempre en el estado con contenido
+    // La fila de nivel 0 ("Sin rango: N frases" en español) existe siempre en el estado con contenido
     // (ADR-0012/add-level-badges D5), tanto con tanda activa como sin ella: a diferencia de "No hay
     // tanda activa", no asume que la práctica no haya creado ya una tanda (`ObtainPracticeSession`
     // compone una al leer la sesión, incluso sin interacción del usuario).
     private fun waitForProgressScreen() {
+        // El número de frases depende del estado: se busca solo el texto que precede a la cifra.
+        val noRankPrefix = composeTestRule.activity.resources
+            .getQuantityString(ProgressR.plurals.progress_no_rank_format, 0, 0)
+            .substringBefore("0")
         composeTestRule.waitUntil(timeoutMillis = WAIT_TIMEOUT_MILLIS) {
-            composeTestRule.onAllNodesWithText("Sin rango", substring = true).fetchSemanticsNodes().isNotEmpty()
+            composeTestRule.onAllNodesWithText(noRankPrefix, substring = true).fetchSemanticsNodes().isNotEmpty()
         }
     }
 

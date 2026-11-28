@@ -16,7 +16,7 @@ rama, creada por el usuario desde `develop`.
 | # | Decisión (2026-11-26) |
 |---|---|
 | D1 | Los ids se cambian ya, incluidos los de la base, para que los paquetes futuros no colisionen. Formato: `<bloque>-<nivel>-<tema>-<nnn>`, con `0000` para la base (`0000-a1-saludos-001`) y `1000`, `2000`… para los paquetes |
-| D2 | El idioma de origen se detecta por idioma aunque cambie la región: coincidencia exacta; si no, el mismo idioma (`en-US` → `en-GB`, `es-MX` → `es-ES`); si no, `es-ES` |
+| D2 | El idioma de origen se detecta por idioma aunque cambie la región: coincidencia exacta; si no, el mismo idioma (`en-US` → `en-GB`, `es-MX` → `es-ES`); si no, `en-GB` (2026-11-28; antes `es-ES`) |
 | D3 | La app se traduce a todos los idiomas del catálogo: es, pt, en, fr, de, it, ru |
 | D7 | ~~Las frases nuevas se eligen al azar dentro del nivel CEFR seleccionado~~ **Descartada** (2026-11-28): se mantiene el orden de catálogo |
 | D8 | El filtro futuro usará un registro de **categorías y subcategorías**. La subcategoría es el `topic` actual y cada una pertenece a una categoría. La categoría no va en el id ni en la frase. Nombres visibles en `strings.xml`. Se implementa después de la MVP1 |
@@ -42,7 +42,7 @@ queda aparcada, sin aprobar ni commitear, y se revisa contra A6 antes de pasar p
 | A5 | `check-duplicate-phrases` | — | **Descartado** (2026-11-28) | — |
 | A6 | `match-source-language` | normal | Regla D2 en `ResolveSourceLocale`. ADR nuevo que sustituye esa regla del 0023 | Escenarios `en-US`, `es-MX`, `pt-BR` e idioma sin catálogo cubiertos |
 | A7 | `pick-new-phrases-randomly` | — | **Descartado** (2026-11-28), junto con D7 | — |
-| A8 | `localize-interface` | normal | D3. `values-{pt,en,fr,de,it,ru}`; `values/` sigue en español. Mover a recursos las insignias de `DsLevelBadge`. Rehacer "Te faltan N aciertos…" (hoy en dos trozos) con plurales | Sin textos fijos y sin `MissingTranslation` |
+| A8 | `localize-interface` | normal | D3. `values/` en inglés (`en-GB`, por defecto) y `values-{es,pt,fr,de,it,ru}`; origen por defecto `en-GB`. Mover a recursos las insignias de `DsLevelBadge`. Rehacer "Te faltan N aciertos…" (hoy en dos trozos) con plurales | Sin textos fijos y sin `MissingTranslation` |
 | A9 | `remove-hardcoded-locales` | — | **Incluido en A8** (2026-11-28) | — |
 | A10 | `prepare-release-1-0` | ligero | Icono de la app (el manifiesto no declara ninguno), `versionName = 1.0.0`, prueba de `release` con R8 en dispositivo | APK firmado probado de principio a fin |
 | A11 | `freeze-released-ids` | contenido | Rellenar los siete `released-ids-*.txt` con los ids nuevos. **Último cambio antes de publicar** | El contrato protege las 7 × 1000 frases |

@@ -40,7 +40,7 @@ class SettingsRouteTest {
         // Given: ajustes con nivel CEFR A1 persistido, y la pantalla montada
         val repository = TestSettingsRepository(UserSettings(CefrLevel.A1, BatchSize(20)))
         val viewModel = settingsViewModel(repository)
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             SettingsRoute(viewModel = viewModel)
         }
         composeTestRule.waitForIdle()
@@ -62,7 +62,7 @@ class SettingsRouteTest {
         // Given: pt-PT activo con en-GB también disponible, y la pantalla montada
         val repository = TestSettingsRepository(UserSettings(CefrLevel.A1, BatchSize(20)))
         val viewModel = settingsViewModel(repository, availableTargetLocales = listOf(LOCALE, OTHER_LOCALE))
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             SettingsRoute(viewModel = viewModel)
         }
         composeTestRule.waitForIdle()

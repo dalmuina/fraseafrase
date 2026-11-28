@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Impostazioni</string>
+    <string name="settings_cefr_level_label">Livello QCER</string>
+    <string name="settings_cefr_level_help">Scegli il tuo livello. Vedrai solo frasi di questo livello.</string>
+    <string name="settings_batch_size_label">Dimensione della serie (N)</string>
+    <string name="settings_batch_size_help">Minimo 10 frasi per sessione.</string>
+    <string name="settings_batch_size_error">Deve essere un numero intero tra 10 e 30</string>
+    <string name="settings_batch_size_decrease">Riduci la dimensione della serie</string>
+    <string name="settings_batch_size_increase">Aumenta la dimensione della serie</string>
+</resources>

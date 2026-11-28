@@ -2,7 +2,6 @@ package com.dalmuina.fraseafrase.feature.session
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.dalmuina.fraseafrase.core.designsystem.component.levelBadgeLabel
 import com.dalmuina.fraseafrase.core.domain.audio.PlayPhraseAudio
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.practice.AnswerPhrase
@@ -49,10 +48,6 @@ class PracticeSessionViewModel @Inject constructor(
     // continuación directa de una autoevaluación (`reload()` sin `previous`).
     private var pendingUndo: PendingUndo? = null
 
-    // Idioma destino activo, releído en cada `reload()` (spec: language-indicator, "El icono se actualiza tras
-    // cambiar de idioma"): refleja el idioma elegido en Ajustes la próxima vez que se muestra esta pantalla.
-    private var activeTargetLocale: LanguageTag = LanguageTag("pt-PT")
-
     init {
         viewModelScope.launch { reload() }
     }
@@ -88,7 +83,7 @@ class PracticeSessionViewModel @Inject constructor(
         pendingUndo = null
         _uiState.value = state.copy(busy = true, canRevertLastAnswer = false)
         viewModelScope.launch {
-            generateSession(activeTargetLocale)
+            generateSession(state.activeTargetLocale)
             reload()
         }
     }
@@ -117,7 +112,7 @@ class PracticeSessionViewModel @Inject constructor(
             val levelBefore = state.current.level
             val indexBefore = state.index
             viewModelScope.launch {
-                val outcome = answerPhrase(activeTargetLocale, state.current.id, assessment)
+                val outcome = answerPhrase(state.activeTargetLocale, state.current.id, assessment)
                 val levelAfter = outcome.resultingLevel
                 pendingUndo = PendingUndo(outcome.undo, indexBefore)
                 val badgeChange = badgeChangeFor(levelBefore, levelAfter)
@@ -168,10 +163,11 @@ class PracticeSessionViewModel @Inject constructor(
      * inicial o recarga tras generar sesión). Con [previous], avanza el contador a partir de su `index`/`total`
      * (design D1): sube en uno, o vuelve a 1 si se completó la vuelta a la tanda; `total` se recalcula con la
      * lectura fresca. Con [onlyIfChanged], no reemplaza el estado si la tanda leída es igual a la ya cargada (design
-     * D4 de `add-settings-apply-flow`).
+     * D4 de `add-settings-apply-flow`). El idioma destino activo se relee en cada llamada (spec: language-indicator,
+     * "El icono se actualiza tras cambiar de idioma").
      */
     private suspend fun reload(previous: PracticeSessionUiState.Practicing? = null, onlyIfChanged: Boolean = false) {
-        activeTargetLocale = obtainActiveLanguage()
+        val activeTargetLocale = obtainActiveLanguage()
         val session = obtainPracticeSession(activeTargetLocale)
         if (onlyIfChanged && session.hasSameBatchAs(loadedBatch)) return
         if (session is PracticeSessionResult.Ready) loadedBatch = session.items.map { it.toLoadedItem() }
@@ -190,7 +186,7 @@ class PracticeSessionViewModel @Inject constructor(
                     index = previous.nextIndex().coerceAtMost(session.items.size),
                     total = session.items.size,
                     remainingHitsForNextLevel = current.remainingHitsForNextLevel(),
-                    nextLevelBadgeLabel = current.nextLevelBadgeLabel(),
+                    nextLevel = current.nextLevel(),
                     canRevertLastAnswer = pendingUndo != null,
                     hits = session.batchOutcome.hits,
                     misses = session.batchOutcome.misses,
@@ -219,8 +215,8 @@ class PracticeSessionViewModel @Inject constructor(
         _uiState.value = state.copy(busy = true, canRevertLastAnswer = false)
         pendingUndo = null
         viewModelScope.launch {
-            revertLastAnswer(activeTargetLocale, undo.answer)
-            val session = obtainPracticeSession(activeTargetLocale)
+            revertLastAnswer(state.activeTargetLocale, undo.answer)
+            val session = obtainPracticeSession(state.activeTargetLocale)
             if (session is PracticeSessionResult.Ready) {
                 val current = session.items.first()
                 _uiState.value = PracticeSessionUiState.Practicing(
@@ -231,13 +227,13 @@ class PracticeSessionViewModel @Inject constructor(
                     index = undo.indexBefore,
                     total = session.items.size,
                     remainingHitsForNextLevel = current.remainingHitsForNextLevel(),
-                    nextLevelBadgeLabel = current.nextLevelBadgeLabel(),
+                    nextLevel = current.nextLevel(),
                     badgeChange = null,
                     canRevertLastAnswer = false,
                     hits = session.batchOutcome.hits,
                     misses = session.batchOutcome.misses,
                     levelUps = session.batchOutcome.levelUps,
-                    activeTargetLocale = activeTargetLocale,
+                    activeTargetLocale = state.activeTargetLocale,
                 )
             }
         }
@@ -284,13 +280,8 @@ private const val MAX_CONSOLIDATION_LEVEL = 5
 /** Cuántos aciertos le faltan a esta frase para la insignia del siguiente nivel. */
 private fun PracticeItem.remainingHitsForNextLevel(): Int = (HITS_TO_CERTIFY - streak.value).coerceAtLeast(0)
 
-/** Nombre de la insignia del siguiente nivel de consolidación de esta frase (ADR-0010: UI usa `Int`, no `Level`). */
-private fun PracticeItem.nextLevelBadgeLabel(): String {
-    val nextLevel = (level.value + 1).coerceAtMost(MAX_CONSOLIDATION_LEVEL)
-    return requireNotNull(levelBadgeLabel(nextLevel)) {
-        "Level $nextLevel should always have a badge label"
-    }
-}
+/** Siguiente nivel de consolidación de esta frase (ADR-0010: la UI usa `Int`, no `Level`). */
+private fun PracticeItem.nextLevel(): Int = (level.value + 1).coerceAtMost(MAX_CONSOLIDATION_LEVEL)
 
 /**
  * Cambio de insignia a animar tras comparar el nivel [before] (antes de autoevaluar) con [after] (devuelto por
@@ -300,8 +291,5 @@ private fun PracticeItem.nextLevelBadgeLabel(): String {
 private fun badgeChangeFor(before: Level, after: Level): BadgeChange? {
     if (before.value == after.value) return null
     val direction = if (after.value > before.value) BadgeChange.Direction.UP else BadgeChange.Direction.DOWN
-    val badgeLabel = requireNotNull(levelBadgeLabel(after.value)) {
-        "Level ${after.value} should always have a badge label"
-    }
-    return BadgeChange(direction, badgeLabel, fromLevel = before.value, toLevel = after.value)
+    return BadgeChange(direction, fromLevel = before.value, toLevel = after.value)
 }

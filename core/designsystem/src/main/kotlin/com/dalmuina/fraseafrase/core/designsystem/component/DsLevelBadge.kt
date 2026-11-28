@@ -1,5 +1,6 @@
 package com.dalmuina.fraseafrase.core.designsystem.component
 
+import androidx.annotation.StringRes
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -16,6 +17,7 @@ import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.PreviewLightDark
 import androidx.compose.ui.unit.dp
 import com.dalmuina.fraseafrase.core.designsystem.R
@@ -47,7 +49,7 @@ fun DsLevelBadge(level: Int, modifier: Modifier = Modifier) {
                 modifier = Modifier.testTag(spec.iconTestTag)
             )
         }
-        Text(text = spec.label, style = MaterialTheme.typography.labelMedium)
+        Text(text = stringResource(spec.labelRes), style = MaterialTheme.typography.labelMedium)
     }
 }
 
@@ -90,7 +92,7 @@ private fun SinRangoBadgeIcon(modifier: Modifier = Modifier) {
 internal data class LevelBadgeSpec(
     val drawableRes: Int,
     val iconTestTag: String,
-    val label: String
+    @StringRes val labelRes: Int
 )
 
 private const val LEVEL_SIN_RANGO = 0
@@ -107,14 +109,15 @@ private const val LEVEL_DIAMANTE = 5
  */
 fun levelBadgeAccentColor(level: Int): Color? = levelBadgeColors(level)?.exterior
 
-/** Nombre de insignia de un nivel de consolidación de 0 a 5, o `null` fuera de rango (design D3). */
-fun levelBadgeLabel(level: Int): String? = when (level) {
-    LEVEL_SIN_RANGO -> "Sin rango"
-    LEVEL_BRONCE -> "Bronce"
-    LEVEL_PLATA -> "Plata"
-    LEVEL_ORO -> "Oro"
-    LEVEL_PLATINO -> "Platino"
-    LEVEL_DIAMANTE -> "Diamante"
+/** Recurso con el nombre de la insignia de un nivel de 0 a 5, o `null` fuera de rango. */
+@StringRes
+fun levelBadgeLabelRes(level: Int): Int? = when (level) {
+    LEVEL_SIN_RANGO -> R.string.ds_level_badge_0
+    LEVEL_BRONCE -> R.string.ds_level_badge_1
+    LEVEL_PLATA -> R.string.ds_level_badge_2
+    LEVEL_ORO -> R.string.ds_level_badge_3
+    LEVEL_PLATINO -> R.string.ds_level_badge_4
+    LEVEL_DIAMANTE -> R.string.ds_level_badge_5
     else -> null
 }
 
@@ -152,37 +155,37 @@ internal fun levelBadgeColors(level: Int): LevelBadgeColors? = when (level) {
 }
 
 internal fun levelBadgeSpec(level: Int): LevelBadgeSpec? {
-    val label = levelBadgeLabel(level) ?: return null
+    val labelRes = levelBadgeLabelRes(level) ?: return null
     return when (level) {
         LEVEL_SIN_RANGO -> LevelBadgeSpec(
             drawableRes = R.drawable.ic_rango_sin_rango,
             iconTestTag = "ds-level-badge-icon-sin-rango",
-            label = label
+            labelRes = labelRes
         )
         LEVEL_BRONCE -> LevelBadgeSpec(
             drawableRes = R.drawable.ic_rango_bronce,
             iconTestTag = "ds-level-badge-icon-bronce",
-            label = label
+            labelRes = labelRes
         )
         LEVEL_PLATA -> LevelBadgeSpec(
             drawableRes = R.drawable.ic_rango_plata,
             iconTestTag = "ds-level-badge-icon-plata",
-            label = label
+            labelRes = labelRes
         )
         LEVEL_ORO -> LevelBadgeSpec(
             drawableRes = R.drawable.ic_rango_oro,
             iconTestTag = "ds-level-badge-icon-oro",
-            label = label
+            labelRes = labelRes
         )
         LEVEL_PLATINO -> LevelBadgeSpec(
             drawableRes = R.drawable.ic_rango_platino,
             iconTestTag = "ds-level-badge-icon-platino",
-            label = label
+            labelRes = labelRes
         )
         LEVEL_DIAMANTE -> LevelBadgeSpec(
             drawableRes = R.drawable.ic_rango_diamante,
             iconTestTag = "ds-level-badge-icon-diamante",
-            label = label
+            labelRes = labelRes
         )
         else -> null
     }

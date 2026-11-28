@@ -57,7 +57,7 @@ class PracticeSessionCompletedScreenTest {
     fun givenCompletedBatchWhenGeneratingSessionThenOnActionReceivesGenerateSession() {
         // Given: la tanda activa está completa, con el mensaje positivo visible
         var receivedAction: PracticeSessionAction? = null
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = practicing(current = item(), completed = true),
@@ -101,7 +101,7 @@ class PracticeSessionCompletedScreenTest {
         // Given: la tanda completada; se capturan los colores de contenedor esperados del tema
         // actual para aciertos, fallos y subidas de rango, en ese orden
         var expectedColors = emptyList<Color>()
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 val scheme = MaterialTheme.colorScheme
                 expectedColors = listOf(scheme.tertiaryContainer, scheme.errorContainer, scheme.secondaryContainer)
@@ -146,7 +146,7 @@ class PracticeSessionCompletedScreenTest {
         // Given: la pantalla muestra el mensaje de tanda completada
         var receivedAction: PracticeSessionAction? = null
         var navigatedToProgress = false
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = practicing(current = item(), completed = true),

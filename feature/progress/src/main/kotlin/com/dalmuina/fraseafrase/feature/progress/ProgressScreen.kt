@@ -23,6 +23,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
@@ -113,12 +114,13 @@ private fun ContentState(
                             .height(AppTheme.dimensions.rankBarHeight)
                             .testTag("progress_level_bar_$value"),
                     )
+                    val countFormat = if (value == 0) {
+                        R.plurals.progress_no_rank_format
+                    } else {
+                        R.plurals.progress_phrases_count_format
+                    }
                     Text(
-                        text = if (value == 0) {
-                            stringResource(R.string.progress_no_rank_format, count)
-                        } else {
-                            stringResource(R.string.progress_phrases_count_format, count)
-                        },
+                        text = pluralStringResource(countFormat, count, count),
                         style = MaterialTheme.typography.titleMedium.copy(
                             fontSize = RankRowCountFontSize,
                             fontWeight = FontWeight.Bold,

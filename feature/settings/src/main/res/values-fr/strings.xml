@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Réglages</string>
+    <string name="settings_cefr_level_label">Niveau CECRL</string>
+    <string name="settings_cefr_level_help">Choisis ton niveau. Tu ne verras que des phrases de ce niveau.</string>
+    <string name="settings_batch_size_label">Taille de la série (N)</string>
+    <string name="settings_batch_size_help">Au moins 10 phrases par session.</string>
+    <string name="settings_batch_size_error">Doit être un nombre entier entre 10 et 30</string>
+    <string name="settings_batch_size_decrease">Réduire la taille de la série</string>
+    <string name="settings_batch_size_increase">Augmenter la taille de la série</string>
+</resources>

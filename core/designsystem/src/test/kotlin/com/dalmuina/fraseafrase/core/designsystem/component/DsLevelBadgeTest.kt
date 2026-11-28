@@ -1,58 +1,59 @@
 package com.dalmuina.fraseafrase.core.designsystem.component
 
 import androidx.compose.ui.graphics.Color
+import com.dalmuina.fraseafrase.core.designsystem.R
 import io.kotest.matchers.shouldBe
 import org.junit.jupiter.api.Test
 
 /**
- * Tests unitarios de [levelBadgeLabel] y [levelBadgeColors] (design D6,
+ * Tests unitarios de [levelBadgeLabelRes] y [levelBadgeColors] (design D6,
  * replace-batch-closure-with-session-generation; colores por nivel añadidos por
  * adopt-reference-mock-ui, design - decisión 2). No requieren Compose: son funciones puras,
  * probadas aparte de los tests de UI de [DsLevelBadge].
  */
 class DsLevelBadgeTest {
 
-    // Scenario: nivel 1 corresponde a Bronce (design D6)
+    // Scenario: Nivel 0 muestra la insignia sin rango (spec: level-badges)
     @Test
-    fun `given level 1 when getting label then returns bronce`() {
-        levelBadgeLabel(1) shouldBe "Bronce"
+    fun `given level 0 when getting label resource then returns unranked string`() {
+        levelBadgeLabelRes(0) shouldBe R.string.ds_level_badge_0
     }
 
-    // Scenario: nivel 2 corresponde a Plata (design D6)
+    // Scenario: Nivel 1 muestra Bronce (spec: level-badges)
     @Test
-    fun `given level 2 when getting label then returns plata`() {
-        levelBadgeLabel(2) shouldBe "Plata"
+    fun `given level 1 when getting label resource then returns bronze string`() {
+        levelBadgeLabelRes(1) shouldBe R.string.ds_level_badge_1
     }
 
-    // Scenario: nivel 3 corresponde a Oro (design D6)
+    // Scenario: Nivel 2 muestra Plata (spec: level-badges)
     @Test
-    fun `given level 3 when getting label then returns oro`() {
-        levelBadgeLabel(3) shouldBe "Oro"
+    fun `given level 2 when getting label resource then returns silver string`() {
+        levelBadgeLabelRes(2) shouldBe R.string.ds_level_badge_2
     }
 
-    // Scenario: nivel 4 corresponde a Platino (design D6)
+    // Scenario: Nivel 3 muestra Oro (spec: level-badges)
     @Test
-    fun `given level 4 when getting label then returns platino`() {
-        levelBadgeLabel(4) shouldBe "Platino"
+    fun `given level 3 when getting label resource then returns gold string`() {
+        levelBadgeLabelRes(3) shouldBe R.string.ds_level_badge_3
     }
 
-    // Scenario: nivel 5 corresponde a Diamante (design D6)
+    // Scenario: Nivel 4 muestra Platino (spec: level-badges)
     @Test
-    fun `given level 5 when getting label then returns diamante`() {
-        levelBadgeLabel(5) shouldBe "Diamante"
+    fun `given level 4 when getting label resource then returns platinum string`() {
+        levelBadgeLabelRes(4) shouldBe R.string.ds_level_badge_4
     }
 
-    // Scenario: Nivel 0 no muestra insignia (ahora muestra "Sin rango", spec: level-badges, design D3)
+    // Scenario: Nivel 5 muestra Diamante (spec: level-badges)
     @Test
-    fun `given level 0 when getting label then returns sin rango`() {
-        levelBadgeLabel(0) shouldBe "Sin rango"
+    fun `given level 5 when getting label resource then returns diamond string`() {
+        levelBadgeLabelRes(5) shouldBe R.string.ds_level_badge_5
     }
 
-    // Scenario: nivel fuera de rango no tiene insignia (design D6)
+    // Scenario: nivel fuera de rango no tiene insignia (design D2)
     @Test
-    fun `given level out of range when getting label then returns null`() {
-        levelBadgeLabel(-1) shouldBe null
-        levelBadgeLabel(6) shouldBe null
+    fun `given level out of range when getting label resource then returns null`() {
+        levelBadgeLabelRes(-1) shouldBe null
+        levelBadgeLabelRes(6) shouldBe null
     }
 
     // Scenario: "Sin rango" no tiene interior, solo el color de su trazo discontinuo, exacto a la

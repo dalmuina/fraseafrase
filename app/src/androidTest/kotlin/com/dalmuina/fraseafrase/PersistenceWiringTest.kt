@@ -122,11 +122,11 @@ class PersistenceWiringTest {
         assertNotNull(selectActiveLanguage)
     }
 
-    // Escenario: El idioma del dispositivo no está disponible (phrase-catalog): el grafo de producción
-    // resuelve ObtainSourceLanguage y el idioma de origen por defecto es es-ES.
+    // Scenario: La app usa en-GB como idioma de origen por defecto (phrase-catalog): the production graph
+    // resolves ObtainSourceLanguage and the default source language is en-GB.
     @Test
-    fun givenProductionGraph_whenInjectingSourceLanguage_thenDefaultSourceLocaleIsEsEs() {
+    fun givenProductionGraph_whenInjectingSourceLanguage_thenDefaultSourceLocaleIsEnGb() {
         assertNotNull(obtainSourceLanguage)
-        assertEquals(LanguageTag("es-ES"), defaultSourceLocale.value)
+        assertEquals(LanguageTag("en-GB"), defaultSourceLocale.value)
     }
 }

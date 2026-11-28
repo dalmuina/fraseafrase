@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_cefr_level_label">GER-Niveau</string>
+    <string name="settings_cefr_level_help">Wähle dein Niveau. Du siehst nur Sätze dieses Niveaus.</string>
+    <string name="settings_batch_size_label">Rundengröße (N)</string>
+    <string name="settings_batch_size_help">Mindestens 10 Sätze pro Sitzung.</string>
+    <string name="settings_batch_size_error">Muss eine ganze Zahl zwischen 10 und 30 sein</string>
+    <string name="settings_batch_size_decrease">Rundengröße verringern</string>
+    <string name="settings_batch_size_increase">Rundengröße erhöhen</string>
+</resources>

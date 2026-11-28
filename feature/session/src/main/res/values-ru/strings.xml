@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="practice_title">Практика</string>
+    <string name="practice_reveal">Показать перевод</string>
+    <string name="practice_hit">Верно</string>
+    <string name="practice_miss">Ошибка</string>
+    <string name="practice_position">%1$d из %2$d</string>
+    <string name="practice_nothing_to_practice">Нет фраз для практики</string>
+    <string name="practice_catalog_error">Практика недоступна: не удалось загрузить каталог</string>
+    <string name="practice_listen">Прослушать</string>
+    <string name="practice_translation_label">Перевод</string>
+    <string name="practice_hide_translation">Скрыть</string>
+    <plurals name="practice_remaining_hits">
+        <item quantity="one">До значка «%2$s» остался %1$d верный ответ</item>
+        <item quantity="few">До значка «%2$s» осталось %1$d верных ответа</item>
+        <item quantity="many">До значка «%2$s» осталось %1$d верных ответов</item>
+        <item quantity="other">До значка «%2$s» осталось %1$d верного ответа</item>
+    </plurals>
+    <string name="practice_remaining_hits_icon_description">Значок «%1$s»</string>
+    <string name="practice_translate_mentally_hint">Переведите фразу в уме, а затем проверьте перевод.</string>
+    <string name="practice_batch_completed">Вы завершили занятие!</string>
+    <string name="practice_batch_completed_subtitle">Посмотрите свой прогресс или продолжайте с новым занятием.</string>
+    <string name="practice_outcome_hits">Верные</string>
+    <string name="practice_outcome_misses">Ошибки</string>
+    <string name="practice_outcome_level_ups">Повышение ранга</string>
+    <string name="practice_generate_session">Создать новое занятие</string>
+    <string name="practice_view_progress">Мой прогресс</string>
+    <string name="practice_revert_last_answer">Отменить последнюю самооценку</string>
+</resources>

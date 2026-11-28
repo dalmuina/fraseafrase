@@ -64,7 +64,7 @@ abstract class PersistenceModule {
             createCatalogDatabase(context)
 
         @Provides
-        fun provideDefaultSourceLocale(): DefaultSourceLocale = DefaultSourceLocale(LanguageTag("es-ES"))
+        fun provideDefaultSourceLocale(): DefaultSourceLocale = DefaultSourceLocale(LanguageTag("en-GB"))
 
         @Provides
         @IoDispatcher

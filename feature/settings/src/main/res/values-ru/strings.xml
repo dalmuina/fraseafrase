@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_cefr_level_label">Уровень CEFR</string>
+    <string name="settings_cefr_level_help">Выберите свой уровень. Вы будете видеть только фразы этого уровня.</string>
+    <string name="settings_batch_size_label">Размер набора (N)</string>
+    <string name="settings_batch_size_help">Минимум 10 фраз за занятие.</string>
+    <string name="settings_batch_size_error">Должно быть целое число от 10 до 30</string>
+    <string name="settings_batch_size_decrease">Уменьшить размер набора</string>
+    <string name="settings_batch_size_increase">Увеличить размер набора</string>
+</resources>

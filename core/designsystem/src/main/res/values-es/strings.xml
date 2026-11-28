@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_level_badge_0">Sin rango</string>
+    <string name="ds_level_badge_1">Bronce</string>
+    <string name="ds_level_badge_2">Plata</string>
+    <string name="ds_level_badge_3">Oro</string>
+    <string name="ds_level_badge_4">Platino</string>
+    <string name="ds_level_badge_5">Diamante</string>
+</resources>

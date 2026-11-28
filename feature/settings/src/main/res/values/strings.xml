@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Ajustes</string>
-    <string name="settings_cefr_level_label">Nivel CEFR</string>
-    <string name="settings_cefr_level_help">Elige tu nivel. Solo verás frases de este nivel.</string>
-    <string name="settings_batch_size_label">Tamaño de tanda (N)</string>
-    <string name="settings_batch_size_help">Mínimo 10 frases por sesión.</string>
-    <string name="settings_batch_size_error">Debe ser un número entero entre 10 y 30</string>
-    <string name="settings_batch_size_decrease">Disminuir tamaño de tanda</string>
-    <string name="settings_batch_size_increase">Aumentar tamaño de tanda</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_cefr_level_label">CEFR level</string>
+    <string name="settings_cefr_level_help">Choose your level. You will only see phrases from this level.</string>
+    <string name="settings_batch_size_label">Batch size (N)</string>
+    <string name="settings_batch_size_help">Minimum of 10 phrases per session.</string>
+    <string name="settings_batch_size_error">Must be a whole number between 10 and 30</string>
+    <string name="settings_batch_size_decrease">Decrease batch size</string>
+    <string name="settings_batch_size_increase">Increase batch size</string>
 </resources>

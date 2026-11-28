@@ -78,7 +78,7 @@ class PracticeSessionTranslationRevealedScreenTest {
         var uiState: PracticeSessionUiState by mutableStateOf(
             practicing(current = item(), revealed = true),
         )
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = uiState,
@@ -149,7 +149,7 @@ class PracticeSessionTranslationRevealedScreenTest {
     fun givenRevealedPhraseWhenShowingTheScreenThenListenButtonIsCircular44dpWithAccentBackground() {
         // Given: la pantalla muestra una frase revelada; se captura el color primario del tema actual
         var expectedBackground = Color.Unspecified
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 expectedBackground = MaterialTheme.colorScheme.primary
                 PracticeSessionScreen(uiState = practicing(current = item(), revealed = true), onAction = {})

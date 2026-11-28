@@ -23,6 +23,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.PreviewLightDark
 import androidx.compose.ui.unit.dp
 import com.dalmuina.fraseafrase.core.designsystem.motion.LocalMotion
@@ -137,7 +138,7 @@ private fun BadgeLabel(displayedLevel: Int, motion: Motion) {
     ) { level ->
         val spec = levelBadgeSpec(level)
         if (spec != null) {
-            Text(text = spec.label, style = MaterialTheme.typography.labelMedium)
+            Text(text = stringResource(spec.labelRes), style = MaterialTheme.typography.labelMedium)
         }
     }
 }
