@@ -88,9 +88,9 @@ PC = `specs/phrase-catalog/spec.md`.
 Decisión del usuario posterior a la revisión (design D1). Sustituye lo que los grupos 7, 10 y 13 dan por supuesto
 sobre el español como valor por defecto.
 
-- [ ] 14.1 En rojo, en `:feature:settings`: el test de `ja-JP` pasa a esperar "Settings" (y se renombra, hoy `...thenTitleIsInSpanish`). Añadir el de `es-MX` con "Ajustes", que es de no regresión y no tiene fase roja (IL "Idioma sin traducción", "Español de otra región").
-- [ ] 14.2 En los cinco módulos con textos, mover `values/strings.xml` a `values-es/` y `values-en/strings.xml` a `values/` (design D1). En `values-es` de `:feature:session` y `:feature:progress`, añadir `many` (mismo texto que `other`) a los tres plurales.
-- [ ] 14.3 `check` de los cinco módulos sin avisos de traducción ni de plurales.
+- [x] 14.1 En rojo, en `:feature:settings`: el test de `ja-JP` pasa a esperar "Settings" (y se renombra, hoy `...thenTitleIsInSpanish`). Añadir el de `es-MX` con "Ajustes", que es de no regresión y no tiene fase roja (IL "Idioma sin traducción", "Español de otra región").
+- [x] 14.2 En los cinco módulos con textos, mover `values/strings.xml` a `values-es/` y `values-en/strings.xml` a `values/` (design D1). En `values-es` de `:feature:session` y `:feature:progress`, añadir `many` (mismo texto que `other`) a los tres plurales.
+- [x] 14.3 `check` de los cinco módulos sin avisos de traducción ni de plurales.
 
 ## 15. `en-GB` como idioma por defecto (`:app`)
 

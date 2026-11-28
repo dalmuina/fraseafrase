@@ -436,9 +436,19 @@ class SettingsScreenTest {
 
     // Scenario: Idioma sin traducción (spec: interface-localization)
     @Test
-    fun givenUntranslatedLanguageDevice_whenShowingTheScreen_thenTitleIsInSpanish() {
+    fun givenUntranslatedLanguageDevice_whenShowingTheScreen_thenTitleIsInEnglish() {
         // Given/When: el único idioma es ja-JP, sin traducción
         setScreen(loaded(), languageTag = "ja-JP")
+
+        // Then: el título es "Settings"
+        composeTestRule.onNodeWithText("Settings").assertIsDisplayed()
+    }
+
+    // Scenario: Español de otra región (spec: interface-localization)
+    @Test
+    fun givenEsMxDevice_whenShowingTheScreen_thenTitleIsInSpanish() {
+        // Given/When: el único idioma es es-MX
+        setScreen(loaded(), languageTag = "es-MX")
 
         // Then: el título es "Ajustes"
         composeTestRule.onNodeWithText("Ajustes").assertIsDisplayed()
