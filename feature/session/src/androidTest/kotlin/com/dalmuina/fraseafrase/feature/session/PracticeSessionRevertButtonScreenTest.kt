@@ -75,7 +75,7 @@ class PracticeSessionRevertButtonScreenTest {
     fun givenCanRevertLastAnswerTrue_whenScreenShown_thenRevertButtonIsDisplayedAndClickable() {
         // Given: una tanda activa con una autoevaluación reciente que se puede revertir
         var receivedAction: PracticeSessionAction? = null
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = practicing(current = item()).copy(canRevertLastAnswer = true),
@@ -106,7 +106,7 @@ class PracticeSessionRevertButtonScreenTest {
         // Given: el botón de revertir visible, superpuesto a un icono de referencia con el vector e icono
         // esperados (`ic_undo_previous`, color `fabContent`)
         val expectedUndoIconTag = "expected_undo_icon_reference"
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 Box {
                     PracticeSessionScreen(
@@ -176,7 +176,7 @@ class PracticeSessionRevertButtonScreenTest {
     fun givenCanRevertLastAnswerTrue_whenScreenShown_thenRevertButtonIsOffsetFromScreenEdgesPerMock() {
         // Given: el botón de revertir visible
         var expectedGapAbovePrimaryAction = 0.dp
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 expectedGapAbovePrimaryAction = AppTheme.dimensions.navFloatingMargin
                 PracticeSessionScreen(

@@ -17,10 +17,10 @@ Nombres abreviados: IL = `specs/interface-localization/spec.md`, LB = `specs/lev
 
 ## 3. Aviso y plurales de práctica (`:feature:session`)
 
-- [ ] 3.1 Test JVM en rojo de `highlightedSegments`, incluido el orden invertido (IL "Destacados según el orden de la traducción").
-- [ ] 3.2 Implementar `highlightedSegments`.
-- [ ] 3.3 Test instrumentado en rojo: "Te falta 1 acierto…" y "Te faltan 2 aciertos…" (IL "Falta un acierto en español", "Faltan varios aciertos en español"); fijar `es-ES` en los tests del módulo.
-- [ ] 3.4 Sustituir las dos cadenas troceadas por un `plurals` y usar `highlightedSegments` (design D4).
+- [x] 3.1 Test JVM en rojo de `highlightedSegments`, incluido el orden invertido (IL "Destacados según el orden de la traducción").
+- [x] 3.2 Implementar `highlightedSegments`.
+- [x] 3.3 Test instrumentado en rojo: "Te falta 1 acierto…" y "Te faltan 2 aciertos…" (IL "Falta un acierto en español", "Faltan varios aciertos en español"); fijar `es-ES` en los tests del módulo.
+- [x] 3.4 Sustituir las dos cadenas troceadas por un `plurals` y usar `highlightedSegments` (design D4).
 
 ## 4. Limpieza del design system (`:core:designsystem`)
 

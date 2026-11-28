@@ -18,7 +18,7 @@ import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
  * `PracticeSessionViewModelTest`/`PracticeSessionRevertTest`).
  */
 internal fun ComposeContentTestRule.setScreen(uiState: PracticeSessionUiState) {
-    setContent {
+    setLocalizedContent {
         AppTheme {
             PracticeSessionScreen(uiState = uiState, onAction = {})
         }

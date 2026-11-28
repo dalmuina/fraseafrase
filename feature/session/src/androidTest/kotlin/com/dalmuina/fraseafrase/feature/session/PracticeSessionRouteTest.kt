@@ -66,7 +66,7 @@ class PracticeSessionRouteTest {
         val practice = TestPracticeRepository(activeBatchSnapshot(order = listOf("A", "B", "C")))
         val viewModel = practiceSessionViewModel(practice, catalogOf("A", "B", "C"))
         var mounted by mutableStateOf(true)
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 if (mounted) {
                     PracticeSessionRoute(viewModel = viewModel)
@@ -94,7 +94,7 @@ class PracticeSessionRouteTest {
         val practice = TestPracticeRepository(activeBatchSnapshot(order = listOf("A", "B", "C")))
         val viewModel = practiceSessionViewModel(practice, catalogOf("A", "B", "C", "D", "E", "F"))
         var mounted by mutableStateOf(true)
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 if (mounted) {
                     PracticeSessionRoute(viewModel = viewModel)
@@ -125,7 +125,7 @@ class PracticeSessionRouteTest {
         // Given: tanda A, B, C; A revelada y autoevaluada con acierto; el botón de revertir visible
         val practice = TestPracticeRepository(activeBatchSnapshot(order = listOf("A", "B", "C")))
         val viewModel = practiceSessionViewModel(practice, catalogOf("A", "B", "C"))
-        composeTestRule.setContent {
+        composeTestRule.setLocalizedContent {
             AppTheme {
                 PracticeSessionRoute(viewModel = viewModel)
             }
