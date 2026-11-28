@@ -66,7 +66,7 @@ para que no falle en un emulador `en-US` entre grupos; el escenario "Navegación
 
 ## 11. Escenarios por idioma de la app (`:app`)
 
-- [ ] 11.1 Navegación en inglés y `FraseAFraseAppTest` con textos leídos de recursos (IL "Navegación en inglés", design D6).
+- [x] 11.1 Navegación en inglés y `FraseAFraseAppTest` con textos leídos de recursos (IL "Navegación en inglés", design D6).
 
 ## 12. Verificación (sesión principal)
 
