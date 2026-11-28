@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="practice_title">Esercizio</string>
+    <string name="practice_reveal">Mostra traduzione</string>
+    <string name="practice_hit">Giusto</string>
+    <string name="practice_miss">Sbagliato</string>
+    <string name="practice_position">%1$d di %2$d</string>
+    <string name="practice_nothing_to_practice">Non ci sono frasi su cui esercitarsi</string>
+    <string name="practice_catalog_error">Impossibile esercitarsi: non è stato possibile caricare il catalogo</string>
+    <string name="practice_listen">Ascolta</string>
+    <string name="practice_translation_label">Traduzione</string>
+    <string name="practice_hide_translation">Nascondi</string>
+    <plurals name="practice_remaining_hits">
+        <item quantity="one">Ti manca %1$d risposta esatta per il distintivo %2$s</item>
+        <item quantity="many">Ti mancano %1$d risposte esatte per il distintivo %2$s</item>
+        <item quantity="other">Ti mancano %1$d risposte esatte per il distintivo %2$s</item>
+    </plurals>
+    <string name="practice_remaining_hits_icon_description">Distintivo %1$s</string>
+    <string name="practice_translate_mentally_hint">Traduci la frase a mente e poi controlla la traduzione.</string>
+    <string name="practice_batch_completed">Hai completato la sessione!</string>
+    <string name="practice_batch_completed_subtitle">Controlla i tuoi progressi o continua con una nuova sessione.</string>
+    <string name="practice_outcome_hits">Giuste</string>
+    <string name="practice_outcome_misses">Sbagliate</string>
+    <string name="practice_outcome_level_ups">Salgono di grado</string>
+    <string name="practice_generate_session">Genera nuova sessione</string>
+    <string name="practice_view_progress">Vedi i miei progressi</string>
+    <string name="practice_revert_last_answer">Annulla l’ultima autovalutazione</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="progress_title">Fortschritt</string>
+    <string name="progress_available_label">Verfügbare Sätze</string>
+    <string name="progress_cefr_level_format">Aktuelles Niveau: %1$s</string>
+    <plurals name="progress_phrases_count_format">
+        <item quantity="one">%1$d Satz</item>
+        <item quantity="other">%1$d Sätze</item>
+    </plurals>
+    <plurals name="progress_no_rank_format">
+        <item quantity="one">Ohne Rang: %1$d Satz</item>
+        <item quantity="other">Ohne Rang: %1$d Sätze</item>
+    </plurals>
+    <string name="progress_catalog_error">Der Fortschritt ist nicht verfügbar</string>
+</resources>

@@ -38,13 +38,14 @@ Nombres abreviados: IL = `specs/interface-localization/spec.md`, LB = `specs/lev
 
 ## 7. Traducciones (contenido, sin TDD, sesión principal)
 
-- [ ] 7.1 `values-{pt,en,fr,de,it,ru}` de `:core:designsystem` con la tabla de design D2.
-- [ ] 7.2 `values-{…}` de `:feature:session`, con plurales.
-- [ ] 7.3 `values-{…}` de `:feature:progress`, con plurales.
-- [ ] 7.4 `values-{…}` de `:feature:settings`.
-- [ ] 7.5 `values-{…}` de `:app`.
-- [ ] 7.6 `localeFilters` con los siete idiomas en `:app` (design D1).
-- [ ] 7.7 `check` de los módulos tocados sin `MissingTranslation`, `MissingQuantity` ni `StringFormatMatches` (IL "Ningún idioma tiene textos sin traducir"). Comprobar con una mutación (quitar una cadena de un `values-xx` de un módulo de librería y verificar que `:<módulo>:lint` falla) y dejar la evidencia aquí.
+- [x] 7.1 `values-{pt,en,fr,de,it,ru}` de `:core:designsystem` con la tabla de design D2.
+- [x] 7.2 `values-{…}` de `:feature:session`, con plurales.
+- [x] 7.3 `values-{…}` de `:feature:progress`, con plurales.
+- [x] 7.4 `values-{…}` de `:feature:settings`.
+- [x] 7.5 `values-{…}` de `:app`.
+- [x] 7.6 `localeFilters` con los siete idiomas en `:app` (design D1).
+- [x] 7.7 `check` de los módulos tocados sin `MissingTranslation`, `MissingQuantity` ni `StringFormatMatches` (IL "Ningún idioma tiene textos sin traducir"). Comprobar con una mutación (quitar una cadena de un `values-xx` de un módulo de librería y verificar que `:<módulo>:lint` falla) y dejar la evidencia aquí.
+  - Evidencia (2026-11-28): sin `settings_title` en `feature/settings/.../values-de`, `:feature:settings:lint` falla con `"settings_title" is not translated in "de" (German) [MissingTranslation]`; restaurada. `check` en verde sin avisos de traducción.
 
 ## 8. Escenarios por idioma de práctica (`:feature:session`)
 

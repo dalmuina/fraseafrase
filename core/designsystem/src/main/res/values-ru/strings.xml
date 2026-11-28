@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_level_badge_0">Без ранга</string>
+    <string name="ds_level_badge_1">Бронза</string>
+    <string name="ds_level_badge_2">Серебро</string>
+    <string name="ds_level_badge_3">Золото</string>
+    <string name="ds_level_badge_4">Платина</string>
+    <string name="ds_level_badge_5">Бриллиант</string>
+</resources>

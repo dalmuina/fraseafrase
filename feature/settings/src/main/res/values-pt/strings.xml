@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Definições</string>
+    <string name="settings_cefr_level_label">Nível QECR</string>
+    <string name="settings_cefr_level_help">Escolhe o teu nível. Só verás frases deste nível.</string>
+    <string name="settings_batch_size_label">Tamanho do lote (N)</string>
+    <string name="settings_batch_size_help">Mínimo de 10 frases por sessão.</string>
+    <string name="settings_batch_size_error">Tem de ser um número inteiro entre 10 e 30</string>
+    <string name="settings_batch_size_decrease">Diminuir o tamanho do lote</string>
+    <string name="settings_batch_size_increase">Aumentar o tamanho do lote</string>
+</resources>

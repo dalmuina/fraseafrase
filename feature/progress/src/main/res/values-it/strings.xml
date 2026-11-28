@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="progress_title">Progressi</string>
+    <string name="progress_available_label">Frasi disponibili</string>
+    <string name="progress_cefr_level_format">Livello attuale: %1$s</string>
+    <plurals name="progress_phrases_count_format">
+        <item quantity="one">%1$d frase</item>
+        <item quantity="many">%1$d frasi</item>
+        <item quantity="other">%1$d frasi</item>
+    </plurals>
+    <plurals name="progress_no_rank_format">
+        <item quantity="one">Senza grado: %1$d frase</item>
+        <item quantity="many">Senza grado: %1$d frasi</item>
+        <item quantity="other">Senza grado: %1$d frasi</item>
+    </plurals>
+    <string name="progress_catalog_error">I progressi non sono disponibili</string>
+</resources>

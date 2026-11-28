@@ -37,6 +37,11 @@ val hasReleaseSigningCredentials =
 android {
     namespace = "com.dalmuina.fraseafrase"
 
+    // Only the interface languages are packaged, so Android picks the same one as the phrase source (design.md D1).
+    androidResources {
+        localeFilters += listOf("es", "pt", "en", "fr", "de", "it", "ru")
+    }
+
     defaultConfig {
         applicationId = PRODUCTION_APP_ID
         versionCode = 1

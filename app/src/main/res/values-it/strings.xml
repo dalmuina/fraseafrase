@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_practice">Esercizio</string>
+    <string name="nav_progress">Progressi</string>
+    <string name="nav_settings">Impostazioni</string>
+</resources>
