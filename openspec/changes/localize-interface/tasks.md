@@ -57,7 +57,7 @@ para que no falle en un emulador `en-US` entre grupos; el escenario "Navegación
 
 ## 9. Escenarios por idioma de progreso (`:feature:progress`)
 
-- [ ] 9.1 Progreso en italiano y plurales en ruso (IL "Progreso en italiano", "Formas plurales del ruso").
+- [x] 9.1 Progreso en italiano y plurales en ruso (IL "Progreso en italiano", "Formas plurales del ruso").
 
 ## 10. Escenarios por idioma de ajustes (`:feature:settings`)
 

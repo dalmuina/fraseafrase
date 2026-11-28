@@ -437,8 +437,46 @@ class ProgressScreenTest {
         composeTestRule.onNodeWithText("Sin rango: 1 frase").assertIsDisplayed()
     }
 
-    private fun setScreen(uiState: ProgressUiState) {
-        composeTestRule.setLocalizedContent {
+    // Scenario: Progreso en italiano (spec: interface-localization)
+    @Test
+    fun givenItalianInterface_whenShowingTheScreen_thenTheTotalLabelSaysFrasiDisponibili() {
+        // Given/When: la interfaz en italiano muestra Progreso
+        setScreen(
+            aContent(
+                totalAvailable = 6,
+                cefrLevel = CefrLevel.A1,
+                byLevel = allLevels(levelZero = 6),
+            ),
+            languageTag = "it-IT",
+        )
+
+        // Then: la etiqueta del total es "Frasi disponibili"
+        composeTestRule.onNodeWithText("Frasi disponibili").assertIsDisplayed()
+    }
+
+    // Scenario: Formas plurales del ruso (spec: interface-localization)
+    @Test
+    fun givenRussianInterfaceAndLevelsWithOneTwoFiveAndTwentyOnePhrases_whenShowingTheScreen_thenRowsUsePluralForms() {
+        // Given/When: la interfaz en ruso y niveles con 1, 2, 5 y 21 frases
+        setScreen(
+            aContent(
+                totalAvailable = 29,
+                cefrLevel = CefrLevel.A1,
+                byLevel = allLevels(levelZero = 0) +
+                    mapOf(Level(1) to 1, Level(2) to 2, Level(3) to 5, Level(4) to 21),
+            ),
+            languageTag = "ru-RU",
+        )
+
+        // Then: cada fila usa la forma plural que le corresponde
+        composeTestRule.onNodeWithText("1 фраза").assertIsDisplayed()
+        composeTestRule.onNodeWithText("2 фразы").assertIsDisplayed()
+        composeTestRule.onNodeWithText("5 фраз").assertIsDisplayed()
+        composeTestRule.onNodeWithText("21 фраза").assertIsDisplayed()
+    }
+
+    private fun setScreen(uiState: ProgressUiState, languageTag: String = "es-ES") {
+        composeTestRule.setLocalizedContent(languageTag) {
             AppTheme {
                 ProgressScreen(uiState = uiState)
             }
