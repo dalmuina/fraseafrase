@@ -10,8 +10,8 @@ import org.w3c.dom.Element
 import java.io.File
 import javax.xml.parsers.DocumentBuilderFactory
 
-// Scenarios from specs/data-backup (change configure-backup-rules), design D4.
-// and from change add-mock-purchases, design D7.
+// Scenarios from specs/data-backup: change configure-backup-rules (design D4)
+// and change add-mock-purchases (design D7).
 // Unit tests run with the module directory (app/) as working directory, so paths are relative to it.
 private const val DATA_EXTRACTION_RULES = "src/main/res/xml/data_extraction_rules.xml"
 private const val BACKUP_RULES = "src/main/res/xml/backup_rules.xml"

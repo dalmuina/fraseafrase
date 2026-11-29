@@ -16,13 +16,13 @@ class UnavailablePurchaseDataSourceTest {
     @Test
     fun `given the publication build when reading and reconciling then no pack is unlocked or pending`() = runTest {
         // Spec: pack-purchases "Derechos en publicación"
-        // GIVEN la implementación de compras de la build de publicación
-        // WHEN se leen los derechos y después se reconcilia
+        // Given the purchase implementation of the publication build
+        // When reading the entitlements and then reconciling
         val before = source.entitlements.first()
         source.refresh()
         val after = source.entitlements.first()
 
-        // THEN no hay ningún paquete desbloqueado ni pendiente en ninguna de las dos lecturas
+        // Then no pack is unlocked or pending in either read
         before shouldBe Entitlements.NONE
         after shouldBe Entitlements.NONE
     }
@@ -30,13 +30,13 @@ class UnavailablePurchaseDataSourceTest {
     @Test
     fun `given the publication build when offering and purchasing p1 then both are unavailable`() = runTest {
         // Spec: pack-purchases "Oferta y compra en publicación"
-        // GIVEN la implementación de compras de la build de publicación
-        // WHEN se pide la oferta de `p1` y se compra `p1`
+        // Given the purchase implementation of the publication build
+        // When asking for the offer of `p1` and purchasing `p1`
         val packIds = setOf(PackId("p1"))
         val offers = source.offers(packIds)
         val purchase = source.purchase(packIds)
 
-        // THEN las dos devuelven "compras no disponibles"
+        // Then both return purchases unavailable
         offers shouldBe OffersResult.PurchasesUnavailable
         purchase shouldBe PurchaseResult.PurchasesUnavailable
     }
