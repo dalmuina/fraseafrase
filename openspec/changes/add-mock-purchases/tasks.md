@@ -18,8 +18,8 @@ Specs: `specs/pack-purchases/spec.md` (PP) y `specs/data-backup/spec.md` (DB). D
 
 ## 3. Implementación de publicación hasta B4 (`:core:data`, `src/main`)
 
-- [ ] 3.1 Test rojo en `core/data/src/test/.../purchases/UnavailablePurchaseDataSourceTest.kt`: derechos vacíos antes y después de `refresh()`, oferta y compra `PurchasesUnavailable` (PP "Derechos en publicación", "Oferta y compra en publicación"). Verifica: falla por no existir la clase.
-- [ ] 3.2 Implementar `UnavailablePurchaseDataSource` (D3), sin `@Singleton`. Verifica: `./gradlew :core:data:check` en verde.
+- [x] 3.1 Test rojo en `core/data/src/test/.../purchases/UnavailablePurchaseDataSourceTest.kt`: derechos vacíos antes y después de `refresh()`, oferta y compra `PurchasesUnavailable` (PP "Derechos en publicación", "Oferta y compra en publicación"). Verifica: falla por no existir la clase.
+- [x] 3.2 Implementar `UnavailablePurchaseDataSource` (D3), sin `@Singleton`. Verifica: `./gradlew :core:data:check` en verde.
 
 ## 4. Sistema simulado: derechos, oferta y compra (`:core:data`, `src/debug`)
 
