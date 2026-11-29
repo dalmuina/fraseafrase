@@ -45,11 +45,11 @@ Tests en `core/data/src/testDebug/.../purchases/SimulatedPurchaseDataSourceTest.
 
 Nota: incluye el módulo de Hilt de `release`, que no tiene test propio; se verifica compilando (D4).
 
-- [ ] 7.1 Añadir `androidx-lifecycle-runtime-testing` (versión `lifecycle`) al catálogo y como `testImplementation` de `:app`, con `:core:testing` si no está. Test rojo de `RefreshEntitlementsOnStart` con `TestLifecycleOwner` y `FakeEntitlementRepository` (PP "Arranque", "Vuelta desde segundo plano"). Verifica: falla por no existir la clase.
-- [ ] 7.2 Implementar `RefreshEntitlementsOnStart` (D5) e inyectarlo y registrarlo en `MainActivity`. Verifica: 7.1 en verde.
-- [ ] 7.3 Test instrumentado rojo `PurchaseWiringTest` (`givenX_whenY_thenZ`): en debug, `EntitlementRepository`, `PurchaseRepository` y `SimulatedPurchaseControls` son `SimulatedPurchaseDataSource` y una compra por un puerto, con un `PackId` único por ejecución, se ve en los derechos (PP "Variante debug"). Verifica: falla en el emulador por falta de binding (filtrar por clase).
-- [ ] 7.4 Crear `PurchaseModule` en `app/src/debug` y `app/src/release` (D4). Verifica: 7.3 en verde en el emulador y `./gradlew :app:compileReleaseJavaWithJavac` en verde (PP "Variante release").
-- [ ] 7.5 `./gradlew :app:check` en verde.
+- [x] 7.1 Añadir `androidx-lifecycle-runtime-testing` (versión `lifecycle`) al catálogo y como `testImplementation` de `:app`, con `:core:testing` si no está. Test rojo de `RefreshEntitlementsOnStart` con `TestLifecycleOwner` y `FakeEntitlementRepository` (PP "Arranque", "Vuelta desde segundo plano"). Verifica: falla por no existir la clase.
+- [x] 7.2 Implementar `RefreshEntitlementsOnStart` (D5) e inyectarlo y registrarlo en `MainActivity`. Verifica: 7.1 en verde.
+- [x] 7.3 Test instrumentado rojo `PurchaseWiringTest` (`givenX_whenY_thenZ`): en debug, `EntitlementRepository`, `PurchaseRepository` y `SimulatedPurchaseControls` son `SimulatedPurchaseDataSource` y una compra por un puerto, con un `PackId` único por ejecución, se ve en los derechos (PP "Variante debug"). Verifica: falla en el emulador por falta de binding (filtrar por clase).
+- [x] 7.4 Crear `PurchaseModule` en `app/src/debug` y `app/src/release` (D4). Verifica: 7.3 en verde en el emulador y `./gradlew :app:compileReleaseJavaWithJavac` en verde (PP "Variante release").
+- [x] 7.5 `./gradlew :app:check` en verde.
 
 ## 8. Verificación final (sesión principal)
 
