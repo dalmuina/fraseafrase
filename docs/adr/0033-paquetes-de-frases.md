@@ -1,6 +1,6 @@
 # ADR-0033: Paquetes de frases
 
-- **Estado:** Propuesto
+- **Estado:** Aceptado
 - **Fecha:** 2026-11-29
 - **Sustituye a:** ADR-0028 (parcialmente: la huella y la siembra pasan a ser por documento, no por idioma) y ADR-0027
   (parcialmente: qué frases son candidatas y qué es "orden de catálogo"). Siguen vigentes el resto de ambas,

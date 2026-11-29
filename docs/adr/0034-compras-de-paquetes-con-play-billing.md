@@ -1,6 +1,6 @@
 # ADR-0034: Compras de paquetes con Play Billing
 
-- **Estado:** Propuesto
+- **Estado:** Aceptado
 - **Fecha:** 2026-11-29
 - **Relacionado con:** ADR-0033 (paquetes de frases: qué desbloquea un derecho y qué pasa al perderlo), ADR-0031 (copia
   de seguridad), ADR-0013 (sin backend), ADR-0010 (módulos, repositorios y data sources). No sustituye a ninguno.

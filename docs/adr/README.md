@@ -32,14 +32,14 @@ Un ADR `Propuesto` puede editarse. La única edición permitida a un ADR `Acepta
 | [0024](0024-un-fallo-resta-un-acierto.md) | Un fallo resta un acierto, no un nivel | Aceptado |
 | [0025](0025-rotacion-de-tanda-por-prioridad-y-aprendizaje.md) | Rotación de la tanda por prioridad y aprendizaje | Sustituido por 0026 y 0027 |
 | [0026](0026-tanda-llena-hasta-n-con-repaso-adelantado.md) | Tanda llena hasta N con repaso adelantado | Sustituido por 0027 |
-| [0027](0027-rotacion-anti-bloqueo-de-la-tanda.md) | Rotación anti-bloqueo de la tanda | Aceptado |
-| [0028](0028-resembrado-del-catalogo-por-huella-de-contenido.md) | Resembrado del catálogo por huella de contenido | Aceptado |
+| [0027](0027-rotacion-anti-bloqueo-de-la-tanda.md) | Rotación anti-bloqueo de la tanda | Sustituido por 0033 (solo candidatas y orden de catálogo) |
+| [0028](0028-resembrado-del-catalogo-por-huella-de-contenido.md) | Resembrado del catálogo por huella de contenido | Sustituido por 0033 (solo siembra y huella por documento) |
 | [0029](0029-formato-de-los-ids-de-frase.md) | Formato de los ids de frase | Aceptado |
 | [0030](0030-politica-de-migraciones-de-las-bases-room.md) | Política de migraciones de las bases Room | Aceptado |
 | [0031](0031-politica-de-copia-de-seguridad.md) | Política de copia de seguridad | Aceptado |
 | [0032](0032-origen-por-lista-de-idiomas-e-idioma-base.md) | Origen por la lista de idiomas del dispositivo y el idioma base | Aceptado |
-| [0033](0033-paquetes-de-frases.md) | Paquetes de frases | Propuesto |
-| [0034](0034-compras-de-paquetes-con-play-billing.md) | Compras de paquetes con Play Billing | Propuesto |
+| [0033](0033-paquetes-de-frases.md) | Paquetes de frases | Aceptado |
+| [0034](0034-compras-de-paquetes-con-play-billing.md) | Compras de paquetes con Play Billing | Aceptado |
 
 ## Plantilla
 
