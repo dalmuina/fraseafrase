@@ -11,10 +11,10 @@ Specs: `specs/pack-purchases/spec.md` (PP) y `specs/data-backup/spec.md` (DB). D
 
 ## 2. Fakes (`:core:testing`)
 
-- [ ] 2.1 Test rojo: `FakeEntitlementRepository` emite el estado inicial, emite el fijado con `setEntitlements` y cuenta las llamadas a `refresh()` (D6). Verifica: falla por no existir el fake.
-- [ ] 2.2 Implementar `FakeEntitlementRepository`. Verifica: 2.1 en verde.
-- [ ] 2.3 Test rojo: `FakePurchaseRepository` devuelve por defecto `Available(emptyList())` y `Completed` con los ids pedidos, devuelve los resultados configurados y registra cada conjunto comprado (D6). Verifica: falla por no existir el fake.
-- [ ] 2.4 Implementar `FakePurchaseRepository`. Verifica: `./gradlew :core:testing:check` en verde.
+- [x] 2.1 Test rojo: `FakeEntitlementRepository` emite el estado inicial, emite el fijado con `setEntitlements` y cuenta las llamadas a `refresh()` (D6). Verifica: falla por no existir el fake.
+- [x] 2.2 Implementar `FakeEntitlementRepository`. Verifica: 2.1 en verde.
+- [x] 2.3 Test rojo: `FakePurchaseRepository` devuelve por defecto `Available(emptyList())` y `Completed` con los ids pedidos, devuelve los resultados configurados y registra cada conjunto comprado (D6). Verifica: falla por no existir el fake.
+- [x] 2.4 Implementar `FakePurchaseRepository`. Verifica: `./gradlew :core:testing:check` en verde.
 
 ## 3. Implementación de publicación hasta B4 (`:core:data`, `src/main`)
 
