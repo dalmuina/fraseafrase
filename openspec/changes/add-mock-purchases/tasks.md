@@ -38,8 +38,8 @@ Tests en `core/data/src/testDebug/.../purchases/SimulatedPurchaseDataSourceTest.
 
 ## 6. Copia de seguridad (`:app`)
 
-- [ ] 6.1 Test rojo en `BackupRulesTest`: tres tests, uno por sección, que exigen la exclusión `file` / `datastore/simulated_purchases.preferences_pb` (DB "Copia en la nube excluye las compras simuladas", "Transferencia entre dispositivos excluye las compras simuladas", "Copia completa excluye las compras simuladas"). Ajusta los tests del catálogo para comprobar inclusión y el de "Ninguna regla excluye los ajustes" al filtro de D7. Verifica: fallan solo los tres nuevos.
-- [ ] 6.2 Añadir la exclusión a las tres secciones de `backup_rules.xml` y `data_extraction_rules.xml`, actualizando sus comentarios. Verifica: `./gradlew :app:testDebugUnitTest --tests '*BackupRulesTest'` en verde.
+- [x] 6.1 Test rojo en `BackupRulesTest`: tres tests, uno por sección, que exigen la exclusión `file` / `datastore/simulated_purchases.preferences_pb` (DB "Copia en la nube excluye las compras simuladas", "Transferencia entre dispositivos excluye las compras simuladas", "Copia completa excluye las compras simuladas"). Ajusta los tests del catálogo para comprobar inclusión y el de "Ninguna regla excluye los ajustes" al filtro de D7. Verifica: fallan solo los tres nuevos.
+- [x] 6.2 Añadir la exclusión a las tres secciones de `backup_rules.xml` y `data_extraction_rules.xml`, actualizando sus comentarios. Verifica: `./gradlew :app:testDebugUnitTest --tests '*BackupRulesTest'` en verde.
 
 ## 7. Conexión y reconciliación en primer plano (`:app`)
 

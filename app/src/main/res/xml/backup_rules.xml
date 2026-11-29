@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-    Android 8 a 11: copia completa. Solo exclusiones (sin include), igual que data_extraction_rules.xml.
-    El catálogo se regenera desde los assets, así que no se copia.
+    Android 8 to 11: full backup. Exclusions only (no include), same as data_extraction_rules.xml.
+    The catalog is rebuilt from the assets, so it is not backed up.
+    The simulated purchase store (debug builds only) can be recreated, so it is not backed up either.
 -->
 <full-backup-content>
     <exclude domain="database" path="catalog.db" />
     <exclude domain="database" path="catalog.db-wal" />
     <exclude domain="database" path="catalog.db-shm" />
     <exclude domain="database" path="catalog.db-journal" />
+    <exclude domain="file" path="datastore/simulated_purchases.preferences_pb" />
 </full-backup-content>
