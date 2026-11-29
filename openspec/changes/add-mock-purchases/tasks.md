@@ -53,8 +53,8 @@ Nota: incluye el módulo de Hilt de `release`, que no tiene test propio; se veri
 
 ## 8. Verificación final (sesión principal)
 
-- [ ] 8.1 `./gradlew check` en verde (tests de debug, detekt, ktlint y lint).
-- [ ] 8.2 `./gradlew koverVerify` en verde.
+- [x] 8.1 `./gradlew check` en verde (tests de debug, detekt, ktlint y lint).
+- [x] 8.2 `./gradlew koverVerify` en verde.
 
 ## Workflow follow-up
 
