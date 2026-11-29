@@ -16,7 +16,10 @@ import com.dalmuina.fraseafrase.core.domain.purchases.PackOffer
 import com.dalmuina.fraseafrase.core.domain.purchases.Price
 import com.dalmuina.fraseafrase.core.domain.purchases.PurchaseResult
 import io.kotest.matchers.shouldBe
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.cancelAndJoin
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flow
@@ -44,12 +47,13 @@ class SimulatedPurchaseDataSourceTest {
 
     // Real DataStore on a real file, with Okio storage: the default `File` storage cannot rename over an existing file
     // in JVM tests on Windows, so it fails on the second write.
-    private fun TestScope.newStore(): DataStore<Preferences> = PreferenceDataStoreFactory.create(
-        storage = OkioStorage(FileSystem.SYSTEM, PreferencesSerializer) {
-            File(tempDir, "simulated_purchases.preferences_pb").toOkioPath()
-        },
-        scope = backgroundScope,
-    )
+    private fun TestScope.newStore(scope: CoroutineScope = backgroundScope): DataStore<Preferences> =
+        PreferenceDataStoreFactory.create(
+            storage = OkioStorage(FileSystem.SYSTEM, PreferencesSerializer) {
+                File(tempDir, "simulated_purchases.preferences_pb").toOkioPath()
+            },
+            scope = scope,
+        )
 
     private fun TestScope.newSource(store: DataStore<Preferences> = newStore()) =
         SimulatedPurchaseDataSource(dataStore = store, dispatcher = UnconfinedTestDispatcher(testScheduler))
@@ -353,6 +357,182 @@ class SimulatedPurchaseDataSourceTest {
         first shouldBe PurchaseResult.Pending(setOf(p1))
         second shouldBe PurchaseResult.Pending(setOf(p2))
         source.entitlements.first() shouldBe Entitlements(unlocked = emptySet(), pending = setOf(p1, p2))
+    }
+
+    // Scenarios: Pendiente que se completa, Completar una compra pendiente (spec: pack-purchases)
+    @Test
+    fun `given a pending pack when completing pending purchases then it is unlocked and no longer pending`() = runTest {
+        // Given
+        val source = newSource()
+        source.setNextOutcome(SimulatedOutcome.PENDING)
+        source.purchase(setOf(p1))
+
+        // When
+        source.completePendingPurchases()
+
+        // Then
+        source.entitlements.first() shouldBe Entitlements(unlocked = setOf(p1), pending = emptySet())
+    }
+
+    // Scenario: Completar una compra pendiente (design D2: the store is updated too, not only the cache)
+    @Test
+    fun `given a completed pending purchase when reconciling then the pack stays unlocked`() = runTest {
+        // Given
+        val source = newSource()
+        source.setNextOutcome(SimulatedOutcome.PENDING)
+        source.purchase(setOf(p1))
+        source.completePendingPurchases()
+
+        // When
+        source.refresh()
+
+        // Then
+        source.entitlements.first() shouldBe Entitlements(unlocked = setOf(p1), pending = emptySet())
+    }
+
+    // Scenario: Reembolso antes de reconciliar (spec: pack-purchases)
+    @Test
+    fun `given two unlocked packs when refunding one then both stay unlocked before reconciling`() = runTest {
+        // Given
+        val source = newSource()
+        source.purchase(setOf(p1, p2))
+
+        // When
+        source.refund(p1)
+
+        // Then
+        source.entitlements.first() shouldBe Entitlements(unlocked = setOf(p1, p2), pending = emptySet())
+    }
+
+    // Scenario: Reembolso tras reconciliar (spec: pack-purchases)
+    @Test
+    fun `given a refunded pack when reconciling then only the other pack is unlocked`() = runTest {
+        // Given
+        val source = newSource()
+        source.purchase(setOf(p1, p2))
+        source.refund(p1)
+
+        // When
+        source.refresh()
+
+        // Then
+        source.entitlements.first() shouldBe Entitlements(unlocked = setOf(p2), pending = emptySet())
+    }
+
+    // Scenario: Caché borrada (spec: pack-purchases)
+    @Test
+    fun `given an unlocked and a pending pack when clearing the cache then nothing is unlocked or pending`() = runTest {
+        // Given
+        val source = newSourceWithUnlockedP1AndPendingP2()
+
+        // When
+        source.clearCache()
+
+        // Then
+        source.entitlements.first() shouldBe Entitlements.NONE
+    }
+
+    // Scenario: Restauración al reconciliar (spec: pack-purchases)
+    @Test
+    fun `given a cleared cache when reconciling then the packs known by the store are restored`() = runTest {
+        // Given
+        val source = newSourceWithUnlockedP1AndPendingP2()
+        source.clearCache()
+
+        // When
+        source.refresh()
+
+        // Then
+        source.entitlements.first() shouldBe Entitlements(unlocked = setOf(p1), pending = setOf(p2))
+    }
+
+    // Scenario: Reconciliar sin cambios en la tienda (spec: pack-purchases)
+    @Test
+    fun `given a store matching the cache when reconciling then entitlements do not change`() = runTest {
+        // Given
+        val source = newSourceWithUnlockedP1AndPendingP2()
+
+        // When
+        source.refresh()
+
+        // Then
+        source.entitlements.first() shouldBe Entitlements(unlocked = setOf(p1), pending = setOf(p2))
+    }
+
+    // Scenario: Reconciliar sin compras disponibles (spec: pack-purchases)
+    @Test
+    fun `given purchases unavailable when reconciling after a refund then the pack stays unlocked`() = runTest {
+        // Given
+        val source = newSource()
+        source.purchase(setOf(p1))
+        source.refund(p1)
+        source.setPurchasesAvailable(false)
+
+        // When
+        source.refresh()
+
+        // Then
+        source.entitlements.first() shouldBe Entitlements(unlocked = setOf(p1), pending = emptySet())
+    }
+
+    // Scenario: Reconciliar con el almacén ilegible (spec: pack-purchases)
+    @Test
+    fun `given an unreadable store when reconciling then nothing is thrown and nothing is unlocked or pending`() =
+        runTest {
+            // Given
+            val source = newSource(UnreadableStore)
+
+            // When
+            source.refresh()
+
+            // Then
+            source.entitlements.first() shouldBe Entitlements.NONE
+        }
+
+    // Scenario: Recompra tras borrar la caché (spec: pack-purchases)
+    @Test
+    fun `given a pending pack and a cleared cache when buying it and reconciling then it stays pending`() = runTest {
+        // Given
+        val source = newSource()
+        source.setNextOutcome(SimulatedOutcome.PENDING)
+        source.purchase(setOf(p1))
+        source.clearCache()
+        source.setNextOutcome(SimulatedOutcome.COMPLETE)
+
+        // When
+        val result = source.purchase(setOf(p1))
+        source.refresh()
+
+        // Then
+        result shouldBe PurchaseResult.AlreadyOwned
+        source.entitlements.first() shouldBe Entitlements(unlocked = emptySet(), pending = setOf(p1))
+    }
+
+    // Scenario: Reinicio tras comprar (spec: pack-purchases)
+    @Test
+    fun `given a bought pack and the fail outcome when restarting then both are remembered`() = runTest {
+        // Given: only one DataStore may be active per file, so the first one is closed before the restart
+        val firstProcess = Job()
+        val firstScope = CoroutineScope(firstProcess + UnconfinedTestDispatcher(testScheduler))
+        val source = newSource(newStore(firstScope))
+        source.purchase(setOf(p1))
+        source.setNextOutcome(SimulatedOutcome.FAIL)
+        firstProcess.cancelAndJoin()
+
+        // When
+        val restarted = newSource()
+
+        // Then
+        restarted.entitlements.first() shouldBe Entitlements(unlocked = setOf(p1), pending = emptySet())
+        restarted.purchase(setOf(p2)) shouldBe PurchaseResult.Error
+    }
+
+    private suspend fun TestScope.newSourceWithUnlockedP1AndPendingP2(): SimulatedPurchaseDataSource {
+        val source = newSource()
+        source.purchase(setOf(p1))
+        source.setNextOutcome(SimulatedOutcome.PENDING)
+        source.purchase(setOf(p2))
+        return source
     }
 
     private object UnreadableStore : DataStore<Preferences> {

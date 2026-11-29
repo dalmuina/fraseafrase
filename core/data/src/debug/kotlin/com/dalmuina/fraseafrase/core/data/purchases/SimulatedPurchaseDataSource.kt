@@ -59,7 +59,15 @@ class SimulatedPurchaseDataSource internal constructor(
         .map(::cachedEntitlements)
         .distinctUntilChanged()
 
-    override suspend fun refresh() = Unit
+    // An unreadable store leaves the cache as it was: reconciling never fails.
+    override suspend fun refresh() = withContext(dispatcher) {
+        try {
+            dataStore.edit(::reconcile)
+        } catch (ignored: IOException) {
+            // Nothing to do: the cached entitlements stay.
+        }
+        Unit
+    }
 
     override suspend fun offers(packIds: Set<PackId>): OffersResult = withContext(dispatcher) {
         try {
@@ -94,6 +102,40 @@ class SimulatedPurchaseDataSource internal constructor(
         Unit
     }
 
+    override suspend fun completePendingPurchases() = withContext(dispatcher) {
+        dataStore.edit(::unlockPending)
+        Unit
+    }
+
+    override suspend fun refund(packId: PackId) = withContext(dispatcher) {
+        dataStore.edit {
+            remove(it, setOf(packId), STORE_UNLOCKED, STORE_PENDING)
+        }
+        Unit
+    }
+
+    override suspend fun clearCache() = withContext(dispatcher) {
+        dataStore.edit {
+            it.remove(CACHE_UNLOCKED)
+            it.remove(CACHE_PENDING)
+        }
+        Unit
+    }
+
+    private fun reconcile(preferences: MutablePreferences) {
+        if (!isAvailable(preferences)) return
+        val unlocked = packIds(preferences, STORE_UNLOCKED)
+        val pending = packIds(preferences, STORE_PENDING) - unlocked
+        set(preferences, CACHE_UNLOCKED, unlocked)
+        set(preferences, CACHE_PENDING, pending)
+    }
+
+    private fun unlockPending(preferences: MutablePreferences) {
+        val pending = packIds(preferences, STORE_PENDING) + packIds(preferences, CACHE_PENDING)
+        add(preferences, pending, CACHE_UNLOCKED, STORE_UNLOCKED)
+        remove(preferences, pending, CACHE_PENDING, STORE_PENDING)
+    }
+
     private fun applyPurchase(preferences: MutablePreferences, packIds: Set<PackId>): PurchaseResult = when {
         !isAvailable(preferences) -> PurchaseResult.PurchasesUnavailable
         packIds.isEmpty() -> PurchaseResult.Error
@@ -118,9 +160,15 @@ class SimulatedPurchaseDataSource internal constructor(
         }
 
     private fun add(preferences: MutablePreferences, packIds: Set<PackId>, vararg keys: Preferences.Key<Set<String>>) {
-        keys.forEach { key ->
-            preferences[key] = (packIds(preferences, key) + packIds).map { it.value }.toSet()
-        }
+        keys.forEach { set(preferences, it, packIds(preferences, it) + packIds) }
+    }
+
+    private fun remove(preferences: MutablePreferences, packIds: Set<PackId>, vararg keys: Preferences.Key<Set<String>>) {
+        keys.forEach { set(preferences, it, packIds(preferences, it) - packIds) }
+    }
+
+    private fun set(preferences: MutablePreferences, key: Preferences.Key<Set<String>>, packIds: Set<PackId>) {
+        preferences[key] = packIds.map { it.value }.toSet()
     }
 
     /** Every pack recognized by the cache or by the store, unlocked or pending. */

@@ -32,9 +32,9 @@ Tests en `core/data/src/testDebug/.../purchases/SimulatedPurchaseDataSourceTest.
 
 ## 5. Sistema simulado: controles, reconciliación y persistencia (`:core:data`, `src/debug`)
 
-- [ ] 5.1 Test rojo: completar una pendiente; reembolso antes y después de reconciliar; caché borrada y restauración al reconciliar; reconciliar sin cambios, sin compras disponibles y con el almacén ilegible; recompra tras borrar la caché con `p1` pendiente: `AlreadyOwned`, y al reconciliar `p1` sigue pendiente sin excepción (PP "Pendiente que se completa", "Completar una compra pendiente", "Reembolso antes de reconciliar", "Reembolso tras reconciliar", "Caché borrada", "Restauración al reconciliar", "Reconciliar sin cambios en la tienda", "Reconciliar sin compras disponibles", "Reconciliar con el almacén ilegible", "Recompra tras borrar la caché"). Verifica: falla por no existir los métodos.
-- [ ] 5.2 Implementar `completePendingPurchases`, `refund`, `clearCache` y `refresh` (D2), cada uno en un único `edit`, con `refresh` capturando `IOException`. Verifica: 5.1 en verde.
-- [ ] 5.3 Test: reinicio tras comprar con una segunda instancia sobre el mismo fichero de DataStore (PP "Reinicio tras comprar"). Debe pasar sin cambios de producción si 4.4 persiste los controles; si falla, corrige la persistencia. Verifica: `./gradlew :core:data:check` en verde.
+- [x] 5.1 Test rojo: completar una pendiente; reembolso antes y después de reconciliar; caché borrada y restauración al reconciliar; reconciliar sin cambios, sin compras disponibles y con el almacén ilegible; recompra tras borrar la caché con `p1` pendiente: `AlreadyOwned`, y al reconciliar `p1` sigue pendiente sin excepción (PP "Pendiente que se completa", "Completar una compra pendiente", "Reembolso antes de reconciliar", "Reembolso tras reconciliar", "Caché borrada", "Restauración al reconciliar", "Reconciliar sin cambios en la tienda", "Reconciliar sin compras disponibles", "Reconciliar con el almacén ilegible", "Recompra tras borrar la caché"). Verifica: falla por no existir los métodos.
+- [x] 5.2 Implementar `completePendingPurchases`, `refund`, `clearCache` y `refresh` (D2), cada uno en un único `edit`, con `refresh` capturando `IOException`. Verifica: 5.1 en verde.
+- [x] 5.3 Test: reinicio tras comprar con una segunda instancia sobre el mismo fichero de DataStore (PP "Reinicio tras comprar"). Debe pasar sin cambios de producción si 4.4 persiste los controles; si falla, corrige la persistencia. Verifica: `./gradlew :core:data:check` en verde.
 
 ## 6. Copia de seguridad (`:app`)
 
