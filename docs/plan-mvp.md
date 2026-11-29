@@ -84,11 +84,8 @@ El bloque del id dice de qué paquete viene una frase; la categoría, de qué tr
 | D11 | **Selector de paquetes con precio fijo** (2026-11-29): el usuario marca los paquetes que quiere (o "seleccionar todo lo no desbloqueado"), ve el precio total y los paga en **una sola compra**. Cada paquete cuesta **0,99 €**, sin descuentos por cantidad y sin tener en cuenta compras anteriores. Play convierte automáticamente los 0,99 € a la moneda de cada país. El descuento por cantidad se revisará cuando la compra funcione |
 | D13 | **Sistema de compras simulado** (2026-11-29): una implementación falsa del puerto de compras permite probar la tienda y el desbloqueo sin Play (en tests y en la build de depuración), antes de integrar Play Billing |
 | D12 | **Sin publicidad** en la 1.0.0. Exigiría permiso de INTERNET, el SDK de anuncios, consentimiento GDPR y un ADR que sustituya el "sin analítica remota" |
-
-Siguen abiertas D5 (identificación: propuesta, bloque del id más un registro de paquetes con bloque, `productId` de
-Play, nombre y descripción en `strings.xml`) y D6 (entrada en la tanda: propuesta, filtro de fuentes en Ajustes con
-todo lo desbloqueado activo por defecto; nuevas por nivel CEFR y, dentro del nivel, en orden de catálogo; conviene
-diseñarlo junto al registro de categorías de D8).
+| D5 | **Identificación** (2026-11-29): el paquete es el bloque del id (ADR-0029) más un registro de paquetes con sus bloques, `productId` de Play, nombre y descripción en `strings.xml` y frases de muestra. Borrador en ADR-0033 |
+| D6 | **Entrada en la tanda** (2026-11-29): filtro de fuentes en Ajustes, con todo lo desbloqueado activo por defecto; nuevas por nivel CEFR y, dentro del nivel, en orden de catálogo (base y después paquetes en el orden del registro). Borrador en ADR-0033 |
 
 ### Compra de varios paquetes (D11)
 
@@ -112,11 +109,11 @@ diseñarlo junto al registro de categorías de D8).
 
 | # | Cambio | Tipo | Contenido |
 |---|---|---|---|
-| B1a | ADR de paquetes | ADR | D4, D5, D6, D9, D10. Si un paquete puede crecer tras venderse (al final de su bloque). Qué pasa con las frases de un paquete cuyo derecho se pierde (salen de la tanda sin borrar su progreso y sin lanzar excepción) |
+| B1a | ADR de paquetes (ADR-0033, propuesto) | ADR | D4, D5, D6, D9, D10. Si un paquete puede crecer tras venderse (al final de su bloque). Qué pasa con las frases de un paquete cuyo derecho se pierde (salen de la tanda sin borrar su progreso y sin lanzar excepción) |
 | B1b | ADR de compras | ADR | Play Billing sin servidor (confirmación en el cliente en menos de 3 días, compra pendiente, restauración y reembolso con `queryPurchasesAsync`). Compra de varios paquetes a precio fijo (D11) y sistema simulado (D13). Puerto `EntitlementRepository` en el dominio; módulo de la implementación (`:core:platform` o uno nuevo). Caché de derechos en DataStore **excluida de la copia de seguridad** (ADR-0031: la verdad la tiene Play) |
 | B1c | `add-mock-purchases` | normal | Puerto de compras y derechos en el dominio e implementación simulada (D13) conectada en la build de depuración. Va antes que B3 y B5, que dependen de él |
 | B2 | `add-phrase-packs-catalog` | normal | Ficheros por paquete e idioma, siembra por (paquete, idioma) con huella por documento (ADR-0028), orden estable entre ficheros, paquete deducido del id, contratos de ids paralelos y `released-ids` por paquete. Registro de paquetes con descripción y muestras (D10) |
-| B3 | `add-pack-composition` | normal | Solo entran frases desbloqueadas (tanda y progreso). Reglas de D6, ADR que modifica el 0027 |
+| B3 | `add-pack-composition` | normal | Solo entran frases desbloqueadas (tanda y progreso) y filtro de fuentes. Reglas de D6 en ADR-0033, que ya sustituye en parte al 0027 |
 | B4 | `add-pack-purchases` | normal | Play Billing detrás del puerto de B1c: caché sin conexión, compra pendiente, confirmación con reintentos, restauración, reembolso y compra de varios paquetes en un solo flujo (D11). Se hace después de B5, con la tienda ya probada sobre el sistema simulado |
 | B5 | `add-pack-store` | normal | `:feature:store` y navegación: lista con descripción y muestras, selector múltiple con "seleccionar todo lo no desbloqueado", precio localizado por paquete y total, estados (bloqueado, pendiente, comprado) y aviso sin Play |
 | B6 | `add-pack-indicators` | ligero | Componente `Ds` con color **e** icono o texto (el color solo no basta). Marca "Nueva" a partir de `last_answered_session` vacío |

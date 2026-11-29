@@ -38,6 +38,7 @@ Un ADR `Propuesto` puede editarse. La única edición permitida a un ADR `Acepta
 | [0030](0030-politica-de-migraciones-de-las-bases-room.md) | Política de migraciones de las bases Room | Aceptado |
 | [0031](0031-politica-de-copia-de-seguridad.md) | Política de copia de seguridad | Aceptado |
 | [0032](0032-origen-por-lista-de-idiomas-e-idioma-base.md) | Origen por la lista de idiomas del dispositivo y el idioma base | Aceptado |
+| [0033](0033-paquetes-de-frases.md) | Paquetes de frases | Propuesto |
 
 ## Plantilla
 
