@@ -1,7 +1,11 @@
-# Plan: cerrar la MVP1 (1.0.0) y preparar la MVP2
+# Plan: versión 1.0.0 con la base y los paquetes de pago
 
-Estado: **borrador** (2026-11-26). No sustituye a OpenSpec ni a los ADR: cada fila se convierte en un cambio con su
-rama, creada por el usuario desde `develop`.
+Estado: **borrador** (2026-11-26; replanificado el 2026-11-29). No sustituye a OpenSpec ni a los ADR: cada fila se
+convierte en un cambio con su rama, creada por el usuario desde `develop`.
+
+**Replanificación (2026-11-29).** La primera versión publicada (1.0.0) ya incluye los paquetes de pago y su compra.
+Orden: el trabajo pendiente de la MVP1 que no depende de los paquetes, después la MVP2 (B1–B7) y, para cerrar, A11
+(congelar ids, incluidos los del primer paquete) y A10 (preparar la release). Publicidad fuera de la 1.0.0 (D12).
 
 ## Principios
 
@@ -44,8 +48,8 @@ queda aparcada, sin aprobar ni commitear, y se revisa contra A6 antes de pasar p
 | A7 | `pick-new-phrases-randomly` | — | **Descartado** (2026-11-28), junto con D7 | — |
 | A8 | `localize-interface` | normal | D3. `values/` en inglés (`en-GB`, por defecto) y `values-{es,pt,fr,de,it,ru}`; origen por defecto `en-GB`. Mover a recursos las insignias de `DsLevelBadge`. Rehacer "Te faltan N aciertos…" (hoy en dos trozos) con plurales | Sin textos fijos y sin `MissingTranslation` |
 | A9 | `remove-hardcoded-locales` | — | **Incluido en A8** (2026-11-28) | — |
-| A10 | `prepare-release-1-0` | ligero | Icono de la app (el manifiesto no declara ninguno), `versionName = 1.0.0`, prueba de `release` con R8 en dispositivo | APK firmado probado de principio a fin |
-| A11 | `freeze-released-ids` | contenido | Rellenar los siete `released-ids-*.txt` con los ids nuevos. **Último cambio antes de publicar** | El contrato protege las 7 × 1000 frases |
+| A10 | `prepare-release-1-0` | ligero | **Después de B7 y A11.** Icono de la app (el manifiesto no declara ninguno), `versionName = 1.0.0`, prueba de `release` con R8 en dispositivo. Productos de los paquetes dados de alta en Play Console, testers de licencia y prueba de compra, reembolso y restauración desde la pista interna (Play Billing no se puede probar de verdad fuera de una pista) | APK firmado probado de principio a fin, compra incluida |
+| A11 | `freeze-released-ids` | contenido | **Después de B7.** Rellenar los `released-ids-*.txt` de la base y del primer paquete (bloque `1000`). Último cambio de contenido antes de publicar | El contrato protege las 7 × 1000 frases de la base y las del primer paquete |
 
 ### Avisos
 
@@ -68,20 +72,55 @@ Registro de categorías (id estable) con sus subcategorías (`topic`), y filtro 
 `practice.db`. Al crearlo, revisar temas muy parecidos (`mascotas` / `mascotas_cuidado`, `ropa` / `ropa_compras`).
 El bloque del id dice de qué paquete viene una frase; la categoría, de qué trata.
 
-## MVP2: paquetes temáticos de pago (1.1.0)
+## MVP2: paquetes temáticos de pago (dentro de la 1.0.0)
 
-**Aplazada** hasta resolver la MVP1. Las decisiones D4 (entrega), D5 (identificación) y D6 (entrada de un paquete
-en la tanda) siguen abiertas.
+### Decisiones de la MVP2
 
-| # | Cambio | Contenido |
-|---|---|---|
-| B1 | ADR de paquetes | Entrega (D4), identificación (D5), entrada en la tanda (D6), compra sin servidor, reembolsos |
-| B2 | `add-phrase-packs-catalog` | Ficheros por paquete e idioma, siembra por (paquete, idioma), orden estable entre ficheros, paquete deducido del id, contratos de ids paralelos por paquete |
-| B3 | `add-pack-composition` | Solo entran frases desbloqueadas (tanda y progreso). Reglas de D6, ADR que modifica el 0027 |
-| B4 | `add-pack-indicators` | Componente `Ds` con color **e** icono o texto (el color solo no basta). Marca "Nueva" a partir de `last_answered_session` vacío |
-| B5 | `add-pack-purchases` | Play Billing, puerto de derechos, caché sin conexión, compra pendiente, confirmación, restauración y reembolso |
-| B6 | `add-pack-store` | `:feature:store` y navegación |
-| B7 | Contenido del primer paquete | 1000 frases × 7 idiomas, repartidas entre A1–C1, sin duplicados contra la base |
+| # | Decisión (2026-11-29) |
+|---|---|
+| D4 | **Entrega en el APK y desbloqueo por compra.** El formato queda preparado para una futura descarga: un documento por (paquete, idioma), sembrado por la misma vía que la base, y derechos detrás de un puerto que no sabe de dónde llega el contenido. Motivo: 1000 frases × 7 idiomas ocupan unos 200 KB comprimidas; descargar no ahorra peso y obligaría a alojamiento, verificación de integridad, permiso de INTERNET y a rehacer el ADR-0031 |
+| D9 | Un paquete incluye los **7 idiomas**: se compra una vez y vale para cualquier idioma destino |
+| D10 | Cada paquete muestra en la tienda una **descripción de sus temas** y **varias frases de muestra de cada nivel CEFR** |
+| D11 | **Selector de paquetes con precio fijo** (2026-11-29): el usuario marca los paquetes que quiere (o "seleccionar todo lo no desbloqueado"), ve el precio total y los paga en **una sola compra**. Cada paquete cuesta **0,99 €**, sin descuentos por cantidad y sin tener en cuenta compras anteriores. Play convierte automáticamente los 0,99 € a la moneda de cada país. El descuento por cantidad se revisará cuando la compra funcione |
+| D13 | **Sistema de compras simulado** (2026-11-29): una implementación falsa del puerto de compras permite probar la tienda y el desbloqueo sin Play (en tests y en la build de depuración), antes de integrar Play Billing |
+| D12 | **Sin publicidad** en la 1.0.0. Exigiría permiso de INTERNET, el SDK de anuncios, consentimiento GDPR y un ADR que sustituya el "sin analítica remota" |
+
+Siguen abiertas D5 (identificación: propuesta, bloque del id más un registro de paquetes con bloque, `productId` de
+Play, nombre y descripción en `strings.xml`) y D6 (entrada en la tanda: propuesta, filtro de fuentes en Ajustes con
+todo lo desbloqueado activo por defecto; nuevas por nivel CEFR y, dentro del nivel, en orden de catálogo; conviene
+diseñarlo junto al registro de categorías de D8).
+
+### Compra de varios paquetes (D11)
+
+- **Cómo encaja en Play Billing.** Cada paquete es un producto de pago único (no consumible) a 0,99 €. Play admite
+  comprar varios productos de pago único en un solo flujo: la compra es una única `Purchase` asociada a todos los
+  paquetes elegidos, y se confirma una sola vez. No hacen falta ofertas.
+- **Precio en la tienda.** El precio de cada paquete y el total se muestran con el precio localizado que devuelve Play
+  (`ProductDetails`), nunca con un importe fijo en la app. En Play Console se fija 0,99 € como precio base y Play
+  genera el de cada país, redondeado a su moneda.
+- **Pendiente de revisar con la compra funcionando:** descuento por cantidad (idea inicial: 0,10 € menos por cada
+  paquete extra, con un mínimo) y si cuentan los paquetes ya comprados. Con un descuento, la app elegiría la oferta
+  de cada producto, y habría que comprobar que Play permite combinar ofertas en una compra de varios productos.
+
+### Compras simuladas (D13)
+
+- El dominio declara el puerto de compras y de derechos; la tienda y la composición dependen solo de él.
+- Una implementación simulada en memoria (o en DataStore en depuración) permite comprar, dejar una compra pendiente,
+  fallar, reembolsar y restaurar sin Play. Vive en `:core:testing` para los tests y se conecta en la build de
+  depuración desde `:app`; la de publicación usa siempre Play Billing.
+- Con ella se cierran B2, B3, B5 y B6 antes de integrar Play Billing (B4).
+
+| # | Cambio | Tipo | Contenido |
+|---|---|---|---|
+| B1a | ADR de paquetes | ADR | D4, D5, D6, D9, D10. Si un paquete puede crecer tras venderse (al final de su bloque). Qué pasa con las frases de un paquete cuyo derecho se pierde (salen de la tanda sin borrar su progreso y sin lanzar excepción) |
+| B1b | ADR de compras | ADR | Play Billing sin servidor (confirmación en el cliente en menos de 3 días, compra pendiente, restauración y reembolso con `queryPurchasesAsync`). Compra de varios paquetes a precio fijo (D11) y sistema simulado (D13). Puerto `EntitlementRepository` en el dominio; módulo de la implementación (`:core:platform` o uno nuevo). Caché de derechos en DataStore **excluida de la copia de seguridad** (ADR-0031: la verdad la tiene Play) |
+| B1c | `add-mock-purchases` | normal | Puerto de compras y derechos en el dominio e implementación simulada (D13) conectada en la build de depuración. Va antes que B3 y B5, que dependen de él |
+| B2 | `add-phrase-packs-catalog` | normal | Ficheros por paquete e idioma, siembra por (paquete, idioma) con huella por documento (ADR-0028), orden estable entre ficheros, paquete deducido del id, contratos de ids paralelos y `released-ids` por paquete. Registro de paquetes con descripción y muestras (D10) |
+| B3 | `add-pack-composition` | normal | Solo entran frases desbloqueadas (tanda y progreso). Reglas de D6, ADR que modifica el 0027 |
+| B4 | `add-pack-purchases` | normal | Play Billing detrás del puerto de B1c: caché sin conexión, compra pendiente, confirmación con reintentos, restauración, reembolso y compra de varios paquetes en un solo flujo (D11). Se hace después de B5, con la tienda ya probada sobre el sistema simulado |
+| B5 | `add-pack-store` | normal | `:feature:store` y navegación: lista con descripción y muestras, selector múltiple con "seleccionar todo lo no desbloqueado", precio localizado por paquete y total, estados (bloqueado, pendiente, comprado) y aviso sin Play |
+| B6 | `add-pack-indicators` | ligero | Componente `Ds` con color **e** icono o texto (el color solo no basta). Marca "Nueva" a partir de `last_answered_session` vacío |
+| B7 | Contenido del primer paquete | contenido | 1000 frases × 7 idiomas, repartidas entre A1–C1, sin duplicados contra la base, con revisión lingüística |
 
 ### Por qué la versión 1 aguanta la MVP2
 
