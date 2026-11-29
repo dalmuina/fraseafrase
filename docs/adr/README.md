@@ -39,6 +39,7 @@ Un ADR `Propuesto` puede editarse. La única edición permitida a un ADR `Acepta
 | [0031](0031-politica-de-copia-de-seguridad.md) | Política de copia de seguridad | Aceptado |
 | [0032](0032-origen-por-lista-de-idiomas-e-idioma-base.md) | Origen por la lista de idiomas del dispositivo y el idioma base | Aceptado |
 | [0033](0033-paquetes-de-frases.md) | Paquetes de frases | Propuesto |
+| [0034](0034-compras-de-paquetes-con-play-billing.md) | Compras de paquetes con Play Billing | Propuesto |
 
 ## Plantilla
 
