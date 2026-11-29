@@ -4,10 +4,10 @@ Specs: `specs/pack-purchases/spec.md` (PP) y `specs/data-backup/spec.md` (DB). D
 
 ## 1. Dominio: tipos y puertos (`:core:domain`)
 
-- [ ] 1.1 Test rojo: `PackId` rechaza un valor en blanco y acepta uno no vacío (D1). Verifica: `./gradlew :core:domain:test` falla por no existir `PackId`.
-- [ ] 1.2 Implementar `PackId` en `core/domain/.../purchases/`. Verifica: 1.1 en verde.
-- [ ] 1.3 Test rojo: `Entitlements` rechaza un paquete a la vez en `unlocked` y `pending`, y `Entitlements.NONE` no tiene paquetes (PP "Un paquete no está desbloqueado y pendiente a la vez", "Sin datos de compras solo está desbloqueada la base"). Verifica: falla por no existir `Entitlements`.
-- [ ] 1.4 Implementar `Entitlements`, `Price`, `PackOffer`, `OffersResult`, `PurchaseResult`, `EntitlementRepository` y `PurchaseRepository` según D1. Verifica: `./gradlew :core:domain:check` en verde.
+- [x] 1.1 Test rojo: `PackId` rechaza un valor en blanco y acepta uno no vacío (D1). Verifica: `./gradlew :core:domain:test` falla por no existir `PackId`.
+- [x] 1.2 Implementar `PackId` en `core/domain/.../purchases/`. Verifica: 1.1 en verde.
+- [x] 1.3 Test rojo: `Entitlements` rechaza un paquete a la vez en `unlocked` y `pending`, y `Entitlements.NONE` no tiene paquetes (PP "Un paquete no está desbloqueado y pendiente a la vez", "Sin datos de compras solo está desbloqueada la base"). Verifica: falla por no existir `Entitlements`.
+- [x] 1.4 Implementar `Entitlements`, `Price`, `PackOffer`, `OffersResult`, `PurchaseResult`, `EntitlementRepository` y `PurchaseRepository` según D1. Verifica: `./gradlew :core:domain:check` en verde.
 
 ## 2. Fakes (`:core:testing`)
 
