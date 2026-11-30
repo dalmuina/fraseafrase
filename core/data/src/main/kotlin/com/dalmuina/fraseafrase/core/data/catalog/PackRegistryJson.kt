@@ -28,6 +28,10 @@ internal object PackRegistryJson {
     fun merge(main: String?, debug: String?): List<PackRegistryEntry> =
         listOfNotNull(main, debug).flatMap(::parse)
 
+    /** Registry packaged in the assets; [read] returns the text of an asset, or `null` if it is missing. */
+    fun packaged(read: (path: String) -> String?): List<PackRegistryEntry> =
+        merge(read("$CATALOG_DIR/packs.json"), read("$CATALOG_DIR/packs-debug.json"))
+
     private fun isComplete(entry: PackRegistryEntry): Boolean = with(entry) {
         blocks.isNotEmpty() && (blocks + id + productId + nameKey + descriptionKey).none(String::isBlank)
     }

@@ -90,13 +90,13 @@
 
 > Nota: 4.1 declara el puerto en `:core:domain` y su fake en `:core:testing`; 4.3 añade el binding en `:app`.
 
-- [ ] 4.1 Declarar `Pack` y `PackRepository` (D7) en `:core:domain` y `FakePackRepository` en `:core:testing` (grupo
+- [x] 4.1 Declarar `Pack` y `PackRepository` (D7) en `:core:domain` y `FakePackRepository` en `:core:testing` (grupo
   mecánico, sin comportamiento). Verifica: `./gradlew :core:domain:check :core:testing:check` en verde.
-- [ ] 4.2 Test rojo `catalog/AssetPackDataSourceTest.kt` con lectores de assets y resolvedor de nombres falsos: devuelve
+- [x] 4.2 Test rojo `catalog/AssetPackDataSourceTest.kt` con lectores de assets y resolvedor de nombres falsos: devuelve
   los paquetes del registro principal y después los de depuración, con el nombre resuelto de `nameKey`; con una clave
   sin cadena usa el id como nombre; con un registro ilegible devuelve una lista vacía. Prepara PS "Opciones del filtro
   de fuentes" (orden y nombre). Verifica: no compila porque no existe `AssetPackDataSource`.
-- [ ] 4.3 Implementar `AssetPackDataSource` (D7, resolvedor con `Resources.getIdentifier`) y su binding en `:app`.
+- [x] 4.3 Implementar `AssetPackDataSource` (D7, resolvedor con `Resources.getIdentifier`) y su binding en `:app`.
   Verifica: `./gradlew :core:data:check :app:check` en verde.
 
 ## 5. Opciones y cambios del filtro (`:core:domain`)

@@ -1,6 +1,7 @@
 package com.dalmuina.fraseafrase.di
 
 import android.content.Context
+import com.dalmuina.fraseafrase.core.data.catalog.AssetPackDataSource
 import com.dalmuina.fraseafrase.core.data.catalog.CatalogDatabase
 import com.dalmuina.fraseafrase.core.data.catalog.RoomCatalogDataSource
 import com.dalmuina.fraseafrase.core.data.catalog.createCatalogDatabase
@@ -15,6 +16,7 @@ import com.dalmuina.fraseafrase.core.domain.catalog.DefaultSourceLocale
 import com.dalmuina.fraseafrase.core.domain.catalog.DeviceLocaleProvider
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeRepository
+import com.dalmuina.fraseafrase.core.domain.purchases.PackRepository
 import com.dalmuina.fraseafrase.core.domain.settings.SettingsRepository
 import com.dalmuina.fraseafrase.core.domain.settings.SourceFilterRepository
 import com.dalmuina.fraseafrase.core.platform.AndroidDeviceLocaleProvider
@@ -39,6 +41,9 @@ abstract class PersistenceModule {
 
     @Binds
     abstract fun bindCatalogRepository(source: RoomCatalogDataSource): CatalogRepository
+
+    @Binds
+    abstract fun bindPackRepository(source: AssetPackDataSource): PackRepository
 
     @Binds
     abstract fun bindSettingsRepository(source: DataStoreSettingsDataSource): SettingsRepository
