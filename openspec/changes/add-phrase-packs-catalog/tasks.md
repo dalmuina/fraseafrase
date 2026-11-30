@@ -148,7 +148,7 @@
 
 ## 8. Documentación (sesión principal, sin TDD)
 
-- [ ] 8.1 Actualizar `docs/plan-mvp.md`:
+- [x] 8.1 Actualizar `docs/plan-mvp.md`:
   - "temática por decidir" en las líneas de alcance de los paquetes;
   - B2 sin muestras (D10 pasa a B5);
   - la línea "Siguiente" al día (A6 y A8 ya hechos).
