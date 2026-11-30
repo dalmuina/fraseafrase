@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "targetLocale": "en-GB",
+  "phrases": [
+    {
+      "id": "9000-a1-saludos-001",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Nice to meet you."
+    },
+    {
+      "id": "9000-a1-familia-001",
+      "level": "A1",
+      "topic": "familia",
+      "target": "I have two brothers."
+    },
+    {
+      "id": "9000-a1-comida-001",
+      "level": "A1",
+      "topic": "comida",
+      "target": "The bread is on the table."
+    },
+    {
+      "id": "9000-a1-casa-001",
+      "level": "A1",
+      "topic": "casa",
+      "target": "My house is small."
+    },
+    {
+      "id": "9000-a1-colores-001",
+      "level": "A1",
+      "topic": "colores",
+      "target": "The car is blue."
+    },
+    {
+      "id": "9000-a2-viajes-001",
+      "level": "A2",
+      "topic": "viajes",
+      "target": "Last year we went to the beach."
+    },
+    {
+      "id": "9000-a2-compras-001",
+      "level": "A2",
+      "topic": "compras",
+      "target": "Can I pay by card?"
+    },
+    {
+      "id": "9000-a2-transporte-001",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "The bus arrives in five minutes."
+    },
+    {
+      "id": "9000-a2-clima-001",
+      "level": "A2",
+      "topic": "clima",
+      "target": "It's going to rain a lot tomorrow."
+    },
+    {
+      "id": "9000-a2-restaurante-001",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "We would like a table for four."
+    },
+    {
+      "id": "9000-b1-trabajo-001",
+      "level": "B1",
+      "topic": "trabajo",
+      "target": "I have been working at this company for three years."
+    },
+    {
+      "id": "9000-b1-salud-001",
+      "level": "B1",
+      "topic": "salud",
+      "target": "If you have a headache, you should rest."
+    },
+    {
+      "id": "9000-b1-tecnologia-001",
+      "level": "B1",
+      "topic": "tecnologia",
+      "target": "My computer has broken down."
+    },
+    {
+      "id": "9000-b1-educacion-001",
+      "level": "B1",
+      "topic": "educacion",
+      "target": "I want to sign up for a cookery course."
+    },
+    {
+      "id": "9000-b1-medioambiente-001",
+      "level": "B1",
+      "topic": "medioambiente",
+      "target": "We try to recycle everything we can."
+    },
+    {
+      "id": "9000-b2-economia-001",
+      "level": "B2",
+      "topic": "economia",
+      "target": "Prices have risen more than wages."
+    },
+    {
+      "id": "9000-b2-sociedad-001",
+      "level": "B2",
+      "topic": "sociedad",
+      "target": "More and more people are living alone."
+    },
+    {
+      "id": "9000-b2-politica-001",
+      "level": "B2",
+      "topic": "politica",
+      "target": "The government has announced a controversial reform."
+    },
+    {
+      "id": "9000-b2-ciencia-001",
+      "level": "B2",
+      "topic": "ciencia",
+      "target": "The results of the study are not yet conclusive."
+    },
+    {
+      "id": "9000-b2-medios-001",
+      "level": "B2",
+      "topic": "medios",
+      "target": "It is unwise to believe everything that gets published."
+    },
+    {
+      "id": "9000-c1-filosofia-001",
+      "level": "C1",
+      "topic": "filosofia",
+      "target": "Freedom without responsibility is an illusion."
+    },
+    {
+      "id": "9000-c1-linguistica-001",
+      "level": "C1",
+      "topic": "linguistica",
+      "target": "Languages change even if nobody intends them to."
+    },
+    {
+      "id": "9000-c1-globalizacion-001",
+      "level": "C1",
+      "topic": "globalizacion",
+      "target": "Globalisation has blurred many economic borders."
+    },
+    {
+      "id": "9000-c1-derecho-001",
+      "level": "C1",
+      "topic": "derecho",
+      "target": "Any defendant is presumed innocent until proven otherwise."
+    },
+    {
+      "id": "9000-c1-urbanismo-001",
+      "level": "C1",
+      "topic": "urbanismo",
+      "target": "Good urban design encourages people to live together well."
+    }
+  ]
+}

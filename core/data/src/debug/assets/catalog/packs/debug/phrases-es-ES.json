@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "targetLocale": "es-ES",
+  "phrases": [
+    {
+      "id": "9000-a1-saludos-001",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Encantado de conocerte."
+    },
+    {
+      "id": "9000-a1-familia-001",
+      "level": "A1",
+      "topic": "familia",
+      "target": "Tengo dos hermanos."
+    },
+    {
+      "id": "9000-a1-comida-001",
+      "level": "A1",
+      "topic": "comida",
+      "target": "El pan está en la mesa."
+    },
+    {
+      "id": "9000-a1-casa-001",
+      "level": "A1",
+      "topic": "casa",
+      "target": "Mi casa es pequeña."
+    },
+    {
+      "id": "9000-a1-colores-001",
+      "level": "A1",
+      "topic": "colores",
+      "target": "El coche es azul."
+    },
+    {
+      "id": "9000-a2-viajes-001",
+      "level": "A2",
+      "topic": "viajes",
+      "target": "El año pasado fuimos a la playa."
+    },
+    {
+      "id": "9000-a2-compras-001",
+      "level": "A2",
+      "topic": "compras",
+      "target": "¿Puedo pagar con tarjeta?"
+    },
+    {
+      "id": "9000-a2-transporte-001",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "El autobús llega en cinco minutos."
+    },
+    {
+      "id": "9000-a2-clima-001",
+      "level": "A2",
+      "topic": "clima",
+      "target": "Mañana va a llover mucho."
+    },
+    {
+      "id": "9000-a2-restaurante-001",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Queremos una mesa para cuatro."
+    },
+    {
+      "id": "9000-b1-trabajo-001",
+      "level": "B1",
+      "topic": "trabajo",
+      "target": "Llevo tres años trabajando en esta empresa."
+    },
+    {
+      "id": "9000-b1-salud-001",
+      "level": "B1",
+      "topic": "salud",
+      "target": "Si te duele la cabeza, deberías descansar."
+    },
+    {
+      "id": "9000-b1-tecnologia-001",
+      "level": "B1",
+      "topic": "tecnologia",
+      "target": "Se me ha estropeado el ordenador."
+    },
+    {
+      "id": "9000-b1-educacion-001",
+      "level": "B1",
+      "topic": "educacion",
+      "target": "Quiero apuntarme a un curso de cocina."
+    },
+    {
+      "id": "9000-b1-medioambiente-001",
+      "level": "B1",
+      "topic": "medioambiente",
+      "target": "Intentamos reciclar todo lo que podemos."
+    },
+    {
+      "id": "9000-b2-economia-001",
+      "level": "B2",
+      "topic": "economia",
+      "target": "Los precios han subido más que los salarios."
+    },
+    {
+      "id": "9000-b2-sociedad-001",
+      "level": "B2",
+      "topic": "sociedad",
+      "target": "Cada vez hay más gente que vive sola."
+    },
+    {
+      "id": "9000-b2-politica-001",
+      "level": "B2",
+      "topic": "politica",
+      "target": "El gobierno ha anunciado una reforma polémica."
+    },
+    {
+      "id": "9000-b2-ciencia-001",
+      "level": "B2",
+      "topic": "ciencia",
+      "target": "Los resultados del estudio aún no son concluyentes."
+    },
+    {
+      "id": "9000-b2-medios-001",
+      "level": "B2",
+      "topic": "medios",
+      "target": "No conviene creerse todo lo que se publica."
+    },
+    {
+      "id": "9000-c1-filosofia-001",
+      "level": "C1",
+      "topic": "filosofia",
+      "target": "La libertad sin responsabilidad es una ilusión."
+    },
+    {
+      "id": "9000-c1-linguistica-001",
+      "level": "C1",
+      "topic": "linguistica",
+      "target": "Las lenguas cambian aunque nadie se lo proponga."
+    },
+    {
+      "id": "9000-c1-globalizacion-001",
+      "level": "C1",
+      "topic": "globalizacion",
+      "target": "La globalización ha difuminado muchas fronteras económicas."
+    },
+    {
+      "id": "9000-c1-derecho-001",
+      "level": "C1",
+      "topic": "derecho",
+      "target": "Todo acusado se presume inocente hasta que se demuestre lo contrario."
+    },
+    {
+      "id": "9000-c1-urbanismo-001",
+      "level": "C1",
+      "topic": "urbanismo",
+      "target": "Un buen diseño urbano favorece la convivencia."
+    }
+  ]
+}

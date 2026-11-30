@@ -129,11 +129,11 @@
 
 > Sin TDD: es contenido. No se leen enteros los assets de la base; se generan con un script desde los ids.
 
-- [ ] 6.1 Crear `core/data/src/debug/assets/catalog/packs-debug.json` con el paquete `debug` (D9).
-- [ ] 6.2 Crear `core/data/src/debug/assets/catalog/packs/debug/phrases-<locale>.json` para los 7 idiomas: 25 frases
+- [x] 6.1 Crear `core/data/src/debug/assets/catalog/packs-debug.json` con el paquete `debug` (D9).
+- [x] 6.2 Crear `core/data/src/debug/assets/catalog/packs/debug/phrases-<locale>.json` para los 7 idiomas: 25 frases
   (5 por nivel A1–C1), ids `9000-<nivel>-<tema>-<nnn>` con temas de `topics.txt`, paralelos entre idiomas.
-- [ ] 6.3 Crear `core/data/src/test/resources/catalog/packs/debug/released-ids-<locale>.txt` con los 25 ids por idioma.
-- [ ] 6.4 Crear `core/data/src/debug/res/values/strings.xml` con `pack_debug_name` y `pack_debug_description`
+- [x] 6.3 Crear `core/data/src/test/resources/catalog/packs/debug/released-ids-<locale>.txt` con los 25 ids por idioma.
+- [x] 6.4 Crear `core/data/src/debug/res/values/strings.xml` con `pack_debug_name` y `pack_debug_description`
   (`translatable="false"`). Verifica: `./gradlew :core:data:check` en verde.
 
 ## 7. Contrato del catálogo de depuración (`:core:data`, tests)

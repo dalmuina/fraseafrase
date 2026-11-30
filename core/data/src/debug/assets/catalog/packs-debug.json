@@ -1,0 +1,11 @@
+[
+  {
+    "id": "debug",
+    "blocks": [
+      "9000"
+    ],
+    "productId": "debug_pack",
+    "nameKey": "pack_debug_name",
+    "descriptionKey": "pack_debug_description"
+  }
+]
