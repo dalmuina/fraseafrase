@@ -38,12 +38,11 @@ class SettingsViewModel @Inject constructor(
     private val _uiState = MutableStateFlow<SettingsUiState>(SettingsUiState.Loading)
     val uiState: StateFlow<SettingsUiState> = _uiState.asStateFlow()
 
-    init {
-        viewModelScope.launch { reload() }
-    }
+    private val initialLoad = viewModelScope.launch { reload() }
 
     fun onAction(action: SettingsAction) {
         when (action) {
+            SettingsAction.Resume -> refreshSourceOptions()
             is SettingsAction.SelectLanguage -> selectLanguage(action.targetLocale)
             is SettingsAction.SelectCefrLevel -> selectCefrLevel(action.level)
             is SettingsAction.ChangeBatchSizeText -> changeBatchSizeText(action.text)
@@ -95,10 +94,23 @@ class SettingsViewModel @Inject constructor(
     private fun toggleSource(source: PhraseSource, active: Boolean) {
         viewModelScope.launch {
             sourceFilter.setActive(source, active)
-            val sourceOptions = sourceFilter.obtainOptions()
-            val current = _uiState.value as? SettingsUiState.Loaded ?: return@launch
-            _uiState.value = current.copy(sourceOptions = sourceOptions)
+            readSourceOptions()
         }
+    }
+
+    /** Espera a la carga inicial: si no, esta podría publicar después unas fuentes leídas antes del cambio. */
+    private fun refreshSourceOptions() {
+        viewModelScope.launch {
+            initialLoad.join()
+            readSourceOptions()
+        }
+    }
+
+    /** Relee solo las fuentes, sin tocar el resto del estado (el texto de N en edición se conserva). */
+    private suspend fun readSourceOptions() {
+        val sourceOptions = sourceFilter.obtainOptions()
+        val current = _uiState.value as? SettingsUiState.Loaded ?: return
+        _uiState.value = current.copy(sourceOptions = sourceOptions)
     }
 
     private fun saveIfValid(targetLocale: LanguageTag, cefrLevel: CefrLevel, batchSizeText: String) {

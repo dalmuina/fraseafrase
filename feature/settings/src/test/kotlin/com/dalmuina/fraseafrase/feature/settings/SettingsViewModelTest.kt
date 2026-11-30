@@ -6,6 +6,7 @@ import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.purchases.Entitlements
 import com.dalmuina.fraseafrase.core.domain.purchases.Pack
 import com.dalmuina.fraseafrase.core.domain.purchases.PackId
+import com.dalmuina.fraseafrase.core.domain.purchases.PackRepository
 import com.dalmuina.fraseafrase.core.domain.settings.SourceFilterOption
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
@@ -17,6 +18,7 @@ import com.dalmuina.fraseafrase.core.testing.FakeSourceFilterRepository
 import com.dalmuina.fraseafrase.core.testing.MainDispatcherExtension
 import io.kotest.matchers.shouldBe
 import io.kotest.matchers.types.shouldBeInstanceOf
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.StandardTestDispatcher
 import kotlinx.coroutines.test.advanceUntilIdle
@@ -326,19 +328,124 @@ class SettingsViewModelTest {
         sourceFilter.excludedSources() shouldBe emptySet()
     }
 
+    // Scenario: Con un paquete desbloqueado aparece la sección, al volver a entrar (spec: settings-screen)
+    @Test
+    fun `given the screen loaded without packs when one is unlocked and it resumes then its options appear`() =
+        runTest {
+            // Given: ajustes cargados sin paquetes desbloqueados
+            val sources = sourceFakesWithPack()
+            val viewModel = settingsViewModel(
+                FakeSettingsRepository(UserSettings(CefrLevel.B1, BatchSize(25))),
+                sources = sources,
+            )
+            advanceUntilIdle()
+
+            // When: se desbloquea p1 y el usuario vuelve a entrar en ajustes
+            sources.entitlements.setEntitlements(P1_UNLOCKED)
+            viewModel.onAction(SettingsAction.Resume)
+            advanceUntilIdle()
+
+            // Then: la base y p1 aparecen activadas
+            val state = viewModel.uiState.value.shouldBeInstanceOf<SettingsUiState.Loaded>()
+            state.sourceOptions shouldBe listOf(
+                SourceFilterOption(PhraseSource.Base, packName = null, isActive = true, canDeactivate = true),
+                SourceFilterOption(P1, packName = "Viajes", isActive = true, canDeactivate = true),
+            )
+        }
+
+    // Scenario: Sin paquetes desbloqueados no hay sección, tras un reembolso (spec: settings-screen)
+    @Test
+    fun `given an unlocked pack shown when it is refunded and the screen resumes then only the base remains`() =
+        runTest {
+            // Given: ajustes cargados con p1 desbloqueado
+            val sources = sourceFakesWithPack(P1_UNLOCKED)
+            val viewModel = settingsViewModel(
+                FakeSettingsRepository(UserSettings(CefrLevel.B1, BatchSize(25))),
+                sources = sources,
+            )
+            advanceUntilIdle()
+
+            // When: se reembolsa p1 y el usuario vuelve a entrar en ajustes
+            sources.entitlements.setEntitlements(Entitlements.NONE)
+            viewModel.onAction(SettingsAction.Resume)
+            advanceUntilIdle()
+
+            // Then: solo queda la base, así que la sección no se muestra
+            val state = viewModel.uiState.value.shouldBeInstanceOf<SettingsUiState.Loaded>()
+            state.sourceOptions shouldBe listOf(
+                SourceFilterOption(PhraseSource.Base, packName = null, isActive = true, canDeactivate = false),
+            )
+        }
+
+    // Scenario: Con un paquete desbloqueado aparece la sección, sin pisar la edición en curso (spec: settings-screen)
+    @Test
+    fun `given an invalid batch size being edited when the screen resumes then the text is kept`() = runTest {
+        // Given: un texto de N no válido en edición
+        val viewModel = settingsViewModel(FakeSettingsRepository(UserSettings(CefrLevel.B1, BatchSize(25))))
+        advanceUntilIdle()
+        viewModel.onAction(SettingsAction.ChangeBatchSizeText("5"))
+
+        // When: el usuario vuelve a entrar en ajustes
+        viewModel.onAction(SettingsAction.Resume)
+        advanceUntilIdle()
+
+        // Then: el texto sigue en edición y marcado como no válido
+        val state = viewModel.uiState.value.shouldBeInstanceOf<SettingsUiState.Loaded>()
+        state.batchSizeText shouldBe "5"
+        state.isBatchSizeValid shouldBe false
+    }
+
+    // Scenario: Con un paquete desbloqueado aparece la sección, con la carga inicial en curso (spec: settings-screen)
+    @Test
+    fun `given the initial load in progress when a pack is unlocked and it resumes then its options appear`() =
+        runTest {
+            // Given: la carga inicial detenida después de haber leído los derechos, todavía sin paquetes
+            val gate = CompletableDeferred<Unit>()
+            var packReads = 0
+            val entitlements = FakeEntitlementRepository()
+            val viewModel = settingsViewModel(
+                FakeSettingsRepository(UserSettings(CefrLevel.B1, BatchSize(25))),
+                sources = SourceFakes(
+                    packs = object : PackRepository {
+                        override suspend fun packs(): List<Pack> {
+                            if (packReads++ == 0) gate.await()
+                            return listOf(Pack(PackId("p1"), "Viajes"))
+                        }
+                    },
+                    entitlements = entitlements,
+                ),
+            )
+            advanceUntilIdle()
+
+            // When: se desbloquea p1, llega Resume y después termina la carga inicial
+            entitlements.setEntitlements(P1_UNLOCKED)
+            viewModel.onAction(SettingsAction.Resume)
+            advanceUntilIdle()
+            gate.complete(Unit)
+            advanceUntilIdle()
+
+            // Then: la pantalla no se queda con las fuentes obsoletas
+            val state = viewModel.uiState.value.shouldBeInstanceOf<SettingsUiState.Loaded>()
+            state.sourceOptions.map { it.source } shouldBe listOf(PhraseSource.Base, P1)
+        }
+
+    private fun sourceFakesWithPack(entitlements: Entitlements = Entitlements.NONE): SourceFakes = SourceFakes(
+        packs = FakePackRepository(listOf(Pack(PackId("p1"), "Viajes"))),
+        entitlements = FakeEntitlementRepository(entitlements),
+    )
+
     private fun settingsViewModelWithUnlockedPack(sourceFilter: FakeSourceFilterRepository): SettingsViewModel =
         settingsViewModel(
             FakeSettingsRepository(UserSettings(CefrLevel.B1, BatchSize(25))),
             sources = SourceFakes(
                 packs = FakePackRepository(listOf(Pack(PackId("p1"), "Viajes"))),
-                entitlements = FakeEntitlementRepository(
-                    Entitlements(unlocked = setOf(PackId("p1")), pending = emptySet()),
-                ),
+                entitlements = FakeEntitlementRepository(P1_UNLOCKED),
                 filter = sourceFilter,
             ),
         )
 
     private companion object {
         val P1 = PhraseSource.Pack(PackId("p1"))
+        val P1_UNLOCKED = Entitlements(unlocked = setOf(PackId("p1")), pending = emptySet())
     }
 }

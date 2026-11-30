@@ -1,6 +1,7 @@
 package com.dalmuina.fraseafrase.feature.settings
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
@@ -13,7 +14,8 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
  * que consumir ni navegación a práctica que disparar desde aquí (el usuario navega pulsando la pestaña de
  * práctica, `app-navigation`). [onNavigateToSettings] reenvía la navegación al tocar el icono de idioma de la
  * propia cabecera (spec: language-indicator, "Tocar el icono estando ya en Ajustes no hace nada"); no tiene
- * efecto por defecto.
+ * efecto por defecto. Cada vez que la ruta entra en composición envía [SettingsAction.Resume] para releer las
+ * fuentes vigentes (design D8 de `add-pack-composition`).
  */
 @Composable
 fun SettingsRoute(
@@ -21,6 +23,7 @@ fun SettingsRoute(
     viewModel: SettingsViewModel = hiltViewModel(),
     onNavigateToSettings: () -> Unit = {},
 ) {
+    LaunchedEffect(Unit) { viewModel.onAction(SettingsAction.Resume) }
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
     SettingsScreen(

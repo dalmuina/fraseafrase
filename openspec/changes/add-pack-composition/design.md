@@ -162,6 +162,12 @@ sealed interface SetSourceResult { data object Applied; data object RejectedLast
 - Cadenas nuevas (`settings_sources_title`, `settings_sources_base`) en `values/` y `values-{es,pt,fr,de,it,ru}`.
 - `testTag` por fila: `source_switch_base` y `source_switch_<packId>`.
 
+- Al entrar en la pantalla, `SettingsRoute` lanza `SettingsAction.Resume` con `LaunchedEffect(Unit)` (mismo patrón que
+  `ProgressRoute`) y el `ViewModel` relee **solo** `sourceOptions`, sin pisar el texto de N en edición. Sin `NavHost` el
+  `ViewModel` sobrevive al cambio de pestaña, así que cargar solo en `init` dejaba la sección obsoleta tras comprar o
+  reembolsar (detectado en 10.3). Descartado observar los derechos con un `Flow`: un cambio de derechos con Ajustes a la
+  vista se refleja al volver a entrar.
+
 ### D9. Paquete de depuración (contenido)
 
 - `core/data/src/debug/assets/catalog/packs-debug.json`: `[{"id":"debug","blocks":["9000"],"productId":"debug_pack",

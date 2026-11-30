@@ -11,6 +11,9 @@ import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
  */
 sealed interface SettingsAction {
 
+    /** La pantalla vuelve a entrar en composición: relee las fuentes, que pueden haber cambiado fuera de ella. */
+    data object Resume : SettingsAction
+
     /** Elige un idioma destino del desplegable: lo activa de inmediato (spec: "Elegir un idioma destino lo
      * activa de inmediato"). */
     data class SelectLanguage(val targetLocale: LanguageTag) : SettingsAction

@@ -189,8 +189,8 @@
 
 ## 10. Verificación final (sesión principal)
 
-- [x] 10.1 `./gradlew check` en verde.
-- [x] 10.2 `./gradlew koverVerify` en verde.
+- [ ] 10.1 `./gradlew check` en verde.
+- [ ] 10.2 `./gradlew koverVerify` en verde.
 - [ ] 10.3 Prueba en el emulador: con el broadcast `UNLOCK_PACK --es pack debug` aparece la sección de fuentes, la tanda
   A1 incluye frases `9000-` tras las de la base al desactivar la base, y con `REFUND_PACK` desaparecen de la tanda y del
   progreso sin error. La sección muestra el nombre de `pack_debug_name`, no el id `debug` (comprueba que
@@ -201,6 +201,20 @@
   `SettingsViewModel` carga solo en `init` y, sin `NavHost`, sobrevive al cambio de pestaña. Correcto: tras reiniciar se
   ve «Debug pack» (no `debug`); sin la base la tanda A1 es de 5 frases del paquete; el progreso pasa de 200 a 205
   disponibles y vuelve a 200 con `REFUND_PACK`; la tanda se recompone a 20 sin errores.
+
+## 11. Releer las fuentes al entrar en Ajustes (`:feature:settings`)
+
+> Arreglo del fallo de 10.3 (decisión A del usuario, 2026-12-01; design D8). Después se repiten 10.1-10.3.
+
+- [x] 11.1 Tests rojos en `SettingsViewModelTest.kt`: tras cargar sin paquetes y desbloquear uno, `Resume` añade sus
+  opciones; tras reembolsarlo, `Resume` las retira; `Resume` conserva un texto de N no válido en edición. Escenarios: SS
+  "Con un paquete desbloqueado aparece la sección", "Sin paquetes desbloqueados no hay sección". Verifica: no compila
+  porque no existe `SettingsAction.Resume`.
+- [x] 11.2 Implementar `SettingsAction.Resume` y su manejo en `SettingsViewModel`. Verifica: 11.1 en verde.
+- [x] 11.3 Test rojo en `SettingsRouteTest.kt` (`androidTest`): con el `ViewModel` ya cargado sin paquetes, desbloquear
+  uno y montar `SettingsRoute` muestra la sección. Verifica: falla porque la ruta no lanza `Resume`.
+- [x] 11.4 Lanzar `Resume` desde `SettingsRoute` con `LaunchedEffect(Unit)`. Verifica: `SettingsRouteTest` en verde (por
+  clase) y `./gradlew :feature:settings:check` en verde.
 
 ## Workflow follow-up
 
