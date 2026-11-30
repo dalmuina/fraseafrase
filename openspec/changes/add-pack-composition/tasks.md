@@ -101,20 +101,22 @@
 
 ## 5. Opciones y cambios del filtro (`:core:domain`)
 
-- [ ] 5.1 Test rojo `settings/ObtainSourceFilterTest.kt` con `FakePackRepository`, `FakeEntitlementRepository` y
+- [x] 5.1 Test rojo `settings/ObtainSourceFilterTest.kt` con `FakePackRepository`, `FakeEntitlementRepository` y
   `FakeSourceFilterRepository`. Escenarios: PS "Opciones con un paquete desbloqueado", "La única fuente efectiva no se
   puede desactivar", "Sin paquetes desbloqueados solo está la base". Verifica: no compila porque no existe el caso de
   uso.
-- [ ] 5.2 Implementar `SourceFilterOption` y `ObtainSourceFilter` (D7). Verifica: 5.1 en verde.
-- [ ] 5.3 Test rojo `settings/SetSourceActiveTest.kt`. Escenarios: PS "Desactivar una fuente la excluye", "Activar una
+- [x] 5.2 Implementar `SourceFilterOption` y `ObtainSourceFilter` (D7). Verifica: 5.1 en verde.
+- [x] 5.3 Test rojo `settings/SetSourceActiveTest.kt`. Escenarios: PS "Desactivar una fuente la excluye", "Activar una
   fuente la vuelve a incluir", "Desactivar la única fuente efectiva se rechaza". Verifica: no compila porque no existe
   el caso de uso.
-- [ ] 5.4 Implementar `SetSourceResult` y `SetSourceActive` (D7). Verifica: 5.3 en verde.
-- [ ] 5.5 Test en `progress/ObtainProgressOverviewTest.kt`. Escenario: PO "El filtro de fuentes no cambia el progreso"
+- [x] 5.4 Implementar `SetSourceResult` y `SetSourceActive` (D7). Verifica: 5.3 en verde.
+- [x] 5.5 Test en `progress/ObtainProgressOverviewTest.kt`. Escenario: PO "El filtro de fuentes no cambia el progreso"
   (`p1` desbloqueado y la base excluida en `FakeSourceFilterRepository`; comprueba a la vez que `ObtainEffectiveSources`
   devuelve solo `p1` y que el resumen da `totalAvailable = 10`). Nace en verde porque `ObtainProgressOverview` no depende
   del filtro: es una guarda de regresión; la evidencia de que falla por el motivo esperado es una mutación (que
   `ObtainProgressOverview` filtre por fuentes efectivas), anotada aquí. Verifica: `./gradlew :core:domain:check` en verde.
+  Evidencia: con `ObtainProgressOverview` filtrando temporalmente por `ObtainEffectiveSources` (y la base excluida en el
+  `FakeSourceFilterRepository` cableado), el test falla en la aserción `totalAvailable shouldBe 10`; mutación revertida.
 
 ## 6. Contenido: paquete de depuración (sesión principal, sin `tdd-implementer`)
 

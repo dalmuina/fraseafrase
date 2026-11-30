@@ -5,11 +5,13 @@ import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogPhrase
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.catalog.ObtainUnlockedSources
 import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.practice.ActiveBatch
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeSnapshot
 import com.dalmuina.fraseafrase.core.domain.purchases.Entitlements
 import com.dalmuina.fraseafrase.core.domain.purchases.PackId
+import com.dalmuina.fraseafrase.core.domain.settings.ObtainEffectiveSources
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainUserSettings
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
@@ -21,6 +23,7 @@ import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
 import com.dalmuina.fraseafrase.core.testing.FakeEntitlementRepository
 import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
+import com.dalmuina.fraseafrase.core.testing.FakeSourceFilterRepository
 import com.dalmuina.fraseafrase.core.testing.aCatalogPhrase
 import com.dalmuina.fraseafrase.core.testing.aPhraseProgress
 import com.dalmuina.fraseafrase.core.testing.anObtainUnlockedCatalogPhrases
@@ -264,5 +267,24 @@ class ObtainProgressOverviewTest {
         val available = result.shouldBeInstanceOf<ProgressOverviewResult.Available>()
         available.totalAvailable shouldBe 10
         available.byLevel[Level(2)] shouldBe 1
+    }
+
+    // Scenario: El filtro de fuentes no cambia el progreso (spec: progress-overview)
+    @Test
+    fun `given the base excluded from the source filter when opening progress then it still counts`() = runTest {
+        // Given: p1 unlocked and the base excluded, so only p1 is effective
+        val entitlements = Entitlements(unlocked = setOf(packId), pending = emptySet())
+        val obtainEffectiveSources = ObtainEffectiveSources(
+            obtainUnlockedSources = ObtainUnlockedSources(FakeEntitlementRepository(entitlements)),
+            sourceFilterRepository = FakeSourceFilterRepository(setOf(PhraseSource.Base)),
+        )
+        obtainEffectiveSources() shouldBe setOf<PhraseSource>(PhraseSource.Pack(packId))
+
+        // When
+        val result = useCase(packPractice(), packCatalog, entitlements = entitlements).invoke(targetLocale)
+
+        // Then
+        val available = result.shouldBeInstanceOf<ProgressOverviewResult.Available>()
+        available.totalAvailable shouldBe 10
     }
 }
