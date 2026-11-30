@@ -7,7 +7,6 @@ import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
-import com.dalmuina.fraseafrase.core.domain.spacedrepetition.ComposeNextBatch
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseProgress
@@ -17,6 +16,7 @@ import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
 import com.dalmuina.fraseafrase.core.testing.aCatalogPhrase
 import com.dalmuina.fraseafrase.core.testing.aPhraseProgress
+import com.dalmuina.fraseafrase.core.testing.anObtainActiveBatch
 import com.dalmuina.fraseafrase.core.testing.anObtainCatalogPhrases
 import io.kotest.assertions.throwables.shouldThrow
 import io.kotest.matchers.shouldBe
@@ -37,14 +37,10 @@ class ObtainPracticeSessionTest {
         catalog: CatalogLoadResult,
         settings: UserSettings = UserSettings.DEFAULT,
     ) = ObtainPracticeSession(
-        obtainActiveBatch = ObtainActiveBatch(
-            settingsRepository = FakeSettingsRepository(settings),
+        obtainActiveBatch = anObtainActiveBatch(
             practiceRepository = practice,
-            regenerateActiveBatchForLevel = RegenerateActiveBatchForLevel(
-                practiceRepository = practice,
-                composeNextBatch = ComposeNextBatch(),
-                obtainCatalogPhrases = obtainCatalogPhrases(catalog),
-            ),
+            catalogRepository = FakeCatalogRepository(catalog),
+            settingsRepository = FakeSettingsRepository(settings),
         ),
         obtainCatalogPhrases = obtainCatalogPhrases(catalog),
         practiceRepository = practice,

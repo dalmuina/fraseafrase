@@ -3,21 +3,19 @@ package com.dalmuina.fraseafrase.core.data.practice
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
-import com.dalmuina.fraseafrase.core.domain.practice.ObtainActiveBatch
 import com.dalmuina.fraseafrase.core.domain.practice.ObtainPracticeSession
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeChange
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeRepository
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeSessionResult
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeSnapshot
-import com.dalmuina.fraseafrase.core.domain.practice.RegenerateActiveBatchForLevel
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
-import com.dalmuina.fraseafrase.core.domain.spacedrepetition.ComposeNextBatch
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
 import com.dalmuina.fraseafrase.core.testing.aCatalogPhrase
 import com.dalmuina.fraseafrase.core.testing.aPhraseProgress
+import com.dalmuina.fraseafrase.core.testing.anObtainActiveBatch
 import com.dalmuina.fraseafrase.core.testing.anObtainCatalogPhrases
 import io.kotest.assertions.assertSoftly
 import io.kotest.matchers.collections.shouldContainAll
@@ -59,18 +57,14 @@ class ConcurrentObtainPracticeSessionTest {
     }
 
     private fun obtainPracticeSession(repository: PracticeRepository): ObtainPracticeSession {
-        val obtainCatalogPhrases = anObtainCatalogPhrases(FakeCatalogRepository(catalog, targetLocale = ptPt))
+        val catalogRepository = FakeCatalogRepository(catalog, targetLocale = ptPt)
         return ObtainPracticeSession(
-            obtainActiveBatch = ObtainActiveBatch(
-                settingsRepository = FakeSettingsRepository(UserSettings(CefrLevel.A1, BatchSize(10))),
+            obtainActiveBatch = anObtainActiveBatch(
                 practiceRepository = repository,
-                regenerateActiveBatchForLevel = RegenerateActiveBatchForLevel(
-                    practiceRepository = repository,
-                    composeNextBatch = ComposeNextBatch(),
-                    obtainCatalogPhrases = obtainCatalogPhrases,
-                ),
+                catalogRepository = catalogRepository,
+                settingsRepository = FakeSettingsRepository(UserSettings(CefrLevel.A1, BatchSize(10))),
             ),
-            obtainCatalogPhrases = obtainCatalogPhrases,
+            obtainCatalogPhrases = anObtainCatalogPhrases(catalogRepository),
             practiceRepository = repository,
         )
     }

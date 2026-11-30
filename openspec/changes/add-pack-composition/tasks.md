@@ -62,27 +62,27 @@
 > Nota: cambia constructores de casos de uso usados por tests de `:core:data` y fixtures de `:feature:session`; se
 > adaptan con los constructores `aGenerateSession(...)` y `anObtainActiveBatch(...)` de `:core:testing` (D6).
 
-- [ ] 3.1 Test rojo `settings/ObtainEffectiveSourcesTest.kt` con `FakeEntitlementRepository` y
+- [x] 3.1 Test rojo `settings/ObtainEffectiveSourcesTest.kt` con `FakeEntitlementRepository` y
   `FakeSourceFilterRepository`. Escenarios: PS "Sin exclusiones son todas las desbloqueadas", "Una fuente excluida queda
   fuera", "Excluirlas todas equivale a no excluir ninguna", "Un paquete excluido sin derecho se ignora", "Un paquete
   recién desbloqueado entra activo". Verifica: no compila porque no existe el caso de uso.
-- [ ] 3.2 Implementar `ObtainEffectiveSources` (D4). Verifica: 3.1 en verde.
-- [ ] 3.3 Tests rojos en `GenerateSessionTest.kt` y `RegenerateActiveBatchForLevelTest.kt`. Escenarios: PB "Una frase de
+- [x] 3.2 Implementar `ObtainEffectiveSources` (D4). Verifica: 3.1 en verde.
+- [x] 3.3 Tests rojos en `GenerateSessionTest.kt` y `RegenerateActiveBatchForLevelTest.kt`. Escenarios: PB "Una frase de
   un paquete bloqueado no entra", "Una pendiente de un paquete bloqueado no entra", "Una frase de una fuente excluida no
   entra", "Las nuevas de un paquete desbloqueado entran después de las de la base", "El progreso de un paquete
   reembolsado no se borra", "Al recuperar el derecho la frase vuelve con su progreso"; PP "Generar sesión registra sus
   fuentes efectivas". Verifica: fallan porque entran frases de `p1` o lanza `requireConsistentInputs` con progreso de
   un paquete bloqueado.
-- [ ] 3.4 Implementar D6: `GenerateSession` y `RegenerateActiveBatchForLevel` (parámetro `sources`) usan
+- [x] 3.4 Implementar D6: `GenerateSession` y `RegenerateActiveBatchForLevel` (parámetro `sources`) usan
   `ObtainUnlockedCatalogPhrases` filtrado por fuentes; `composeNextBatchInto` filtra el progreso de entrada; añadir
   `aGenerateSession(...)` y `anObtainActiveBatch(...)` a `:core:testing` y adaptar los tests de `:core:data` y
   `:feature:session`, incluido `PracticeSessionRouteTest.kt` (`androidTest`), que construye los casos de uso a mano.
   Verifica: 3.3 en verde y `./gradlew :feature:session:compileDebugAndroidTestKotlin` sin errores.
-- [ ] 3.5 Tests rojos en `ObtainActiveBatchTest.kt`. Escenarios: PP "Desbloquear un paquete recompone la tanda", "Perder
+- [x] 3.5 Tests rojos en `ObtainActiveBatchTest.kt`. Escenarios: PP "Desbloquear un paquete recompone la tanda", "Perder
   el derecho de un paquete recompone la tanda sin sus frases", "Cambiar el filtro de fuentes recompone la tanda", "Un
   filtro que no cambia las fuentes efectivas no recompone"; y "Sin ajustes aplicados registrados todavía no se
   recompone" y "El primer uso registra sus ajustes aplicados" registran también las fuentes efectivas. Verifica: fallan porque solo compara CEFR y N.
-- [ ] 3.6 `ObtainActiveBatch` compara `AppliedSettings(settings, obtainEffectiveSources())` y pasa las fuentes a
+- [x] 3.6 `ObtainActiveBatch` compara `AppliedSettings(settings, obtainEffectiveSources())` y pasa las fuentes a
   `RegenerateActiveBatchForLevel` (D5). Verifica: `./gradlew :core:domain:check :core:data:check
   :feature:session:check` en verde.
 
