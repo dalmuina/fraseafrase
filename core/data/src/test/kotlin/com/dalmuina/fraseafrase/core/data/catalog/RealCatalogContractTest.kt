@@ -28,8 +28,12 @@ class RealCatalogContractTest {
 
     private fun currentIdsOf(targetLocale: String) = currentPhrasesOf(targetLocale).map { it.id.value }
 
-    private fun registryOf(name: String) =
-        File("src/test/resources/catalog/$name.txt").readLines().filter(String::isNotBlank).toSet()
+    private fun registryLinesOf(name: String) =
+        File("src/test/resources/catalog/$name.txt").readLines().filter(String::isNotBlank)
+
+    private fun blocks() = BlockRegistry.parse(registryLinesOf("blocks")).blocks
+
+    private fun topics() = registryLinesOf("topics").toSet()
 
     // Scenario: Versión del esquema (spec: phrase-catalog) — cada idioma destino empaquetado carga por separado
     @ParameterizedTest
@@ -52,7 +56,7 @@ class RealCatalogContractTest {
         val ids = currentIdsOf(targetLocale)
 
         // When
-        val violations = CatalogContract.idFormatViolations(ids, registryOf("blocks"), registryOf("topics"))
+        val violations = CatalogContract.idFormatViolations(ids, blocks(), topics())
 
         // Then
         violations.shouldBeEmpty()

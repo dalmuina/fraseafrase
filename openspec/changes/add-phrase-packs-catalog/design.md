@@ -169,7 +169,8 @@ solo lo usa el contrato de D7.
 Son funciones puras y cada una devuelve las violaciones; una lista o un mapa vacío significa que el contrato se cumple:
 
 - `registryViolations(packs: List<PackRegistryEntry>, blocks: Set<String>): List<RegistryViolation>`.
-  - `RegistryViolation(subject: String, reason: RegistryViolationReason)`, donde `subject` es el id de paquete, el bloque
+  - `RegistryViolation(subject: String, reason: RegistryViolationReason, related: List<String> = emptyList())`, donde
+    `related` lleva la otra parte (el bloque desconocido o los paquetes en conflicto) y `subject` es el id de paquete, el bloque
     o el `productId` según el motivo.
   - Motivos: `UNKNOWN_BLOCK`, `SHARED_BLOCK`, `BASE_BLOCK`, `DUPLICATE_PACK_ID`, `DUPLICATE_PRODUCT_ID`.
 - `unregisteredPackDirs(dirs: Set<String>, packs: List<PackRegistryEntry>): List<String>`: los directorios de

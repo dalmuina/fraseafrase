@@ -154,6 +154,218 @@ class CatalogContractTest {
         CatalogContract.birthLabelMismatches(listOf(phrase), released = setOf("0000-a1-saludos-001")).shouldBeEmpty()
     }
 
+    // Scenario: El registro de bloques reserva 9000 para depuración (spec: phrase-catalog) - parsing
+    @Test
+    fun `given a block registry with a debug line when parsing then debug blocks are separated`() {
+        // Given
+        val lines = listOf("0000", "9000 debug", "")
+
+        // When
+        val registry = BlockRegistry.parse(lines)
+
+        // Then
+        registry.blocks shouldBe setOf("0000", "9000")
+        registry.debugBlocks shouldBe setOf("9000")
+    }
+
+    // Scenario: Un registro que no se puede interpretar incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a registry that is not valid json when checking the contract then it is unreadable`() {
+        // Given
+        val text = "[{ not json"
+
+        // When / Then
+        CatalogContract.isUnreadableRegistry(text, PackRegistryJson.parse(text)) shouldBe true
+    }
+
+    // Scenario: Un registro que no se puede interpretar incumple el contrato (spec: phrase-catalog) - empty is valid
+    @Test
+    fun `given an empty registry with whitespace when checking the contract then it is readable`() {
+        // Given
+        val text = " [\n] \n"
+
+        // When / Then
+        CatalogContract.isUnreadableRegistry(text, PackRegistryJson.parse(text)) shouldBe false
+    }
+
+    // Scenario: Un directorio de paquete sin registrar incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a pack directory missing in the registry when checking the contract then it is reported`() {
+        // Given
+        val packs = listOf(pack("p1", "1000"))
+
+        // When / Then
+        CatalogContract.unregisteredPackDirs(setOf("p1", "p9"), packs) shouldContainExactly listOf("p9")
+    }
+
+    // Scenario: Un registro correcto cumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a correct registry when checking the contract then there are no violations`() {
+        // Given
+        val packs = listOf(pack("p1", "1000"), pack("p2", "2000"))
+
+        // When / Then
+        CatalogContract.registryViolations(packs, setOf("0000", "1000", "2000")).shouldBeEmpty()
+    }
+
+    // Scenario: Un bloque sin registrar incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a pack with an unregistered block when checking the contract then pack and block are reported`() {
+        // Given
+        val packs = listOf(pack("p1", "1000", "1001"))
+
+        // When / Then
+        CatalogContract.registryViolations(packs, setOf("0000", "1000")) shouldContainExactly
+            listOf(RegistryViolation("p1", RegistryViolationReason.UNKNOWN_BLOCK, listOf("1001")))
+    }
+
+    // Scenario: Un bloque en dos paquetes incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a block in two packs when checking the contract then it is reported as shared by both`() {
+        // Given
+        val packs = listOf(pack("p1", "1000"), pack("p2", "1000"))
+
+        // When / Then
+        CatalogContract.registryViolations(packs, setOf("0000", "1000")) shouldContainExactly
+            listOf(RegistryViolation("1000", RegistryViolationReason.SHARED_BLOCK, listOf("p1", "p2")))
+    }
+
+    // Scenario: Un paquete con el bloque de la base incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a pack using the base block when checking the contract then the pack is reported`() {
+        // Given
+        val packs = listOf(pack("p1", "0000"))
+
+        // When / Then
+        CatalogContract.registryViolations(packs, setOf("0000")) shouldContainExactly
+            listOf(RegistryViolation("p1", RegistryViolationReason.BASE_BLOCK))
+    }
+
+    // Scenario: Un id de paquete repetido incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given two packs with the same id when checking the contract then the id is reported as duplicate`() {
+        // Given
+        val packs = listOf(pack("p1", "1000", productId = "one"), pack("p1", "2000", productId = "two"))
+
+        // When / Then
+        CatalogContract.registryViolations(packs, setOf("0000", "1000", "2000")) shouldContainExactly
+            listOf(RegistryViolation("p1", RegistryViolationReason.DUPLICATE_PACK_ID))
+    }
+
+    // Scenario: Un productId repetido incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given two packs with the same product id when checking the contract then it is reported as duplicate`() {
+        // Given
+        val packs = listOf(pack("p1", "1000", productId = "pack_one"), pack("p2", "2000", productId = "pack_one"))
+
+        // When / Then
+        CatalogContract.registryViolations(packs, setOf("0000", "1000", "2000")) shouldContainExactly
+            listOf(RegistryViolation("pack_one", RegistryViolationReason.DUPLICATE_PRODUCT_ID, listOf("p1", "p2")))
+    }
+
+    // Scenario: Un documento de paquete con solo sus bloques cumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a pack document with only its blocks when checking document blocks then no id is reported`() {
+        // Given
+        val ids = listOf("1000-a1-saludos-001", "1001-a1-saludos-001")
+
+        // When / Then
+        CatalogContract.foreignBlockIds(ids, setOf("1000", "1001")).shouldBeEmpty()
+    }
+
+    // Scenario: Un documento de paquete con un bloque ajeno incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a pack document with a foreign block when checking document blocks then its id is reported`() {
+        // Given
+        val ids = listOf("1000-a1-saludos-001", "2000-a1-saludos-001")
+
+        // When / Then
+        CatalogContract.foreignBlockIds(ids, setOf("1000")) shouldContainExactly listOf("2000-a1-saludos-001")
+    }
+
+    // Scenario: Un documento de la base con un bloque de paquete incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a base document with a pack block when checking document blocks then its id is reported`() {
+        // Given
+        val ids = listOf("0000-a1-saludos-001", "1000-a1-saludos-001")
+
+        // When / Then
+        CatalogContract.foreignBlockIds(ids, setOf("0000")) shouldContainExactly listOf("1000-a1-saludos-001")
+    }
+
+    // Scenario: Un paquete con los idiomas de la base cumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a pack with the base locales when checking pack locales then there are no differences`() {
+        // Given
+        val base = setOf("pt-PT", "es-ES")
+
+        // When / Then
+        CatalogContract.packLocaleMismatches(base, mapOf("p1" to setOf("pt-PT", "es-ES"))).shouldBeEmpty()
+    }
+
+    // Scenario: Un paquete al que le falta un idioma incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a pack missing a locale when checking pack locales then the missing one is reported`() {
+        // Given
+        val base = setOf("pt-PT", "es-ES")
+
+        // When
+        val mismatches = CatalogContract.packLocaleMismatches(base, mapOf("p1" to setOf("pt-PT")))
+
+        // Then
+        mismatches shouldBe mapOf("p1" to LocaleMismatch(missing = listOf("es-ES"), extra = emptyList()))
+    }
+
+    // Scenario: Un paquete con un idioma de más incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a pack with an extra locale when checking pack locales then the extra one is reported`() {
+        // Given
+        val base = setOf("pt-PT")
+
+        // When
+        val mismatches = CatalogContract.packLocaleMismatches(base, mapOf("p1" to setOf("pt-PT", "it-IT")))
+
+        // Then
+        mismatches shouldBe mapOf("p1" to LocaleMismatch(missing = emptyList(), extra = listOf("it-IT")))
+    }
+
+    // Scenario: Un paquete del registro principal con bloque de depuración incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a main registry pack with a debug block when checking debug blocks then the pack is reported`() {
+        // Given
+        val packs = listOf(pack("d1", "9000"))
+
+        // When / Then
+        CatalogContract.debugBlockViolations(packs, emptyList(), setOf("9000")) shouldContainExactly listOf("d1")
+    }
+
+    // Scenario: Un id de publicación con bloque de depuración incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a release id with a debug block when checking debug blocks then the id is reported`() {
+        // Given
+        val ids = listOf("0000-a1-saludos-001", "9000-a1-saludos-001")
+
+        // When / Then
+        CatalogContract.debugBlockViolations(listOf(pack("p1", "1000")), ids, setOf("9000")) shouldContainExactly
+            listOf("9000-a1-saludos-001")
+    }
+
+    // Scenario: Cada fuente se compara solo consigo misma (spec: phrase-catalog, Ids paralelos)
+    @Test
+    fun `given base and pack with different ids when checking parallel ids per source then both pass`() {
+        // Given
+        val sources = listOf(
+            mapOf("pt-PT" to listOf("A", "B"), "es-ES" to listOf("A", "B")),
+            mapOf("pt-PT" to listOf("P"), "es-ES" to listOf("P")),
+        )
+
+        // When / Then
+        sources.forEach { docs -> CatalogContract.parallelIdMismatches(docs).shouldBeEmpty() }
+    }
+
+    private fun pack(id: String, vararg blocks: String, productId: String = "product_$id") =
+        PackRegistryEntry(id, blocks.toList(), productId, nameKey = "name", descriptionKey = "description")
+
     private fun formatViolationsOf(id: String) =
         CatalogContract.idFormatViolations(listOf(id), blocks = setOf("0000"), topics = setOf("saludos"))
 

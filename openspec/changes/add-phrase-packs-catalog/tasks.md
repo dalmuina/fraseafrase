@@ -80,16 +80,16 @@
 
 ## 5. Contratos puros (`:core:data`, source set de test)
 
-- [ ] 5.1 Test rojo en `CatalogContractTest.kt` (D6): `BlockRegistry.parse` separa `blocks` (incluye los de depuración) y
+- [x] 5.1 Test rojo en `CatalogContractTest.kt` (D6): `BlockRegistry.parse` separa `blocks` (incluye los de depuración) y
   `debugBlocks` en líneas `0000` y `9000 debug`. Escenario: PC "El registro de bloques reserva 9000 para depuración" (parte
   de parseo). Verifica: falla porque no existe `BlockRegistry`.
-- [ ] 5.2 Implementar `BlockRegistry` y hacer que `RealCatalogContractTest` lea `blocks.txt` con
+- [x] 5.2 Implementar `BlockRegistry` y hacer que `RealCatalogContractTest` lea `blocks.txt` con
   `BlockRegistry.parse(...).blocks`. Verifica: 5.1 en verde y `RealCatalogContractTest` sigue en verde.
-- [ ] 5.3 Test rojo de `registryViolations`, `unregisteredPackDirs` e `isUnreadableRegistry` (D7). Cubre todos los
+- [x] 5.3 Test rojo de `registryViolations`, `unregisteredPackDirs` e `isUnreadableRegistry` (D7). Cubre todos los
   escenarios de PC "Contrato del registro de paquetes" salvo "El registro empaquetado cumple el contrato". Verifica: falla
   porque no existen las funciones.
-- [ ] 5.4 Implementar las tres funciones en `CatalogContract`. Verifica: 5.3 en verde.
-- [ ] 5.5 Test rojo de `foreignBlockIds`, `packLocaleMismatches` y `debugBlockViolations` (D7), con los escenarios de
+- [x] 5.4 Implementar las tres funciones en `CatalogContract`. Verifica: 5.3 en verde.
+- [x] 5.5 Test rojo de `foreignBlockIds`, `packLocaleMismatches` y `debugBlockViolations` (D7), con los escenarios de
   muestra de estos requisitos PC:
   - "Cada documento contiene solo bloques de su fuente"
   - "Un documento de cada paquete por cada idioma de la base"
@@ -97,7 +97,7 @@
 
   También "Cada fuente se compara solo consigo misma" con `parallelIdMismatches` por fuente. Verifica: falla porque no
   existen las funciones.
-- [ ] 5.6 Implementar las tres funciones. Verifica: `./gradlew :core:data:check` en verde.
+- [x] 5.6 Implementar las tres funciones. Verifica: `./gradlew :core:data:check` en verde.
 
 ## 6. Contenido (sesión principal, sin TDD)
 
