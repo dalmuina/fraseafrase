@@ -127,8 +127,9 @@ la única fuente efectiva. Los paquetes pendientes, sin derecho o fuera del regi
 
 ### Requirement: Activar y desactivar una fuente
 
-Activar una fuente MUST quitarla de las exclusiones y desactivarla MUST añadirla. Desactivar la única fuente efectiva
-MUST rechazarse sin cambiar el filtro.
+Activar una fuente MUST quitarla de las exclusiones y desactivarla MUST añadirla. Al desactivar, las demás fuentes
+efectivas MUST dejar de estar excluidas, de modo que sigan siendo efectivas; las exclusiones de fuentes no efectivas se
+conservan. Desactivar la única fuente efectiva MUST rechazarse sin cambiar el filtro.
 
 #### Scenario: Desactivar una fuente la excluye
 
@@ -147,3 +148,9 @@ MUST rechazarse sin cambiar el filtro.
 - **GIVEN** la base y `p1` desbloqueadas y la base excluida
 - **WHEN** se desactiva `p1`
 - **THEN** el resultado es un rechazo y el filtro sigue excluyendo solo la base
+
+#### Scenario: Desactivar cuando estaban todas excluidas
+
+- **GIVEN** la base y `p1` desbloqueadas, la base y `p1` excluidas y `p2` sin derecho
+- **WHEN** se desactiva la base
+- **THEN** el filtro excluye solo la base y las fuentes efectivas son solo `p1`

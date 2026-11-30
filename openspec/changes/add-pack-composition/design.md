@@ -138,8 +138,10 @@ sealed interface SetSourceResult { data object Applied; data object RejectedLast
 - `ObtainSourceFilter`: la base (`packName = null`) y los paquetes del registro (`PackRepository.packs()`, en su orden)
   que están desbloqueados. `isActive = source in effective`; `canDeactivate = !(isActive && effective.size == 1)`.
 - `SetSourceActive(source, active)`: activar quita de `excluded`; desactivar comprueba antes que no deja vacías las
-  fuentes efectivas (si las dejaría, `RejectedLastActiveSource` sin guardar). La interfaz ya deshabilita ese
-  interruptor; el rechazo cubre la carrera.
+  fuentes efectivas (si las dejaría, `RejectedLastActiveSource` sin guardar) y guarda
+  `(excluded − effective) + source`. La resta cubre el fallback de D4: con todas las desbloqueadas excluidas, añadir
+  `source` sin más no cambiaría nada. Fuera del fallback `effective` no está en `excluded`, así que equivale a
+  `excluded + source`. La interfaz ya deshabilita ese interruptor; el rechazo cubre la carrera.
 - Puerto nuevo `PackRepository` (`:core:domain`, paquete `purchases`): `suspend fun packs(): List<Pack>` con
   `Pack(id: PackId, name: String)`. Una fuente: los assets del registro → `AssetPackDataSource` en `:core:data`
   (`catalog/`). Lee el registro con la misma `PackRegistryJson.merge` que la siembra y resuelve `nameKey` con un

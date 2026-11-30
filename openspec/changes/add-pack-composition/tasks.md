@@ -118,6 +118,13 @@
   Evidencia: con `ObtainProgressOverview` filtrando temporalmente por `ObtainEffectiveSources` (y la base excluida en el
   `FakeSourceFilterRepository` cableado), el test falla en la aserción `totalAvailable shouldBe 10`; mutación revertida.
 
+## 5b. Desactivar con todas las fuentes excluidas (`:core:domain`)
+
+- [ ] 5.6 Test rojo en `settings/SetSourceActiveTest.kt`. Escenario: PS "Desactivar cuando estaban todas excluidas".
+  Verifica: falla porque el filtro sigue excluyendo la base y `p1`.
+- [ ] 5.7 Guardar `(excluded − effective) + source` al desactivar en `SetSourceActive` (D7). Verifica: 5.6 en verde y
+  `./gradlew :core:domain:check` en verde.
+
 ## 6. Contenido: paquete de depuración (sesión principal, sin `tdd-implementer`)
 
 > Sin TDD: es contenido. No se leen enteros los assets de la base; se generan con un script desde los ids.
