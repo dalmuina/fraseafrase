@@ -108,7 +108,7 @@ class RoomCatalogDataSourceTest {
         // Given: it-IT con filas borradas a mano para detectar si se vuelve a sembrar
         val database = inMemoryCatalogDatabase()
         source(database) { threeLanguages() }.phrases(ptPt, esEs)
-        database.catalogDao().deletePhrasesForTargetLocale("it-IT")
+        database.catalogDao().deletePhrasesFor("base", "it-IT")
 
         // When
         val result = source(database) {
@@ -131,7 +131,7 @@ class RoomCatalogDataSourceTest {
         // Given
         val database = inMemoryCatalogDatabase()
         source(database) { threeLanguages() }.phrases(ptPt, esEs)
-        database.catalogDao().deletePhrasesForTargetLocale("pt-PT")
+        database.catalogDao().deletePhrasesFor("base", "pt-PT")
 
         // When
         val result = source(database) { threeLanguages() }.phrases(ptPt, esEs)

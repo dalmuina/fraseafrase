@@ -12,6 +12,8 @@ class CatalogDatabaseTest {
 
     private fun phrase(id: String, targetLocale: String = "pt-PT", target: String = "Bom dia") =
         CatalogPhraseEntity(
+            catalogSource = "base",
+            catalogSourceOrder = 0,
             id = id,
             targetLocale = targetLocale,
             position = 0,
@@ -26,11 +28,26 @@ class CatalogDatabaseTest {
         val dao = inMemoryCatalogDatabase().catalogDao()
 
         // When
-        dao.upsertSeedVersion(CatalogSeedVersionEntity(targetLocale = "pt-PT", contentHash = "first"))
-        dao.upsertSeedVersion(CatalogSeedVersionEntity(targetLocale = "pt-PT", contentHash = "second"))
+        dao.upsertSeedVersion(CatalogSeedVersionEntity("base", "pt-PT", contentHash = "first"))
+        dao.upsertSeedVersion(CatalogSeedVersionEntity("base", "pt-PT", contentHash = "second"))
 
         // Then
-        dao.seedVersionFor("pt-PT")?.contentHash shouldBe "second"
+        dao.seedVersionFor("base", "pt-PT")?.contentHash shouldBe "second"
+    }
+
+    // Requirement: Persistencia y resembrado del catálogo en Room - huella por (fuente, idioma)
+    @Test
+    fun `given content hashes of two sources of one locale when querying then each is independent`() = runTest {
+        // Given
+        val dao = inMemoryCatalogDatabase().catalogDao()
+
+        // When
+        dao.upsertSeedVersion(CatalogSeedVersionEntity("base", targetLocale = "pt-PT", contentHash = "base-hash"))
+        dao.upsertSeedVersion(CatalogSeedVersionEntity("p1", targetLocale = "pt-PT", contentHash = "p1-hash"))
+
+        // Then
+        dao.seedVersionFor("base", "pt-PT")?.contentHash shouldBe "base-hash"
+        dao.seedVersionFor("p1", "pt-PT")?.contentHash shouldBe "p1-hash"
     }
 
     // Scenario: PK de catalog_phrase es (id, target_locale)

@@ -21,7 +21,7 @@
 
 ## 2. `catalog.db` v2: fuente y orden (`:core:data`)
 
-- [ ] 2.1 Test rojo en `CatalogDaoTest.kt` y `CatalogDatabaseTest.kt` (D3). Casos:
+- [x] 2.1 Test rojo en `CatalogDaoTest.kt` y `CatalogDatabaseTest.kt` (D3). Casos:
   - `deletePhrasesFor(catalogSource, locale)` borra solo esa fuente y conserva otra fuente del mismo idioma.
   - `phrasesFor` ordena por `catalog_source_order` y `position`.
   - `phrasesFor` sigue devolviendo como origen el `target` del otro idioma, no la fuente de catálogo.
@@ -30,7 +30,7 @@
   - `updateSourceOrder` cambia el orden de todas las filas de una fuente.
 
   Adapta los tests existentes a las nuevas columnas. Verifica: no compila o falla porque faltan columnas o métodos.
-- [ ] 2.2 Implementar `catalog_source`/`catalog_source_order` (D3, prefijo `catalog_` para no chocar con el alias `source`), el
+- [x] 2.2 Implementar `catalog_source`/`catalog_source_order` (D3, prefijo `catalog_` para no chocar con el alias `source`), el
   índice, la PK (`catalog_source`, `target_locale`) de `catalog_seed_version`, los
   métodos del DAO y `version = 2`, y exportar `core/data/schemas/.../CatalogDatabase/2.json`. En `RoomCatalogDataSource`,
   solo el cambio mínimo para compilar: todos los documentos como `base`, orden 0. Verifica: 2.1 en verde y

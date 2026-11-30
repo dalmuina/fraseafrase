@@ -17,8 +17,14 @@ internal fun CatalogPhraseWithSource.toDomain(): CatalogPhrase = CatalogPhrase(
     source = source,
 )
 
-internal fun TargetPhrase.toEntity(position: Int): CatalogPhraseEntity = CatalogPhraseEntity(
+internal fun TargetPhrase.toEntity(
+    catalogSource: String,
+    catalogSourceOrder: Int,
+    position: Int,
+): CatalogPhraseEntity = CatalogPhraseEntity(
     id = id.value,
+    catalogSource = catalogSource,
+    catalogSourceOrder = catalogSourceOrder,
     targetLocale = targetLocale.value,
     position = position,
     level = level.name,

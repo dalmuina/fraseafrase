@@ -75,7 +75,8 @@ class RoomCatalogDataSource internal constructor(
     private suspend fun seedDocument(text: String) {
         val header = CatalogJson.headerOf(text) ?: return
         val contentHash = sha256Of(text)
-        if (database.catalogDao().seedVersionFor(header.targetLocale)?.contentHash == contentHash) return
+        val stored = database.catalogDao().seedVersionFor(BASE_CATALOG_SOURCE, header.targetLocale)
+        if (stored?.contentHash == contentHash) return
         val parsed = CatalogJson.parsePhrases(text)
         if (parsed is CatalogParseResult.PhrasesParsed) replaceLanguage(header.targetLocale, contentHash, parsed)
     }
@@ -85,13 +86,15 @@ class RoomCatalogDataSource internal constructor(
         contentHash: String,
         parsed: CatalogParseResult.PhrasesParsed,
     ) {
-        val entities = parsed.phrases.mapIndexed { position, phrase -> phrase.toEntity(position) }
+        val entities = parsed.phrases.mapIndexed { position, phrase ->
+            phrase.toEntity(BASE_CATALOG_SOURCE, BASE_SOURCE_ORDER, position)
+        }
         database.useWriterConnection { transactor ->
             transactor.immediateTransaction {
-                database.catalogDao().deletePhrasesForTargetLocale(targetLocale)
+                database.catalogDao().deletePhrasesFor(BASE_CATALOG_SOURCE, targetLocale)
                 database.catalogDao().insertPhrases(entities)
                 database.catalogDao().upsertSeedVersion(
-                    CatalogSeedVersionEntity(targetLocale = targetLocale, contentHash = contentHash),
+                    CatalogSeedVersionEntity(BASE_CATALOG_SOURCE, targetLocale, contentHash),
                 )
             }
         }
@@ -101,6 +104,7 @@ class RoomCatalogDataSource internal constructor(
         const val ASSETS_DIR = "catalog"
         const val HASH_ALGORITHM = "SHA-256"
         const val HEX_RADIX = 16
+        const val BASE_SOURCE_ORDER = 0
 
         /** Huella en hexadecimal del texto de un documento. */
         fun sha256Of(text: String): String =
