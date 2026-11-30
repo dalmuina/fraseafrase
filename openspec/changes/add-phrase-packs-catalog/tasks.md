@@ -157,7 +157,7 @@
 
 ## 9. Verificación final (sesión principal)
 
-- [ ] 9.1 Ejecutar `./gradlew check` (tests, ktlint, detekt y lint) y `./gradlew koverVerify`. Verifica: los dos en verde.
+- [x] 9.1 Ejecutar `./gradlew check` (tests, ktlint, detekt y lint) y `./gradlew koverVerify`. Verifica: los dos en verde.
 
 ## Workflow follow-up
 
