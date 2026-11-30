@@ -164,6 +164,10 @@ dependencies {
     // Test de arquitectura (ADR-0010): solo testImplementation, nunca se expone a otros módulos (design.md D2).
     testImplementation(libs.konsist)
 
+    // Foreground reconciliation test (add-mock-purchases design.md D5): TestLifecycleOwner and the repository fake.
+    testImplementation(libs.androidx.lifecycle.runtime.testing)
+    testImplementation(projects.core.testing)
+
     // Tests de cableado de Hilt (design.md D1 a D3): grafo de producción real, sin módulos de prueba.
     androidTestImplementation(libs.hilt.android.testing)
     kspAndroidTest(libs.hilt.compiler)

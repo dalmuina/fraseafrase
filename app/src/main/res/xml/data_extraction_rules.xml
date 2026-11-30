@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-    Android 12 y superior: copia en la nube y transferencia entre dispositivos.
-    Solo exclusiones (sin include) para que el progreso y los ajustes sigan entrando en la copia.
-    El catálogo se regenera desde los assets, así que no se copia.
+    Android 12 and above: cloud backup and device-to-device transfer.
+    Exclusions only (no include), so that progress and settings are still backed up.
+    The catalog is rebuilt from the assets, so it is not backed up.
+    The simulated purchase store (debug builds only) can be recreated, so it is not backed up either.
 -->
 <data-extraction-rules>
     <cloud-backup>
@@ -10,11 +11,13 @@
         <exclude domain="database" path="catalog.db-wal" />
         <exclude domain="database" path="catalog.db-shm" />
         <exclude domain="database" path="catalog.db-journal" />
+        <exclude domain="file" path="datastore/simulated_purchases.preferences_pb" />
     </cloud-backup>
     <device-transfer>
         <exclude domain="database" path="catalog.db" />
         <exclude domain="database" path="catalog.db-wal" />
         <exclude domain="database" path="catalog.db-shm" />
         <exclude domain="database" path="catalog.db-journal" />
+        <exclude domain="file" path="datastore/simulated_purchases.preferences_pb" />
     </device-transfer>
 </data-extraction-rules>

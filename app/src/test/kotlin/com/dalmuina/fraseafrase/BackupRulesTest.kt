@@ -1,6 +1,8 @@
 package com.dalmuina.fraseafrase
 
 import io.kotest.assertions.withClue
+import io.kotest.matchers.collections.shouldContain
+import io.kotest.matchers.collections.shouldContainAll
 import io.kotest.matchers.shouldBe
 import org.junit.jupiter.api.Test
 import org.w3c.dom.Document
@@ -8,7 +10,8 @@ import org.w3c.dom.Element
 import java.io.File
 import javax.xml.parsers.DocumentBuilderFactory
 
-// Scenarios from specs/data-backup (change configure-backup-rules), design D4.
+// Scenarios from specs/data-backup: change configure-backup-rules (design D4)
+// and change add-mock-purchases (design D7).
 // Unit tests run with the module directory (app/) as working directory, so paths are relative to it.
 private const val DATA_EXTRACTION_RULES = "src/main/res/xml/data_extraction_rules.xml"
 private const val BACKUP_RULES = "src/main/res/xml/backup_rules.xml"
@@ -22,7 +25,12 @@ private val expectedCatalogExclusions = listOf(
     Exclusion("database", "catalog.db-wal"),
     Exclusion("database", "catalog.db-shm"),
     Exclusion("database", "catalog.db-journal"),
-).sortedBy { it.path }
+)
+
+private val simulatedPurchasesExclusion = Exclusion("file", "datastore/simulated_purchases.preferences_pb")
+
+// The settings store itself, or the whole folder that holds it.
+private val settingsStorePaths = listOf("datastore/settings.preferences_pb", "datastore", "datastore/")
 
 private fun Exclusion.normalizedPath(): String = path.removePrefix("./")
 
@@ -69,7 +77,7 @@ class BackupRulesTest {
         val exclusions = cloudBackupExclusions()
 
         // Then
-        exclusions.sortedBy { it.path } shouldBe expectedCatalogExclusions
+        exclusions shouldContainAll expectedCatalogExclusions
     }
 
     // Scenario: "Transferencia entre dispositivos en Android 12 o superior" (spec: data-backup)
@@ -79,7 +87,7 @@ class BackupRulesTest {
         val exclusions = deviceTransferExclusions()
 
         // Then
-        exclusions.sortedBy { it.path } shouldBe expectedCatalogExclusions
+        exclusions shouldContainAll expectedCatalogExclusions
     }
 
     // Scenario: "Copia completa en Android 8 a 11" (spec: data-backup)
@@ -89,7 +97,7 @@ class BackupRulesTest {
         val exclusions = fullBackupExclusions()
 
         // Then
-        exclusions.sortedBy { it.path } shouldBe expectedCatalogExclusions
+        exclusions shouldContainAll expectedCatalogExclusions
     }
 
     // Scenario: "El manifiesto declara las reglas" (spec: data-backup)
@@ -121,7 +129,7 @@ class BackupRulesTest {
     fun `given the backup rules when searching exclusions of datastore then there are none`() {
         // Given / When
         val settingsExclusions = allExclusions().filter {
-            it.normalizedPath().startsWith("datastore") || it.coversWholeDomain("file")
+            (it.domain == "file" && it.normalizedPath() in settingsStorePaths) || it.coversWholeDomain("file")
         }
 
         // Then
@@ -137,5 +145,35 @@ class BackupRulesTest {
 
         // Then
         includeCount shouldBe 0
+    }
+
+    // Scenario: "Copia en la nube excluye las compras simuladas" (spec: data-backup)
+    @Test
+    fun `given the data extraction rules when reading cloud backup then simulated purchases are excluded`() {
+        // Given / When
+        val exclusions = cloudBackupExclusions()
+
+        // Then
+        exclusions shouldContain simulatedPurchasesExclusion
+    }
+
+    // Scenario: "Transferencia entre dispositivos excluye las compras simuladas" (spec: data-backup)
+    @Test
+    fun `given the data extraction rules when reading device transfer then simulated purchases are excluded`() {
+        // Given / When
+        val exclusions = deviceTransferExclusions()
+
+        // Then
+        exclusions shouldContain simulatedPurchasesExclusion
+    }
+
+    // Scenario: "Copia completa excluye las compras simuladas" (spec: data-backup)
+    @Test
+    fun `given the backup rules when reading full backup then simulated purchases are excluded`() {
+        // Given / When
+        val exclusions = fullBackupExclusions()
+
+        // Then
+        exclusions shouldContain simulatedPurchasesExclusion
     }
 }
