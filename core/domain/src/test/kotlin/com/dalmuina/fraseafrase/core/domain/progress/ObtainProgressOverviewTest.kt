@@ -5,8 +5,11 @@ import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogPhrase
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.practice.ActiveBatch
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeSnapshot
+import com.dalmuina.fraseafrase.core.domain.purchases.Entitlements
+import com.dalmuina.fraseafrase.core.domain.purchases.PackId
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainUserSettings
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
@@ -15,11 +18,12 @@ import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseProgress
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
 import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
+import com.dalmuina.fraseafrase.core.testing.FakeEntitlementRepository
 import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
 import com.dalmuina.fraseafrase.core.testing.aCatalogPhrase
 import com.dalmuina.fraseafrase.core.testing.aPhraseProgress
-import com.dalmuina.fraseafrase.core.testing.anObtainCatalogPhrases
+import com.dalmuina.fraseafrase.core.testing.anObtainUnlockedCatalogPhrases
 import io.kotest.matchers.maps.shouldContainExactly
 import io.kotest.matchers.shouldBe
 import io.kotest.matchers.types.shouldBeInstanceOf
@@ -34,8 +38,12 @@ class ObtainProgressOverviewTest {
         practice: FakePracticeRepository,
         catalog: CatalogLoadResult,
         settings: UserSettings = UserSettings.DEFAULT,
+        entitlements: Entitlements = Entitlements.NONE,
     ) = ObtainProgressOverview(
-        obtainCatalogPhrases = anObtainCatalogPhrases(FakeCatalogRepository(catalog)),
+        obtainUnlockedCatalogPhrases = anObtainUnlockedCatalogPhrases(
+            catalogRepository = FakeCatalogRepository(catalog),
+            entitlementRepository = FakeEntitlementRepository(entitlements),
+        ),
         practiceRepository = practice,
         obtainUserSettings = ObtainUserSettings(FakeSettingsRepository(settings)),
     )
@@ -211,5 +219,50 @@ class ObtainProgressOverviewTest {
         // Then
         val available = result.shouldBeInstanceOf<ProgressOverviewResult.Available>()
         available.byLevel.values.sum() shouldBe 6
+    }
+
+    private val packId = PackId("p1")
+
+    // Six A1 base phrases without progress and four A1 phrases of pack p1, one of them at level 2
+    private val packCatalog = loaded(
+        *(
+            (1..6).map { aCatalogPhrase(id = "base-$it") } +
+                (1..4).map { aCatalogPhrase(id = "pack-$it", catalogSource = PhraseSource.Pack(packId)) }
+            ).toTypedArray(),
+    )
+
+    private fun packPractice() = FakePracticeRepository(
+        PracticeSnapshot(
+            progress = listOf(aPhraseProgress(id = "pack-1", level = Level(2), dueAtSession = 5)),
+            activeBatch = null,
+            sessionCount = 0,
+        ),
+    )
+
+    // Scenario: Un paquete bloqueado no cuenta (spec: progress-overview)
+    @Test
+    fun `given a locked pack when opening progress then its phrases do not count`() = runTest {
+        // When
+        val result = useCase(packPractice(), packCatalog).invoke(targetLocale)
+
+        // Then
+        val available = result.shouldBeInstanceOf<ProgressOverviewResult.Available>()
+        available.totalAvailable shouldBe 6
+        available.byLevel[Level(2)] shouldBe 0
+    }
+
+    // Scenario: Un paquete desbloqueado cuenta (spec: progress-overview)
+    @Test
+    fun `given an unlocked pack when opening progress then its phrases count`() = runTest {
+        // Given
+        val entitlements = Entitlements(unlocked = setOf(packId), pending = emptySet())
+
+        // When
+        val result = useCase(packPractice(), packCatalog, entitlements = entitlements).invoke(targetLocale)
+
+        // Then
+        val available = result.shouldBeInstanceOf<ProgressOverviewResult.Available>()
+        available.totalAvailable shouldBe 10
+        available.byLevel[Level(2)] shouldBe 1
     }
 }

@@ -10,20 +10,20 @@
 > Nota: `aCatalogPhrase` (`:core:testing`) recibe el parámetro opcional `catalogSource` en 1.2, y 1.6 adapta también
 > `ProgressFixtures.kt` de `:feature:progress` con `anObtainUnlockedCatalogPhrases(...)`.
 
-- [ ] 1.1 Test rojo `catalog/ObtainUnlockedSourcesTest.kt` con `FakeEntitlementRepository`. Escenarios: PS "Sin derechos
+- [x] 1.1 Test rojo `catalog/ObtainUnlockedSourcesTest.kt` con `FakeEntitlementRepository`. Escenarios: PS "Sin derechos
   solo está desbloqueada la base", "Un paquete desbloqueado se suma a la base". Verifica: no compila porque no existen
   `PhraseSource` ni `ObtainUnlockedSources`.
-- [ ] 1.2 Implementar `PhraseSource`, `CatalogPhrase.catalogSource` (por defecto `Base`) y `ObtainUnlockedSources` (D1,
+- [x] 1.2 Implementar `PhraseSource`, `CatalogPhrase.catalogSource` (por defecto `Base`) y `ObtainUnlockedSources` (D1,
   D2). Verifica: 1.1 en verde.
-- [ ] 1.3 Test rojo `catalog/ObtainUnlockedCatalogPhrasesTest.kt` con `FakeCatalogRepository` y
+- [x] 1.3 Test rojo `catalog/ObtainUnlockedCatalogPhrasesTest.kt` con `FakeCatalogRepository` y
   `FakeEntitlementRepository`. Escenarios: PS "Las frases de un paquete bloqueado no están disponibles", "Las frases de
   un paquete desbloqueado están disponibles después de la base", "Perder y recuperar el derecho no lanza ningún error";
   y un `Failed` del catálogo pasa sin cambios. Verifica: no compila porque no existe el caso de uso.
-- [ ] 1.4 Implementar `ObtainUnlockedCatalogPhrases` (D2) y el constructor `anObtainUnlockedCatalogPhrases(...)` en
+- [x] 1.4 Implementar `ObtainUnlockedCatalogPhrases` (D2) y el constructor `anObtainUnlockedCatalogPhrases(...)` en
   `:core:testing`. Verifica: 1.3 en verde.
-- [ ] 1.5 Test rojo en `progress/ObtainProgressOverviewTest.kt`. Escenarios: PO "Un paquete bloqueado no cuenta", "Un
+- [x] 1.5 Test rojo en `progress/ObtainProgressOverviewTest.kt`. Escenarios: PO "Un paquete bloqueado no cuenta", "Un
   paquete desbloqueado cuenta". Verifica: falla porque cuenta las frases de `p1` sin derecho.
-- [ ] 1.6 `ObtainProgressOverview` usa `ObtainUnlockedCatalogPhrases` (D2). Adapta su construcción en tests y fixtures,
+- [x] 1.6 `ObtainProgressOverview` usa `ObtainUnlockedCatalogPhrases` (D2). Adapta su construcción en tests y fixtures,
   incluido `ProgressFixtures.kt` de `:feature:progress`. Verifica: `./gradlew :core:domain:check :feature:progress:check`
   en verde.
 

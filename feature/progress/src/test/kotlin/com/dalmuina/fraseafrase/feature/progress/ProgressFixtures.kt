@@ -12,7 +12,7 @@ import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
 import com.dalmuina.fraseafrase.core.testing.FakeDeviceLocaleProvider
 import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
-import com.dalmuina.fraseafrase.core.testing.anObtainCatalogPhrases
+import com.dalmuina.fraseafrase.core.testing.anObtainUnlockedCatalogPhrases
 
 /**
  * ViewModel con los casos de uso reales sobre los fakes de `:core:testing`. Ningún caso de uso se mockea.
@@ -47,7 +47,7 @@ internal fun progressViewModel(
     )
     return ProgressViewModel(
         obtainProgressOverview = ObtainProgressOverview(
-            obtainCatalogPhrases = anObtainCatalogPhrases(catalogRepository),
+            obtainUnlockedCatalogPhrases = anObtainUnlockedCatalogPhrases(catalogRepository),
             practiceRepository = practice,
             obtainUserSettings = obtainUserSettings,
         ),
