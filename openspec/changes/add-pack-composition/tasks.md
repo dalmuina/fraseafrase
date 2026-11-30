@@ -189,12 +189,18 @@
 
 ## 10. Verificación final (sesión principal)
 
-- [ ] 10.1 `./gradlew check` en verde.
-- [ ] 10.2 `./gradlew koverVerify` en verde.
+- [x] 10.1 `./gradlew check` en verde.
+- [x] 10.2 `./gradlew koverVerify` en verde.
 - [ ] 10.3 Prueba en el emulador: con el broadcast `UNLOCK_PACK --es pack debug` aparece la sección de fuentes, la tanda
   A1 incluye frases `9000-` tras las de la base al desactivar la base, y con `REFUND_PACK` desaparecen de la tanda y del
   progreso sin error. La sección muestra el nombre de `pack_debug_name`, no el id `debug` (comprueba que
   `getIdentifier` resuelve con el `applicationIdSuffix` de depuración).
+
+  Resultado (2026-12-01, Pixel_7a): **falla un punto**. Tras `UNLOCK_PACK` la sección no aparece al volver a entrar en
+  Ajustes si ya se había abierto antes; solo tras reiniciar la app (y tras `REFUND_PACK` sigue visible). Causa:
+  `SettingsViewModel` carga solo en `init` y, sin `NavHost`, sobrevive al cambio de pestaña. Correcto: tras reiniciar se
+  ve «Debug pack» (no `debug`); sin la base la tanda A1 es de 5 frases del paquete; el progreso pasa de 200 a 205
+  disponibles y vuelve a 200 con `REFUND_PACK`; la tanda se recompone a 20 sin errores.
 
 ## Workflow follow-up
 
