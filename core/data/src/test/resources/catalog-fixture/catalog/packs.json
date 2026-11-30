@@ -1,0 +1,9 @@
+[
+  {
+    "id": "fixture",
+    "blocks": ["9000"],
+    "productId": "pack_fixture",
+    "nameKey": "pack_fixture_name",
+    "descriptionKey": "pack_fixture_description"
+  }
+]

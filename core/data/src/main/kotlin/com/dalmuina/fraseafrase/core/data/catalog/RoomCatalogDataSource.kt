@@ -12,23 +12,24 @@ import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
+import java.io.FileNotFoundException
 import java.security.MessageDigest
 import javax.inject.Inject
 import javax.inject.Singleton
 
 /**
- * Catálogo sembrado en [CatalogDatabase] desde los documentos JSON empaquetados (ADR-0023, ADR-0028). Es la única
- * fuente del catálogo, así que implementa el puerto directamente. El sembrado se comprueba una vez por instancia,
- * antes de servir cualquier consulta, y solo reescribe los idiomas cuyo documento cambió desde la última siembra; un
- * documento cuyo contenido no se pudo validar no siembra nada, conserva lo ya sembrado y no bloquea a los demás. El
- * texto de origen sale de un self-JOIN entre idiomas.
+ * Catalog seeded into [CatalogDatabase] from the packaged JSON documents (ADR-0023, ADR-0028). It is the only catalog
+ * source, so it implements the port directly. Seeding is checked once per instance, before serving any query, and only
+ * rewrites the documents, identified by (source, language), that changed since the last seeding; a document whose
+ * content cannot be validated seeds nothing, keeps what was already seeded and does not block the others. The source
+ * text comes from a self-JOIN between languages.
  *
- * Es `@Singleton` por el mismo motivo que la antigua fuente de assets: una única siembra por proceso.
+ * It is `@Singleton` for the same reason as the former assets source: a single seeding per process.
  */
 @Singleton
 class RoomCatalogDataSource internal constructor(
     private val database: CatalogDatabase,
-    private val catalogDocuments: () -> List<String>,
+    private val catalogDocuments: () -> List<CatalogDocument>,
     private val dispatcher: CoroutineDispatcher,
 ) : CatalogRepository {
 
@@ -39,7 +40,7 @@ class RoomCatalogDataSource internal constructor(
         @IoDispatcher dispatcher: CoroutineDispatcher,
     ) : this(
         database = database,
-        catalogDocuments = { readPackagedCatalogDocuments(context) },
+        catalogDocuments = packagedDocumentsOf(context)::load,
         dispatcher = dispatcher,
     )
 
@@ -63,42 +64,49 @@ class RoomCatalogDataSource internal constructor(
         if (seeded) return
         seedingMutex.withLock {
             if (seeded) return
-            catalogDocuments().forEach { text -> seedDocument(text) }
+            catalogDocuments().forEach { document -> seedDocument(document) }
             seeded = true
         }
     }
 
     /**
-     * Siembra el documento si su huella difiere de la guardada. Un documento sin cabecera válida o que no valida por
-     * completo no siembra nada: no bloquea a los demás y se vuelve a intentar en el siguiente arranque.
+     * Seeds the document if its hash differs from the one stored for its (source, language). A document without a valid
+     * header or that does not fully validate seeds nothing: it does not block the others and is retried on the next
+     * start. Entitlements are not checked: packs are seeded whether they are unlocked or not.
+     *
+     * The source order is always updated, because reordering the registry does not change the hash.
      */
-    private suspend fun seedDocument(text: String) {
-        val header = CatalogJson.headerOf(text) ?: return
-        val contentHash = sha256Of(text)
-        if (database.catalogDao().seedVersionFor(header.targetLocale)?.contentHash == contentHash) return
-        val parsed = CatalogJson.parsePhrases(text)
-        if (parsed is CatalogParseResult.PhrasesParsed) replaceLanguage(header.targetLocale, contentHash, parsed)
+    private suspend fun seedDocument(document: CatalogDocument) {
+        val header = CatalogJson.headerOf(document.text) ?: return
+        database.catalogDao().updateSourceOrder(document.catalogSource, document.catalogSourceOrder)
+        val contentHash = sha256Of(document.text)
+        val stored = database.catalogDao().seedVersionFor(document.catalogSource, header.targetLocale)
+        if (stored?.contentHash == contentHash) return
+        val parsed = CatalogJson.parsePhrases(document.text)
+        if (parsed is CatalogParseResult.PhrasesParsed) {
+            val seedVersion = CatalogSeedVersionEntity(document.catalogSource, header.targetLocale, contentHash)
+            replaceDocument(document, seedVersion, parsed)
+        }
     }
 
-    private suspend fun replaceLanguage(
-        targetLocale: String,
-        contentHash: String,
+    private suspend fun replaceDocument(
+        document: CatalogDocument,
+        seedVersion: CatalogSeedVersionEntity,
         parsed: CatalogParseResult.PhrasesParsed,
     ) {
-        val entities = parsed.phrases.mapIndexed { position, phrase -> phrase.toEntity(position) }
+        val entities = parsed.phrases.mapIndexed { position, phrase ->
+            phrase.toEntity(document.catalogSource, document.catalogSourceOrder, position)
+        }
         database.useWriterConnection { transactor ->
             transactor.immediateTransaction {
-                database.catalogDao().deletePhrasesForTargetLocale(targetLocale)
+                database.catalogDao().deletePhrasesFor(seedVersion.catalogSource, seedVersion.targetLocale)
                 database.catalogDao().insertPhrases(entities)
-                database.catalogDao().upsertSeedVersion(
-                    CatalogSeedVersionEntity(targetLocale = targetLocale, contentHash = contentHash),
-                )
+                database.catalogDao().upsertSeedVersion(seedVersion)
             }
         }
     }
 
     private companion object {
-        const val ASSETS_DIR = "catalog"
         const val HASH_ALGORITHM = "SHA-256"
         const val HEX_RADIX = 16
 
@@ -108,9 +116,15 @@ class RoomCatalogDataSource internal constructor(
                 .digest(text.toByteArray(Charsets.UTF_8))
                 .joinToString("") { it.toUByte().toString(HEX_RADIX).padStart(2, '0') }
 
-        fun readPackagedCatalogDocuments(context: Context): List<String> =
-            context.assets.list(ASSETS_DIR).orEmpty()
-                .filter { it.endsWith(".json") }
-                .map { name -> context.assets.open("$ASSETS_DIR/$name").bufferedReader().use { it.readText() } }
+        fun packagedDocumentsOf(context: Context) = PackagedCatalogDocuments(
+            list = { dir -> context.assets.list(dir).orEmpty().toList() },
+            read = { path ->
+                try {
+                    context.assets.open(path).bufferedReader().use { it.readText() }
+                } catch (_: FileNotFoundException) {
+                    null
+                }
+            },
+        )
     }
 }

@@ -1,58 +1,85 @@
 package com.dalmuina.fraseafrase.core.data.catalog
 
 import io.kotest.matchers.collections.shouldBeEmpty
+import io.kotest.matchers.collections.shouldContain
 import io.kotest.matchers.maps.shouldBeEmpty
 import io.kotest.matchers.shouldBe
 import io.kotest.matchers.types.shouldBeInstanceOf
 import org.junit.jupiter.api.Test
 import org.junit.jupiter.params.ParameterizedTest
-import org.junit.jupiter.params.provider.ValueSource
+import org.junit.jupiter.params.provider.Arguments
+import org.junit.jupiter.params.provider.MethodSource
 import java.io.File
 
-// Contrato sobre el catálogo real empaquetado (ADR-0013, ADR-0019, ADR-0029), ejecutado por idioma destino: la
-// permanencia de ids de uno es independiente de la de cualquier otro.
+// Contract over the real packaged catalog (ADR-0013, ADR-0019, ADR-0029, ADR-0033), run per (source, language): the
+// id permanence of one is independent of any other. `src/main/assets` is the release catalog because it does not
+// include `src/debug/assets`.
 class RealCatalogContractTest {
 
     private companion object {
-        val PACKAGED_LOCALES = listOf("pt-PT", "es-ES", "it-IT", "en-GB", "de-DE", "fr-FR", "ru-RU")
+        val PACKAGED_LOCALES = setOf("pt-PT", "es-ES", "it-IT", "en-GB", "de-DE", "fr-FR", "ru-RU")
+
+        val tree = CatalogTree.load(File("src/main/assets"))
+
+        @JvmStatic
+        fun packagedDocuments(): List<Arguments> = tree.documents.map { Arguments.of(it.source, it.locale) }
     }
 
-    private fun catalogTextOf(targetLocale: String) =
-        File("src/main/assets/catalog/phrases-$targetLocale.json").readText()
+    private fun documentOf(source: String, locale: String) = tree.documentsOf(source).single { it.locale == locale }
 
-    private fun releasedIdsOf(targetLocale: String) =
-        File("src/test/resources/catalog/released-ids-$targetLocale.txt").readLines().filter(String::isNotBlank)
+    private fun allIds() = tree.documents.flatMap { it.ids() }.distinct()
 
-    private fun currentPhrasesOf(targetLocale: String) =
-        (CatalogJson.parsePhrases(catalogTextOf(targetLocale)) as CatalogParseResult.PhrasesParsed).phrases
+    private fun registryLinesOf(name: String) =
+        File("src/test/resources/catalog/$name.txt").readLines().filter(String::isNotBlank)
 
-    private fun currentIdsOf(targetLocale: String) = currentPhrasesOf(targetLocale).map { it.id.value }
+    private fun blockRegistry() = BlockRegistry.parse(registryLinesOf("blocks"))
 
-    private fun registryOf(name: String) =
-        File("src/test/resources/catalog/$name.txt").readLines().filter(String::isNotBlank).toSet()
+    private fun topics() = registryLinesOf("topics").toSet()
 
-    // Scenario: Versión del esquema (spec: phrase-catalog) — cada idioma destino empaquetado carga por separado
+    // Guards the parameterized cases: a missing base document would otherwise just drop its cases
+    @Test
+    fun `given the packaged base when listing its locales then every packaged locale has a document`() {
+        tree.localesOf(BASE_CATALOG_SOURCE) shouldBe PACKAGED_LOCALES
+    }
+
+    // Scenario: Versión del esquema (spec: phrase-catalog) — each packaged document loads on its own
     @ParameterizedTest
-    @ValueSource(strings = ["pt-PT", "es-ES", "it-IT", "en-GB", "de-DE", "fr-FR", "ru-RU"])
-    fun `given the packaged catalog of a target locale when parsing then it is loaded`(targetLocale: String) {
+    @MethodSource("packagedDocuments")
+    fun `given a packaged document when parsing then it is loaded`(source: String, locale: String) {
         // When
-        val result = CatalogJson.parsePhrases(catalogTextOf(targetLocale))
+        val result = CatalogJson.parsePhrases(documentOf(source, locale).text)
 
         // Then
         result.shouldBeInstanceOf<CatalogParseResult.PhrasesParsed>()
     }
 
+    // Requirement: Un documento de cada paquete por cada idioma de la base (spec: phrase-catalog)
+    // Contracts take the locale from the file name and seeding takes it from the header: both must agree
+    @ParameterizedTest
+    @MethodSource("packagedDocuments")
+    fun `given a packaged document when reading its header then the target locale matches the file name`(
+        source: String,
+        locale: String,
+    ) {
+        // When
+        val header = CatalogJson.headerOf(documentOf(source, locale).text)
+
+        // Then
+        header?.targetLocale shouldBe locale
+    }
+
     // Scenario: Los documentos empaquetados cumplen el formato (spec: phrase-catalog)
     @ParameterizedTest
-    @ValueSource(strings = ["pt-PT", "es-ES", "it-IT", "en-GB", "de-DE", "fr-FR", "ru-RU"])
-    fun `given the packaged ids of a target locale when checking their format then none violates it`(
-        targetLocale: String,
+    @MethodSource("packagedDocuments")
+    fun `given the packaged ids of a document when checking their format then none violates it`(
+        source: String,
+        locale: String,
     ) {
         // Given
-        val ids = currentIdsOf(targetLocale)
+        val ids = documentOf(source, locale).ids()
 
         // When
-        val violations = CatalogContract.idFormatViolations(ids, registryOf("blocks"), registryOf("topics"))
+        val violations = CatalogContract.idFormatViolations(ids, blockRegistry().blocks, topics())
 
         // Then
         violations.shouldBeEmpty()
@@ -60,13 +87,14 @@ class RealCatalogContractTest {
 
     // Scenario: Las frases empaquetadas no publicadas coinciden con su id (spec: phrase-catalog)
     @ParameterizedTest
-    @ValueSource(strings = ["pt-PT", "es-ES", "it-IT", "en-GB", "de-DE", "fr-FR", "ru-RU"])
-    fun `given the unreleased phrases of a target locale when checking birth labels then all match`(
-        targetLocale: String,
+    @MethodSource("packagedDocuments")
+    fun `given the unreleased phrases of a document when checking birth labels then all match`(
+        source: String,
+        locale: String,
     ) {
         // Given
-        val phrases = currentPhrasesOf(targetLocale)
-        val released = releasedIdsOf(targetLocale).toSet()
+        val phrases = documentOf(source, locale).phrases()
+        val released = releasedIdsOf(source, locale).toSet()
 
         // When
         val mismatches = CatalogContract.birthLabelMismatches(phrases, released)
@@ -75,131 +103,122 @@ class RealCatalogContractTest {
         mismatches.shouldBeEmpty()
     }
 
-    // Scenario: Ids paralelos entre idiomas (spec: phrase-catalog) - todos los documentos empaquetados
-    @Test
-    fun `given all packaged phrase documents when checking parallel ids then every language has the same ids`() {
+    // Scenario: Ids publicados siguen presentes y en el mismo orden (spec: phrase-catalog)
+    // Scenario: Un idioma destino nuevo sin ids publicados no bloquea su primera carga (spec: phrase-catalog)
+    @ParameterizedTest
+    @MethodSource("packagedDocuments")
+    fun `given the released ids of a document when checking it then the prefix is kept`(
+        source: String,
+        locale: String,
+    ) {
         // Given
-        val docs = PACKAGED_LOCALES.associateWith(::currentIdsOf)
+        val currentIds = documentOf(source, locale).ids()
+        val releasedIds = releasedIdsOf(source, locale)
 
         // When / Then
-        CatalogContract.parallelIdMismatches(docs).shouldBeEmpty()
+        CatalogContract.retiredIds(releasedIds, currentIds).shouldBeEmpty()
+        CatalogContract.keepsReleasedPrefix(releasedIds, currentIds) shouldBe true
+    }
+
+    // Scenario: Ids paralelos entre idiomas (spec: phrase-catalog) - per source
+    @Test
+    fun `given all packaged documents when checking parallel ids per source then every language has the same ids`() {
+        // Given
+        val idsBySource = tree.sources.associateWith { source ->
+            tree.documentsOf(source).associate { it.locale to it.ids() }
+        }
+
+        // When
+        val mismatches = idsBySource.mapValues { (_, docs) -> CatalogContract.parallelIdMismatches(docs) }
+
+        // Then
+        mismatches.filterValues { it.isNotEmpty() }.shouldBeEmpty()
     }
 
     // Scenario: El catálogo empaquetado no contiene documentos de traducción (spec: phrase-catalog)
     @Test
     fun `given the packaged catalog assets when checking their roots then none has a source locale`() {
-        // Given
-        val assets = File("src/main/assets/catalog").listFiles { f -> f.extension == "json" }.orEmpty()
-
         // When
-        val withSourceLocale = assets.filter { "\"sourceLocale\"" in it.readText() }.map(File::getName)
+        val withSourceLocale = tree.documents.filter { "\"sourceLocale\"" in it.text }.map { it.source to it.locale }
 
         // Then
-        assets.isNotEmpty() shouldBe true
+        tree.documents.isNotEmpty() shouldBe true
         withSourceLocale.shouldBeEmpty()
-    }
-
-    // Scenario: Ids publicados siguen presentes y en el mismo orden (spec: phrase-catalog)
-    @Test
-    fun `given pt-PT released ids when checking the packaged catalog then the prefix is kept`() {
-        // Given
-        val currentIds = currentIdsOf("pt-PT")
-        val releasedIds = releasedIdsOf("pt-PT")
-
-        // When / Then
-        CatalogContract.retiredIds(releasedIds, currentIds).shouldBeEmpty()
-        CatalogContract.keepsReleasedPrefix(releasedIds, currentIds) shouldBe true
     }
 
     // Scenario: El catálogo empaquetado solo tiene portugués europeo (spec: phrase-catalog)
     @Test
-    fun `given the packaged catalog when listing target locales then pt-PT appears once and pt-BR does not`() {
-        // Given
-        val assets = File("src/main/assets/catalog").listFiles { f -> f.extension == "json" }.orEmpty()
-
+    fun `given the packaged catalog when listing target locales then each source only has pt-PT portuguese`() {
         // When
-        val locales = assets.map { it.nameWithoutExtension.removePrefix("phrases-") }
+        val portuguese = tree.sources.associateWith { source ->
+            tree.localesOf(source).filter { it.startsWith("pt") }
+        }
 
         // Then
-        locales.count { it == "pt-PT" } shouldBe 1
-        locales.contains("pt-BR") shouldBe false
+        portuguese shouldBe tree.sources.associateWith { listOf("pt-PT") }
     }
 
-    // Scenario: Un idioma destino nuevo sin ids publicados no bloquea su primera carga (spec: phrase-catalog)
+    // Scenario: El registro empaquetado de la app está vacío (spec: phrase-catalog)
     @Test
-    fun `given es-ES with no released ids yet when checking the contract then it passes without requiring any id`() {
-        // Given
-        val currentIds = currentIdsOf("es-ES")
-        val releasedIds = releasedIdsOf("es-ES")
-
-        // When / Then
-        releasedIds.shouldBeEmpty()
-        CatalogContract.retiredIds(releasedIds, currentIds).shouldBeEmpty()
-        CatalogContract.keepsReleasedPrefix(releasedIds, currentIds) shouldBe true
+    fun `given the packaged registry when reading it then it is empty`() {
+        tree.packs.shouldBeEmpty()
     }
 
-    // Scenario: Un idioma destino nuevo sin ids publicados no bloquea su primera carga (spec: phrase-catalog)
+    // Scenario: El registro empaquetado cumple el contrato (spec: phrase-catalog)
     @Test
-    fun `given it-IT with no released ids yet when checking the contract then it passes without requiring any id`() {
-        // Given
-        val currentIds = currentIdsOf("it-IT")
-        val releasedIds = releasedIdsOf("it-IT")
-
-        // When / Then
-        releasedIds.shouldBeEmpty()
-        CatalogContract.retiredIds(releasedIds, currentIds).shouldBeEmpty()
-        CatalogContract.keepsReleasedPrefix(releasedIds, currentIds) shouldBe true
+    fun `given the packaged registry when checking its contract then there are no violations`() {
+        CatalogContract.isUnreadableRegistry(tree.registryText, tree.packs) shouldBe false
+        CatalogContract.registryViolations(tree.packs, blockRegistry().blocks).shouldBeEmpty()
+        CatalogContract.unregisteredPackDirs(tree.packDirs, tree.packs).shouldBeEmpty()
     }
 
-    // Scenario: Un idioma destino nuevo sin ids publicados no bloquea su primera carga (spec: phrase-catalog)
-    @Test
-    fun `given en-GB with no released ids yet when checking the contract then it passes without requiring any id`() {
+    // Scenario: Los documentos empaquetados contienen solo bloques de su fuente (spec: phrase-catalog)
+    @ParameterizedTest
+    @MethodSource("packagedDocuments")
+    fun `given a packaged document when checking its blocks then none is foreign to its source`(
+        source: String,
+        locale: String,
+    ) {
         // Given
-        val currentIds = currentIdsOf("en-GB")
-        val releasedIds = releasedIdsOf("en-GB")
+        val ids = documentOf(source, locale).ids()
 
-        // When / Then
-        releasedIds.shouldBeEmpty()
-        CatalogContract.retiredIds(releasedIds, currentIds).shouldBeEmpty()
-        CatalogContract.keepsReleasedPrefix(releasedIds, currentIds) shouldBe true
+        // When
+        val foreign = CatalogContract.foreignBlockIds(ids, tree.allowedBlocks(source))
+
+        // Then
+        foreign.shouldBeEmpty()
     }
 
-    // Scenario: Un idioma destino nuevo sin ids publicados no bloquea su primera carga (spec: phrase-catalog)
+    // Requirement: Un documento de cada paquete por cada idioma de la base (spec: phrase-catalog)
     @Test
-    fun `given de-DE with no released ids yet when checking the contract then it passes without requiring any id`() {
-        // Given
-        val currentIds = currentIdsOf("de-DE")
-        val releasedIds = releasedIdsOf("de-DE")
+    fun `given the packaged packs when checking their locales then they match the base ones`() {
+        // When
+        val mismatches = CatalogContract.packLocaleMismatches(
+            tree.localesOf(BASE_CATALOG_SOURCE),
+            tree.packLocales(),
+        )
 
-        // When / Then
-        releasedIds.shouldBeEmpty()
-        CatalogContract.retiredIds(releasedIds, currentIds).shouldBeEmpty()
-        CatalogContract.keepsReleasedPrefix(releasedIds, currentIds) shouldBe true
+        // Then
+        mismatches.shouldBeEmpty()
     }
 
-    // Scenario: Un idioma destino nuevo sin ids publicados no bloquea su primera carga (spec: phrase-catalog)
+    // Scenario: El registro de bloques reserva 9000 para depuración (spec: phrase-catalog)
     @Test
-    fun `given fr-FR with no released ids yet when checking the contract then it passes without requiring any id`() {
-        // Given
-        val currentIds = currentIdsOf("fr-FR")
-        val releasedIds = releasedIdsOf("fr-FR")
+    fun `given the block registry file when parsing it then 9000 is a debug block`() {
+        // When
+        val debugBlocks = blockRegistry().debugBlocks
 
-        // When / Then
-        releasedIds.shouldBeEmpty()
-        CatalogContract.retiredIds(releasedIds, currentIds).shouldBeEmpty()
-        CatalogContract.keepsReleasedPrefix(releasedIds, currentIds) shouldBe true
+        // Then
+        debugBlocks shouldContain "9000"
     }
 
-    // Scenario: Un idioma destino nuevo sin ids publicados no bloquea su primera carga (spec: phrase-catalog)
+    // Design D8: no packaged registry entry nor phrase uses a debug block
     @Test
-    fun `given ru-RU with no released ids yet when checking the contract then it passes without requiring any id`() {
-        // Given
-        val currentIds = currentIdsOf("ru-RU")
-        val releasedIds = releasedIdsOf("ru-RU")
+    fun `given the packaged catalog when checking debug blocks then none is used`() {
+        // When
+        val violations = CatalogContract.debugBlockViolations(tree.packs, allIds(), blockRegistry().debugBlocks)
 
-        // When / Then
-        releasedIds.shouldBeEmpty()
-        CatalogContract.retiredIds(releasedIds, currentIds).shouldBeEmpty()
-        CatalogContract.keepsReleasedPrefix(releasedIds, currentIds) shouldBe true
+        // Then
+        violations.shouldBeEmpty()
     }
 }

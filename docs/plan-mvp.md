@@ -12,7 +12,7 @@ Orden: el trabajo pendiente de la MVP1 que no depende de los paquetes, después 
 - La MVP1 se publica con las bases de datos en **versión 1** y sin migraciones.
 - Desde la publicación, `practice.db` solo cambia con migración y test. `catalog.db` es una caché y puede recrearse.
 - El paquete de una frase se **deduce de su id**. No se añade ningún campo a la base de datos para ello.
-- Los paquetes son temáticos (viajes, negocios…). El campo `topic` actual se mantiene como está.
+- Los paquetes son temáticos (viajes, negocios…), con la temática por decidir. El campo `topic` actual se mantiene como está.
 - Los ids son permanentes desde la publicación: su formato se decide **antes**.
 
 ## Decisiones de la MVP1
@@ -33,9 +33,8 @@ Sobre D2: el historial no muestra que la detección por idioma llegara a impleme
 
 En este orden: A1 (resembrado), A2 (ids nuevos) y A3 (versión 1) van seguidos.
 
-**Siguiente (2026-11-28): A6, y después A8 (incluye A9).** Con la regla del idioma de origen ya cerrada, A8 no tiene
-que convivir con la diferencia entre el idioma de la interfaz y el de las frases. La propuesta de `localize-interface`
-queda aparcada, sin aprobar ni commitear, y se revisa contra A6 antes de pasar por `android-architect`.
+**Siguiente (2026-11-30):** A6 y A8 (incluye A9) ya están hechos. De la MVP2, B1a–B1c están hechos y B2 está en
+curso; después va B3. A11 y A10 cierran la versión, después de B7.
 
 | # | Cambio (rama `1.0.0/…`) | Tipo | Contenido | Hecho cuando |
 |---|---|---|---|---|
@@ -73,6 +72,8 @@ Registro de categorías (id estable) con sus subcategorías (`topic`), y filtro 
 El bloque del id dice de qué paquete viene una frase; la categoría, de qué trata.
 
 ## MVP2: paquetes temáticos de pago (dentro de la 1.0.0)
+
+La temática de los paquetes, incluido el primero, está por decidir.
 
 ### Decisiones de la MVP2
 
@@ -112,12 +113,12 @@ El bloque del id dice de qué paquete viene una frase; la categoría, de qué tr
 | B1a | ADR de paquetes (ADR-0033, aceptado) | ADR | D4, D5, D6, D9, D10. Si un paquete puede crecer tras venderse (al final de su bloque). Qué pasa con las frases de un paquete cuyo derecho se pierde (salen de la tanda sin borrar su progreso y sin lanzar excepción) |
 | B1b | ADR de compras (ADR-0034, aceptado) | ADR | Play Billing sin servidor (confirmación en el cliente en menos de 3 días, compra pendiente, restauración y reembolso con `queryPurchasesAsync`). Compra de varios paquetes a precio fijo (D11) y sistema simulado (D13). Puerto `EntitlementRepository` en el dominio; módulo de la implementación (`:core:platform` o uno nuevo). Caché de derechos en DataStore **excluida de la copia de seguridad** (ADR-0031: la verdad la tiene Play) |
 | B1c | `add-mock-purchases` | normal | Puerto de compras y derechos en el dominio e implementación simulada (D13) conectada en la build de depuración. Va antes que B3 y B5, que dependen de él |
-| B2 | `add-phrase-packs-catalog` | normal | Ficheros por paquete e idioma, siembra por (paquete, idioma) con huella por documento (ADR-0028), orden estable entre ficheros, paquete deducido del id, contratos de ids paralelos y `released-ids` por paquete. Registro de paquetes con descripción y muestras (D10) |
+| B2 | `add-phrase-packs-catalog` | normal | Ficheros por paquete e idioma, siembra por (paquete, idioma) con huella por documento (ADR-0028), orden estable entre ficheros, paquete deducido del id, contratos de ids paralelos y `released-ids` por paquete. Registro de paquetes sin muestras (D10 pasa a B5) y sin frases de ningún paquete |
 | B3 | `add-pack-composition` | normal | Solo entran frases desbloqueadas (tanda y progreso) y filtro de fuentes. Reglas de D6 en ADR-0033, que ya sustituye en parte al 0027 |
 | B4 | `add-pack-purchases` | normal | Play Billing detrás del puerto de B1c: caché sin conexión, compra pendiente, confirmación con reintentos, restauración, reembolso y compra de varios paquetes en un solo flujo (D11). Se hace después de B5, con la tienda ya probada sobre el sistema simulado |
-| B5 | `add-pack-store` | normal | `:feature:store` y navegación: lista con descripción y muestras, selector múltiple con "seleccionar todo lo no desbloqueado", precio localizado por paquete y total, estados (bloqueado, pendiente, comprado) y aviso sin Play |
+| B5 | `add-pack-store` | normal | `:feature:store` y navegación: lista con descripción y muestras (D10: campo de muestras en el registro y comprobación de las claves de `strings.xml`), selector múltiple con "seleccionar todo lo no desbloqueado", precio localizado por paquete y total, estados (bloqueado, pendiente, comprado) y aviso sin Play |
 | B6 | `add-pack-indicators` | ligero | Componente `Ds` con color **e** icono o texto (el color solo no basta). Marca "Nueva" a partir de `last_answered_session` vacío |
-| B7 | Contenido del primer paquete | contenido | 1000 frases × 7 idiomas, repartidas entre A1–C1, sin duplicados contra la base, con revisión lingüística |
+| B7 | Contenido del primer paquete | contenido | Temática por decidir. 1000 frases × 7 idiomas, repartidas entre A1–C1, sin duplicados contra la base, con revisión lingüística |
 
 ### Por qué la versión 1 aguanta la MVP2
 

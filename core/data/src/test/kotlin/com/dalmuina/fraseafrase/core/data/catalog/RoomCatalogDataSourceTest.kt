@@ -47,7 +47,7 @@ class RoomCatalogDataSourceTest {
 
     private fun source(database: CatalogDatabase, documents: () -> List<String>) = RoomCatalogDataSource(
         database = database,
-        catalogDocuments = documents,
+        catalogDocuments = { documents().map { CatalogDocument("base", 0, it) } },
         dispatcher = UnconfinedTestDispatcher(),
     )
 
@@ -56,6 +56,47 @@ class RoomCatalogDataSourceTest {
         phraseDocument(targetLocale = "it-IT", target = "Buongiorno"),
         phraseDocument(targetLocale = "es-ES", target = "Buenos días"),
     )
+
+    private fun sourceOf(database: CatalogDatabase, vararg documents: CatalogDocument) = RoomCatalogDataSource(
+        database = database,
+        catalogDocuments = { documents.toList() },
+        dispatcher = UnconfinedTestDispatcher(),
+    )
+
+    private fun base(targetLocale: String, target: String) =
+        CatalogDocument("base", 0, phraseDocument(targetLocale = targetLocale, target = target))
+
+    private fun pack(targetLocale: String, target: String) =
+        CatalogDocument("p1", 1, phraseDocument(targetLocale, id = "1000-a1-saludos-001", target = target))
+
+    /** Targets stored for one language, whatever their source. */
+    private suspend fun CatalogDatabase.targetsOf(targetLocale: String) =
+        catalogDao().phrasesFor(targetLocale, targetLocale).map { it.phrase.target }
+
+    /** Overwrites the rows of a (source, language) with a marker that only survives if it is not re-seeded. */
+    private suspend fun CatalogDatabase.mark(catalogSource: String, targetLocale: String) {
+        val marked = catalogDao().phrasesFor(targetLocale, targetLocale)
+            .map { it.phrase }
+            .filter { it.catalogSource == catalogSource }
+            .map { it.copy(target = "marker $catalogSource $targetLocale") }
+        catalogDao().deletePhrasesFor(catalogSource, targetLocale)
+        catalogDao().insertPhrases(marked)
+    }
+
+    private fun registry(vararg packs: Pair<String, String>) =
+        packs.joinToString(prefix = "[", postfix = "]") { (id, block) ->
+            """{ "id": "$id", "blocks": ["$block"], "productId": "$id", "nameKey": "n", "descriptionKey": "d" }"""
+        }
+
+    /** Data source reading in-memory assets through [PackagedCatalogDocuments]; [files] maps paths to texts. */
+    private fun sourceOfAssets(database: CatalogDatabase, vararg files: Pair<String, String>) =
+        RoomCatalogDataSource(
+            database = database,
+            catalogDocuments = inMemoryPackagedDocuments(files.toMap())::load,
+            dispatcher = UnconfinedTestDispatcher(),
+        )
+
+    private fun CatalogLoadResult.targets() = (this as CatalogLoadResult.Loaded).phrases.map { it.target }
 
     // Scenario: Primer arranque siembra el catálogo (spec: phrase-catalog)
     @Test
@@ -108,7 +149,7 @@ class RoomCatalogDataSourceTest {
         // Given: it-IT con filas borradas a mano para detectar si se vuelve a sembrar
         val database = inMemoryCatalogDatabase()
         source(database) { threeLanguages() }.phrases(ptPt, esEs)
-        database.catalogDao().deletePhrasesForTargetLocale("it-IT")
+        database.catalogDao().deletePhrasesFor("base", "it-IT")
 
         // When
         val result = source(database) {
@@ -131,7 +172,7 @@ class RoomCatalogDataSourceTest {
         // Given
         val database = inMemoryCatalogDatabase()
         source(database) { threeLanguages() }.phrases(ptPt, esEs)
-        database.catalogDao().deletePhrasesForTargetLocale("pt-PT")
+        database.catalogDao().deletePhrasesFor("base", "pt-PT")
 
         // When
         val result = source(database) { threeLanguages() }.phrases(ptPt, esEs)
@@ -256,4 +297,233 @@ class RoomCatalogDataSourceTest {
         fromInvalidOrigin.shouldBeInstanceOf<CatalogLoadResult.Loaded>()
         fromInvalidOrigin.phrases.shouldBeEmpty()
     }
+
+    // Scenario: Cambiar un paquete no vuelve a sembrar la base (spec: phrase-catalog)
+    @Test
+    fun `given a seeded base and pack when a pack document changes then only that document is re-seeded`() = runTest {
+        // Given
+        val database = inMemoryCatalogDatabase()
+        val basePt = base("pt-PT", "Bom dia")
+        val baseEs = base("es-ES", "Buenos días")
+        val packEs = pack("es-ES", "Hasta luego")
+        sourceOf(database, basePt, baseEs, pack("pt-PT", "Até logo"), packEs).phrases(ptPt, esEs)
+        database.mark("base", "pt-PT")
+        database.mark("base", "es-ES")
+        database.mark("p1", "es-ES")
+
+        // When
+        sourceOf(database, basePt, baseEs, pack("pt-PT", "Até já"), packEs).phrases(ptPt, esEs)
+
+        // Then
+        database.targetsOf("pt-PT") shouldBe listOf("marker base pt-PT", "Até já")
+        database.targetsOf("es-ES") shouldBe listOf("marker base es-ES", "marker p1 es-ES")
+    }
+
+    // Scenario: Cambiar la base no vuelve a sembrar los paquetes (spec: phrase-catalog)
+    @Test
+    fun `given a seeded base and pack when the base document changes then the pack is kept as it was`() = runTest {
+        // Given
+        val database = inMemoryCatalogDatabase()
+        val packPt = pack("pt-PT", "Até logo")
+        sourceOf(database, base("pt-PT", "Bom dia"), packPt).phrases(ptPt, ptPt)
+        database.mark("p1", "pt-PT")
+
+        // When
+        sourceOf(database, base("pt-PT", "Boa tarde"), packPt).phrases(ptPt, ptPt)
+
+        // Then
+        database.targetsOf("pt-PT") shouldBe listOf("Boa tarde", "marker p1 pt-PT")
+    }
+
+    // Scenario: Un paquete sin derecho se siembra (spec: phrase-catalog)
+    @Test
+    fun `given no entitlement when starting for the first time then the pack phrases are seeded`() = runTest {
+        // Given: no entitlement fake at all
+        val database = inMemoryCatalogDatabase()
+        val dataSource = sourceOf(
+            database,
+            base("pt-PT", "Bom dia"),
+            base("es-ES", "Buenos días"),
+            pack("pt-PT", "Até logo"),
+            pack("es-ES", "Hasta luego"),
+        )
+
+        // When
+        dataSource.availableTargetLocales()
+
+        // Then
+        listOf("pt-PT", "es-ES").map { locale ->
+            database.catalogDao().phrasesFor(locale, locale)
+                .filter { it.phrase.catalogSource == "p1" }
+                .map { it.phrase.target }
+        } shouldBe listOf(listOf("Até logo"), listOf("Hasta luego"))
+    }
+
+    // Scenario: Un documento de paquete inválido no afecta a la base (spec: phrase-catalog)
+    @Test
+    fun `given an invalid pack document when reading phrases then the base phrases are returned`() = runTest {
+        // Given
+        val valid = pack("pt-PT", "Até logo")
+        val invalid = valid.copy(text = valid.text.replace("\"level\": \"A1\"", "\"level\": \"Z9\""))
+        val dataSource = sourceOf(
+            inMemoryCatalogDatabase(),
+            base("pt-PT", "Bom dia"),
+            base("es-ES", "Buenos días"),
+            invalid,
+        )
+
+        // When
+        val result = dataSource.phrases(ptPt, esEs)
+
+        // Then
+        result.targets() shouldBe listOf("Bom dia")
+    }
+
+    // Scenario: Un paquete del registro aporta sus frases (spec: phrase-catalog)
+    @Test
+    fun `given a registered pack when reading phrases then base and pack phrases are returned`() = runTest {
+        // Given
+        val dataSource = sourceOfAssets(
+            inMemoryCatalogDatabase(),
+            "catalog/phrases-pt-PT.json" to phraseDocument(),
+            "catalog/phrases-es-ES.json" to phraseDocument(targetLocale = "es-ES"),
+            "catalog/packs.json" to registry("p1" to "1000"),
+            "catalog/packs/p1/phrases-pt-PT.json" to phraseDocument(id = "1000-a1-saludos-001"),
+            "catalog/packs/p1/phrases-es-ES.json" to phraseDocument("es-ES", id = "1000-a1-saludos-001"),
+        )
+
+        // When
+        val result = dataSource.phrases(ptPt, esEs)
+
+        // Then
+        (result as CatalogLoadResult.Loaded).phrases.map { it.id.value } shouldBe
+            listOf("0000-a1-saludos-001", "1000-a1-saludos-001")
+    }
+
+    // Scenario: Un paquete sin documento en un idioma no afecta a los demás (spec: phrase-catalog)
+    @Test
+    fun `given a pack without one language when reading either direction then only the base is returned`() = runTest {
+        // Given
+        val dataSource = sourceOfAssets(
+            inMemoryCatalogDatabase(),
+            "catalog/phrases-pt-PT.json" to phraseDocument(target = "Bom dia"),
+            "catalog/phrases-es-ES.json" to phraseDocument(targetLocale = "es-ES", target = "Buenos días"),
+            "catalog/packs.json" to registry("p1" to "1000"),
+            "catalog/packs/p1/phrases-es-ES.json" to
+                phraseDocument("es-ES", id = "1000-a1-saludos-001", target = "Hasta luego"),
+        )
+
+        // When
+        val esFromPt = dataSource.phrases(esEs, ptPt)
+        val ptFromEs = dataSource.phrases(ptPt, esEs)
+
+        // Then
+        esFromPt.targets() shouldBe listOf("Buenos días")
+        ptFromEs.targets() shouldBe listOf("Bom dia")
+    }
+
+    // Scenario: Un registro vacío deja solo la base (spec: phrase-catalog)
+    @Test
+    fun `given an empty registry when reading phrases then only the base is returned`() = runTest {
+        // Given
+        val dataSource = sourceOfRegistry("[]")
+
+        // When
+        val result = dataSource.phrases(ptPt, esEs)
+
+        // Then
+        result.targets() shouldBe listOf("Bom dia")
+    }
+
+    // Scenario: Un registro malformado no impide cargar la base (spec: phrase-catalog)
+    @Test
+    fun `given a malformed registry when reading phrases then the base is returned without error`() = runTest {
+        // Given
+        val dataSource = sourceOfRegistry("not json")
+
+        // When
+        val result = dataSource.phrases(ptPt, esEs)
+
+        // Then
+        result.targets() shouldBe listOf("Bom dia")
+    }
+
+    // Scenario: La base va antes que los paquetes y los paquetes siguen el registro (spec: phrase-catalog)
+    @Test
+    fun `given packs registered as p2 then p1 when reading phrases then base goes first and packs follow`() = runTest {
+        // Given
+        val dataSource = sourceOfTwoPacks(inMemoryCatalogDatabase(), registry("p2" to "2000", "p1" to "1000"))
+
+        // When
+        val result = dataSource.phrases(ptPt, esEs)
+
+        // Then
+        result.targets() shouldBe listOf("B1", "B2", "Q1", "P1")
+    }
+
+    // Scenario: Reordenar el registro reordena el catálogo sin volver a sembrar (spec: phrase-catalog)
+    @Test
+    fun `given a seeded catalog when the registry is reordered then packs follow it without re-seeding`() = runTest {
+        // Given
+        val database = inMemoryCatalogDatabase()
+        sourceOfTwoPacks(database, registry("p1" to "1000", "p2" to "2000")).phrases(ptPt, esEs)
+        listOf("base", "p1", "p2").forEach { catalogSource ->
+            database.mark(catalogSource, "pt-PT")
+            database.mark(catalogSource, "es-ES")
+        }
+
+        // When
+        val result = sourceOfTwoPacks(database, registry("p2" to "2000", "p1" to "1000")).phrases(ptPt, esEs)
+
+        // Then: the markers survive, so no document was seeded again
+        result.targets() shouldBe listOf(
+            "marker base pt-PT",
+            "marker base pt-PT",
+            "marker p2 pt-PT",
+            "marker p1 pt-PT",
+        )
+    }
+
+    // Scenario: Un idioma que solo tiene documento de paquete no está disponible (spec: phrase-catalog)
+    @Test
+    fun `given a language with only a valid pack document when listing languages then it is not available`() = runTest {
+        // Given
+        val invalidBase = base("it-IT", "Buongiorno")
+        val dataSource = sourceOf(
+            inMemoryCatalogDatabase(),
+            base("pt-PT", "Bom dia"),
+            invalidBase.copy(text = invalidBase.text.replace("\"level\": \"A1\"", "\"level\": \"Z9\"")),
+            pack("it-IT", "Arrivederci"),
+        )
+
+        // When
+        val available = dataSource.availableTargetLocales()
+
+        // Then
+        available shouldBe listOf(ptPt)
+    }
+
+    /** Base with B1 and B2, pack p1 with P1 and pack p2 with Q1, all in pt-PT and es-ES. */
+    private fun sourceOfTwoPacks(database: CatalogDatabase, registryText: String): RoomCatalogDataSource {
+        val documents = listOf("pt-PT", "es-ES").flatMap { locale ->
+            listOf(
+                "catalog/phrases-$locale.json" to twoPhraseDocument(locale, "B1", "B2"),
+                "catalog/packs/p1/phrases-$locale.json" to
+                    phraseDocument(locale, id = "1000-a1-saludos-001", target = "P1"),
+                "catalog/packs/p2/phrases-$locale.json" to
+                    phraseDocument(locale, id = "2000-a1-saludos-001", target = "Q1"),
+            )
+        }
+        return sourceOfAssets(database, *documents.toTypedArray(), "catalog/packs.json" to registryText)
+    }
+
+    /** Base documents plus a pack directory that only counts if [registryText] names it. */
+    private fun sourceOfRegistry(registryText: String) = sourceOfAssets(
+        inMemoryCatalogDatabase(),
+        "catalog/phrases-pt-PT.json" to phraseDocument(target = "Bom dia"),
+        "catalog/phrases-es-ES.json" to phraseDocument(targetLocale = "es-ES", target = "Buenos días"),
+        "catalog/packs.json" to registryText,
+        "catalog/packs/p1/phrases-pt-PT.json" to phraseDocument(id = "1000-a1-saludos-001"),
+        "catalog/packs/p1/phrases-es-ES.json" to phraseDocument("es-ES", id = "1000-a1-saludos-001"),
+    )
 }
