@@ -50,6 +50,20 @@ class CatalogContractTest {
         retired shouldContainExactly listOf("B")
     }
 
+    // Scenario: Retirar un id de un idioma destino no afecta al contrato de otro (spec: phrase-catalog)
+    @Test
+    fun `given a language that retires a released id when checking each language then only that one fails`() {
+        // Given
+        val released = mapOf("pt-PT" to listOf("A", "B"), "it-IT" to listOf("A", "B"))
+        val current = mapOf("pt-PT" to listOf("A", "B"), "it-IT" to listOf("A"))
+
+        // When
+        val retired = released.mapValues { (locale, ids) -> CatalogContract.retiredIds(ids, current.getValue(locale)) }
+
+        // Then
+        retired shouldBe mapOf("pt-PT" to emptyList(), "it-IT" to listOf("B"))
+    }
+
     // Scenario: Documentos con los mismos ids cumplen el contrato (spec: phrase-catalog, Ids paralelos)
     @Test
     fun `given two documents with the same ids when checking parallel ids then there are no mismatches`() {
