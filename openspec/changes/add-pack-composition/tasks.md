@@ -142,13 +142,18 @@
 > esperado es una mutación (quitar una frase de un documento de `debug` y un id de su `released-ids`), que se anota
 > como evidencia.
 
-- [ ] 7.1 Ampliar `CatalogTree` con la carga del árbol de depuración (base de `src/main/assets`, registro
+- [x] 7.1 Ampliar `CatalogTree` con la carga del árbol de depuración (base de `src/main/assets`, registro
   `packs-debug.json` y documentos de `src/debug/assets`) (D9).
-- [ ] 7.2 Tests en `RealCatalogContractTest.kt` sobre el árbol de depuración. Escenarios: PC "El catálogo de depuración
+- [x] 7.2 Tests en `RealCatalogContractTest.kt` sobre el árbol de depuración. Escenarios: PC "El catálogo de depuración
   incluye el paquete debug", "Cada documento del paquete debug tiene 5 frases por nivel CEFR", "La build de publicación
   no incluye el paquete debug", "El contrato se ejecuta sobre el catálogo de depuración".
-- [ ] 7.3 Test en `CatalogContractTest.kt`: PC "Un id publicado del paquete debug que desaparece incumple el contrato".
+- [x] 7.3 Test en `CatalogContractTest.kt`: PC "Un id publicado del paquete debug que desaparece incumple el contrato".
   Evidencia de la mutación de 7.2 y 7.3. Verifica: `./gradlew :core:data:check` en verde.
+
+  Evidencia (mutación, revertida por completo): se quitó `9000-c1-urbanismo-001` del documento `pt-PT` de `debug` y
+  `9000-a1-saludos-001` de su `released-ids`. Fallaron 4 tests por aserción: 5 frases por nivel, ids paralelos en el
+  árbol `debug`, ids publicados de `debug`/`pt-PT` (`9000-c1-urbanismo-001` retirado) y el test de permanencia de
+  `CatalogContractTest` (falta `9000-a1-saludos-001`).
 
 ## 8. Sección de fuentes en Ajustes (`:feature:settings`)
 

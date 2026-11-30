@@ -5,6 +5,7 @@ import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.catalog.Topic
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import io.kotest.matchers.collections.shouldBeEmpty
+import io.kotest.matchers.collections.shouldContain
 import io.kotest.matchers.collections.shouldContainExactly
 import io.kotest.matchers.maps.shouldBeEmpty
 import io.kotest.matchers.shouldBe
@@ -48,6 +49,21 @@ class CatalogContractTest {
 
         // Then
         retired shouldContainExactly listOf("B")
+    }
+
+    // Scenario: Un id publicado del paquete debug que desaparece incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a released debug pack id when its document drops it then it is returned as retired`() {
+        // Given
+        val id = "9000-a1-saludos-001"
+        val released = releasedIdsOf("debug", "pt-PT")
+        released shouldContain id
+
+        // When
+        val retired = CatalogContract.retiredIds(released, current = released - id)
+
+        // Then
+        retired shouldContainExactly listOf(id)
     }
 
     // Scenario: Retirar un id de un idioma destino no afecta al contrato de otro (spec: phrase-catalog)

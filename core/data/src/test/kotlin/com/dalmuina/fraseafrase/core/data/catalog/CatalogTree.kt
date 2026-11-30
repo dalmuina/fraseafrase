@@ -42,14 +42,37 @@ internal data class CatalogTree(
             val registryText = File(catalog, "packs.json").readText()
             val packs = PackRegistryJson.parse(registryText)
             val packsDir = File(catalog, "packs")
-            val packDocuments = packs.map { it.id }.distinct().flatMap { documentsIn(File(packsDir, it), it) }
             return CatalogTree(
                 registryText = registryText,
                 packs = packs,
-                packDirs = packsDir.listFiles { file -> file.isDirectory }.orEmpty().map { it.name }.toSet(),
-                documents = documentsIn(catalog, BASE_CATALOG_SOURCE) + packDocuments,
+                packDirs = dirNamesIn(packsDir),
+                documents = documentsIn(catalog, BASE_CATALOG_SOURCE) + packDocumentsIn(packsDir, packs),
             )
         }
+
+        /**
+         * Catalog of the debug build (design D9): the one of [mainAssetsRoot] plus the debug registry and its pack
+         * documents. [registryText] is the debug registry, as the main one is already checked on the release tree.
+         */
+        fun loadDebug(mainAssetsRoot: File, debugAssetsRoot: File): CatalogTree {
+            val main = load(mainAssetsRoot)
+            val catalog = File(debugAssetsRoot, "catalog")
+            val registryText = File(catalog, "packs-debug.json").readText()
+            val debugPacks = PackRegistryJson.parse(registryText)
+            val packsDir = File(catalog, "packs")
+            return CatalogTree(
+                registryText = registryText,
+                packs = main.packs + debugPacks,
+                packDirs = main.packDirs + dirNamesIn(packsDir),
+                documents = main.documents + packDocumentsIn(packsDir, debugPacks),
+            )
+        }
+
+        private fun dirNamesIn(dir: File): Set<String> =
+            dir.listFiles { file -> file.isDirectory }.orEmpty().map { it.name }.toSet()
+
+        private fun packDocumentsIn(packsDir: File, packs: List<PackRegistryEntry>): List<CatalogTreeDocument> =
+            packs.map { it.id }.distinct().flatMap { documentsIn(File(packsDir, it), it) }
 
         private fun documentsIn(dir: File, source: String): List<CatalogTreeDocument> =
             dir.listFiles { file -> file.name.startsWith("phrases-") && file.extension == "json" }
