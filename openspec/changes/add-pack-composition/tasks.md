@@ -176,13 +176,16 @@
 
 ## 9. Receptor de depuración (`:app`, `src/debug`)
 
-- [ ] 9.1 Test rojo `app/src/testDebug/.../debug/DebugPackCommandsTest.kt` con fakes de `SimulatedPurchaseControls`,
+- [x] 9.1 Test rojo `app/src/testDebug/.../debug/DebugPackCommandsTest.kt` con fakes de `SimulatedPurchaseControls`,
   `PurchaseRepository` y `EntitlementRepository`. Escenarios: PU "Desbloquear por broadcast", "Reembolsar por
   broadcast", "Un broadcast sin paquete se ignora". Verifica: no compila porque no existe `DebugPackCommands`.
-- [ ] 9.2 Implementar `DebugPackCommands`, `DebugPackReceiver` y su declaración en `app/src/debug/AndroidManifest.xml`
+- [x] 9.2 Implementar `DebugPackCommands`, `DebugPackReceiver` y su declaración en `app/src/debug/AndroidManifest.xml`
   (D10). Verifica: 9.1 en verde y `./gradlew :app:check` en verde.
-- [ ] 9.3 Evidencia de PU "La build de publicación no declara el receptor": el manifiesto fusionado de `release`
+- [x] 9.3 Evidencia de PU "La build de publicación no declara el receptor": el manifiesto fusionado de `release`
   (`processReleaseMainManifest`) no contiene `DebugPackReceiver`.
+  Evidencia: tras `:app:processReleaseMainManifest`, `merged_manifest/release/processReleaseMainManifest/AndroidManifest.xml`
+  tiene 0 coincidencias de `DebugPackReceiver` y de `UNLOCK_PACK|REFUND_PACK`; como control, el de `debug`
+  (`processDebugMainManifest`) tiene 1 del receptor y 2 de las acciones.
 
 ## 10. Verificación final (sesión principal)
 
