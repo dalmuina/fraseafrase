@@ -53,7 +53,7 @@
 
 ## 4. Siembra por documento (`:core:data`, `RoomCatalogDataSource`)
 
-- [ ] 4.1 Test rojo en `RoomCatalogDataSourceTest.kt`, sin ningún fake de derechos. Escenarios PC:
+- [x] 4.1 Test rojo en `RoomCatalogDataSourceTest.kt`, sin ningún fake de derechos. Escenarios PC:
   - "Cambiar un paquete no vuelve a sembrar la base"
   - "Cambiar la base no vuelve a sembrar los paquetes"
   - "Un paquete sin derecho se siembra"
@@ -66,16 +66,16 @@
     memoria; con `packs.json` = `[]` y con un `packs.json` que no es JSON, `phrases(pt-PT, es-ES)` devuelve solo la base.
 
   Verifica: falla porque la siembra aún es por idioma (borra la otra fuente o no la distingue).
-- [ ] 4.2 Implementar `seedDocument` por (`catalogSource`, `targetLocale`) con la huella y el borrado por documento (D5).
+- [x] 4.2 Implementar `seedDocument` por (`catalogSource`, `targetLocale`) con la huella y el borrado por documento (D5).
   Verifica: 4.1 en verde y los escenarios de "Persistencia y resembrado del catálogo en Room" que ya existían siguen en
   verde.
-- [ ] 4.3 Test rojo. Escenarios PC:
+- [x] 4.3 Test rojo. Escenarios PC:
   - "La base va antes que los paquetes y los paquetes siguen el registro"
   - "Reordenar el registro reordena el catálogo sin volver a sembrar"
   - "Un idioma que solo tiene documento de paquete no está disponible"
 
   Verifica: falla en el reordenado (sin `updateSourceOrder`) o en los idiomas disponibles.
-- [ ] 4.4 Implementar `updateSourceOrder` en cada arranque (D4) y los idiomas disponibles desde la base (D3). Verifica:
+- [x] 4.4 Implementar `updateSourceOrder` en cada arranque (D4) y los idiomas disponibles desde la base (D3). Verifica:
   `./gradlew :core:data:check` en verde.
 
 ## 5. Contratos puros (`:core:data`, source set de test)

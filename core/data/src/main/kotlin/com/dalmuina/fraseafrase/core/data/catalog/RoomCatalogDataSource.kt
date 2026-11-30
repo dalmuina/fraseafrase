@@ -20,9 +20,9 @@ import javax.inject.Singleton
 /**
  * Catálogo sembrado en [CatalogDatabase] desde los documentos JSON empaquetados (ADR-0023, ADR-0028). Es la única
  * fuente del catálogo, así que implementa el puerto directamente. El sembrado se comprueba una vez por instancia,
- * antes de servir cualquier consulta, y solo reescribe los idiomas cuyo documento cambió desde la última siembra; un
- * documento cuyo contenido no se pudo validar no siembra nada, conserva lo ya sembrado y no bloquea a los demás. El
- * texto de origen sale de un self-JOIN entre idiomas.
+ * antes de servir cualquier consulta, y solo reescribe los documentos, identificados por (fuente, idioma), que
+ * cambiaron desde la última siembra; un documento cuyo contenido no se pudo validar no siembra nada, conserva lo ya
+ * sembrado y no bloquea a los demás. El texto de origen sale de un self-JOIN entre idiomas.
  *
  * Es `@Singleton` por el mismo motivo que la antigua fuente de assets: una única siembra por proceso.
  */
@@ -64,39 +64,44 @@ class RoomCatalogDataSource internal constructor(
         if (seeded) return
         seedingMutex.withLock {
             if (seeded) return
-            catalogDocuments().forEach { document -> seedDocument(document.text) }
+            catalogDocuments().forEach { document -> seedDocument(document) }
             seeded = true
         }
     }
 
     /**
-     * Siembra el documento si su huella difiere de la guardada. Un documento sin cabecera válida o que no valida por
-     * completo no siembra nada: no bloquea a los demás y se vuelve a intentar en el siguiente arranque.
+     * Siembra el documento si su huella difiere de la guardada para su (fuente, idioma). Un documento sin cabecera
+     * válida o que no valida por completo no siembra nada: no bloquea a los demás y se vuelve a intentar en el
+     * siguiente arranque. No consulta derechos: los paquetes se siembran estén o no desbloqueados.
+     *
+     * El orden de la fuente se actualiza siempre, porque reordenar el registro no cambia la huella.
      */
-    private suspend fun seedDocument(text: String) {
-        val header = CatalogJson.headerOf(text) ?: return
-        val contentHash = sha256Of(text)
-        val stored = database.catalogDao().seedVersionFor(BASE_CATALOG_SOURCE, header.targetLocale)
+    private suspend fun seedDocument(document: CatalogDocument) {
+        val header = CatalogJson.headerOf(document.text) ?: return
+        database.catalogDao().updateSourceOrder(document.catalogSource, document.catalogSourceOrder)
+        val contentHash = sha256Of(document.text)
+        val stored = database.catalogDao().seedVersionFor(document.catalogSource, header.targetLocale)
         if (stored?.contentHash == contentHash) return
-        val parsed = CatalogJson.parsePhrases(text)
-        if (parsed is CatalogParseResult.PhrasesParsed) replaceLanguage(header.targetLocale, contentHash, parsed)
+        val parsed = CatalogJson.parsePhrases(document.text)
+        if (parsed is CatalogParseResult.PhrasesParsed) {
+            val seedVersion = CatalogSeedVersionEntity(document.catalogSource, header.targetLocale, contentHash)
+            replaceDocument(document, seedVersion, parsed)
+        }
     }
 
-    private suspend fun replaceLanguage(
-        targetLocale: String,
-        contentHash: String,
+    private suspend fun replaceDocument(
+        document: CatalogDocument,
+        seedVersion: CatalogSeedVersionEntity,
         parsed: CatalogParseResult.PhrasesParsed,
     ) {
         val entities = parsed.phrases.mapIndexed { position, phrase ->
-            phrase.toEntity(BASE_CATALOG_SOURCE, BASE_SOURCE_ORDER, position)
+            phrase.toEntity(document.catalogSource, document.catalogSourceOrder, position)
         }
         database.useWriterConnection { transactor ->
             transactor.immediateTransaction {
-                database.catalogDao().deletePhrasesFor(BASE_CATALOG_SOURCE, targetLocale)
+                database.catalogDao().deletePhrasesFor(seedVersion.catalogSource, seedVersion.targetLocale)
                 database.catalogDao().insertPhrases(entities)
-                database.catalogDao().upsertSeedVersion(
-                    CatalogSeedVersionEntity(BASE_CATALOG_SOURCE, targetLocale, contentHash),
-                )
+                database.catalogDao().upsertSeedVersion(seedVersion)
             }
         }
     }
@@ -104,7 +109,6 @@ class RoomCatalogDataSource internal constructor(
     private companion object {
         const val HASH_ALGORITHM = "SHA-256"
         const val HEX_RADIX = 16
-        const val BASE_SOURCE_ORDER = 0
 
         /** Huella en hexadecimal del texto de un documento. */
         fun sha256Of(text: String): String =
