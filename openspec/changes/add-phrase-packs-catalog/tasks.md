@@ -38,7 +38,7 @@
 
 ## 3. Lectura de los documentos empaquetados (`:core:data`, `src/main`)
 
-- [ ] 3.1 Test rojo en `PackagedCatalogDocumentsTest.kt`, con `list`/`read` en memoria (D5). Casos:
+- [x] 3.1 Test rojo en `PackagedCatalogDocumentsTest.kt`, con `list`/`read` en memoria (D5). Casos:
   - La base sale de `catalog/phrases-*.json` con `catalogSource = "base"` y orden 0, sin incluir `packs.json`.
   - Los documentos de cada paquete del registro combinado salen con su id y orden `i + 1`.
   - Un directorio sin registrar se ignora.
@@ -47,7 +47,7 @@
 
   Prepara (parte de lectura) PC "Un registro malformado no impide cargar la base", que se verifica de extremo a extremo
   en 4.1. Verifica: falla porque no existe la clase.
-- [ ] 3.2 Implementar `CatalogDocument` y `PackagedCatalogDocuments` (D5). Cambiar la dependencia interna de
+- [x] 3.2 Implementar `CatalogDocument` y `PackagedCatalogDocuments` (D5). Cambiar la dependencia interna de
   `RoomCatalogDataSource` a `() -> List<CatalogDocument>` y conectar el `@Inject constructor` con `context.assets`. Verifica:
   3.1 en verde y `./gradlew :core:data:check` en verde.
 

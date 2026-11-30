@@ -47,7 +47,7 @@ class RoomCatalogDataSourceTest {
 
     private fun source(database: CatalogDatabase, documents: () -> List<String>) = RoomCatalogDataSource(
         database = database,
-        catalogDocuments = documents,
+        catalogDocuments = { documents().map { CatalogDocument("base", 0, it) } },
         dispatcher = UnconfinedTestDispatcher(),
     )
 

@@ -12,6 +12,7 @@ import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
+import java.io.FileNotFoundException
 import java.security.MessageDigest
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -28,7 +29,7 @@ import javax.inject.Singleton
 @Singleton
 class RoomCatalogDataSource internal constructor(
     private val database: CatalogDatabase,
-    private val catalogDocuments: () -> List<String>,
+    private val catalogDocuments: () -> List<CatalogDocument>,
     private val dispatcher: CoroutineDispatcher,
 ) : CatalogRepository {
 
@@ -39,7 +40,7 @@ class RoomCatalogDataSource internal constructor(
         @IoDispatcher dispatcher: CoroutineDispatcher,
     ) : this(
         database = database,
-        catalogDocuments = { readPackagedCatalogDocuments(context) },
+        catalogDocuments = packagedDocumentsOf(context)::load,
         dispatcher = dispatcher,
     )
 
@@ -63,7 +64,7 @@ class RoomCatalogDataSource internal constructor(
         if (seeded) return
         seedingMutex.withLock {
             if (seeded) return
-            catalogDocuments().forEach { text -> seedDocument(text) }
+            catalogDocuments().forEach { document -> seedDocument(document.text) }
             seeded = true
         }
     }
@@ -101,7 +102,6 @@ class RoomCatalogDataSource internal constructor(
     }
 
     private companion object {
-        const val ASSETS_DIR = "catalog"
         const val HASH_ALGORITHM = "SHA-256"
         const val HEX_RADIX = 16
         const val BASE_SOURCE_ORDER = 0
@@ -112,9 +112,15 @@ class RoomCatalogDataSource internal constructor(
                 .digest(text.toByteArray(Charsets.UTF_8))
                 .joinToString("") { it.toUByte().toString(HEX_RADIX).padStart(2, '0') }
 
-        fun readPackagedCatalogDocuments(context: Context): List<String> =
-            context.assets.list(ASSETS_DIR).orEmpty()
-                .filter { it.endsWith(".json") }
-                .map { name -> context.assets.open("$ASSETS_DIR/$name").bufferedReader().use { it.readText() } }
+        fun packagedDocumentsOf(context: Context) = PackagedCatalogDocuments(
+            list = { dir -> context.assets.list(dir).orEmpty().toList() },
+            read = { path ->
+                try {
+                    context.assets.open(path).bufferedReader().use { it.readText() }
+                } catch (_: FileNotFoundException) {
+                    null
+                }
+            },
+        )
     }
 }
