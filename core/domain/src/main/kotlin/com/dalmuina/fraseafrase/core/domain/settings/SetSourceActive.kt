@@ -13,9 +13,16 @@ class SetSourceActive @Inject constructor(
 ) {
 
     suspend operator fun invoke(source: PhraseSource, active: Boolean): SetSourceResult {
-        if (!active && obtainEffectiveSources() == setOf(source)) return SetSourceResult.RejectedLastActiveSource
         val excluded = sourceFilterRepository.excludedSources()
-        sourceFilterRepository.saveExcludedSources(if (active) excluded - source else excluded + source)
+        val updated = if (active) {
+            excluded - source
+        } else {
+            val effective = obtainEffectiveSources()
+            if (effective == setOf(source)) return SetSourceResult.RejectedLastActiveSource
+            // With every unlocked source excluded they are all effective, so they must stop being excluded.
+            (excluded - effective) + source
+        }
+        sourceFilterRepository.saveExcludedSources(updated)
         return SetSourceResult.Applied
     }
 }

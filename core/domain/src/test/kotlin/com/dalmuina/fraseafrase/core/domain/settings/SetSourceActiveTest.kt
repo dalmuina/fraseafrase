@@ -68,4 +68,19 @@ class SetSourceActiveTest {
         result shouldBe SetSourceResult.RejectedLastActiveSource
         filter.excludedSources() shouldBe setOf<PhraseSource>(PhraseSource.Base)
     }
+
+    // Scenario: Desactivar cuando estaban todas excluidas
+    @Test
+    fun `given every unlocked source excluded when deactivating the base then only the base is excluded`() = runTest {
+        // Given: p2 has no entitlement, so only the base and p1 are unlocked
+        val filter = FakeSourceFilterRepository(setOf(PhraseSource.Base, pack))
+
+        // When
+        val result = useCase(filter)(PhraseSource.Base, active = false)
+
+        // Then
+        result shouldBe SetSourceResult.Applied
+        filter.excludedSources() shouldBe setOf<PhraseSource>(PhraseSource.Base)
+        effectiveSources(filter)() shouldBe setOf<PhraseSource>(pack)
+    }
 }
