@@ -6,18 +6,18 @@
 
 ## 1. Registro de paquetes (`:core:data`, `src/main`)
 
-- [ ] 1.1 Test rojo en `PackRegistryJsonTest.kt`: `parse`
+- [x] 1.1 Test rojo en `PackRegistryJsonTest.kt`: `parse`
   - devuelve las entradas de un registro con dos paquetes, en orden;
   - devuelve una lista vacía con `[]`, con JSON inválido o con una entrada a la que le falta un campo obligatorio o lo
     tiene vacío.
 
   Prepara (parte de parseo) PC "Un registro vacío deja solo la base" y "Un registro malformado no impide cargar la base",
   que se verifican de extremo a extremo en 4.1. Verifica: falla porque no existe `PackRegistryJson`.
-- [ ] 1.2 Implementar `PackRegistryEntry` y `PackRegistryJson.parse` (D2), sin excepciones. Verifica: 1.1 en verde.
-- [ ] 1.3 Test rojo: `merge(main, debug)` devuelve las entradas del principal y después las de depuración, y con
+- [x] 1.2 Implementar `PackRegistryEntry` y `PackRegistryJson.parse` (D2), sin excepciones. Verifica: 1.1 en verde.
+- [x] 1.3 Test rojo: `merge(main, debug)` devuelve las entradas del principal y después las de depuración, y con
   `debug = null` solo las del principal. Escenarios: PC "El registro de depuración se añade detrás del principal" y "Sin
   registro de depuración solo cuenta el principal". Verifica: falla porque no existe `merge`.
-- [ ] 1.4 Implementar `PackRegistryJson.merge` (D2). Verifica: `./gradlew :core:data:check` en verde.
+- [x] 1.4 Implementar `PackRegistryJson.merge` (D2). Verifica: `./gradlew :core:data:check` en verde.
 
 ## 2. `catalog.db` v2: fuente y orden (`:core:data`)
 
