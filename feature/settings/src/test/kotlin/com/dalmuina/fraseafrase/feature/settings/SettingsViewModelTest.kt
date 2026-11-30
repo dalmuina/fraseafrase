@@ -2,10 +2,18 @@ package com.dalmuina.fraseafrase.feature.settings
 
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.purchases.Entitlements
+import com.dalmuina.fraseafrase.core.domain.purchases.Pack
+import com.dalmuina.fraseafrase.core.domain.purchases.PackId
+import com.dalmuina.fraseafrase.core.domain.settings.SourceFilterOption
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
 import com.dalmuina.fraseafrase.core.testing.FakeDeviceLocaleProvider
+import com.dalmuina.fraseafrase.core.testing.FakeEntitlementRepository
+import com.dalmuina.fraseafrase.core.testing.FakePackRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
+import com.dalmuina.fraseafrase.core.testing.FakeSourceFilterRepository
 import com.dalmuina.fraseafrase.core.testing.MainDispatcherExtension
 import io.kotest.matchers.shouldBe
 import io.kotest.matchers.types.shouldBeInstanceOf
@@ -258,4 +266,79 @@ class SettingsViewModelTest {
             repository.settings(LanguageTag("pt-PT")) shouldBe UserSettings(CefrLevel.A1, BatchSize(20))
             repository.activeTargetLocale() shouldBe LanguageTag("en-GB")
         }
+
+    // Scenario: Con un paquete desbloqueado aparece la sección, parte de estado (spec: settings-screen)
+    @Test
+    fun `given an unlocked pack when the screen opens then the ui state shows the source options`() = runTest {
+        // Given: el paquete p1 desbloqueado y un filtro sin exclusiones
+        // When: el usuario abre la pantalla de ajustes
+        val viewModel = settingsViewModelWithUnlockedPack(FakeSourceFilterRepository())
+        advanceUntilIdle()
+
+        // Then: la base y p1 aparecen activadas
+        val state = viewModel.uiState.value.shouldBeInstanceOf<SettingsUiState.Loaded>()
+        state.sourceOptions shouldBe listOf(
+            SourceFilterOption(PhraseSource.Base, packName = null, isActive = true, canDeactivate = true),
+            SourceFilterOption(P1, packName = "Viajes", isActive = true, canDeactivate = true),
+        )
+    }
+
+    // Scenario: Desactivar la base (spec: settings-screen)
+    @Test
+    fun `given base and pack active when the base is deactivated then it is excluded and the pack is locked on`() =
+        runTest {
+            // Given: la base y p1 activadas
+            val sourceFilter = FakeSourceFilterRepository()
+            val viewModel = settingsViewModelWithUnlockedPack(sourceFilter)
+            advanceUntilIdle()
+
+            // When: el usuario desactiva la base
+            viewModel.onAction(SettingsAction.ToggleSource(PhraseSource.Base, active = false))
+            advanceUntilIdle()
+
+            // Then: la base queda desactivada, p1 activada sin poder desactivarse y la base excluida
+            val state = viewModel.uiState.value.shouldBeInstanceOf<SettingsUiState.Loaded>()
+            state.sourceOptions shouldBe listOf(
+                SourceFilterOption(PhraseSource.Base, packName = null, isActive = false, canDeactivate = true),
+                SourceFilterOption(P1, packName = "Viajes", isActive = true, canDeactivate = false),
+            )
+            sourceFilter.excludedSources() shouldBe setOf(PhraseSource.Base)
+        }
+
+    // Scenario: Volver a activar la base (spec: settings-screen)
+    @Test
+    fun `given the base deactivated when it is activated again then nothing is excluded`() = runTest {
+        // Given: la base desactivada y p1 activada
+        val sourceFilter = FakeSourceFilterRepository(setOf(PhraseSource.Base))
+        val viewModel = settingsViewModelWithUnlockedPack(sourceFilter)
+        advanceUntilIdle()
+
+        // When: el usuario activa la base
+        viewModel.onAction(SettingsAction.ToggleSource(PhraseSource.Base, active = true))
+        advanceUntilIdle()
+
+        // Then: ambas quedan activadas y desactivables, sin exclusiones guardadas
+        val state = viewModel.uiState.value.shouldBeInstanceOf<SettingsUiState.Loaded>()
+        state.sourceOptions shouldBe listOf(
+            SourceFilterOption(PhraseSource.Base, packName = null, isActive = true, canDeactivate = true),
+            SourceFilterOption(P1, packName = "Viajes", isActive = true, canDeactivate = true),
+        )
+        sourceFilter.excludedSources() shouldBe emptySet()
+    }
+
+    private fun settingsViewModelWithUnlockedPack(sourceFilter: FakeSourceFilterRepository): SettingsViewModel =
+        settingsViewModel(
+            FakeSettingsRepository(UserSettings(CefrLevel.B1, BatchSize(25))),
+            sources = SourceFakes(
+                packs = FakePackRepository(listOf(Pack(PackId("p1"), "Viajes"))),
+                entitlements = FakeEntitlementRepository(
+                    Entitlements(unlocked = setOf(PackId("p1")), pending = emptySet()),
+                ),
+                filter = sourceFilter,
+            ),
+        )
+
+    private companion object {
+        val P1 = PhraseSource.Pack(PackId("p1"))
+    }
 }

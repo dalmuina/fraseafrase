@@ -16,7 +16,10 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsEnabled
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.assertIsNotSelected
+import androidx.compose.ui.test.assertIsOff
+import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.assertIsSelected
+import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.getBoundsInRoot
 import androidx.compose.ui.test.getUnclippedBoundsInRoot
@@ -34,6 +37,9 @@ import androidx.compose.ui.unit.TextUnit
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.purchases.PackId
+import com.dalmuina.fraseafrase.core.domain.settings.SourceFilterOption
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Rule
@@ -473,6 +479,93 @@ class SettingsScreenTest {
         // Then: la opción de portugués muestra su nombre sin traducir
         composeTestRule.onNodeWithText("Português (Portugal)").assertIsDisplayed()
     }
+
+    // Scenario: Sin paquetes desbloqueados no hay sección (spec: settings-screen)
+    @Test
+    fun givenNoUnlockedPack_whenShowingTheScreen_thenThereIsNoSourcesSection() {
+        // Given/When: solo la base como opción del filtro
+        setScreen(loaded().copy(sourceOptions = listOf(baseOption())))
+
+        // Then: la sección no aparece
+        composeTestRule.onAllNodesWithText("Fuentes de frases").assertCountEquals(0)
+        composeTestRule.onAllNodesWithTag("source_switch_base").assertCountEquals(0)
+    }
+
+    // Scenario: Con un paquete desbloqueado aparece la sección (spec: settings-screen)
+    @Test
+    fun givenAnUnlockedPack_whenShowingTheScreen_thenBaseAndPackSwitchesAreShownOnInOrder() {
+        // Given/When: la base y "Viajes", ambas activas
+        setScreen(loaded().copy(sourceOptions = listOf(baseOption(), packOption())))
+
+        // Then: la sección muestra la base y después "Viajes", ambos activados
+        composeTestRule.onNodeWithText("Fuentes de frases").performScrollTo().assertIsDisplayed()
+        val base = composeTestRule.onNodeWithTag("source_switch_base").performScrollTo()
+        base.assertTextContains("Frases base").assertIsOn()
+        val pack = composeTestRule.onNodeWithTag("source_switch_p1").performScrollTo()
+        pack.assertTextContains("Viajes").assertIsOn()
+        assertTrue(base.getUnclippedBoundsInRoot().top < pack.getUnclippedBoundsInRoot().top)
+    }
+
+    // Scenario: Un paquete pendiente no aparece (spec: settings-screen)
+    @Test
+    fun givenAPendingPackLeftOutOfTheOptions_whenShowingTheScreen_thenOnlyBaseAndUnlockedPackAreShown() {
+        // Given/When: las opciones ya calculadas no incluyen el paquete pendiente p2
+        setScreen(loaded().copy(sourceOptions = listOf(baseOption(), packOption())))
+
+        // Then: solo están los interruptores de la base y de p1
+        composeTestRule.onNodeWithTag("source_switch_base").assertExists()
+        composeTestRule.onNodeWithTag("source_switch_p1").assertExists()
+        composeTestRule.onAllNodesWithTag("source_switch_p2").assertCountEquals(0)
+    }
+
+    // Requirement: Cambiar un interruptor de fuente (spec: settings-screen)
+    @Test
+    fun givenASingleActiveSource_whenShowingTheScreen_thenOnlyItsSwitchIsDisabled() {
+        // Given/When: la base desactivada y "Viajes" como única fuente activa
+        setScreen(
+            loaded().copy(
+                sourceOptions = listOf(
+                    baseOption(isActive = false),
+                    packOption(canDeactivate = false),
+                ),
+            ),
+        )
+
+        // Then: el de "Viajes" está activado y deshabilitado; el de la base, desactivado y habilitado
+        composeTestRule.onNodeWithTag("source_switch_p1").assertIsOn().assertIsNotEnabled()
+        composeTestRule.onNodeWithTag("source_switch_base").assertIsOff().assertIsEnabled()
+    }
+
+    // Scenario: Desactivar la base (spec: settings-screen)
+    @Test
+    fun givenBaseActive_whenClickingItsSwitch_thenToggleSourceIsEmitted() {
+        // Given: la sección con la base y "Viajes" activadas
+        val actions = mutableListOf<SettingsAction>()
+        composeTestRule.setLocalizedContent {
+            AppTheme {
+                SettingsScreen(
+                    uiState = loaded().copy(sourceOptions = listOf(baseOption(), packOption())),
+                    onAction = { actions += it },
+                )
+            }
+        }
+
+        // When: el usuario pulsa el interruptor de la base
+        composeTestRule.onNodeWithTag("source_switch_base").performScrollTo().performClick()
+
+        // Then: se emite la desactivación de la base
+        assertEquals(listOf(SettingsAction.ToggleSource(PhraseSource.Base, false)), actions)
+    }
+
+    private fun baseOption(isActive: Boolean = true) =
+        SourceFilterOption(PhraseSource.Base, packName = null, isActive = isActive, canDeactivate = true)
+
+    private fun packOption(canDeactivate: Boolean = true) = SourceFilterOption(
+        PhraseSource.Pack(PackId("p1")),
+        packName = "Viajes",
+        isActive = true,
+        canDeactivate = canDeactivate,
+    )
 
     private fun setScreen(uiState: SettingsUiState, languageTag: String = "es-ES") {
         composeTestRule.setLocalizedContent(languageTag) {

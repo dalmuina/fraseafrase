@@ -8,4 +8,6 @@
     <string name="settings_batch_size_error">Debe ser un número entero entre 10 y 30</string>
     <string name="settings_batch_size_decrease">Disminuir tamaño de tanda</string>
     <string name="settings_batch_size_increase">Aumentar tamaño de tanda</string>
+    <string name="settings_sources_title">Fuentes de frases</string>
+    <string name="settings_sources_base">Frases base</string>
 </resources>

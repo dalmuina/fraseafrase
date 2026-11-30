@@ -118,6 +118,13 @@ private fun LoadedContent(
             isValid = state.isBatchSizeValid,
             onBatchSizeTextChange = { onAction(SettingsAction.ChangeBatchSizeText(it)) },
         )
+        // With only the base there is nothing to filter.
+        if (state.sourceOptions.size > 1) {
+            SourcesCard(
+                options = state.sourceOptions,
+                onToggleSource = { source, active -> onAction(SettingsAction.ToggleSource(source, active)) },
+            )
+        }
     }
 }
 

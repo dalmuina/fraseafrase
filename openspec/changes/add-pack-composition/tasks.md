@@ -160,18 +160,18 @@
 > Nota: 8.3 (cadenas) va en este grupo y no en uno de contenido porque 8.5 no compila sin ellas y unas cadenas sin
 > uso harían saltar `UnusedResources` en un grupo aparte.
 
-- [ ] 8.1 Tests rojos en `SettingsViewModelTest.kt` con fakes: `sourceOptions` refleja `ObtainSourceFilter` al cargar;
+- [x] 8.1 Tests rojos en `SettingsViewModelTest.kt` con fakes: `sourceOptions` refleja `ObtainSourceFilter` al cargar;
   `ToggleSource` desactiva y vuelve a activar la base y relee las opciones. Escenarios: SS "Desactivar la base",
   "Volver a activar la base" (parte de estado). Verifica: no compila porque no existen `sourceOptions` ni
   `ToggleSource`.
-- [ ] 8.2 Implementar `sourceOptions` en `SettingsUiState.Loaded`, `SettingsAction.ToggleSource` y su manejo en
+- [x] 8.2 Implementar `sourceOptions` en `SettingsUiState.Loaded`, `SettingsAction.ToggleSource` y su manejo en
   `SettingsViewModel` (D8). Verifica: 8.1 en verde.
-- [ ] 8.3 Añadir `settings_sources_title` y `settings_sources_base` a `values/` y `values-{es,pt,fr,de,it,ru}`.
-- [ ] 8.4 Tests rojos de Compose en `SettingsScreenTest.kt` (`androidTest`). Escenarios: SS "Sin paquetes desbloqueados
+- [x] 8.3 Añadir `settings_sources_title` y `settings_sources_base` a `values/` y `values-{es,pt,fr,de,it,ru}`.
+- [x] 8.4 Tests rojos de Compose en `SettingsScreenTest.kt` (`androidTest`). Escenarios: SS "Sin paquetes desbloqueados
   no hay sección", "Con un paquete desbloqueado aparece la sección", "Un paquete pendiente no aparece" (con opciones ya
   calculadas), el interruptor de la única fuente activa deshabilitado, y pulsar `source_switch_base` emite
   `ToggleSource(PhraseSource.Base, false)` (SS "Desactivar la base"). Verifica: fallan porque la sección no existe.
-- [ ] 8.5 Implementar la sección en `SettingsScreen` (D8) con `@PreviewLightDark` de la sección con un paquete.
+- [x] 8.5 Implementar la sección en `SettingsScreen` (D8) con `@PreviewLightDark` de la sección con un paquete.
   Verifica: 8.4 en verde (por clase) y `./gradlew :feature:settings:check` en verde.
 
 ## 9. Receptor de depuración (`:app`, `src/debug`)

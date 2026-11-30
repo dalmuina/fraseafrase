@@ -2,6 +2,7 @@ package com.dalmuina.fraseafrase.feature.settings
 
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.settings.SourceFilterOption
 
 /**
  * Estado inmutable de la pantalla de ajustes (ADR-0006). Vive en el `StateFlow` del ViewModel.
@@ -17,7 +18,8 @@ sealed interface SettingsUiState {
      * activo persistido: elegirlo lo activa de inmediato. [availableTargetLocales] son los idiomas destino que
      * se pueden elegir. [batchSizeText] es el texto en edición (no un `BatchSize`), porque mientras no sea
      * válido no hay un `BatchSize` que lo represente. [isBatchSizeValid] indica si el texto actual es un N
-     * autoguardable.
+     * autoguardable. [sourceOptions] son las opciones del filtro de fuentes tal como están guardadas: la base y
+     * los paquetes desbloqueados.
      */
     data class Loaded(
         val activeTargetLocale: LanguageTag,
@@ -25,5 +27,6 @@ sealed interface SettingsUiState {
         val cefrLevel: CefrLevel,
         val batchSizeText: String,
         val isBatchSizeValid: Boolean,
+        val sourceOptions: List<SourceFilterOption> = emptyList(),
     ) : SettingsUiState
 }

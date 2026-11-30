@@ -8,15 +8,27 @@ import com.dalmuina.fraseafrase.core.domain.catalog.DefaultSourceLocale
 import com.dalmuina.fraseafrase.core.domain.catalog.DeviceLocaleProvider
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.catalog.ObtainSourceLanguage
+import com.dalmuina.fraseafrase.core.domain.catalog.ObtainUnlockedSources
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.purchases.EntitlementRepository
+import com.dalmuina.fraseafrase.core.domain.purchases.Entitlements
+import com.dalmuina.fraseafrase.core.domain.purchases.Pack
+import com.dalmuina.fraseafrase.core.domain.purchases.PackRepository
 import com.dalmuina.fraseafrase.core.domain.settings.AppliedSettings
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainAvailableLanguages
+import com.dalmuina.fraseafrase.core.domain.settings.ObtainEffectiveSources
+import com.dalmuina.fraseafrase.core.domain.settings.ObtainSourceFilter
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainUserSettings
 import com.dalmuina.fraseafrase.core.domain.settings.SaveUserSettings
 import com.dalmuina.fraseafrase.core.domain.settings.SelectActiveLanguage
+import com.dalmuina.fraseafrase.core.domain.settings.SetSourceActive
 import com.dalmuina.fraseafrase.core.domain.settings.SettingsRepository
+import com.dalmuina.fraseafrase.core.domain.settings.SourceFilterRepository
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Rule
@@ -91,13 +103,19 @@ class SettingsRouteTest {
             catalogRepository,
             DefaultSourceLocale(LanguageTag("es-ES")),
         )
+        val obtainUnlockedSources = ObtainUnlockedSources(TestEntitlementRepository())
+        val sourceFilterRepository = TestSourceFilterRepository()
+        val obtainEffectiveSources = ObtainEffectiveSources(obtainUnlockedSources, sourceFilterRepository)
         return SettingsViewModel(
-            obtainUserSettings = ObtainUserSettings(repository),
-            saveUserSettings = SaveUserSettings(repository),
+            userSettings = UserSettingsUseCases(ObtainUserSettings(repository), SaveUserSettings(repository)),
             obtainActiveLanguage = ObtainActiveLanguage(repository, obtainSourceLanguage, catalogRepository),
             obtainAvailableLanguages = obtainAvailableLanguages,
             selectActiveLanguage = SelectActiveLanguage(obtainAvailableLanguages, obtainSourceLanguage, repository),
             obtainSourceLanguage = obtainSourceLanguage,
+            sourceFilter = SourceFilterUseCases(
+                ObtainSourceFilter(TestPackRepository(), obtainUnlockedSources, obtainEffectiveSources),
+                SetSourceActive(sourceFilterRepository, obtainEffectiveSources),
+            ),
         )
     }
 
@@ -134,6 +152,23 @@ class SettingsRouteTest {
 
         override suspend fun phrases(targetLocale: LanguageTag, sourceLocale: LanguageTag): CatalogLoadResult =
             CatalogLoadResult.Loaded(emptyList())
+    }
+
+    /** Fakes locales del filtro de fuentes: sin paquetes desbloqueados ni exclusiones. */
+    private class TestEntitlementRepository : EntitlementRepository {
+        override val entitlements: StateFlow<Entitlements> = MutableStateFlow(Entitlements.NONE)
+
+        override suspend fun refresh() = Unit
+    }
+
+    private class TestPackRepository : PackRepository {
+        override suspend fun packs(): List<Pack> = emptyList()
+    }
+
+    private class TestSourceFilterRepository : SourceFilterRepository {
+        override suspend fun excludedSources(): Set<PhraseSource> = emptySet()
+
+        override suspend fun saveExcludedSources(sources: Set<PhraseSource>) = Unit
     }
 
     private companion object {

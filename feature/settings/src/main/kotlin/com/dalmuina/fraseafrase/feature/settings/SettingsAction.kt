@@ -2,6 +2,7 @@ package com.dalmuina.fraseafrase.feature.settings
 
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 
 /**
  * Acciones del usuario sobre la pantalla de ajustes. Llegan por un único `onAction()` (ADR-0006). Desde
@@ -19,4 +20,7 @@ sealed interface SettingsAction {
 
     /** Cambia el texto en edición del tamaño de tanda N; si es válido, se autoguarda de inmediato. */
     data class ChangeBatchSizeText(val text: String) : SettingsAction
+
+    /** Activa o desactiva una fuente de frases del filtro; se guarda de inmediato. */
+    data class ToggleSource(val source: PhraseSource, val active: Boolean) : SettingsAction
 }

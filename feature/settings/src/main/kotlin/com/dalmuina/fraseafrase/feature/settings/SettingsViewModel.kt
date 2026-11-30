@@ -5,10 +5,9 @@ import androidx.lifecycle.viewModelScope
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.catalog.ObtainSourceLanguage
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainAvailableLanguages
-import com.dalmuina.fraseafrase.core.domain.settings.ObtainUserSettings
-import com.dalmuina.fraseafrase.core.domain.settings.SaveUserSettings
 import com.dalmuina.fraseafrase.core.domain.settings.SelectActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.settings.SelectLanguageResult
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
@@ -28,12 +27,12 @@ import javax.inject.Inject
  */
 @HiltViewModel
 class SettingsViewModel @Inject constructor(
-    private val obtainUserSettings: ObtainUserSettings,
-    private val saveUserSettings: SaveUserSettings,
+    private val userSettings: UserSettingsUseCases,
     private val obtainActiveLanguage: ObtainActiveLanguage,
     private val obtainAvailableLanguages: ObtainAvailableLanguages,
     private val selectActiveLanguage: SelectActiveLanguage,
     private val obtainSourceLanguage: ObtainSourceLanguage,
+    private val sourceFilter: SourceFilterUseCases,
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow<SettingsUiState>(SettingsUiState.Loading)
@@ -48,6 +47,7 @@ class SettingsViewModel @Inject constructor(
             is SettingsAction.SelectLanguage -> selectLanguage(action.targetLocale)
             is SettingsAction.SelectCefrLevel -> selectCefrLevel(action.level)
             is SettingsAction.ChangeBatchSizeText -> changeBatchSizeText(action.text)
+            is SettingsAction.ToggleSource -> toggleSource(action.source, action.active)
         }
     }
 
@@ -57,7 +57,7 @@ class SettingsViewModel @Inject constructor(
      */
     private fun selectLanguage(targetLocale: LanguageTag) {
         viewModelScope.launch {
-            val settings = obtainUserSettings(targetLocale)
+            val settings = userSettings.obtain(targetLocale)
             if (selectActiveLanguage(targetLocale) == SelectLanguageResult.RejectedSourceLocale) {
                 // The chosen language became the source language: refresh the options, keep the active target.
                 reload()
@@ -88,11 +88,24 @@ class SettingsViewModel @Inject constructor(
         saveIfValid(state.activeTargetLocale, state.cefrLevel, text)
     }
 
+    /**
+     * Guarda el cambio de una fuente y relee las opciones, sin actualización optimista: lo mostrado es siempre lo
+     * guardado, también cuando se rechaza desactivar la única fuente activa.
+     */
+    private fun toggleSource(source: PhraseSource, active: Boolean) {
+        viewModelScope.launch {
+            sourceFilter.setActive(source, active)
+            val sourceOptions = sourceFilter.obtainOptions()
+            val current = _uiState.value as? SettingsUiState.Loaded ?: return@launch
+            _uiState.value = current.copy(sourceOptions = sourceOptions)
+        }
+    }
+
     private fun saveIfValid(targetLocale: LanguageTag, cefrLevel: CefrLevel, batchSizeText: String) {
         val batchSize = batchSizeText.toIntOrNull() ?: return
         if (!batchSizeText.isValidBatchSize()) return
         viewModelScope.launch {
-            saveUserSettings(targetLocale, UserSettings(cefrLevel, BatchSize(batchSize)))
+            userSettings.save(targetLocale, UserSettings(cefrLevel, BatchSize(batchSize)))
         }
     }
 
@@ -103,13 +116,14 @@ class SettingsViewModel @Inject constructor(
         val activeTargetLocale = obtainActiveLanguage()
         val sourceLocale = obtainSourceLanguage()
         val availableTargetLocales = obtainAvailableLanguages().filter { it != sourceLocale }
-        val settings = obtainUserSettings(activeTargetLocale)
+        val settings = userSettings.obtain(activeTargetLocale)
         _uiState.value = SettingsUiState.Loaded(
             activeTargetLocale = activeTargetLocale,
             availableTargetLocales = availableTargetLocales,
             cefrLevel = settings.cefrLevel,
             batchSizeText = settings.batchSize.value.toString(),
             isBatchSizeValid = true,
+            sourceOptions = sourceFilter.obtainOptions(),
         )
     }
 }
