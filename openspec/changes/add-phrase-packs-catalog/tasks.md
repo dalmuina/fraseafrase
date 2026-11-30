@@ -112,7 +112,7 @@
 
 ## 7. Contratos sobre los árboles de catálogo (`:core:data`, source set de test)
 
-- [ ] 7.1 Test rojo en `FixtureCatalogContractTest.kt` (D8): el árbol de muestra cumple los contratos de PC sobre:
+- [x] 7.1 Test rojo en `FixtureCatalogContractTest.kt` (D8): el árbol de muestra cumple los contratos de PC sobre:
   - ids paralelos por fuente, formato, etiqueta de nacimiento y portugués único por fuente;
   - registro, bloques por documento e idiomas de los paquetes.
 
@@ -124,9 +124,9 @@
     base `pt-PT` intacta no devuelve nada y (`p1`, `pt-PT`), con un id publicado que ya no está, devuelve ese id.
 
   Verifica: falla porque no existe `CatalogTree`.
-- [ ] 7.2 Implementar `CatalogTree.load(assetsRoot)` y los ficheros publicados por (fuente, idioma), donde un fichero de
+- [x] 7.2 Implementar `CatalogTree.load(assetsRoot)` y los ficheros publicados por (fuente, idioma), donde un fichero de
   paquete ausente cuenta como vacío (D8). Verifica: 7.1 en verde.
-- [ ] 7.3 Hacer que `RealCatalogContractTest` recorra (fuente, idioma) con `CatalogTree` sobre `src/main/assets`.
+- [x] 7.3 Hacer que `RealCatalogContractTest` recorra (fuente, idioma) con `CatalogTree` sobre `src/main/assets`.
   - Añade los contratos de registro, bloques por documento, idiomas de paquetes y bloque de depuración.
   - Añade el registro empaquetado vacío.
   - Sustituye los siete tests "with no released ids yet" por uno parametrizado por (fuente, idioma).
