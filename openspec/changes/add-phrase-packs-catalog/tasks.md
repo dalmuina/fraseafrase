@@ -101,9 +101,9 @@
 
 ## 6. Contenido (sesión principal, sin TDD)
 
-- [ ] 6.1 Crear `core/data/src/main/assets/catalog/packs.json` con `[]` (D1) y añadir la línea `9000 debug` a
+- [x] 6.1 Crear `core/data/src/main/assets/catalog/packs.json` con `[]` (D1) y añadir la línea `9000 debug` a
   `core/data/src/test/resources/catalog/blocks.txt` (D6). Verifica: `./gradlew :core:data:check` en verde.
-- [ ] 6.2 Crear el catálogo de muestra `core/data/src/test/resources/catalog-fixture/catalog/` (D8):
+- [x] 6.2 Crear el catálogo de muestra `core/data/src/test/resources/catalog-fixture/catalog/` (D8):
   - base `phrases-pt-PT.json` y `phrases-es-ES.json`, con el id `0000-a1-saludos-001`;
   - `packs.json` con el paquete `fixture` (bloque `9000`);
   - `packs/fixture/phrases-pt-PT.json` y `packs/fixture/phrases-es-ES.json`, con el id `9000-a1-saludos-001`.
