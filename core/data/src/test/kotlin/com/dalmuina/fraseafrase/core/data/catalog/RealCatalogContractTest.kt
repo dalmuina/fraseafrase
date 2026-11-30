@@ -1,6 +1,7 @@
 package com.dalmuina.fraseafrase.core.data.catalog
 
 import io.kotest.matchers.collections.shouldBeEmpty
+import io.kotest.matchers.collections.shouldContain
 import io.kotest.matchers.maps.shouldBeEmpty
 import io.kotest.matchers.shouldBe
 import io.kotest.matchers.types.shouldBeInstanceOf
@@ -10,9 +11,9 @@ import org.junit.jupiter.params.provider.Arguments
 import org.junit.jupiter.params.provider.MethodSource
 import java.io.File
 
-// Contrato sobre el catálogo real empaquetado (ADR-0013, ADR-0019, ADR-0029, ADR-0033), ejecutado por (fuente, idioma):
-// la permanencia de ids de uno es independiente de la de cualquier otro. `src/main/assets` es el catálogo de
-// publicación porque no incluye `src/debug/assets`.
+// Contract over the real packaged catalog (ADR-0013, ADR-0019, ADR-0029, ADR-0033), run per (source, language): the
+// id permanence of one is independent of any other. `src/main/assets` is the release catalog because it does not
+// include `src/debug/assets`.
 class RealCatalogContractTest {
 
     private companion object {
@@ -41,7 +42,7 @@ class RealCatalogContractTest {
         tree.localesOf(BASE_CATALOG_SOURCE) shouldBe PACKAGED_LOCALES
     }
 
-    // Scenario: Versión del esquema (spec: phrase-catalog) — cada documento empaquetado carga por separado
+    // Scenario: Versión del esquema (spec: phrase-catalog) — each packaged document loads on its own
     @ParameterizedTest
     @MethodSource("packagedDocuments")
     fun `given a packaged document when parsing then it is loaded`(source: String, locale: String) {
@@ -50,6 +51,21 @@ class RealCatalogContractTest {
 
         // Then
         result.shouldBeInstanceOf<CatalogParseResult.PhrasesParsed>()
+    }
+
+    // Requirement: Un documento de cada paquete por cada idioma de la base (spec: phrase-catalog)
+    // Contracts take the locale from the file name and seeding takes it from the header: both must agree
+    @ParameterizedTest
+    @MethodSource("packagedDocuments")
+    fun `given a packaged document when reading its header then the target locale matches the file name`(
+        source: String,
+        locale: String,
+    ) {
+        // When
+        val header = CatalogJson.headerOf(documentOf(source, locale).text)
+
+        // Then
+        header?.targetLocale shouldBe locale
     }
 
     // Scenario: Los documentos empaquetados cumplen el formato (spec: phrase-catalog)
@@ -104,7 +120,7 @@ class RealCatalogContractTest {
         CatalogContract.keepsReleasedPrefix(releasedIds, currentIds) shouldBe true
     }
 
-    // Scenario: Ids paralelos entre idiomas (spec: phrase-catalog) - por fuente
+    // Scenario: Ids paralelos entre idiomas (spec: phrase-catalog) - per source
     @Test
     fun `given all packaged documents when checking parallel ids per source then every language has the same ids`() {
         // Given
@@ -184,6 +200,16 @@ class RealCatalogContractTest {
 
         // Then
         mismatches.shouldBeEmpty()
+    }
+
+    // Scenario: El registro de bloques reserva 9000 para depuración (spec: phrase-catalog)
+    @Test
+    fun `given the block registry file when parsing it then 9000 is a debug block`() {
+        // When
+        val debugBlocks = blockRegistry().debugBlocks
+
+        // Then
+        debugBlocks shouldContain "9000"
     }
 
     // Design D8: no packaged registry entry nor phrase uses a debug block

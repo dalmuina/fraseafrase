@@ -4,8 +4,8 @@ import androidx.room3.ColumnInfo
 import androidx.room3.Entity
 
 /**
- * Registra la huella SHA-256 del documento JSON ya sembrado de cada fuente de catálogo e idioma (ADR-0028). La
- * ausencia de una fila para ese par equivale a "nunca sembrado": la primera siembra siempre se ejecuta.
+ * Stores the SHA-256 hash of the JSON document already seeded for each catalog source and language (ADR-0028). A
+ * missing row for that pair means "never seeded": the first seeding always runs.
  */
 @Entity(
     tableName = "catalog_seed_version",

@@ -18,13 +18,13 @@ import javax.inject.Inject
 import javax.inject.Singleton
 
 /**
- * Catálogo sembrado en [CatalogDatabase] desde los documentos JSON empaquetados (ADR-0023, ADR-0028). Es la única
- * fuente del catálogo, así que implementa el puerto directamente. El sembrado se comprueba una vez por instancia,
- * antes de servir cualquier consulta, y solo reescribe los documentos, identificados por (fuente, idioma), que
- * cambiaron desde la última siembra; un documento cuyo contenido no se pudo validar no siembra nada, conserva lo ya
- * sembrado y no bloquea a los demás. El texto de origen sale de un self-JOIN entre idiomas.
+ * Catalog seeded into [CatalogDatabase] from the packaged JSON documents (ADR-0023, ADR-0028). It is the only catalog
+ * source, so it implements the port directly. Seeding is checked once per instance, before serving any query, and only
+ * rewrites the documents, identified by (source, language), that changed since the last seeding; a document whose
+ * content cannot be validated seeds nothing, keeps what was already seeded and does not block the others. The source
+ * text comes from a self-JOIN between languages.
  *
- * Es `@Singleton` por el mismo motivo que la antigua fuente de assets: una única siembra por proceso.
+ * It is `@Singleton` for the same reason as the former assets source: a single seeding per process.
  */
 @Singleton
 class RoomCatalogDataSource internal constructor(
@@ -70,11 +70,11 @@ class RoomCatalogDataSource internal constructor(
     }
 
     /**
-     * Siembra el documento si su huella difiere de la guardada para su (fuente, idioma). Un documento sin cabecera
-     * válida o que no valida por completo no siembra nada: no bloquea a los demás y se vuelve a intentar en el
-     * siguiente arranque. No consulta derechos: los paquetes se siembran estén o no desbloqueados.
+     * Seeds the document if its hash differs from the one stored for its (source, language). A document without a valid
+     * header or that does not fully validate seeds nothing: it does not block the others and is retried on the next
+     * start. Entitlements are not checked: packs are seeded whether they are unlocked or not.
      *
-     * El orden de la fuente se actualiza siempre, porque reordenar el registro no cambia la huella.
+     * The source order is always updated, because reordering the registry does not change the hash.
      */
     private suspend fun seedDocument(document: CatalogDocument) {
         val header = CatalogJson.headerOf(document.text) ?: return

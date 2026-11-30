@@ -5,7 +5,7 @@ import io.kotest.matchers.shouldBe
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Test
 
-// Requirement: Persistencia y resembrado del catálogo en Room (spec: phrase-catalog) — self-JOIN entre idiomas
+// Requirement: Persistencia y resembrado del catálogo en Room (spec: phrase-catalog) — self-JOIN between languages
 class CatalogDaoTest {
 
     private fun phrase(
@@ -90,7 +90,7 @@ class CatalogDaoTest {
         found.shouldBeEmpty()
     }
 
-    // Requirement: Persistencia y resembrado del catálogo en Room - el borrado de un idioma no afecta a otro
+    // Requirement: Persistencia y resembrado del catálogo en Room - deleting a language keeps the others
     @Test
     fun `given phrases of two target locales when deleting one locale then the other is kept`() = runTest {
         // Given
@@ -105,8 +105,8 @@ class CatalogDaoTest {
         dao.targetLocales() shouldBe listOf("en-GB")
     }
 
-    // Requirement: Persistencia y resembrado del catálogo en Room - el borrado de una fuente no afecta a otra del
-    // mismo idioma
+    // Requirement: Persistencia y resembrado del catálogo en Room - deleting a source keeps another one of the
+    // same language
     @Test
     fun `given two sources of the same locale when deleting one source then the other is kept`() = runTest {
         // Given
@@ -128,7 +128,7 @@ class CatalogDaoTest {
         dao.phrasesFor(targetLocale = "es-ES", sourceLocale = "es-ES").map { it.phrase.id } shouldBe listOf("a", "b")
     }
 
-    // Requirement: Persistencia y resembrado del catálogo en Room - orden de catálogo por fuente y posición
+    // Requirement: Persistencia y resembrado del catálogo en Room - catalog order by source and position
     @Test
     fun `given phrases of several sources when querying then they are ordered by source order and position`() =
         runTest {
@@ -150,7 +150,7 @@ class CatalogDaoTest {
             found.map { it.phrase.id } shouldBe listOf("base-0", "base-1", "p1-0", "p2-0")
         }
 
-    // Requirement: Persistencia y resembrado del catálogo en Room - el origen es un idioma, no la fuente de catálogo
+    // Requirement: Persistencia y resembrado del catálogo en Room - the source text is a language, not a catalog source
     @Test
     fun `given a pack phrase when querying then the source is the other locale target and not the catalog source`() =
         runTest {
@@ -171,7 +171,7 @@ class CatalogDaoTest {
             row.phrase.catalogSource shouldBe "p1"
         }
 
-    // Requirement: Persistencia y resembrado del catálogo en Room - los idiomas disponibles salen de la base
+    // Requirement: Persistencia y resembrado del catálogo en Room - available languages come from the base
     @Test
     fun `given a locale only present in a pack when querying target locales then it is not listed`() = runTest {
         // Given
@@ -187,7 +187,7 @@ class CatalogDaoTest {
         dao.targetLocales() shouldBe listOf("pt-PT")
     }
 
-    // Requirement: Persistencia y resembrado del catálogo en Room - reordenar una fuente sin volver a sembrar
+    // Requirement: Persistencia y resembrado del catálogo en Room - reordering a source without seeding again
     @Test
     fun `given rows of a source when updating its order then every row of that source changes`() = runTest {
         // Given
@@ -210,7 +210,7 @@ class CatalogDaoTest {
         spanish.map { it.phrase.catalogSourceOrder } shouldBe listOf(3)
     }
 
-    // Requirement: Persistencia y resembrado del catálogo en Room - huella de contenido por idioma
+    // Requirement: Persistencia y resembrado del catálogo en Room - content hash per language
     @Test
     fun `given content hashes of two locales when querying seedVersionFor then each is independent`() = runTest {
         // Given

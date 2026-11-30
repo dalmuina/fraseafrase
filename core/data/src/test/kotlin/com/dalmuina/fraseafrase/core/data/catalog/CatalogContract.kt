@@ -1,5 +1,8 @@
 package com.dalmuina.fraseafrase.core.data.catalog
 
+/** The only block the base catalog may use. */
+internal const val BASE_BLOCK = "0000"
+
 data class IdMismatch(val missing: List<String>, val extra: List<String>)
 
 data class IdViolation(val id: String, val reason: IdViolationReason)
@@ -23,8 +26,6 @@ enum class RegistryViolationReason { UNKNOWN_BLOCK, SHARED_BLOCK, BASE_BLOCK, DU
  * Son comprobaciones de CI, no código de producción.
  */
 object CatalogContract {
-
-    private const val BASE_BLOCK = "0000"
 
     private val idFormat = Regex("^([0-9]{4})-(a1|a2|b1|b2|c1)-([a-z]+(?:_[a-z]+)*)-(?!000)([0-9]{3})$")
 
@@ -77,7 +78,7 @@ object CatalogContract {
         }.toMap()
     }
 
-    /** Violaciones del registro de paquetes: bloques sin registrar, de la base o compartidos, e ids repetidos. */
+    /** Pack registry violations: unregistered, base or shared blocks, and repeated ids. */
     internal fun registryViolations(packs: List<PackRegistryEntry>, blocks: Set<String>): List<RegistryViolation> {
         val blockViolations = packs.flatMap { pack ->
             pack.blocks.mapNotNull { block ->
@@ -97,25 +98,25 @@ object CatalogContract {
             repeated(packs.map { it.productId to it.id }, RegistryViolationReason.DUPLICATE_PRODUCT_ID)
     }
 
-    /** Claves que aparecen en más de un paquete, a partir de pares (clave, id de paquete). */
+    /** Keys that appear in more than one pack, from (key, pack id) pairs. */
     private fun repeated(keyToPack: List<Pair<String, String>>, reason: RegistryViolationReason) =
         keyToPack.groupBy({ it.first }, { it.second })
             .filterValues { it.size > 1 }
             .map { (key, packIds) -> RegistryViolation(key, reason, packIds) }
 
-    /** Directorios de documentos de paquete cuyo id no está en el registro. */
+    /** Pack document directories whose id is not in the registry. */
     internal fun unregisteredPackDirs(dirs: Set<String>, packs: List<PackRegistryEntry>): List<String> =
         (dirs - packs.map { it.id }.toSet()).sorted()
 
-    /** El parseo tolerante da una lista vacía; solo es legítima si el texto es realmente `[]`. */
+    /** Tolerant parsing yields an empty list; it is only legitimate if the text really is `[]`. */
     internal fun isUnreadableRegistry(text: String, parsed: List<PackRegistryEntry>): Boolean =
         parsed.isEmpty() && text.filterNot(Char::isWhitespace) != "[]"
 
-    /** Ids de un documento cuyo bloque no pertenece a su fuente. */
+    /** Ids of a document whose block does not belong to its source. */
     fun foreignBlockIds(ids: List<String>, allowedBlocks: Set<String>): List<String> =
         ids.filterNot { blockOf(it) in allowedBlocks }
 
-    /** Idiomas que a cada paquete le faltan o le sobran respecto a los de la base. */
+    /** Languages each pack lacks or has in excess compared with the base ones. */
     fun packLocaleMismatches(
         baseLocales: Set<String>,
         packLocales: Map<String, Set<String>>,
@@ -124,7 +125,7 @@ object CatalogContract {
             LocaleMismatch(missing = (baseLocales - locales).sorted(), extra = (locales - baseLocales).sorted())
         }.filterValues { it.missing.isNotEmpty() || it.extra.isNotEmpty() }
 
-    /** Paquetes del registro principal e ids de frases de publicación que usan un bloque de depuración. */
+    /** Main registry packs and release phrase ids that use a debug block. */
     internal fun debugBlockViolations(
         mainPacks: List<PackRegistryEntry>,
         ids: List<String>,

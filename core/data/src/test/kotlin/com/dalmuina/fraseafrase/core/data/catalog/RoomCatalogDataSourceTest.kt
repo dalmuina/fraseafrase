@@ -89,19 +89,12 @@ class RoomCatalogDataSourceTest {
         }
 
     /** Data source reading in-memory assets through [PackagedCatalogDocuments]; [files] maps paths to texts. */
-    private fun sourceOfAssets(database: CatalogDatabase, vararg files: Pair<String, String>): RoomCatalogDataSource {
-        val assets = files.toMap()
-        val list = { dir: String ->
-            assets.keys.filter { it.startsWith("$dir/") }
-                .map { it.removePrefix("$dir/").substringBefore('/') }
-                .distinct()
-        }
-        return RoomCatalogDataSource(
+    private fun sourceOfAssets(database: CatalogDatabase, vararg files: Pair<String, String>) =
+        RoomCatalogDataSource(
             database = database,
-            catalogDocuments = { PackagedCatalogDocuments(list, assets::get).load() },
+            catalogDocuments = inMemoryPackagedDocuments(files.toMap())::load,
             dispatcher = UnconfinedTestDispatcher(),
         )
-    }
 
     private fun CatalogLoadResult.targets() = (this as CatalogLoadResult.Loaded).phrases.map { it.target }
 

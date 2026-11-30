@@ -37,6 +37,17 @@ class FixtureCatalogContractTest {
         tree.packDirs shouldBe setOf("fixture")
     }
 
+    // Requirement: Un documento de cada paquete por cada idioma de la base (spec: phrase-catalog)
+    @Test
+    fun `given the fixture tree when reading headers then each target locale matches its file name`() {
+        // When
+        val headers = tree.documents.map { CatalogJson.headerOf(it.text)?.targetLocale }
+
+        // Then
+        tree.documents.size shouldBe 4
+        headers shouldBe tree.documents.map { it.locale }
+    }
+
     // Scenario: Ids paralelos entre idiomas (spec: phrase-catalog) - per source
     @Test
     fun `given the fixture tree when checking parallel ids per source then every language matches`() {

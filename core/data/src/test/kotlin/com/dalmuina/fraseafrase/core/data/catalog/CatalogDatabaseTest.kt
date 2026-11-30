@@ -6,8 +6,8 @@ import io.kotest.matchers.shouldBe
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Test
 
-// Requirement: Persistencia y resembrado del catálogo en Room (spec: phrase-catalog) — esquema de catalog_phrase y de
-// la huella de siembra por idioma
+// Requirement: Persistencia y resembrado del catálogo en Room (spec: phrase-catalog) — schema of catalog_phrase and
+// of the per-language seeding hash
 class CatalogDatabaseTest {
 
     private fun phrase(id: String, targetLocale: String = "pt-PT", target: String = "Bom dia") =
@@ -35,7 +35,7 @@ class CatalogDatabaseTest {
         dao.seedVersionFor("base", "pt-PT")?.contentHash shouldBe "second"
     }
 
-    // Requirement: Persistencia y resembrado del catálogo en Room - huella por (fuente, idioma)
+    // Requirement: Persistencia y resembrado del catálogo en Room - hash per (source, language)
     @Test
     fun `given content hashes of two sources of one locale when querying then each is independent`() = runTest {
         // Given

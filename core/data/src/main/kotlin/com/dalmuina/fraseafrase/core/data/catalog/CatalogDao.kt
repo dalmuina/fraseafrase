@@ -16,7 +16,10 @@ interface CatalogDao {
     @Query("DELETE FROM catalog_phrase WHERE catalog_source = :catalogSource AND target_locale = :targetLocale")
     suspend fun deletePhrasesFor(catalogSource: String, targetLocale: String)
 
-    @Query("UPDATE catalog_phrase SET catalog_source_order = :catalogSourceOrder WHERE catalog_source = :catalogSource")
+    @Query(
+        "UPDATE catalog_phrase SET catalog_source_order = :catalogSourceOrder " +
+            "WHERE catalog_source = :catalogSource AND catalog_source_order != :catalogSourceOrder",
+    )
     suspend fun updateSourceOrder(catalogSource: String, catalogSourceOrder: Int)
 
     @Query(

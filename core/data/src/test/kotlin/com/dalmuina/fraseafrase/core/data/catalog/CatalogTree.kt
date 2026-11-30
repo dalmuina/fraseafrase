@@ -37,8 +37,6 @@ internal data class CatalogTree(
         }
 
     companion object {
-        private const val BASE_BLOCK = "0000"
-
         fun load(assetsRoot: File): CatalogTree {
             val catalog = File(assetsRoot, "catalog")
             val registryText = File(catalog, "packs.json").readText()

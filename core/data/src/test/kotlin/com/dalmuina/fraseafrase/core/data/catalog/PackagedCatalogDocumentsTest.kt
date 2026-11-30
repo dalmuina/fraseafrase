@@ -10,20 +10,12 @@ class PackagedCatalogDocumentsTest {
     }
 
     /** In-memory assets: [files] maps each full path to its text. */
-    private fun load(vararg files: Pair<String, String>): List<CatalogDocument> {
-        val assets = files.toMap()
-        return PackagedCatalogDocuments(
-            list = { dir ->
-                assets.keys.filter { it.startsWith("$dir/") }
-                    .map { it.removePrefix("$dir/").substringBefore('/') }
-                    .distinct()
-            },
-            read = assets::get,
-        ).load()
-    }
+    private fun load(vararg files: Pair<String, String>): List<CatalogDocument> =
+        inMemoryPackagedDocuments(files.toMap()).load()
 
     private fun base(text: String) = CatalogDocument(catalogSource = "base", catalogSourceOrder = 0, text = text)
 
+    // Design D5: only phrase documents are catalog documents
     @Test
     fun `given base documents and a registry when loading then only phrase documents are the base`() {
         // Given / When
@@ -39,6 +31,7 @@ class PackagedCatalogDocumentsTest {
         documents.shouldContainExactly(base("es"), base("pt"))
     }
 
+    // Design D5: pack documents carry their id and registry order, debug entries last
     @Test
     fun `given main and debug registries when loading then pack documents carry their id and order`() {
         // Given / When
@@ -63,6 +56,7 @@ class PackagedCatalogDocumentsTest {
         )
     }
 
+    // Design D5: only registered packs are read
     @Test
     fun `given an unregistered pack directory when loading then it is ignored`() {
         // Given / When
@@ -76,6 +70,7 @@ class PackagedCatalogDocumentsTest {
         documents.shouldContainExactly(CatalogDocument("p1", 1, "p1-pt"))
     }
 
+    // Scenario: Sin registro de depuración solo cuenta el principal (spec: phrase-catalog), reading side
     @Test
     fun `given no debug registry when loading then only the main registry counts`() {
         // Given / When
