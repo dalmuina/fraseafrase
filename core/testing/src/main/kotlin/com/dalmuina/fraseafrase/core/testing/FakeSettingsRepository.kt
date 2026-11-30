@@ -1,6 +1,7 @@
 package com.dalmuina.fraseafrase.core.testing
 
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.settings.AppliedSettings
 import com.dalmuina.fraseafrase.core.domain.settings.SettingsRepository
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 
@@ -16,7 +17,7 @@ class FakeSettingsRepository(
 ) : SettingsRepository {
 
     private val settingsByLocale = mutableMapOf(DEFAULT_LOCALE to initialSettings)
-    private val appliedSettingsByLocale = mutableMapOf<LanguageTag, UserSettings>()
+    private val appliedSettingsByLocale = mutableMapOf<LanguageTag, AppliedSettings>()
     private var activeLocale: LanguageTag? = null
 
     override suspend fun settings(targetLocale: LanguageTag): UserSettings =
@@ -32,11 +33,11 @@ class FakeSettingsRepository(
         activeLocale = targetLocale
     }
 
-    override suspend fun appliedSettings(targetLocale: LanguageTag): UserSettings? =
+    override suspend fun appliedSettings(targetLocale: LanguageTag): AppliedSettings? =
         appliedSettingsByLocale[targetLocale]
 
-    override suspend fun recordAppliedSettings(targetLocale: LanguageTag, settings: UserSettings) {
-        appliedSettingsByLocale[targetLocale] = settings
+    override suspend fun recordAppliedSettings(targetLocale: LanguageTag, applied: AppliedSettings) {
+        appliedSettingsByLocale[targetLocale] = applied
     }
 
     /** Atajo para los tests que solo ejercitan [DEFAULT_LOCALE]. */

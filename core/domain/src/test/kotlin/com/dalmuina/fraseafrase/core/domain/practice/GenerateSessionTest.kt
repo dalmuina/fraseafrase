@@ -3,6 +3,8 @@ package com.dalmuina.fraseafrase.core.domain.practice
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.settings.AppliedSettings
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.ComposeNextBatch
@@ -150,6 +152,9 @@ class GenerateSessionTest {
         useCase.invoke(targetLocale)
 
         // Then
-        settingsRepository.appliedSettings(targetLocale) shouldBe UserSettings(CefrLevel.B1, BatchSize(15))
+        settingsRepository.appliedSettings(targetLocale) shouldBe baseApplied(CefrLevel.B1, 15)
     }
+
+    private fun baseApplied(level: CefrLevel, size: Int) =
+        AppliedSettings(UserSettings(level, BatchSize(size)), setOf(PhraseSource.Base))
 }

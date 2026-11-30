@@ -1,6 +1,8 @@
 package com.dalmuina.fraseafrase.core.domain.practice
 
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.settings.AppliedSettings
 import com.dalmuina.fraseafrase.core.domain.settings.SettingsRepository
 import javax.inject.Inject
 
@@ -25,11 +27,12 @@ class ObtainActiveBatch @Inject constructor(
 
     suspend operator fun invoke(targetLocale: LanguageTag): ActiveBatchResult {
         val settings = settingsRepository.settings(targetLocale)
+        val current = AppliedSettings(settings, setOf(PhraseSource.Base))
         val observed = practiceRepository.read(targetLocale)
         if (observed.batch() != null) {
             val applied = settingsRepository.appliedSettings(targetLocale)
-            if (applied == null) settingsRepository.recordAppliedSettings(targetLocale, settings)
-            if (applied == null || applied == settings) {
+            if (applied == null) settingsRepository.recordAppliedSettings(targetLocale, current)
+            if (applied == null || applied.settings == settings) {
                 return practiceRepository.read(targetLocale).currentBatchResult()
             }
         }
@@ -40,7 +43,7 @@ class ObtainActiveBatch @Inject constructor(
             expected = observed.activeBatch,
         )
         if (result is ActiveBatchResult.Created) {
-            settingsRepository.recordAppliedSettings(targetLocale, settings)
+            settingsRepository.recordAppliedSettings(targetLocale, current)
         }
         return result
     }

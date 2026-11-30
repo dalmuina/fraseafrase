@@ -32,23 +32,23 @@
 > Nota: 2.4 y 2.6 declaran o cambian puertos de `:core:domain`, sus fakes de `:core:testing` y el binding de `:app`
 > porque la implementación de DataStore no compila sin ellos; se hacen juntos para que cada commit compile.
 
-- [ ] 2.1 Test rojo en `catalog/RoomCatalogDataSourceTest.kt` (o `CatalogMappingTest.kt`): una frase sembrada desde un
+- [x] 2.1 Test rojo en `catalog/RoomCatalogDataSourceTest.kt` (o `CatalogMappingTest.kt`): una frase sembrada desde un
   documento de la base tiene `catalogSource = Base` y una del paquete `p1`, `Pack(PackId("p1"))`. Escenarios: PS "Una
   frase de la base tiene la base como fuente", "Una frase de un paquete tiene ese paquete como fuente". Verifica: falla
   porque todas salen como `Base`.
-- [ ] 2.2 Implementar `PhraseSourceMapping.kt` y usarlo en `CatalogMapping` (D1). Verifica: 2.1 en verde.
-- [ ] 2.3 Test rojo en `settings/DataStoreSettingsDataSourceTest.kt` para las fuentes excluidas. Escenarios: US "Sin
+- [x] 2.2 Implementar `PhraseSourceMapping.kt` y usarlo en `CatalogMapping` (D1). Verifica: 2.1 en verde.
+- [x] 2.3 Test rojo en `settings/DataStoreSettingsDataSourceTest.kt` para las fuentes excluidas. Escenarios: US "Sin
   filtro guardado no hay exclusiones", "El filtro sobrevive al reinicio", "El filtro es el mismo para todos los idiomas
   destino", "Guardar sustituye el filtro anterior", "Un almacén ilegible no excluye ninguna fuente". Verifica: no compila
   porque no existe `SourceFilterRepository`.
-- [ ] 2.4 Declarar `SourceFilterRepository` (D3) en `:core:domain`, implementarlo en `DataStoreSettingsDataSource`
+- [x] 2.4 Declarar `SourceFilterRepository` (D3) en `:core:domain`, implementarlo en `DataStoreSettingsDataSource`
   (clave `excluded_sources`), añadir `FakeSourceFilterRepository` a `:core:testing` y el binding en
   `PersistenceModule`. Verifica: 2.3 en verde.
-- [ ] 2.5 Test rojo en `DataStoreSettingsDataSourceTest.kt` para las fuentes de los ajustes aplicados. Escenarios: US
+- [x] 2.5 Test rojo en `DataStoreSettingsDataSourceTest.kt` para las fuentes de los ajustes aplicados. Escenarios: US
   "Registrar y leer las fuentes de los ajustes aplicados", "Unos ajustes aplicados sin fuentes se leen con solo la
   base"; adapta los escenarios existentes de "Ajustes aplicados a la tanda activa" al tipo `AppliedSettings`.
   Verifica: no compila porque no existe `AppliedSettings`.
-- [ ] 2.6 Implementar `AppliedSettings` y la nueva firma de `SettingsRepository` (D5) en dominio, DataStore (clave
+- [x] 2.6 Implementar `AppliedSettings` y la nueva firma de `SettingsRepository` (D5) en dominio, DataStore (clave
   `applied_sources_<locale>`) y `FakeSettingsRepository`. En `ObtainActiveBatch` y `GenerateSession`, solo el cambio
   mínimo para compilar: registran `AppliedSettings(settings, setOf(PhraseSource.Base))` y comparan `applied.settings`
   (el grupo 3 pone las fuentes efectivas). Adapta los tests afectados de `:core:domain`, `:core:data` y

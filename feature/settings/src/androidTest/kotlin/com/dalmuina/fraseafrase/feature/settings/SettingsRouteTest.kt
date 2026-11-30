@@ -8,6 +8,7 @@ import com.dalmuina.fraseafrase.core.domain.catalog.DefaultSourceLocale
 import com.dalmuina.fraseafrase.core.domain.catalog.DeviceLocaleProvider
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.catalog.ObtainSourceLanguage
+import com.dalmuina.fraseafrase.core.domain.settings.AppliedSettings
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainAvailableLanguages
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainUserSettings
@@ -122,9 +123,9 @@ class SettingsRouteTest {
             activeTargetLocale = targetLocale
         }
 
-        override suspend fun appliedSettings(targetLocale: LanguageTag): UserSettings? = null
+        override suspend fun appliedSettings(targetLocale: LanguageTag): AppliedSettings? = null
 
-        override suspend fun recordAppliedSettings(targetLocale: LanguageTag, settings: UserSettings) = Unit
+        override suspend fun recordAppliedSettings(targetLocale: LanguageTag, applied: AppliedSettings) = Unit
     }
 
     /** Fake local de [CatalogRepository]: solo expone los idiomas destino disponibles configurados, sin frases. */

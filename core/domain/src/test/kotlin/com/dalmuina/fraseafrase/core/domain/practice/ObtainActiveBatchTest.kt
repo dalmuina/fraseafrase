@@ -4,6 +4,8 @@ import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadError
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.settings.AppliedSettings
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.ComposeNextBatch
@@ -175,7 +177,7 @@ class ObtainActiveBatchTest {
         runTest {
             // Given: tanda activa compuesta con A1/N10, registrada como aplicada, y una frase con racha 2
             val settingsRepository = FakeSettingsRepository(UserSettings(CefrLevel.B1, BatchSize(10)))
-            settingsRepository.recordAppliedSettings(targetLocale, UserSettings(CefrLevel.A1, BatchSize(10)))
+            settingsRepository.recordAppliedSettings(targetLocale, baseApplied(CefrLevel.A1, 10))
             val trackedPhrase = aPhraseProgress(id = "A", level = Level(2), streak = Streak(2), dueAtSession = 5)
             val practice = FakePracticeRepository(
                 PracticeSnapshot(
@@ -208,7 +210,7 @@ class ObtainActiveBatchTest {
         runTest {
             // Given: tanda activa compuesta con B1/N20, registrada como aplicada y vigente
             val settingsRepository = FakeSettingsRepository(UserSettings(CefrLevel.B1, BatchSize(20)))
-            settingsRepository.recordAppliedSettings(targetLocale, UserSettings(CefrLevel.B1, BatchSize(20)))
+            settingsRepository.recordAppliedSettings(targetLocale, baseApplied(CefrLevel.B1, 20))
             val practice = FakePracticeRepository(
                 PracticeSnapshot(
                     progress = listOf(aPhraseProgress(id = "A")),
@@ -246,7 +248,7 @@ class ObtainActiveBatchTest {
             // Then
             val existing = result.shouldBeInstanceOf<ActiveBatchResult.Existing>()
             existing.batch.entries.map { it.id.value } shouldBe listOf("A")
-            settingsRepository.appliedSettings(targetLocale) shouldBe UserSettings(CefrLevel.B1, BatchSize(20))
+            settingsRepository.appliedSettings(targetLocale) shouldBe baseApplied(CefrLevel.B1, 20)
         }
 
     // Scenario: Tras registrarse, un cambio posterior de ajustes ya recompone (spec: practice-persistence)
@@ -286,7 +288,7 @@ class ObtainActiveBatchTest {
             // Given: tanda activa compuesta con A1, registrada como aplicada, y un cambio posterior de los
             // ajustes guardados a B1 sin volver a obtener la tanda activa
             val settingsRepository = FakeSettingsRepository(UserSettings(CefrLevel.A1, BatchSize(10)))
-            settingsRepository.recordAppliedSettings(targetLocale, UserSettings(CefrLevel.A1, BatchSize(10)))
+            settingsRepository.recordAppliedSettings(targetLocale, baseApplied(CefrLevel.A1, 10))
             val practice = FakePracticeRepository(
                 PracticeSnapshot(
                     progress = listOf(aPhraseProgress(id = "A")),
@@ -322,7 +324,7 @@ class ObtainActiveBatchTest {
             useCase(practice, a1Catalog(15), settingsRepository).invoke(targetLocale)
 
             // Then
-            settingsRepository.appliedSettings(targetLocale) shouldBe UserSettings(CefrLevel.A1, BatchSize(20))
+            settingsRepository.appliedSettings(targetLocale) shouldBe baseApplied(CefrLevel.A1, 20)
         }
 
     // Scenario: Dos obtenciones simultáneas sin tanda activa componen una sola tanda
@@ -349,7 +351,7 @@ class ObtainActiveBatchTest {
         stored.progress.map { it.id } shouldContainExactlyInAnyOrder order
         order shouldContainAll previous.map { it.id }
         stored.sessionCount shouldBe 0
-        settingsRepository.appliedSettings(targetLocale) shouldBe UserSettings(CefrLevel.A1, BatchSize(10))
+        settingsRepository.appliedSettings(targetLocale) shouldBe baseApplied(CefrLevel.A1, 10)
     }
 
     // Scenario: Dos obtenciones simultáneas tras un cambio de ajustes recomponen una sola vez
@@ -368,7 +370,7 @@ class ObtainActiveBatchTest {
             ),
         )
         val settingsRepository = FakeSettingsRepository(UserSettings(CefrLevel.B1, BatchSize(10)))
-        settingsRepository.recordAppliedSettings(targetLocale, UserSettings(CefrLevel.A1, BatchSize(10)))
+        settingsRepository.recordAppliedSettings(targetLocale, baseApplied(CefrLevel.A1, 10))
         val catalog = CatalogLoadResult.Loaded(
             a1Ids.map { aCatalogPhrase(id = it, level = CefrLevel.A1) } +
                 (1..30).map { aCatalogPhrase(id = "b1-%02d".format(it), level = CefrLevel.B1) },
@@ -389,7 +391,7 @@ class ObtainActiveBatchTest {
         val added = stored.progress.map { it.id } - previous.map { it.id }.toSet()
         added.size shouldBe 6
         order shouldContainAll added
-        settingsRepository.appliedSettings(targetLocale) shouldBe UserSettings(CefrLevel.B1, BatchSize(10))
+        settingsRepository.appliedSettings(targetLocale) shouldBe baseApplied(CefrLevel.B1, 10)
     }
 
     // Scenario: La obtención que llega tarde sin tanda vigente devuelve que no hay frases (design D1, rama que no
@@ -399,7 +401,7 @@ class ObtainActiveBatchTest {
         runTest {
             // Given: tanda activa con sus ajustes aplicados al día
             val settingsRepository = FakeSettingsRepository(UserSettings(CefrLevel.A1, BatchSize(10)))
-            settingsRepository.recordAppliedSettings(targetLocale, UserSettings(CefrLevel.A1, BatchSize(10)))
+            settingsRepository.recordAppliedSettings(targetLocale, baseApplied(CefrLevel.A1, 10))
             val practice = FakePracticeRepository(
                 PracticeSnapshot(
                     progress = listOf(aPhraseProgress(id = "a1-01")),
@@ -467,4 +469,7 @@ class ObtainActiveBatchTest {
             return snapshot
         }
     }
+
+    private fun baseApplied(level: CefrLevel, size: Int) =
+        AppliedSettings(UserSettings(level, BatchSize(size)), setOf(PhraseSource.Base))
 }

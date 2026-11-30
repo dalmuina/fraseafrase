@@ -16,6 +16,7 @@ import com.dalmuina.fraseafrase.core.domain.catalog.DeviceLocaleProvider
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeRepository
 import com.dalmuina.fraseafrase.core.domain.settings.SettingsRepository
+import com.dalmuina.fraseafrase.core.domain.settings.SourceFilterRepository
 import com.dalmuina.fraseafrase.core.platform.AndroidDeviceLocaleProvider
 import com.dalmuina.fraseafrase.core.platform.TextToSpeechPlayer
 import dagger.Binds
@@ -41,6 +42,9 @@ abstract class PersistenceModule {
 
     @Binds
     abstract fun bindSettingsRepository(source: DataStoreSettingsDataSource): SettingsRepository
+
+    @Binds
+    abstract fun bindSourceFilterRepository(source: DataStoreSettingsDataSource): SourceFilterRepository
 
     @Binds
     abstract fun bindPracticeRepository(source: RoomPracticeDataSource): PracticeRepository

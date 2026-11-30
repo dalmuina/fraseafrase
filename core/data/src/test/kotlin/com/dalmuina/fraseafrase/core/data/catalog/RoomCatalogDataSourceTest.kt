@@ -4,6 +4,8 @@ import com.dalmuina.fraseafrase.core.data.practice.PhraseProgressEntity
 import com.dalmuina.fraseafrase.core.data.practice.inMemoryPracticeDatabase
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.purchases.PackId
 import io.kotest.matchers.collections.shouldBeEmpty
 import io.kotest.matchers.collections.shouldContainExactlyInAnyOrder
 import io.kotest.matchers.shouldBe
@@ -399,6 +401,44 @@ class RoomCatalogDataSourceTest {
         (result as CatalogLoadResult.Loaded).phrases.map { it.id.value } shouldBe
             listOf("0000-a1-saludos-001", "1000-a1-saludos-001")
     }
+
+    // Scenario: Una frase de la base tiene la base como fuente (spec: phrase-sources)
+    @Test
+    fun `given a base phrase when reading phrases then its source is the base`() = runTest {
+        // Given
+        val dataSource = sourceOfBaseAndPack(inMemoryCatalogDatabase())
+
+        // When
+        val result = dataSource.phrases(ptPt, esEs)
+
+        // Then
+        result.catalogSourceOf("0000-a1-saludos-001") shouldBe PhraseSource.Base
+    }
+
+    // Scenario: Una frase de un paquete tiene ese paquete como fuente (spec: phrase-sources)
+    @Test
+    fun `given a pack phrase when reading phrases then its source is that pack`() = runTest {
+        // Given
+        val dataSource = sourceOfBaseAndPack(inMemoryCatalogDatabase())
+
+        // When
+        val result = dataSource.phrases(ptPt, esEs)
+
+        // Then
+        result.catalogSourceOf("1000-a1-saludos-001") shouldBe PhraseSource.Pack(PackId("p1"))
+    }
+
+    private fun sourceOfBaseAndPack(database: CatalogDatabase) = sourceOfAssets(
+        database,
+        "catalog/phrases-pt-PT.json" to phraseDocument(),
+        "catalog/phrases-es-ES.json" to phraseDocument(targetLocale = "es-ES"),
+        "catalog/packs.json" to registry("p1" to "1000"),
+        "catalog/packs/p1/phrases-pt-PT.json" to phraseDocument(id = "1000-a1-saludos-001"),
+        "catalog/packs/p1/phrases-es-ES.json" to phraseDocument("es-ES", id = "1000-a1-saludos-001"),
+    )
+
+    private fun CatalogLoadResult.catalogSourceOf(id: String) =
+        (this as CatalogLoadResult.Loaded).phrases.single { it.id.value == id }.catalogSource
 
     // Scenario: Un paquete sin documento en un idioma no afecta a los demás (spec: phrase-catalog)
     @Test

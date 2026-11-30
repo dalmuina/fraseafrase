@@ -3,6 +3,8 @@ package com.dalmuina.fraseafrase.core.domain.practice
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.catalog.ObtainCatalogPhrasesForActiveLanguage
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.settings.AppliedSettings
 import com.dalmuina.fraseafrase.core.domain.settings.SettingsRepository
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.ComposeNextBatch
 import javax.inject.Inject
@@ -33,7 +35,8 @@ class GenerateSession @Inject constructor(
             composeNextBatchInto(composeNextBatch, cleared, catalog, settings, nextSessionCount)
         }
         if (result is ActiveBatchResult.Created) {
-            settingsRepository.recordAppliedSettings(targetLocale, settings)
+            val applied = AppliedSettings(settings, setOf(PhraseSource.Base))
+            settingsRepository.recordAppliedSettings(targetLocale, applied)
         }
         return result
     }

@@ -31,6 +31,7 @@ import com.dalmuina.fraseafrase.core.domain.practice.PracticeRepository
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeSnapshot
 import com.dalmuina.fraseafrase.core.domain.practice.RegenerateActiveBatchForLevel
 import com.dalmuina.fraseafrase.core.domain.practice.RevertLastAnswer
+import com.dalmuina.fraseafrase.core.domain.settings.AppliedSettings
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.settings.SettingsRepository
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
@@ -277,16 +278,16 @@ class PracticeSessionRouteTest {
 
     private class TestSettingsRepository(initial: UserSettings = UserSettings.DEFAULT) : SettingsRepository {
         private var settings: UserSettings = initial
-        private var applied: UserSettings? = null
+        private var applied: AppliedSettings? = null
         override suspend fun settings(targetLocale: LanguageTag): UserSettings = settings
         override suspend fun save(targetLocale: LanguageTag, settings: UserSettings) {
             this.settings = settings
         }
         override suspend fun activeTargetLocale(): LanguageTag = LanguageTag("pt-PT")
         override suspend fun setActiveTargetLocale(targetLocale: LanguageTag) = Unit
-        override suspend fun appliedSettings(targetLocale: LanguageTag): UserSettings? = applied
-        override suspend fun recordAppliedSettings(targetLocale: LanguageTag, settings: UserSettings) {
-            applied = settings
+        override suspend fun appliedSettings(targetLocale: LanguageTag): AppliedSettings? = applied
+        override suspend fun recordAppliedSettings(targetLocale: LanguageTag, applied: AppliedSettings) {
+            this.applied = applied
         }
     }
 

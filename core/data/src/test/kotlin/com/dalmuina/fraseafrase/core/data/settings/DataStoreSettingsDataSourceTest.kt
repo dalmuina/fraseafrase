@@ -11,6 +11,9 @@ import androidx.datastore.preferences.core.stringPreferencesKey
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.purchases.PackId
+import com.dalmuina.fraseafrase.core.domain.settings.AppliedSettings
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
 import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
@@ -33,6 +36,7 @@ class DataStoreSettingsDataSourceTest {
 
     private val ptPt = LanguageTag("pt-PT")
     private val enGb = LanguageTag("en-GB")
+    private val p1 = PhraseSource.Pack(PackId("p1"))
 
     private val cefrKeyPtPt = stringPreferencesKey("cefr_level_pt-PT")
     private val batchSizeTextPtPt = stringPreferencesKey("batch_size_pt-PT")
@@ -57,6 +61,12 @@ class DataStoreSettingsDataSourceTest {
         dispatcher = UnconfinedTestDispatcher(),
         catalogRepository = catalogRepository,
     )
+
+    private fun appliedOf(
+        cefrLevel: CefrLevel,
+        batchSize: Int,
+        sources: Set<PhraseSource> = setOf(PhraseSource.Base),
+    ) = AppliedSettings(UserSettings(cefrLevel, BatchSize(batchSize)), sources)
 
     // Scenario: Primera ejecución (spec: user-settings)
     @Test
@@ -352,10 +362,10 @@ class DataStoreSettingsDataSourceTest {
         val source = newSource(store)
 
         // When
-        source.recordAppliedSettings(ptPt, UserSettings(cefrLevel = CefrLevel.B1, batchSize = BatchSize(25)))
+        source.recordAppliedSettings(ptPt, appliedOf(CefrLevel.B1, 25))
 
         // Then
-        source.appliedSettings(ptPt) shouldBe UserSettings(cefrLevel = CefrLevel.B1, batchSize = BatchSize(25))
+        source.appliedSettings(ptPt) shouldBe appliedOf(CefrLevel.B1, 25)
     }
 
     // Scenario: Los ajustes aplicados sobreviven al reinicio
@@ -367,14 +377,14 @@ class DataStoreSettingsDataSourceTest {
             val file = freshFile()
             val writerScope = CoroutineScope(UnconfinedTestDispatcher(testScheduler) + Job())
             newSource(newStore(file, writerScope))
-                .recordAppliedSettings(ptPt, UserSettings(cefrLevel = CefrLevel.B1, batchSize = BatchSize(25)))
+                .recordAppliedSettings(ptPt, appliedOf(CefrLevel.B1, 25))
             writerScope.cancel()
 
             // When
             val applied = newSource(newStore(file, backgroundScope)).appliedSettings(ptPt)
 
             // Then
-            applied shouldBe UserSettings(cefrLevel = CefrLevel.B1, batchSize = BatchSize(25))
+            applied shouldBe appliedOf(CefrLevel.B1, 25)
         }
 
     // Scenario: Los ajustes aplicados de un idioma destino no se mezclan con los de otro
@@ -384,14 +394,14 @@ class DataStoreSettingsDataSourceTest {
         runTest {
             // Given
             val source = newSource(inMemoryStore())
-            source.recordAppliedSettings(ptPt, UserSettings(cefrLevel = CefrLevel.B1, batchSize = BatchSize(25)))
+            source.recordAppliedSettings(ptPt, appliedOf(CefrLevel.B1, 25))
 
             // When
-            source.recordAppliedSettings(enGb, UserSettings(cefrLevel = CefrLevel.A2, batchSize = BatchSize(10)))
+            source.recordAppliedSettings(enGb, appliedOf(CefrLevel.A2, 10))
 
             // Then
-            source.appliedSettings(ptPt) shouldBe UserSettings(cefrLevel = CefrLevel.B1, batchSize = BatchSize(25))
-            source.appliedSettings(enGb) shouldBe UserSettings(cefrLevel = CefrLevel.A2, batchSize = BatchSize(10))
+            source.appliedSettings(ptPt) shouldBe appliedOf(CefrLevel.B1, 25)
+            source.appliedSettings(enGb) shouldBe appliedOf(CefrLevel.A2, 10)
         }
 
     // Scenario: Los ajustes aplicados son independientes de los ajustes editables
@@ -401,12 +411,119 @@ class DataStoreSettingsDataSourceTest {
         runTest {
             // Given
             val source = newSource(inMemoryStore())
-            source.recordAppliedSettings(ptPt, UserSettings(cefrLevel = CefrLevel.A1, batchSize = BatchSize(20)))
+            source.recordAppliedSettings(ptPt, appliedOf(CefrLevel.A1, 20))
 
             // When
             source.save(ptPt, UserSettings(cefrLevel = CefrLevel.B2, batchSize = BatchSize(15)))
 
             // Then
-            source.appliedSettings(ptPt) shouldBe UserSettings(cefrLevel = CefrLevel.A1, batchSize = BatchSize(20))
+            source.appliedSettings(ptPt) shouldBe appliedOf(CefrLevel.A1, 20)
         }
+
+    // Scenario: Registrar y leer las fuentes de los ajustes aplicados
+    // (spec: user-settings, "Ajustes aplicados a la tanda activa")
+    @Test
+    fun `given applied sources recorded when a new store reads the same file then returns them`() = runTest {
+        // Given
+        val file = freshFile()
+        val writerScope = CoroutineScope(UnconfinedTestDispatcher(testScheduler) + Job())
+        val recorded = appliedOf(CefrLevel.B1, 25, setOf(PhraseSource.Base, p1))
+        newSource(newStore(file, writerScope)).recordAppliedSettings(ptPt, recorded)
+        writerScope.cancel()
+
+        // When
+        val applied = newSource(newStore(file, backgroundScope)).appliedSettings(ptPt)
+
+        // Then
+        applied shouldBe recorded
+    }
+
+    // Scenario: Unos ajustes aplicados sin fuentes se leen con solo la base
+    // (spec: user-settings, "Ajustes aplicados a la tanda activa")
+    @Test
+    fun `given applied settings saved without sources when reading them then the only source is the base`() = runTest {
+        // Given
+        val store = newStore(freshFile(), backgroundScope)
+        store.edit {
+            it[stringPreferencesKey("applied_cefr_level_pt-PT")] = "A1"
+            it[intPreferencesKey("applied_batch_size_pt-PT")] = 20
+        }
+
+        // When
+        val applied = newSource(store).appliedSettings(ptPt)
+
+        // Then
+        applied shouldBe appliedOf(CefrLevel.A1, 20, setOf(PhraseSource.Base))
+    }
+
+    // Scenario: Sin filtro guardado no hay exclusiones (spec: user-settings, "Persistencia del filtro de fuentes")
+    @Test
+    fun `given no source filter saved when reading the excluded sources then the set is empty`() = runTest {
+        // Given
+        val source = newSource(newStore(freshFile(), backgroundScope))
+
+        // When / Then
+        source.excludedSources() shouldBe emptySet()
+    }
+
+    // Scenario: El filtro sobrevive al reinicio (spec: user-settings, "Persistencia del filtro de fuentes")
+    @Test
+    fun `given excluded sources saved when a new store reads the same file then returns them`() = runTest {
+        // Given
+        val file = freshFile()
+        val writerScope = CoroutineScope(UnconfinedTestDispatcher(testScheduler) + Job())
+        newSource(newStore(file, writerScope)).saveExcludedSources(setOf(PhraseSource.Base, p1))
+        writerScope.cancel()
+
+        // When
+        val excluded = newSource(newStore(file, backgroundScope)).excludedSources()
+
+        // Then
+        excluded shouldBe setOf(PhraseSource.Base, p1)
+    }
+
+    // Scenario: El filtro es el mismo para todos los idiomas destino
+    // (spec: user-settings, "Persistencia del filtro de fuentes")
+    @Test
+    fun `given the base excluded with pt-PT active when selecting en-GB then the base is still excluded`() = runTest {
+        // Given
+        val source = newSource(inMemoryStore())
+        source.setActiveTargetLocale(ptPt)
+        source.saveExcludedSources(setOf(PhraseSource.Base))
+
+        // When
+        source.setActiveTargetLocale(enGb)
+
+        // Then
+        source.excludedSources() shouldBe setOf(PhraseSource.Base)
+    }
+
+    // Scenario: Guardar sustituye el filtro anterior (spec: user-settings, "Persistencia del filtro de fuentes")
+    @Test
+    fun `given the base excluded when saving p1 as the only exclusion then only p1 is excluded`() = runTest {
+        // Given
+        val source = newSource(inMemoryStore())
+        source.saveExcludedSources(setOf(PhraseSource.Base))
+
+        // When
+        source.saveExcludedSources(setOf(p1))
+
+        // Then
+        source.excludedSources() shouldBe setOf(p1)
+    }
+
+    // Scenario: Un almacén ilegible no excluye ninguna fuente
+    // (spec: user-settings, "Persistencia del filtro de fuentes")
+    @Test
+    fun `given an unreadable store when reading the excluded sources then the set is empty`() = runTest {
+        // Given
+        val unreadable = object : DataStore<Preferences> {
+            override val data: Flow<Preferences> = flow { throw IOException("unreadable") }
+            override suspend fun updateData(transform: suspend (Preferences) -> Preferences): Preferences =
+                error("not used in this test")
+        }
+
+        // When / Then
+        newSource(unreadable).excludedSources() shouldBe emptySet()
+    }
 }
