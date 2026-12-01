@@ -36,17 +36,17 @@
 
 ## 3. Operaciones de Play por paquete (`:core:data`)
 
-- [ ] 3.1 Test rojo `PlayBillingDataSourceTest.kt` para `offers`: precios de Play por paquete (`USD`, `JPY`); producto
+- [x] 3.1 Test rojo `PlayBillingDataSourceTest.kt` para `offers`: precios de Play por paquete (`USD`, `JPY`); producto
   no devuelto → sin entrada; paquete fuera del registro → sin entrada; `connect` o `productDetails` `Unavailable` →
   `PurchasesUnavailable`; conjunto vacío → sin llamar a Play. Escenarios: PP "Oferta con los precios de Play",
   "Producto que Play no devuelve", "Paquete fuera del registro", "Oferta con Play no disponible". Verifica: no compila.
-- [ ] 3.2 Implementar `PlayBillingDataSource.offers` (D3). Verifica: 3.1 en verde.
-- [ ] 3.3 Test rojo en `PlayBillingDataSourceTest.kt` para `products`, `launch`, `queryPurchases` y `acknowledge`:
+- [x] 3.2 Implementar `PlayBillingDataSource.offers` (D3). Verifica: 3.1 en verde.
+- [x] 3.3 Test rojo en `PlayBillingDataSourceTest.kt` para `products`, `launch`, `queryPurchases` y `acknowledge`:
   faltan productos → motivo "falta alguno"; no disponible → motivo "no disponible"; `launch` pasa los productos de
   todos los paquetes; una `PlayPurchase` con `pack_p1`, `pack_p2` y un producto desconocido → paquetes `p1`, `p2`.
   Escenarios: PP "Un flujo para dos paquetes", "Compra de un paquete sin producto en Play", "Compra con un producto
   desconocido". Verifica: no compila.
-- [ ] 3.4 Implementar el resto de `PlayBillingDataSource` (D3). Verifica: 3.3 en verde y `./gradlew :core:data:check`
+- [x] 3.4 Implementar el resto de `PlayBillingDataSource` (D3). Verifica: 3.3 en verde y `./gradlew :core:data:check`
   en verde.
 
 ## 4. Entrega y confirmación (`:core:data`)
