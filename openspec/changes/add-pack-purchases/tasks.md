@@ -24,14 +24,14 @@
 
 ## 2. Caché de derechos y fake de la costura (`:core:data`)
 
-- [ ] 2.1 Crear `FakeBillingGateway` en `core/data/src/test/.../purchases/` (D13): respuestas por operación, productos
+- [x] 2.1 Crear `FakeBillingGateway` en `core/data/src/test/.../purchases/` (D13): respuestas por operación, productos
   y compras configurables, `emit(update)`, contador de lanzamientos con sus productos y de confirmaciones, y fallo de
   las `n` primeras confirmaciones. Sin TDD (doble de test). Verifica: `./gradlew :core:data:compileDebugUnitTestKotlin`.
-- [ ] 2.2 Test rojo `DataStoreEntitlementDataSourceTest.kt` con DataStore en fichero temporal: sin datos → `NONE`;
+- [x] 2.2 Test rojo `DataStoreEntitlementDataSourceTest.kt` con DataStore en fichero temporal: sin datos → `NONE`;
   `replace`, `unlock` (quita de pendientes) y `markPending` (no marca un desbloqueado); lectura saneada (id en blanco,
   id en ambos); DataStore que falla al leer → `NONE` sin excepción; un segundo data source sobre el mismo fichero lee
   lo guardado. Escenarios: PP "Reinicio sin Play", "Caché ilegible". Verifica: no compila.
-- [ ] 2.3 Implementar `DataStoreEntitlementDataSource` con `preferencesDataStore(name = "entitlements")` (D7).
+- [x] 2.3 Implementar `DataStoreEntitlementDataSource` con `preferencesDataStore(name = "entitlements")` (D7).
   Verifica: 2.2 en verde y `./gradlew :core:data:check` en verde.
 
 ## 3. Operaciones de Play por paquete (`:core:data`)
