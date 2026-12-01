@@ -10,26 +10,26 @@
 > `FakeCatalogRepository` de `:core:testing`, que ya bastan. "Compra en curso" (grupo 5) usa un repositorio propio del
 > test con `CompletableDeferred`.
 
-- [ ] 1.1 Test rojo `store/ObtainStoreCatalogTest.kt`: estado de cada paquete con el registro `p1..p4` (`Owned`,
+- [x] 1.1 Test rojo `store/ObtainStoreCatalogTest.kt`: estado de cada paquete con el registro `p1..p4` (`Owned`,
   `Pending`, `ForSale` con su precio, `NotForSale` sin oferta), orden del registro, nombre y descripción, y
   `purchasesAvailable = false` sin ningún `ForSale` cuando la oferta es `PurchasesUnavailable`. Escenarios: ST "Dos
   paquetes en orden del registro", "Paquete comprado", "Paquete pendiente", "Paquete sin oferta", "Oferta sin compras
   disponibles". Verifica: no compila porque no existen `Pack.description` ni el paquete `store`.
-- [ ] 1.2 Implementar `Pack.description`/`Pack.sampleIds` (D1), el modelo de D2 y `ObtainStoreCatalog` sin muestras
+- [x] 1.2 Implementar `Pack.description`/`Pack.sampleIds` (D1), el modelo de D2 y `ObtainStoreCatalog` sin muestras
   (D3). Verifica: 1.1 en verde.
-- [ ] 1.3 Test rojo en `ObtainStoreCatalogTest.kt`: muestras en el orden de `sampleIds` con nivel, texto destino y
+- [x] 1.3 Test rojo en `ObtainStoreCatalogTest.kt`: muestras en el orden de `sampleIds` con nivel, texto destino y
   origen; una muestra ausente se omite; un catálogo `Failed` deja las muestras vacías; un cambio de derechos emite un
   catálogo nuevo (reembolso → `ForSale`, pendiente completado → `Owned`). Escenarios: ST "Desplegar las muestras", "Una
   muestra que no está en el catálogo se omite", "Un catálogo que no se carga deja los paquetes sin muestras",
   "Reembolso con la tienda abierta", "Una compra pendiente que se completa". Verifica: falla porque no hay muestras ni
   nuevas emisiones.
-- [ ] 1.4 Completar `ObtainStoreCatalog` con las muestras y `emitAll` sobre los derechos (D3). Verifica: 1.3 en verde.
-- [ ] 1.5 Tests rojos `store/StoreCatalogTest.kt` (`totalOf`: dos `ForSale` de 990000 `EUR` suman 1980000; selección
+- [x] 1.4 Completar `ObtainStoreCatalog` con las muestras y `emitAll` sobre los derechos (D3). Verifica: 1.3 en verde.
+- [x] 1.5 Tests rojos `store/StoreCatalogTest.kt` (`totalOf`: dos `ForSale` de 990000 `EUR` suman 1980000; selección
   vacía → 0 `EUR`; sin `ForSale` → `null`), `store/PurchasePacksTest.kt` (`AlreadyOwned` reconcilia una vez; el resto
   no) y `store/HasRegisteredPacksTest.kt`. Escenarios: ST "Total de dos paquetes", "Sin selección el botón está
   deshabilitado", "Compra de un paquete ya poseído"; SS "Registro vacío", "Registro con paquetes". Verifica: no
   compila.
-- [ ] 1.6 Implementar `StoreCatalog.totalOf`, `PurchasePacks` y `HasRegisteredPacks` (D2, D4). Verifica: 1.5 en verde y
+- [x] 1.6 Implementar `StoreCatalog.totalOf`, `PurchasePacks` y `HasRegisteredPacks` (D2, D4). Verifica: 1.5 en verde y
   `./gradlew :core:domain:check` en verde.
 
 ## 2. Registro con muestras y descripción, y contratos (`:core:data`)
