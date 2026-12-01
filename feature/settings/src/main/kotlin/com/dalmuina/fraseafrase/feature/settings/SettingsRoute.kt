@@ -15,13 +15,15 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
  * práctica, `app-navigation`). [onNavigateToSettings] reenvía la navegación al tocar el icono de idioma de la
  * propia cabecera (spec: language-indicator, "Tocar el icono estando ya en Ajustes no hace nada"); no tiene
  * efecto por defecto. Cada vez que la ruta entra en composición envía [SettingsAction.Resume] para releer las
- * fuentes vigentes (design D8 de `add-pack-composition`).
+ * fuentes vigentes (design D8 de `add-pack-composition`). [onOpenPackStore] reenvía la petición de abrir la tienda
+ * de paquetes: la navegación es de `:app`, no una acción del ViewModel (design D7 de `add-pack-store`).
  */
 @Composable
 fun SettingsRoute(
     modifier: Modifier = Modifier,
     viewModel: SettingsViewModel = hiltViewModel(),
     onNavigateToSettings: () -> Unit = {},
+    onOpenPackStore: () -> Unit = {},
 ) {
     LaunchedEffect(Unit) { viewModel.onAction(SettingsAction.Resume) }
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
@@ -31,5 +33,6 @@ fun SettingsRoute(
         onAction = viewModel::onAction,
         modifier = modifier,
         onNavigateToSettings = onNavigateToSettings,
+        onOpenPackStore = onOpenPackStore,
     )
 }

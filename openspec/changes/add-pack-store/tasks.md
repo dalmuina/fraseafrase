@@ -110,14 +110,14 @@
 
 ## 7. Fila de la tienda en Ajustes (`:feature:settings`)
 
-- [ ] 7.1 Test rojo en `SettingsViewModelTest.kt`: `showPackStore` falso con registro vacío y verdadero con `p1`.
+- [x] 7.1 Test rojo en `SettingsViewModelTest.kt`: `showPackStore` falso con registro vacío y verdadero con `p1`.
   Escenarios: SS "Registro vacío", "Registro con paquetes". Verifica: no compila.
-- [ ] 7.2 Implementar `showPackStore` con `HasRegisteredPacks` en `SourceFilterUseCases` (D7); adaptar la construcción
+- [x] 7.2 Implementar `showPackStore` con `HasRegisteredPacks` en `SourceFilterUseCases` (D7); adaptar la construcción
   en `SettingsRouteTest.kt`. Verifica: 7.1 en verde.
-- [ ] 7.3 Test rojo en `SettingsScreenTest.kt`: la fila aparece solo con `showPackStore` y tocarla llama a
+- [x] 7.3 Test rojo en `SettingsScreenTest.kt`: la fila aparece solo con `showPackStore` y tocarla llama a
   `onOpenPackStore`. Escenarios: SS "Registro vacío", "Registro con paquetes", "Tocar la fila abre la tienda".
   Verifica: no compila.
-- [ ] 7.4 Implementar la fila, el parámetro `onOpenPackStore` de `SettingsRoute`/`SettingsScreen` y su texto en los 7
+- [x] 7.4 Implementar la fila, el parámetro `onOpenPackStore` de `SettingsRoute`/`SettingsScreen` y su texto en los 7
   `strings.xml` (D7). Verifica: `./gradlew :feature:settings:check` en verde y `SettingsScreenTest` instrumentado en
   verde.
 

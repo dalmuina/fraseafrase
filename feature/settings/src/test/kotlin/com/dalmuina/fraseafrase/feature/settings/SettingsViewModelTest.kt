@@ -429,6 +429,36 @@ class SettingsViewModelTest {
             state.sourceOptions.map { it.source } shouldBe listOf(PhraseSource.Base, P1)
         }
 
+    // Scenario: Registro vacío (spec: settings-screen)
+    @Test
+    fun `given an empty pack registry when the screen opens then the pack store is not offered`() = runTest {
+        // Given: un registro de paquetes vacío
+        val repository = FakeSettingsRepository(UserSettings(CefrLevel.B1, BatchSize(25)))
+
+        // When: el usuario abre la pantalla de ajustes
+        val viewModel = settingsViewModel(repository, sources = SourceFakes(packs = FakePackRepository()))
+        advanceUntilIdle()
+
+        // Then: la tienda de paquetes no se ofrece
+        val state = viewModel.uiState.value.shouldBeInstanceOf<SettingsUiState.Loaded>()
+        state.showPackStore shouldBe false
+    }
+
+    // Scenario: Registro con paquetes (spec: settings-screen)
+    @Test
+    fun `given a registered pack not unlocked when the screen opens then the pack store is offered`() = runTest {
+        // Given: el registro con p1, sin ningún paquete desbloqueado
+        val repository = FakeSettingsRepository(UserSettings(CefrLevel.B1, BatchSize(25)))
+
+        // When: el usuario abre la pantalla de ajustes
+        val viewModel = settingsViewModel(repository, sources = sourceFakesWithPack())
+        advanceUntilIdle()
+
+        // Then: la tienda de paquetes se ofrece
+        val state = viewModel.uiState.value.shouldBeInstanceOf<SettingsUiState.Loaded>()
+        state.showPackStore shouldBe true
+    }
+
     private fun sourceFakesWithPack(entitlements: Entitlements = Entitlements.NONE): SourceFakes = SourceFakes(
         packs = FakePackRepository(listOf(Pack(PackId("p1"), "Viajes"))),
         entitlements = FakeEntitlementRepository(entitlements),

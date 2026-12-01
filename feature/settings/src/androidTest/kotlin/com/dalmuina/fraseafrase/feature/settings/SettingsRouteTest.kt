@@ -29,6 +29,7 @@ import com.dalmuina.fraseafrase.core.domain.settings.SettingsRepository
 import com.dalmuina.fraseafrase.core.domain.settings.SourceFilterRepository
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
+import com.dalmuina.fraseafrase.core.domain.store.HasRegisteredPacks
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
@@ -144,6 +145,7 @@ class SettingsRouteTest {
             sourceFilter = SourceFilterUseCases(
                 ObtainSourceFilter(TestPackRepository(packs), obtainUnlockedSources, obtainEffectiveSources),
                 SetSourceActive(sourceFilterRepository, obtainEffectiveSources),
+                HasRegisteredPacks(TestPackRepository(packs)),
             ),
         )
     }

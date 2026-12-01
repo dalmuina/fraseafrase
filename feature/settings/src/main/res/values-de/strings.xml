@@ -10,4 +10,5 @@
     <string name="settings_batch_size_increase">Rundengröße erhöhen</string>
     <string name="settings_sources_title">Satzquellen</string>
     <string name="settings_sources_base">Basissätze</string>
+    <string name="settings_pack_store">Satzpakete</string>
 </resources>

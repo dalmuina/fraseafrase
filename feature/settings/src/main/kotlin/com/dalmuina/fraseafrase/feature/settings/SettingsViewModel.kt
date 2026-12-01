@@ -136,6 +136,7 @@ class SettingsViewModel @Inject constructor(
             batchSizeText = settings.batchSize.value.toString(),
             isBatchSizeValid = true,
             sourceOptions = sourceFilter.obtainOptions(),
+            showPackStore = sourceFilter.hasRegisteredPacks(),
         )
     }
 }

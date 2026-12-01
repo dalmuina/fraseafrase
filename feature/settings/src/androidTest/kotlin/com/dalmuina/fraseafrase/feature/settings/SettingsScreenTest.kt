@@ -557,6 +557,52 @@ class SettingsScreenTest {
         assertEquals(listOf(SettingsAction.ToggleSource(PhraseSource.Base, false)), actions)
     }
 
+    // Scenario: Registro vacío (spec: settings-screen)
+    @Test
+    fun givenNoRegisteredPacks_whenShowingTheScreen_thenThereIsNoPackStoreRow() {
+        // Given/When: la pantalla con el registro de paquetes vacío
+        setScreen(loaded())
+
+        // Then: la fila de la tienda no aparece
+        composeTestRule.onAllNodesWithTag("settings-pack-store").assertCountEquals(0)
+        composeTestRule.onAllNodesWithText("Paquetes de frases").assertCountEquals(0)
+    }
+
+    // Scenario: Registro con paquetes (spec: settings-screen)
+    @Test
+    fun givenRegisteredPacks_whenShowingTheScreen_thenThePackStoreRowAppears() {
+        // Given/When: la pantalla con paquetes en el registro
+        setScreen(loaded().copy(showPackStore = true))
+
+        // Then: aparece la fila "Paquetes de frases"
+        composeTestRule.onNodeWithTag("settings-pack-store")
+            .performScrollTo()
+            .assertIsDisplayed()
+            .assertTextContains("Paquetes de frases")
+    }
+
+    // Scenario: Tocar la fila abre la tienda (spec: settings-screen)
+    @Test
+    fun givenThePackStoreRow_whenClickingIt_thenOpeningTheStoreIsRequested() {
+        // Given: la pantalla con la fila de la tienda
+        var openRequests = 0
+        composeTestRule.setLocalizedContent {
+            AppTheme {
+                SettingsScreen(
+                    uiState = loaded().copy(showPackStore = true),
+                    onAction = {},
+                    onOpenPackStore = { openRequests++ },
+                )
+            }
+        }
+
+        // When: el usuario toca la fila
+        composeTestRule.onNodeWithTag("settings-pack-store").performScrollTo().performClick()
+
+        // Then: se pide abrir la tienda
+        assertEquals(1, openRequests)
+    }
+
     private fun baseOption(isActive: Boolean = true) =
         SourceFilterOption(PhraseSource.Base, packName = null, isActive = isActive, canDeactivate = true)
 

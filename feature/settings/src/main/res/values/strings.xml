@@ -10,4 +10,5 @@
     <string name="settings_batch_size_increase">Increase batch size</string>
     <string name="settings_sources_title">Phrase sources</string>
     <string name="settings_sources_base">Base phrases</string>
+    <string name="settings_pack_store">Phrase packs</string>
 </resources>

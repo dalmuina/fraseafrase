@@ -10,4 +10,5 @@
     <string name="settings_batch_size_increase">Aumentar o tamanho do lote</string>
     <string name="settings_sources_title">Fontes de frases</string>
     <string name="settings_sources_base">Frases base</string>
+    <string name="settings_pack_store">Pacotes de frases</string>
 </resources>
