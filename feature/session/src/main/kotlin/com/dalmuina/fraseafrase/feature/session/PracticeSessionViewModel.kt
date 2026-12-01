@@ -45,7 +45,7 @@ class PracticeSessionViewModel @Inject constructor(
 
     // Autoevaluación más reciente, pendiente de revertir (design D3). Se reemplaza con cada autoevaluación nueva,
     // nunca se acumula, y se limpia a `null` al revertir, al generar sesión y en cualquier recarga que no sea
-    // continuación directa de una autoevaluación (`reload()` sin `previous`).
+    // continuación directa de una autoevaluación (`reload()` sin `previous` o con la tanda recompuesta).
     private var pendingUndo: PendingUndo? = null
 
     init {
@@ -170,11 +170,11 @@ class PracticeSessionViewModel @Inject constructor(
         val activeTargetLocale = obtainActiveLanguage()
         val session = obtainPracticeSession(activeTargetLocale)
         if (onlyIfChanged && session.hasSameBatchAs(loadedBatch)) return
+        // `pendingUndo` solo sigue valiendo si la tanda leída es la continuación de la autoevaluación (design D2 de
+        // `add-pack-composition`). Sin `previous` (carga inicial, Resume tras un cambio externo de tanda o recarga
+        // tras generar sesión) no hay ninguna que continuar. Se comprueba antes de sustituir `loadedBatch`.
+        if (previous == null || !session.continues(previous, loadedBatch)) pendingUndo = null
         if (session is PracticeSessionResult.Ready) loadedBatch = session.items.map { it.toLoadedItem() }
-        // Sin `previous` no hay ninguna autoevaluación de la que `pendingUndo` sea reflejo (carga inicial, Resume
-        // tras un cambio externo de tanda o recarga tras generar sesión): se limpia para no apuntar a una frase
-        // que puede ya no estar en la última posición de la tanda nueva (design D3).
-        if (previous == null) pendingUndo = null
         _uiState.value = when (session) {
             is PracticeSessionResult.Ready -> {
                 val current = session.items.first()
@@ -261,6 +261,21 @@ private fun PracticeItem.toLoadedItem(): LoadedItem = LoadedItem(id, source, tar
  */
 private fun PracticeSessionResult.hasSameBatchAs(loaded: List<LoadedItem>): Boolean =
     this is PracticeSessionResult.Ready && items.map { it.toLoadedItem() } == loaded
+
+/**
+ * Whether [this] is the batch [loaded] shown by [previous] after answering its current phrase: that phrase moved to the
+ * end and the batch outcome counts one more answer. The order alone is not enough, because a recomposition can produce
+ * the same one; it resets the outcome to zero.
+ */
+private fun PracticeSessionResult.continues(
+    previous: PracticeSessionUiState.Practicing,
+    loaded: List<LoadedItem>,
+): Boolean {
+    if (this !is PracticeSessionResult.Ready) return false
+    val answered = previous.current.id
+    return items.map { it.id } == loaded.map { it.id } - answered + answered &&
+        batchOutcome.hits + batchOutcome.misses == previous.hits + previous.misses + 1
+}
 
 private fun PracticeSessionUiState.Practicing?.nextIndex(): Int = when {
     this == null -> 1

@@ -43,7 +43,8 @@ class PracticeSessionSourceLanguageTest {
             // Given: tanda A, B con el dispositivo en es-ES, frase revelada
             val practice = FakePracticeRepository(activeBatchSnapshot(order = listOf("A", "B")))
             val device = FakeDeviceLocaleProvider(LanguageTag("es-ES"))
-            val viewModel = sessionViewModelWith(practice, catalogs(), deviceLocaleProvider = device)
+            val environment = SessionEnvironment(deviceLocaleProvider = device)
+            val viewModel = sessionViewModelWith(practice, catalogs(), environment = environment)
             advanceUntilIdle()
             viewModel.practicing().current.source shouldBe "Hola"
             viewModel.onAction(PracticeSessionAction.Reveal)

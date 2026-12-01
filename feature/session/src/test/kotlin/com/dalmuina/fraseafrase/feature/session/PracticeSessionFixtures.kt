@@ -22,6 +22,7 @@ import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseProgress
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
 import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
 import com.dalmuina.fraseafrase.core.testing.FakeDeviceLocaleProvider
+import com.dalmuina.fraseafrase.core.testing.FakeEntitlementRepository
 import com.dalmuina.fraseafrase.core.testing.FakePhrasePlayer
 import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
@@ -112,16 +113,22 @@ internal class SwitchableCatalogRepository(var result: CatalogLoadResult) : Cata
     override suspend fun phrases(targetLocale: LanguageTag, sourceLocale: LanguageTag): CatalogLoadResult = result
 }
 
+/** Dobles del entorno que un test puede cambiar: idioma del dispositivo y derechos sobre paquetes. */
+internal data class SessionEnvironment(
+    val deviceLocaleProvider: FakeDeviceLocaleProvider = FakeDeviceLocaleProvider(LanguageTag("es-ES")),
+    val entitlementRepository: FakeEntitlementRepository = FakeEntitlementRepository(),
+)
+
 /** Igual que [sessionViewModel], pero con un catálogo cualquiera, por ejemplo uno que cambia durante el test. */
 internal fun sessionViewModelWith(
     practice: FakePracticeRepository,
     catalogRepository: CatalogRepository,
     settingsRepository: FakeSettingsRepository = FakeSettingsRepository(UserSettings.DEFAULT),
     phrasePlayer: FakePhrasePlayer = FakePhrasePlayer(),
-    deviceLocaleProvider: FakeDeviceLocaleProvider = FakeDeviceLocaleProvider(LanguageTag("es-ES")),
+    environment: SessionEnvironment = SessionEnvironment(),
 ): PracticeSessionViewModel {
     val obtainSourceLanguage = ObtainSourceLanguage(
-        deviceLocaleProvider,
+        environment.deviceLocaleProvider,
         catalogRepository,
         DefaultSourceLocale(LanguageTag("es-ES")),
     )
@@ -129,11 +136,12 @@ internal fun sessionViewModelWith(
         obtainSourceLanguage = obtainSourceLanguage,
         catalogRepository = catalogRepository,
     )
-    val obtainActiveBatch = anObtainActiveBatch(practice, catalogRepository, settingsRepository)
+    val entitlements = environment.entitlementRepository
+    val obtainActiveBatch = anObtainActiveBatch(practice, catalogRepository, settingsRepository, entitlements)
     return PracticeSessionViewModel(
         obtainPracticeSession = ObtainPracticeSession(obtainActiveBatch, obtainCatalogPhrases, practice),
         answerPhrase = AnswerPhrase(practice),
-        generateSession = aGenerateSession(practice, catalogRepository, settingsRepository),
+        generateSession = aGenerateSession(practice, catalogRepository, settingsRepository, entitlements),
         playPhraseAudio = PlayPhraseAudio(phrasePlayer),
         revertLastAnswer = RevertLastAnswer(practice),
         obtainActiveLanguage = ObtainActiveLanguage(settingsRepository, obtainSourceLanguage, catalogRepository),

@@ -71,9 +71,10 @@ data class CatalogPhrase(..., val source: String, val catalogSource: PhraseSourc
   especificado es el mismo.
 - La autoevaluación con la práctica en pantalla también puede ver la recomposición: la lectura posterior a
   `AnswerPhrase` devuelve una tanda nueva. `PracticeSessionViewModel` solo conserva `pendingUndo` si la tanda leída es
-  la continuación de la cargada (la cargada sin la frase respondida, con esa frase al final); si no, la descarta, porque
-  `RevertLastAnswer` lanzaría sobre una tanda que no termina en esa frase. Comparar solo el último id no basta: la
-  recomposición también pone a cero el resultado de la tanda.
+  la continuación de la cargada (la cargada sin la frase respondida, con esa frase al final, y con un resultado de la
+  tanda que cuenta exactamente una respuesta más que el de pantalla); si no, la descarta, porque `RevertLastAnswer`
+  lanzaría sobre una tanda que no termina en esa frase. Comparar solo el último id no basta, y tampoco solo el orden:
+  una recomposición puede dejar el mismo, pero pone a cero el resultado de la tanda.
 
 ### D3. Filtro de fuentes: puerto `SourceFilterRepository` (`:core:domain`, paquete `settings`)
 

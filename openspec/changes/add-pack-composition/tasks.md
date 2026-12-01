@@ -225,10 +225,10 @@
 > Bloqueante B1 de la ronda 1 de code-reviewer (design D2). Escenario: `specs/practice-session/spec.md` → "Cambian los
 > derechos y el usuario autoevalúa".
 
-- [ ] 12.1 Test rojo en `:feature:session`: con la práctica cargada, cambian los derechos y se autoevalúa; la pantalla
+- [x] 12.1 Test rojo en `:feature:session`: con la práctica cargada, cambian los derechos y se autoevalúa; la pantalla
   muestra la tanda recompuesta con `canRevertLastAnswer = false` y `RevertLastAnswer` no hace nada. Cubre también el
   avance por `ConsumeBadgeChange`. Verifica: falla porque se sigue ofreciendo revertir.
-- [ ] 12.2 En `PracticeSessionViewModel.reload`, conservar `pendingUndo` solo si la tanda leída es la continuación de la
+- [x] 12.2 En `PracticeSessionViewModel.reload`, conservar `pendingUndo` solo si la tanda leída es la continuación de la
   cargada. Verifica: 12.1 en verde, sin cambios en los tests de revertir existentes, y `./gradlew :feature:session:check`
   en verde.
 
