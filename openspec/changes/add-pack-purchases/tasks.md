@@ -106,14 +106,14 @@
 > (si se separara, `:app:compileReleaseKotlin` fallaría); 7.1 va aquí porque solo lo consume el cableado de 7.4.
 
 - [x] 7.1 Implementar `PlayBillingGateway` (D2) en `:core:data`. Sin TDD (adaptador sin lógica). Verifica: `./gradlew :core:data:check` en verde.
-- [ ] 7.2 Test rojo `ForegroundActivityTrackerTest.kt` (JVM, `mockk<Activity>()`): sin actividad → `null`; tras
+- [x] 7.2 Test rojo `ForegroundActivityTrackerTest.kt` (JVM, `mockk<Activity>()`): sin actividad → `null`; tras
   `onActivityResumed(a)` → `a`; `onActivityPaused(a)` → `null`; `onActivityPaused(b)` con `a` en primer plano → `a`.
   Escenario: PP "Compra sin pantalla en primer plano". Verifica: no compila.
-- [ ] 7.3 Implementar `ForegroundActivityTracker`, registrarlo en `FraseAFraseApplication.onCreate` y proveer
+- [x] 7.3 Implementar `ForegroundActivityTracker`, registrarlo en `FraseAFraseApplication.onCreate` y proveer
   `@ApplicationScope` en `PersistenceModule` (D8). Verifica: 7.2 en verde.
-- [ ] 7.4 Cambiar `app/src/release/.../di/PurchaseModule.kt` a la implementación de Play (D9). Verifica:
+- [x] 7.4 Cambiar `app/src/release/.../di/PurchaseModule.kt` a la implementación de Play (D9). Verifica:
   `./gradlew :app:compileReleaseKotlin` en verde (PP "Variante release").
-- [ ] 7.5 Borrar `UnavailablePurchaseDataSource` y `UnavailablePurchaseDataSourceTest`. Verifica:
+- [x] 7.5 Borrar `UnavailablePurchaseDataSource` y `UnavailablePurchaseDataSourceTest`. Verifica:
   `./gradlew :app:check :core:data:check :app:compileReleaseKotlin` en verde y
   `PurchaseWiringTest` instrumentado en verde (PP "Variante debug", sin cambios).
 

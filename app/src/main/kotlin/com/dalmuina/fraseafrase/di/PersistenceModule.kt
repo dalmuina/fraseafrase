@@ -5,6 +5,7 @@ import com.dalmuina.fraseafrase.core.data.catalog.AssetPackDataSource
 import com.dalmuina.fraseafrase.core.data.catalog.CatalogDatabase
 import com.dalmuina.fraseafrase.core.data.catalog.RoomCatalogDataSource
 import com.dalmuina.fraseafrase.core.data.catalog.createCatalogDatabase
+import com.dalmuina.fraseafrase.core.data.di.ApplicationScope
 import com.dalmuina.fraseafrase.core.data.di.IoDispatcher
 import com.dalmuina.fraseafrase.core.data.practice.PracticeDatabase
 import com.dalmuina.fraseafrase.core.data.practice.RoomPracticeDataSource
@@ -28,7 +29,9 @@ import dagger.hilt.InstallIn
 import dagger.hilt.android.qualifiers.ApplicationContext
 import dagger.hilt.components.SingletonComponent
 import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
 import javax.inject.Singleton
 
 /**
@@ -78,5 +81,10 @@ abstract class PersistenceModule {
         @Provides
         @IoDispatcher
         fun provideIoDispatcher(): CoroutineDispatcher = Dispatchers.IO
+
+        @Provides
+        @Singleton
+        @ApplicationScope
+        fun provideApplicationScope(): CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
     }
 }
