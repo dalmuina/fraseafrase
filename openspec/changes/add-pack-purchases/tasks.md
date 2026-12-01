@@ -119,10 +119,10 @@
 
 ## 8. Copia de seguridad (`:app`)
 
-- [ ] 8.1 Test rojo en `BackupRulesTest.kt`: las tres reglas excluyen `datastore/entitlements.preferences_pb` en
+- [x] 8.1 Test rojo en `BackupRulesTest.kt`: las tres reglas excluyen `datastore/entitlements.preferences_pb` en
   `file`. Escenarios: DB "Copia en la nube excluye la caché de derechos", "Transferencia entre dispositivos excluye la
   caché de derechos", "Copia completa excluye la caché de derechos". Verifica: falla porque falta la exclusión.
-- [ ] 8.2 Añadir la exclusión a `backup_rules.xml` y `data_extraction_rules.xml` (cloud-backup y device-transfer) y
+- [x] 8.2 Añadir la exclusión a `backup_rules.xml` y `data_extraction_rules.xml` (cloud-backup y device-transfer) y
   actualizar sus comentarios (D11). Verifica: 8.1 en verde y `./gradlew :app:check` en verde.
 
 ## 9. Precio en monedas sin decimales (`:feature:store`)
