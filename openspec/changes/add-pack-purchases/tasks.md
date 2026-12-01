@@ -134,11 +134,13 @@
 
 ## 10. Verificación final (sesión principal)
 
-- [ ] 10.1 `./gradlew check -PwarningsAsErrors=true` y `./gradlew koverVerify` en verde (si `:core:data` baja del 80 %,
+- [x] 10.1 `./gradlew check -PwarningsAsErrors=true` y `./gradlew koverVerify` en verde (si `:core:data` baja del 80 %,
   aplicar el riesgo de design.md antes de seguir).
-- [ ] 10.2 Evidencia de PP "Manifiesto de publicación sin INTERNET": `./gradlew :app:processReleaseMainManifest` y
+- [x] 10.2 Evidencia de PP "Manifiesto de publicación sin INTERNET": `./gradlew :app:processReleaseMainManifest` y
   buscar `android.permission.INTERNET` en el manifiesto fusionado de `release`; anotar aquí el resultado (única prueba
   del escenario).
+  Evidencia (2026-12-01): `processReleaseMainManifest` -> 0 coincidencias de `android.permission.INTERNET` en el
+  manifiesto fusionado de release (solo BILLING y ACCESS_NETWORK_STATE).
 
 ## Workflow follow-up
 
