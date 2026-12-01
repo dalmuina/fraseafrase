@@ -40,8 +40,13 @@ class FakeBillingGateway : BillingGateway {
         return connectResponse
     }
 
-    override suspend fun productDetails(productIds: List<String>): Pair<BillingResponse, List<PlayProduct>> =
-        productDetailsResponse to products.filter { it.productId in productIds }
+    /** When set, [productDetails] suspends until it completes. */
+    var productDetailsGate: CompletableDeferred<Unit>? = null
+
+    override suspend fun productDetails(productIds: List<String>): Pair<BillingResponse, List<PlayProduct>> {
+        productDetailsGate?.await()
+        return productDetailsResponse to products.filter { it.productId in productIds }
+    }
 
     override suspend fun launchPurchaseFlow(activity: Activity, products: List<PlayProduct>): BillingResponse {
         launchedProducts += products

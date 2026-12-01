@@ -81,15 +81,15 @@
 
 ## 6. Compra con Play (`:core:data`)
 
-- [ ] 6.1 Test rojo `OfflineFirstPurchaseRepositoryTest.kt` (antes de lanzar): vacío → `Error`; Play no disponible →
+- [x] 6.1 Test rojo `OfflineFirstPurchaseRepositoryTest.kt` (antes de lanzar): vacío → `Error`; Play no disponible →
   `PurchasesUnavailable`; paquete desbloqueado o pendiente en la caché → `AlreadyOwned`; falta un producto → `Error`;
   sin actividad → `Error`; en todos, cero lanzamientos y la guarda libre; `offers` delega; con `productDetails` suspendido, cancelar la
   espera y volver a comprar lanza un flujo. Escenarios: PP "Compra con Play no
   disponible", "Compra sin pantalla en primer plano", "Compra de un paquete sin producto en Play", "Compra abandonada antes de lanzar el flujo". Verifica: no
   compila.
-- [ ] 6.2 Implementar `OfflineFirstPurchaseRepository` hasta el paso 3 de D6, con la guarda liberada en `finally`. Verifica: 6.1 en
+- [x] 6.2 Implementar `OfflineFirstPurchaseRepository` hasta el paso 3 de D6, con la guarda liberada en `finally`. Verifica: 6.1 en
   verde.
-- [ ] 6.3 Test rojo en `OfflineFirstPurchaseRepositoryTest.kt` (flujo): un único lanzamiento con `p1` y `p2`; resultado
+- [x] 6.3 Test rojo en `OfflineFirstPurchaseRepositoryTest.kt` (flujo): un único lanzamiento con `p1` y `p2`; resultado
   según la entrega (`PURCHASED` → `Completed` con los derechos ya desbloqueados, `PENDING`, `UserCanceled`,
   `ItemAlreadyOwned`, error); `launch` no `Ok` → resultado mapeado y guarda libre; segunda compra con la primera en
   curso → `Error`, también tras cancelar la espera de la primera; tras terminar el flujo se puede volver a comprar.
@@ -97,7 +97,7 @@
   cancelada en Play", "Producto ya poseído en Play", "Error de Play al comprar", "Segunda compra con la primera en
   curso", "Segunda compra tras abandonar la espera de la primera", "Compra tras terminar la anterior", "Entrega tras
   abandonar la espera". Verifica: falla porque no se lanza el flujo.
-- [ ] 6.4 Implementar los pasos 4 y 5 de D6 (tras `launch` `Ok` la guarda la libera la entrega). Verifica: 6.3 en
+- [x] 6.4 Implementar los pasos 4 y 5 de D6 (tras `launch` `Ok` la guarda la libera la entrega). Verifica: 6.3 en
   verde y `./gradlew :core:data:check` en verde.
 
 ## 7. Adaptador real (`:core:data`) y piezas de la app (`:app`)
