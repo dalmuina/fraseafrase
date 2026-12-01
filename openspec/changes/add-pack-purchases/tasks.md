@@ -51,21 +51,21 @@
 
 ## 4. Entrega y confirmación (`:core:data`)
 
-- [ ] 4.1 Test rojo `PurchaseDeliveryTest.kt` (entrega): una actualización `PURCHASED` sin nadie esperando desbloquea
+- [x] 4.1 Test rojo `PurchaseDeliveryTest.kt` (entrega): una actualización `PURCHASED` sin nadie esperando desbloquea
   sus paquetes en la caché; `PENDING` los deja pendientes; un pendiente que llega como `PURCHASED` pasa a desbloqueado;
   producto desconocido ignorado; `delivered` emite después de escribir la caché y con la guarda ya liberada (`tryStartFlow` vuelve a dar `true`);
   `tryStartFlow` da `false` con un flujo en curso. Escenarios: PP "Entrega tras abandonar
   la espera", "Compra pendiente que se completa con la app abierta", "Compra con un producto desconocido". Verifica:
   no compila.
-- [ ] 4.2 Implementar `PurchaseDelivery` con el colector en el ámbito de la app, `withCacheLock` y la guarda (D4), sin
+- [x] 4.2 Implementar `PurchaseDelivery` con el colector en el ámbito de la app, `withCacheLock` y la guarda (D4), sin
   confirmación. Verifica: 4.1 en
   verde.
-- [ ] 4.3 Test rojo en `PurchaseDeliveryTest.kt` (confirmación) con tiempo virtual: una `PURCHASED` no confirmada se
+- [x] 4.3 Test rojo en `PurchaseDeliveryTest.kt` (confirmación) con tiempo virtual: una `PURCHASED` no confirmada se
   confirma una vez; con dos fallos, 3 intentos en `currentTime` 0, 1000 y 3000 ms y ninguno más; con fallo permanente,
   6 intentos en 60 s y el paquete sigue desbloqueado; ya confirmada o `PENDING` no se confirma; un mismo token no se
   reintenta dos veces a la vez. Escenarios: PP "Confirmación de una compra nueva", "Confirmación que falla dos veces",
   "Confirmación que siempre falla", "Compras que no se confirman". Verifica: falla porque no se confirma nada.
-- [ ] 4.4 Implementar `acknowledgeWithRetry` y su llamada desde la entrega (D4). Verifica: 4.3 en verde y
+- [x] 4.4 Implementar `acknowledgeWithRetry` y su llamada desde la entrega (D4). Verifica: 4.3 en verde y
   `./gradlew :core:data:check` en verde.
 
 ## 5. Reconciliación y derechos (`:core:data`)
