@@ -8,18 +8,18 @@
 
 ## 1. Dependencia, costura de Play y productos del registro (`:core:data`)
 
-- [ ] 1.1 Añadir `billing = "9.1.0"` y `play-billing-ktx` (`com.android.billingclient:billing-ktx`) a
+- [x] 1.1 Añadir `billing = "9.1.0"` y `play-billing-ktx` (`com.android.billingclient:billing-ktx`) a
   `gradle/libs.versions.toml` e `implementation(libs.play.billing.ktx)` a `core/data/build.gradle.kts` (D10). Sin TDD
   (configuración). Verifica: `./gradlew :core:data:compileDebugKotlin` en verde.
-- [ ] 1.2 Test rojo `BillingResponseTest.kt`: `billingResponseOf` con cada código de `BillingResponseCode` (OK,
+- [x] 1.2 Test rojo `BillingResponseTest.kt`: `billingResponseOf` con cada código de `BillingResponseCode` (OK,
   USER_CANCELED, ITEM_ALREADY_OWNED, los cinco de `Unavailable`, ERROR, DEVELOPER_ERROR, ITEM_UNAVAILABLE). Escenarios:
   PP "Oferta con Play no disponible", "Compra cancelada en Play", "Producto ya poseído en Play", "Error de Play al
   comprar". Verifica: no compila.
-- [ ] 1.3 Implementar `BillingGateway`, sus modelos, `billingResponseOf`, la interfaz `ForegroundActivityProvider` y el
+- [x] 1.3 Implementar `BillingGateway`, sus modelos, `billingResponseOf`, la interfaz `ForegroundActivityProvider` y el
   calificador `@ApplicationScope` (`core/data/.../di/`) (D1, D2), sin el adaptador real. Verifica: 1.2 en verde.
-- [ ] 1.4 Test rojo en `AssetPackDataSourceTest.kt`: `productIds()` devuelve `p1 → pack_p1` y `p2 → pack_p2` del
+- [x] 1.4 Test rojo en `AssetPackDataSourceTest.kt`: `productIds()` devuelve `p1 → pack_p1` y `p2 → pack_p2` del
   registro en memoria; registro vacío → mapa vacío. Escenario: PP "Paquete fuera del registro". Verifica: no compila.
-- [ ] 1.5 Implementar `AssetPackDataSource.productIds()` sobre `PackRegistryJson.packaged` (D1). Verifica: 1.4 en
+- [x] 1.5 Implementar `AssetPackDataSource.productIds()` sobre `PackRegistryJson.packaged` (D1). Verifica: 1.4 en
   verde y `./gradlew :core:data:check` en verde.
 
 ## 2. Caché de derechos y fake de la costura (`:core:data`)

@@ -43,6 +43,11 @@ class AssetPackDataSource internal constructor(
             )
         }
     }
+
+    /** Play product of each pack of the registry; a pack outside the registry has none. */
+    suspend fun productIds(): Map<PackId, String> = withContext(dispatcher) {
+        PackRegistryJson.packaged(read).associate { entry -> PackId(entry.id) to entry.productId }
+    }
 }
 
 // The keys come from an asset, not from R, so they can only be resolved by name.

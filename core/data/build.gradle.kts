@@ -15,6 +15,7 @@ android {
 dependencies {
     implementation(projects.core.domain)
     implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.play.billing.ktx)
 
     testImplementation(projects.core.testing)
 }
