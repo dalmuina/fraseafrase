@@ -30,6 +30,7 @@ include(":app")
 include(":feature:session")
 include(":feature:progress")
 include(":feature:settings")
+include(":feature:store")
 
 include(":core:designsystem")
 include(":core:data")

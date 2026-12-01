@@ -75,21 +75,21 @@
 > Nota: 5.1 toca también `settings.gradle.kts` y el `build.gradle.kts` raíz (Kover) porque el módulo no existe sin
 > ellos; `:app` lo conecta en el grupo 8.
 
-- [ ] 5.1 Crear `:feature:store` (plugin `fraseafrase.android.feature`, namespace
+- [x] 5.1 Crear `:feature:store` (plugin `fraseafrase.android.feature`, namespace
   `com.dalmuina.fraseafrase.feature.store`, Espresso 3.7.0 en `androidTest` como en `:feature:settings`), incluirlo en
   `settings.gradle.kts` y en `kover(...)` del `build.gradle.kts` raíz. Verifica: `./gradlew :feature:store:assembleDebug`.
-- [ ] 5.2 Test rojo `StoreViewModelTest.kt` (carga, selección, seleccionar todo, total, desplegar muestras, selección
+- [x] 5.2 Test rojo `StoreViewModelTest.kt` (carga, selección, seleccionar todo, total, desplegar muestras, selección
   podada al cambiar los derechos). Escenarios: ST "Muestras plegadas al abrir", "Volver a plegar las muestras",
   "Marcar y desmarcar un paquete", "Un paquete que se desbloquea sale de la selección", "Seleccionar todo", "Sin
   paquetes bloqueados no se ofrece la acción", "Total de dos paquetes", "Sin selección el botón está deshabilitado".
   Verifica: no compila.
-- [ ] 5.3 Implementar `StoreUiState`, `StoreAction`, `StoreMessage` y esa parte de `StoreViewModel` (D5). Verifica: 5.2
+- [x] 5.3 Implementar `StoreUiState`, `StoreAction`, `StoreMessage` y esa parte de `StoreViewModel` (D5). Verifica: 5.2
   en verde.
-- [ ] 5.4 Test rojo en `StoreViewModelTest.kt` para la compra. Escenarios: ST "Comprar dos paquetes en una compra",
+- [x] 5.4 Test rojo en `StoreViewModelTest.kt` para la compra. Escenarios: ST "Comprar dos paquetes en una compra",
   "Compra en curso", "Compra completada", "Compra pendiente", "Compra cancelada", "Compra de un paquete ya poseído",
   "Compra fallida", "El mensaje se muestra una sola vez", "Compra sin compras disponibles", "Oferta sin compras
   disponibles". Verifica: falla porque `Purchase` no hace nada.
-- [ ] 5.5 Implementar la compra y los mensajes en `StoreViewModel` (D5). Verifica: 5.4 en verde y
+- [x] 5.5 Implementar la compra y los mensajes en `StoreViewModel` (D5). Verifica: 5.4 en verde y
   `./gradlew :feature:store:check` en verde.
 
 ## 6. Pantalla de la tienda (`:feature:store`)
