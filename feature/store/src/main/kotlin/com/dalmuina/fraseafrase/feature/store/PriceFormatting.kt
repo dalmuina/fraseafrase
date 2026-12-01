@@ -8,8 +8,12 @@ import java.util.Locale
 
 /** Formats the price in its own currency following the conventions of [locale]. */
 internal fun Price.formatted(locale: Locale): String {
+    val currency = Currency.getInstance(currencyCode)
     val format = NumberFormat.getCurrencyInstance(locale)
-    format.currency = Currency.getInstance(currencyCode)
+    format.currency = currency
+    // Fixed to the currency's own decimals: 0 for JPY, 2 for EUR.
+    format.minimumFractionDigits = currency.defaultFractionDigits
+    format.maximumFractionDigits = currency.defaultFractionDigits
     return format.format(BigDecimal.valueOf(amountMicros, MICROS_SCALE))
 }
 

@@ -2,6 +2,8 @@ package com.dalmuina.fraseafrase.feature.store
 
 import com.dalmuina.fraseafrase.core.domain.purchases.Price
 import io.kotest.matchers.shouldBe
+import io.kotest.matchers.string.shouldContain
+import io.kotest.matchers.string.shouldNotContain
 import org.junit.jupiter.api.Test
 import java.util.Locale
 
@@ -44,6 +46,20 @@ class PriceFormattingTest {
 
         // Then
         formatted.withPlainSpaces() shouldBe "1,98 €"
+    }
+
+    // Scenario: Precio en una moneda sin decimales (spec: pack-store)
+    @Test
+    fun `given a currency without decimals when formatting a price in spanish then no decimal part is shown`() {
+        // Given
+        val price = Price(amountMicros = 120_000_000, currencyCode = "JPY")
+
+        // When
+        val formatted = price.formatted(Locale.forLanguageTag("es"))
+
+        // Then
+        formatted shouldContain "120"
+        formatted shouldNotContain ","
     }
 
     // The currency format separates amount and symbol with a no-break space.

@@ -127,9 +127,9 @@
 
 ## 9. Precio en monedas sin decimales (`:feature:store`)
 
-- [ ] 9.1 Test rojo en `PriceFormattingTest.kt`: 120000000 micros `JPY` en `es` muestra "120" sin coma decimal ni
+- [x] 9.1 Test rojo en `PriceFormattingTest.kt`: 120000000 micros `JPY` en `es` muestra "120" sin coma decimal ni
   decimales; los de `EUR` no cambian. Escenario: ST "Precio en una moneda sin decimales". Verifica: falla con "120,00".
-- [ ] 9.2 Ajustar `Price.formatted` a `Currency.defaultFractionDigits` (D12). Verifica: 9.1 en verde y
+- [x] 9.2 Ajustar `Price.formatted` a `Currency.defaultFractionDigits` (D12). Verifica: 9.1 en verde y
   `./gradlew :feature:store:check` en verde.
 
 ## 10. Verificación final (sesión principal)
