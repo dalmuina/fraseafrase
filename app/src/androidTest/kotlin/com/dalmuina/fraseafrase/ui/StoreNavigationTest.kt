@@ -1,0 +1,176 @@
+package com.dalmuina.fraseafrase.ui
+
+import androidx.compose.ui.test.assertIsOff
+import androidx.compose.ui.test.assertIsOn
+import androidx.compose.ui.test.assertIsSelected
+import androidx.compose.ui.test.assertTextEquals
+import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithTag
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
+import androidx.test.espresso.Espresso
+import com.dalmuina.fraseafrase.MainActivity
+import com.dalmuina.fraseafrase.core.data.purchases.SimulatedPurchaseControls
+import com.dalmuina.fraseafrase.core.domain.purchases.EntitlementRepository
+import com.dalmuina.fraseafrase.core.domain.purchases.PackId
+import dagger.hilt.android.testing.HiltAndroidRule
+import dagger.hilt.android.testing.HiltAndroidTest
+import kotlinx.coroutines.runBlocking
+import org.junit.Assert.assertFalse
+import org.junit.Before
+import org.junit.Rule
+import org.junit.Test
+import javax.inject.Inject
+import com.dalmuina.fraseafrase.feature.store.R as StoreR
+
+/**
+ * Navigation between Settings and the pack store (specs `pack-store` and `settings-screen`), on the real debug graph:
+ * the registry holds the `debug` pack and purchases are simulated.
+ */
+@HiltAndroidTest
+class StoreNavigationTest {
+
+    @get:Rule(order = 0)
+    val hiltRule = HiltAndroidRule(this)
+
+    @get:Rule(order = 1)
+    val composeTestRule = createAndroidComposeRule<MainActivity>()
+
+    @Inject
+    lateinit var controls: SimulatedPurchaseControls
+
+    @Inject
+    lateinit var entitlementRepository: EntitlementRepository
+
+    // The simulated system keeps its state between runs: the debug pack must be for sale again.
+    @Before
+    fun setUp() {
+        hiltRule.inject()
+        runBlocking {
+            controls.setPurchasesAvailable(true)
+            controls.refund(PackId("debug"))
+            entitlementRepository.refresh()
+        }
+    }
+
+    // Scenario: Abrir la tienda desde Ajustes (spec: pack-store)
+    // Scenario: Tocar la fila abre la tienda (spec: settings-screen)
+    @Test
+    fun givenSettingsScreen_whenTappingThePackStoreRow_thenTheStoreIsShownWithTheBottomBar() {
+        openSettings()
+
+        openStore()
+
+        composeTestRule.onNodeWithTag(PACK_TAG).assertExists()
+        composeTestRule.onNodeWithTag(NAV_TAG_PRACTICE).assertExists()
+        composeTestRule.onNodeWithTag(NAV_TAG_PROGRESS).assertExists()
+        composeTestRule.onNodeWithTag(NAV_TAG_SETTINGS).assertIsSelected()
+    }
+
+    // Scenario: Volver con el botón de la barra superior (spec: pack-store)
+    @Test
+    fun givenOpenStore_whenTappingTheTopBarBackButton_thenSettingsIsShown() {
+        openSettings()
+        openStore()
+
+        composeTestRule.onNodeWithTag(STORE_BACK_TAG).performClick()
+
+        waitForTag(SETTINGS_ROW_TAG)
+        composeTestRule.onNodeWithTag(STORE_BACK_TAG).assertDoesNotExist()
+    }
+
+    // Scenario: Volver con el botón atrás del sistema (spec: pack-store)
+    @Test
+    fun givenOpenStore_whenPressingSystemBack_thenSettingsIsShownAndTheAppStaysOpen() {
+        openSettings()
+        openStore()
+
+        Espresso.pressBack()
+
+        waitForTag(SETTINGS_ROW_TAG)
+        composeTestRule.onNodeWithTag(STORE_BACK_TAG).assertDoesNotExist()
+        assertFalse(composeTestRule.activity.isFinishing)
+    }
+
+    // Scenario: Elegir otra pestaña cierra la tienda (spec: pack-store)
+    @Test
+    fun givenOpenStore_whenSelectingPracticeAndThenSettings_thenSettingsIsShownInsteadOfTheStore() {
+        openSettings()
+        openStore()
+
+        composeTestRule.onNodeWithTag(NAV_TAG_PRACTICE).performClick()
+        composeTestRule.onNodeWithTag(NAV_TAG_SETTINGS).performClick()
+
+        waitForTag(SETTINGS_ROW_TAG)
+        composeTestRule.onNodeWithTag(STORE_BACK_TAG).assertDoesNotExist()
+    }
+
+    // Scenario: Reabrir la tienda empieza de cero (spec: pack-store)
+    @Test
+    fun givenExpandedAndSelectedPack_whenReopeningTheStore_thenSamplesAreFoldedAndNothingIsSelected() {
+        openSettings()
+        openStore()
+        waitForTag(CHECKBOX_TAG)
+        composeTestRule.onNodeWithTag(SAMPLES_TOGGLE_TAG).performScrollTo().performClick()
+        composeTestRule.onNodeWithTag(CHECKBOX_TAG).performScrollTo().performClick()
+        composeTestRule.onNodeWithTag(CHECKBOX_TAG).assertIsOn()
+        composeTestRule.onNodeWithTag(SAMPLES_TOGGLE_TAG)
+            .assertTextEquals(composeTestRule.activity.getString(StoreR.string.store_samples_hide))
+
+        composeTestRule.onNodeWithTag(STORE_BACK_TAG).performClick()
+        waitForTag(SETTINGS_ROW_TAG)
+        openStore()
+        waitForTag(CHECKBOX_TAG)
+
+        composeTestRule.onNodeWithTag(CHECKBOX_TAG).assertIsOff()
+        composeTestRule.onNodeWithTag(SAMPLES_TOGGLE_TAG)
+            .assertTextEquals(composeTestRule.activity.getString(StoreR.string.store_samples_show))
+    }
+
+    // design D8: the open store is forgotten together with the selected tab when the activity is recreated.
+    @Test
+    fun givenOpenStore_whenRecreatingTheActivityAndReturningToSettings_thenSettingsIsShownInsteadOfTheStore() {
+        openSettings()
+        openStore()
+
+        composeTestRule.activityRule.scenario.recreate()
+        composeTestRule.waitForIdle()
+
+        // The app is back on Practice: a store still open there would silently swallow the first system back.
+        val recreatedActivity = composeTestRule.activity
+        composeTestRule.runOnIdle {
+            assertFalse(recreatedActivity.onBackPressedDispatcher.hasEnabledCallbacks())
+        }
+        openSettings()
+        composeTestRule.onNodeWithTag(STORE_BACK_TAG).assertDoesNotExist()
+    }
+
+    private fun openSettings() {
+        composeTestRule.onNodeWithTag(NAV_TAG_SETTINGS).performClick()
+        waitForTag(SETTINGS_ROW_TAG)
+    }
+
+    private fun openStore() {
+        composeTestRule.onNodeWithTag(SETTINGS_ROW_TAG).performScrollTo().performClick()
+        waitForTag(PACK_TAG)
+    }
+
+    private fun waitForTag(tag: String) {
+        composeTestRule.waitUntil(timeoutMillis = WAIT_TIMEOUT_MILLIS) {
+            composeTestRule.onAllNodesWithTag(tag).fetchSemanticsNodes().isNotEmpty()
+        }
+    }
+
+    private companion object {
+        const val NAV_TAG_PRACTICE = "nav-practice"
+        const val NAV_TAG_PROGRESS = "nav-progress"
+        const val NAV_TAG_SETTINGS = "nav-settings"
+        const val SETTINGS_ROW_TAG = "settings-pack-store"
+        const val STORE_BACK_TAG = "store-back"
+        const val PACK_TAG = "store-pack-debug"
+        const val CHECKBOX_TAG = "store-pack-debug-checkbox"
+        const val SAMPLES_TOGGLE_TAG = "store-pack-debug-samples-toggle"
+        const val WAIT_TIMEOUT_MILLIS = 10_000L
+    }
+}

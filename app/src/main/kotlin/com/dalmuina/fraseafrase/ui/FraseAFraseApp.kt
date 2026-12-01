@@ -1,5 +1,6 @@
 package com.dalmuina.fraseafrase.ui
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
@@ -21,6 +22,8 @@ import androidx.compose.material3.ScaffoldDefaults
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -33,6 +36,10 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.lifecycle.HasDefaultViewModelProviderFactory
+import androidx.lifecycle.ViewModelStore
+import androidx.lifecycle.ViewModelStoreOwner
+import androidx.lifecycle.viewmodel.compose.LocalViewModelStoreOwner
 import com.dalmuina.fraseafrase.R
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppColors
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppCornerShapes
@@ -40,19 +47,27 @@ import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 import com.dalmuina.fraseafrase.feature.progress.ProgressRoute
 import com.dalmuina.fraseafrase.feature.session.PracticeSessionRoute
 import com.dalmuina.fraseafrase.feature.settings.SettingsRoute
+import com.dalmuina.fraseafrase.feature.store.StoreRoute
 import com.dalmuina.fraseafrase.ui.navigation.BottomDestination
 import com.dalmuina.fraseafrase.core.designsystem.R as DesignSystemR
 
 /**
  * Barra de navegación inferior de tres destinos de igual nivel (design.md - Decisions, "Barra de
  * navegación inferior en `:app`"): práctica, progreso y ajustes. Cambiar de pestaña selecciona qué
- * `Route` se compone, sin pila de navegación (ADR-0010: solo `:app` conoce las tres features).
+ * `Route` se compone, sin pila de navegación (ADR-0010: solo `:app` conoce las features). La tienda de
+ * paquetes se apila sobre Ajustes (add-pack-store design D8) sin cambiar la barra inferior.
  */
 @Composable
 fun FraseAFraseApp(modifier: Modifier = Modifier) {
     var selectedDestination by remember {
         mutableStateOf<BottomDestination>(BottomDestination.Practice)
     }
+    var isStoreOpen by remember { mutableStateOf(false) }
+    val selectDestination: (BottomDestination) -> Unit = {
+        isStoreOpen = false
+        selectedDestination = it
+    }
+    BackHandler(enabled = isStoreOpen) { isStoreOpen = false }
     // La barra flotante ya no es el `bottomBar` del `Scaffold` (design D2, bottom-bar-navigation):
     // vive como overlay hermano del contenido, igual que `RevertLastAnswerButton` en
     // `:feature:session`, para poder controlar ella misma su `windowInsetsPadding` sin el recorte de
@@ -79,14 +94,42 @@ fun FraseAFraseApp(modifier: Modifier = Modifier) {
                     modifier = contentModifier,
                     onNavigateToSettings = { selectedDestination = BottomDestination.Settings },
                 )
-                BottomDestination.Settings -> SettingsRoute(modifier = contentModifier)
+                BottomDestination.Settings -> if (isStoreOpen) {
+                    StoreWithOwnViewModel(onBack = { isStoreOpen = false }, modifier = contentModifier)
+                } else {
+                    SettingsRoute(modifier = contentModifier, onOpenPackStore = { isStoreOpen = true })
+                }
             }
         }
         FraseAFraseBottomBar(
             modifier = Modifier.align(Alignment.BottomCenter),
             selectedDestination = selectedDestination,
-            onDestinationSelected = { selectedDestination = it },
+            onDestinationSelected = selectDestination,
         )
+    }
+}
+
+/**
+ * Without a navigation stack the store ViewModel would belong to the activity and outlive the screen, so each
+ * opening gets its own [ViewModelStore], cleared on leaving (add-pack-store design D8). The Hilt factory and its
+ * creation extras still come from the activity.
+ */
+@Composable
+private fun StoreWithOwnViewModel(
+    onBack: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val activityOwner = checkNotNull(LocalViewModelStoreOwner.current) as HasDefaultViewModelProviderFactory
+    val storeOwner = remember(activityOwner) {
+        object : ViewModelStoreOwner, HasDefaultViewModelProviderFactory by activityOwner {
+            override val viewModelStore = ViewModelStore()
+        }
+    }
+    DisposableEffect(storeOwner) {
+        onDispose { storeOwner.viewModelStore.clear() }
+    }
+    CompositionLocalProvider(LocalViewModelStoreOwner provides storeOwner) {
+        StoreRoute(onBack = onBack, modifier = modifier)
     }
 }
 

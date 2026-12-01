@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pack_debug_name">Paquet de débogage</string>
+    <string name="pack_debug_description">Phrases d\'exemple pour tester les paquets de phrases dans les versions de débogage.</string>
+</resources>

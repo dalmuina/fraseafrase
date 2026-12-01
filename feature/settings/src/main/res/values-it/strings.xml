@@ -10,4 +10,5 @@
     <string name="settings_batch_size_increase">Aumenta la dimensione della serie</string>
     <string name="settings_sources_title">Fonti delle frasi</string>
     <string name="settings_sources_base">Frasi di base</string>
+    <string name="settings_pack_store">Pacchetti di frasi</string>
 </resources>

@@ -74,6 +74,7 @@ private fun SettingsScreenSourcesPreview() {
                         canDeactivate = false,
                     ),
                 ),
+                showPackStore = true,
             ),
             onAction = {},
         )

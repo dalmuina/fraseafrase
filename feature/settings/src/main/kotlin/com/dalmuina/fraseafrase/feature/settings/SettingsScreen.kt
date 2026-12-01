@@ -58,6 +58,7 @@ internal fun SettingsScreen(
     onAction: (SettingsAction) -> Unit,
     modifier: Modifier = Modifier,
     onNavigateToSettings: () -> Unit = {},
+    onOpenPackStore: () -> Unit = {},
 ) {
     when (uiState) {
         SettingsUiState.Loading -> Box(
@@ -71,6 +72,7 @@ internal fun SettingsScreen(
             onAction = onAction,
             modifier = modifier,
             onNavigateToSettings = onNavigateToSettings,
+            onOpenPackStore = onOpenPackStore,
         )
     }
 }
@@ -81,6 +83,7 @@ private fun LoadedContent(
     onAction: (SettingsAction) -> Unit,
     modifier: Modifier = Modifier,
     onNavigateToSettings: () -> Unit = {},
+    onOpenPackStore: () -> Unit = {},
 ) {
     Column(
         modifier = modifier
@@ -125,6 +128,28 @@ private fun LoadedContent(
                 onToggleSource = { source, active -> onAction(SettingsAction.ToggleSource(source, active)) },
             )
         }
+        if (state.showPackStore) {
+            PackStoreCard(onClick = onOpenPackStore)
+        }
+    }
+}
+
+/** Row that opens the phrase pack store; the whole card is the clickable control. */
+@Composable
+private fun PackStoreCard(onClick: () -> Unit) {
+    Card(
+        onClick = onClick,
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag("settings-pack-store"),
+        shape = MaterialTheme.shapes.large,
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+    ) {
+        Text(
+            text = stringResource(R.string.settings_pack_store),
+            style = MaterialTheme.typography.titleMedium,
+            modifier = Modifier.padding(AppTheme.spacing.l),
+        )
     }
 }
 

@@ -82,6 +82,33 @@ class PackRegistryJsonTest {
         entries shouldBe listOf(entry("p1", "1000"))
     }
 
+    // phrase-catalog: "Un paquete con muestras"
+    @Test
+    fun `given a pack with samples when parsing then its sample ids are read in order`() {
+        // Given
+        val samples = "[\"1000-a1-saludos-001\", \"1000-a1-familia-001\"]"
+        val text = registryOf(jsonObject(validFields + ("sampleIds" to samples)))
+
+        // When
+        val entries = PackRegistryJson.parse(text)
+
+        // Then
+        entries.single().sampleIds shouldBe listOf("1000-a1-saludos-001", "1000-a1-familia-001")
+    }
+
+    // phrase-catalog: "Un paquete sin muestras"
+    @Test
+    fun `given a pack without sample ids when parsing then it is read without samples`() {
+        // Given
+        val text = registryOf(entryJson("p1", "1000"))
+
+        // When
+        val entries = PackRegistryJson.parse(text)
+
+        // Then
+        entries.single().sampleIds.shouldBeEmpty()
+    }
+
     private val validFields = mapOf(
         "id" to "\"p2\"",
         "blocks" to "[\"2000\"]",

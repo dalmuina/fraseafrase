@@ -11,6 +11,7 @@ internal data class PackRegistryEntry(
     val productId: String,
     val nameKey: String,
     val descriptionKey: String,
+    val sampleIds: List<String> = emptyList(),
 )
 
 /**

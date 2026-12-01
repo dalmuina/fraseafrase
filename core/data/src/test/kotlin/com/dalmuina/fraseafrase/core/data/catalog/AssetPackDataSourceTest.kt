@@ -2,6 +2,7 @@ package com.dalmuina.fraseafrase.core.data.catalog
 
 import com.dalmuina.fraseafrase.core.domain.purchases.Pack
 import com.dalmuina.fraseafrase.core.domain.purchases.PackId
+import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import io.kotest.matchers.collections.shouldBeEmpty
 import io.kotest.matchers.collections.shouldContainExactly
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -17,11 +18,15 @@ class AssetPackDataSourceTest {
         """{ "id": "$id", "blocks": ["1000"], "productId": "$id", "nameKey": "name_$id", "descriptionKey": "d" }"""
     }
 
+    private val textsRegistry =
+        """[{ "id": "p1", "blocks": ["1000"], "productId": "p1",
+            "nameKey": "pack_p1_name", "descriptionKey": "pack_p1_description" }]"""
+
     /** Data source over in-memory assets and strings. */
     private fun TestScope.dataSource(assets: Map<String, String>, strings: Map<String, String> = emptyMap()) =
         AssetPackDataSource(
             read = assets::get,
-            resolveName = strings::get,
+            resolveText = strings::get,
             dispatcher = UnconfinedTestDispatcher(testScheduler),
         )
 
@@ -60,6 +65,53 @@ class AssetPackDataSourceTest {
 
         // Then
         packs.shouldContainExactly(Pack(PackId("p1"), "p1"))
+    }
+
+    // phrase-catalog: "Claves existentes"
+    @Test
+    fun `given existing name and description keys when listing packs then both texts are resolved`() = runTest {
+        // Given
+        val source = dataSource(
+            assets = mapOf("catalog/packs.json" to textsRegistry),
+            strings = mapOf("pack_p1_name" to "Viajes", "pack_p1_description" to "Aeropuertos y hoteles"),
+        )
+
+        // When
+        val packs = source.packs()
+
+        // Then
+        packs.shouldContainExactly(Pack(PackId("p1"), "Viajes", description = "Aeropuertos y hoteles"))
+    }
+
+    // phrase-catalog: "Claves inexistentes"
+    @Test
+    fun `given missing name and description keys when listing packs then name is the id and description empty`() =
+        runTest {
+            // Given
+            val source = dataSource(assets = mapOf("catalog/packs.json" to textsRegistry))
+
+            // When
+            val packs = source.packs()
+
+            // Then
+            packs.shouldContainExactly(Pack(PackId("p1"), "p1", description = ""))
+        }
+
+    // phrase-catalog: "Un paquete con muestras"
+    @Test
+    fun `given a pack with samples when listing packs then it exposes them in order`() = runTest {
+        // Given
+        val samples = """, "sampleIds": ["1000-a1-saludos-001", "1000-a1-familia-001"]}"""
+        val source = dataSource(assets = mapOf("catalog/packs.json" to textsRegistry.replace("}", samples)))
+
+        // When
+        val packs = source.packs()
+
+        // Then
+        packs.single().sampleIds.shouldContainExactly(
+            PhraseId("1000-a1-saludos-001"),
+            PhraseId("1000-a1-familia-001"),
+        )
     }
 
     // Design D7: an unreadable registry counts as empty

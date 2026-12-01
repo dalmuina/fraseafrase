@@ -10,4 +10,5 @@
     <string name="settings_batch_size_increase">Aumentar tamaño de tanda</string>
     <string name="settings_sources_title">Fuentes de frases</string>
     <string name="settings_sources_base">Frases base</string>
+    <string name="settings_pack_store">Paquetes de frases</string>
 </resources>

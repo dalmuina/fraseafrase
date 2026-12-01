@@ -13,6 +13,7 @@ import com.dalmuina.fraseafrase.core.domain.settings.ObtainUserSettings
 import com.dalmuina.fraseafrase.core.domain.settings.SaveUserSettings
 import com.dalmuina.fraseafrase.core.domain.settings.SelectActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.settings.SetSourceActive
+import com.dalmuina.fraseafrase.core.domain.store.HasRegisteredPacks
 import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
 import com.dalmuina.fraseafrase.core.testing.FakeDeviceLocaleProvider
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
@@ -51,6 +52,7 @@ internal fun settingsViewModel(
         sourceFilter = SourceFilterUseCases(
             ObtainSourceFilter(sources.packs, obtainUnlockedSources, obtainEffectiveSources),
             SetSourceActive(sources.filter, obtainEffectiveSources),
+            HasRegisteredPacks(sources.packs),
         ),
     )
 }

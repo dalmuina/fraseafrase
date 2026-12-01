@@ -10,6 +10,8 @@ import io.kotest.matchers.collections.shouldContainExactly
 import io.kotest.matchers.maps.shouldBeEmpty
 import io.kotest.matchers.shouldBe
 import org.junit.jupiter.api.Test
+import org.junit.jupiter.api.io.TempDir
+import java.io.File
 
 // Reglas de permanencia de ids (spec phrase-catalog, ADR-0013): ningún id publicado se retira ni cambia de orden.
 class CatalogContractTest {
@@ -392,6 +394,173 @@ class CatalogContractTest {
         // When / Then
         sources.forEach { docs -> CatalogContract.parallelIdMismatches(docs).shouldBeEmpty() }
     }
+
+    // Scenario: Muestras correctas (spec: phrase-catalog)
+    @Test
+    fun `given two samples of each level in every locale when checking samples then there are no violations`() {
+        // Given
+        val packs = listOf(samplePack(completeSamples))
+
+        // When / Then
+        CatalogContract.sampleViolations(packs, sampleDocuments(completeSamples)).shouldBeEmpty()
+    }
+
+    // Scenario: Un nivel con una sola muestra incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given one A2 sample when checking samples then the level and its count are reported`() {
+        // Given
+        val samples = completeSamples - "1000-a2-saludos-002"
+
+        // When
+        val violations = CatalogContract.sampleViolations(listOf(samplePack(samples)), sampleDocuments(samples))
+
+        // Then
+        violations shouldContainExactly listOf(
+            SampleViolation("p1", SampleViolationReason.LEVEL_COUNT, level = CefrLevel.A2, count = 1),
+        )
+    }
+
+    // Scenario: Una muestra de otro bloque incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a sample of another block when checking samples then it is reported as foreign`() {
+        // Given
+        val foreign = "0000-a1-saludos-001"
+        val samples = completeSamples - "1000-a1-saludos-001" + foreign
+
+        // When
+        val violations = CatalogContract.sampleViolations(listOf(samplePack(samples)), sampleDocuments(samples))
+
+        // Then
+        violations shouldContainExactly listOf(
+            SampleViolation("p1", SampleViolationReason.FOREIGN_BLOCK, sampleId = foreign),
+        )
+    }
+
+    // Scenario: Una muestra que falta en un idioma incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a sample absent from one locale when checking samples then the id and locale are reported`() {
+        // Given
+        val missing = "1000-a1-saludos-001"
+        val documents = sampleDocuments(completeSamples).toMutableList()
+        documents[1] = sampleDocument("es-ES", completeSamples - missing)
+
+        // When
+        val violations = CatalogContract.sampleViolations(listOf(samplePack(completeSamples)), documents)
+
+        // Then
+        violations shouldContainExactly listOf(
+            SampleViolation("p1", SampleViolationReason.MISSING_IN_LOCALE, sampleId = missing, locale = "es-ES"),
+        )
+    }
+
+    // Scenario: Una muestra repetida incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a repeated sample when checking samples then it is reported as duplicate`() {
+        // Given
+        val repeated = "1000-a1-saludos-001"
+        val samples = completeSamples - "1000-a1-saludos-002" + repeated
+
+        // When
+        val violations = CatalogContract.sampleViolations(listOf(samplePack(samples)), sampleDocuments(samples))
+
+        // Then
+        violations shouldContain SampleViolation("p1", SampleViolationReason.DUPLICATE, sampleId = repeated)
+    }
+
+    // Scenario: Un nivel con una sola muestra incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a registered pack without documents when checking samples then every level is reported empty`() {
+        // Given
+        val packs = listOf(samplePack(emptyList()))
+
+        // When
+        val violations = CatalogContract.sampleViolations(packs, emptyList())
+
+        // Then
+        violations shouldContainExactly CefrLevel.entries.map {
+            SampleViolation("p1", SampleViolationReason.LEVEL_COUNT, level = it, count = 0)
+        }
+    }
+
+    // Scenario: Textos completos (spec: phrase-catalog)
+    @Test
+    fun `given both keys in the seven string files when checking pack texts then there are no violations`(
+        @TempDir res: File,
+    ) {
+        // Given
+        textLocales.forEach { writeStrings(res, it, "pack_p1_name", "pack_p1_description") }
+
+        // When
+        val violations = CatalogContract.textKeyViolations(listOf(textPack), PackTextResources.read(res))
+
+        // Then
+        violations.shouldBeEmpty()
+    }
+
+    // Scenario: Una clave que falta en un idioma incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a description key absent in ru when checking pack texts then key and locale are reported`(
+        @TempDir res: File,
+    ) {
+        // Given
+        textLocales.forEach { writeStrings(res, it, "pack_p1_name", "pack_p1_description") }
+        writeStrings(res, "ru", "pack_p1_name")
+
+        // When
+        val violations = CatalogContract.textKeyViolations(listOf(textPack), PackTextResources.read(res))
+
+        // Then
+        violations shouldContainExactly listOf(TextKeyViolation("p1", "pack_p1_description", "ru"))
+    }
+
+    // Scenario: Una clave que falta en un idioma incumple el contrato (spec: phrase-catalog), whole file missing
+    @Test
+    fun `given a locale without string file when checking pack texts then both keys are reported`(
+        @TempDir res: File,
+    ) {
+        // Given
+        (textLocales - "it").forEach { writeStrings(res, it, "pack_p1_name", "pack_p1_description") }
+
+        // When
+        val violations = CatalogContract.textKeyViolations(listOf(textPack), PackTextResources.read(res))
+
+        // Then
+        violations shouldContainExactly listOf(
+            TextKeyViolation("p1", "pack_p1_name", "it"),
+            TextKeyViolation("p1", "pack_p1_description", "it"),
+        )
+    }
+
+    private val textLocales = listOf("default", "es", "pt", "fr", "de", "it", "ru")
+
+    private val textPack =
+        pack("p1", "1000").copy(nameKey = "pack_p1_name", descriptionKey = "pack_p1_description")
+
+    private fun writeStrings(res: File, locale: String, vararg keys: String) {
+        val dir = File(res, if (locale == "default") "values" else "values-$locale").apply { mkdirs() }
+        val strings = keys.joinToString("") { """<string name="$it">Text</string>""" }
+        File(dir, "strings.xml").writeText("""<?xml version="1.0" encoding="utf-8"?><resources>$strings</resources>""")
+    }
+
+    /** Two sample ids of block 1000 for each level. */
+    private val completeSamples = CefrLevel.entries.flatMap { level ->
+        (1..2).map { "1000-${level.name.lowercase()}-saludos-00$it" }
+    }
+
+    private fun samplePack(samples: List<String>) = pack("p1", "1000").copy(sampleIds = samples)
+
+    /** Document of pack p1 whose phrases take the level written in their id. */
+    private fun sampleDocument(locale: String, ids: List<String>): CatalogTreeDocument {
+        val phrases = ids.distinct().joinToString { id ->
+            val level = id.split('-')[1].uppercase()
+            """{ "id": "$id", "level": "$level", "topic": "saludos", "target": "Bom dia" }"""
+        }
+        val text = """{ "schemaVersion": 1, "targetLocale": "$locale", "phrases": [$phrases] }"""
+        return CatalogTreeDocument("p1", locale, text)
+    }
+
+    private fun sampleDocuments(ids: List<String>) =
+        listOf(sampleDocument("pt-PT", ids), sampleDocument("es-ES", ids))
 
     private fun pack(id: String, vararg blocks: String, productId: String = "product_$id") =
         PackRegistryEntry(id, blocks.toList(), productId, nameKey = "name", descriptionKey = "description")

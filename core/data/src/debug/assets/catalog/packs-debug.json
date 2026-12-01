@@ -6,6 +6,18 @@
     ],
     "productId": "debug_pack",
     "nameKey": "pack_debug_name",
-    "descriptionKey": "pack_debug_description"
+    "descriptionKey": "pack_debug_description",
+    "sampleIds": [
+      "9000-a1-saludos-001",
+      "9000-a1-familia-001",
+      "9000-a2-viajes-001",
+      "9000-a2-compras-001",
+      "9000-b1-trabajo-001",
+      "9000-b1-salud-001",
+      "9000-b2-economia-001",
+      "9000-b2-sociedad-001",
+      "9000-c1-filosofia-001",
+      "9000-c1-linguistica-001"
+    ]
   }
 ]

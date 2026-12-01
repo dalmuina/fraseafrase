@@ -1,5 +1,7 @@
 package com.dalmuina.fraseafrase.core.data.catalog
 
+import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
+
 /** The only block the base catalog may use. */
 internal const val BASE_BLOCK = "0000"
 
@@ -19,6 +21,23 @@ data class RegistryViolation(
 )
 
 enum class RegistryViolationReason { UNKNOWN_BLOCK, SHARED_BLOCK, BASE_BLOCK, DUPLICATE_PACK_ID, DUPLICATE_PRODUCT_ID }
+
+private const val SAMPLES_PER_LEVEL = 2
+
+/** [sampleId], [level] with its [count] and [locale] are filled in depending on [reason]. */
+data class SampleViolation(
+    val packId: String,
+    val reason: SampleViolationReason,
+    val sampleId: String? = null,
+    val level: CefrLevel? = null,
+    val count: Int? = null,
+    val locale: String? = null,
+)
+
+enum class SampleViolationReason { LEVEL_COUNT, FOREIGN_BLOCK, MISSING_IN_LOCALE, DUPLICATE }
+
+/** A text key of a pack that [locale] does not declare. */
+data class TextKeyViolation(val packId: String, val key: String, val locale: String)
 
 /**
  * Reglas de los ids del catálogo. Permanencia (ADR-0013): un id publicado no se retira ni cambia de posición, y las
@@ -133,6 +152,60 @@ object CatalogContract {
     ): List<String> =
         mainPacks.filter { pack -> pack.blocks.any { it in debugBlocks } }.map { it.id } +
             ids.filter { blockOf(it) in debugBlocks }
+
+    /**
+     * Samples of each pack that are repeated, belong to another block or are missing in one of its locales, and levels
+     * without exactly two samples. The level is the one the phrase has in each document, not the one in its id.
+     */
+    internal fun sampleViolations(
+        packs: List<PackRegistryEntry>,
+        documents: List<CatalogTreeDocument>,
+    ): List<SampleViolation> = packs.flatMap { pack ->
+        val levelsByLocale = documents.filter { it.source == pack.id }
+            .associate { doc -> doc.locale to doc.phrases().associate { it.id.value to it.level } }
+        val samples = pack.sampleIds.distinct()
+        val duplicates = pack.sampleIds.groupBy { it }.filterValues { it.size > 1 }.keys
+            .map { SampleViolation(pack.id, SampleViolationReason.DUPLICATE, sampleId = it) }
+        val foreign = foreignBlockIds(samples, pack.blocks.toSet())
+            .map { SampleViolation(pack.id, SampleViolationReason.FOREIGN_BLOCK, sampleId = it) }
+        val missing = levelsByLocale.flatMap { (locale, levels) ->
+            samples.filterNot { it in levels }.map {
+                SampleViolation(pack.id, SampleViolationReason.MISSING_IN_LOCALE, sampleId = it, locale = locale)
+            }
+        }
+        // A pack without documents still has to be reported: it is checked as a single locale with no phrases.
+        val levels = levelsByLocale.values.ifEmpty { listOf(emptyMap()) }
+        duplicates + foreign + missing + levelCountViolations(pack.id, samples, levels)
+    }
+
+    /** A sample absent from a locale keeps the level of the others there, as its absence is reported on its own. */
+    private fun levelCountViolations(
+        packId: String,
+        samples: List<String>,
+        levelsByLocale: Collection<Map<String, CefrLevel>>,
+    ): List<SampleViolation> {
+        val anyLevel = levelsByLocale.fold(emptyMap<String, CefrLevel>()) { all, levels -> all + levels }
+        return levelsByLocale.flatMap { levels ->
+            val counts = samples.mapNotNull { levels[it] ?: anyLevel[it] }.groupingBy { it }.eachCount()
+            CefrLevel.entries.map { it to (counts[it] ?: 0) }
+                .filter { (_, count) -> count != SAMPLES_PER_LEVEL }
+                .map { (level, count) ->
+                    SampleViolation(packId, SampleViolationReason.LEVEL_COUNT, level = level, count = count)
+                }
+        }.distinct()
+    }
+
+    /** Name and description keys of each pack missing from any of the locales of [stringsByLocale]. */
+    internal fun textKeyViolations(
+        packs: List<PackRegistryEntry>,
+        stringsByLocale: Map<String, Set<String>>,
+    ): List<TextKeyViolation> = packs.flatMap { pack ->
+        stringsByLocale.flatMap { (locale, names) ->
+            listOf(pack.nameKey, pack.descriptionKey)
+                .filterNot { it in names }
+                .map { TextKeyViolation(pack.id, it, locale) }
+        }
+    }
 
     private fun blockOf(id: String) = id.substringBefore('-')
 

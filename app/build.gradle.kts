@@ -150,12 +150,15 @@ dependencies {
     implementation(projects.feature.session)
     implementation(projects.feature.progress)
     implementation(projects.feature.settings)
+    implementation(projects.feature.store)
     implementation(projects.core.designsystem)
     implementation(projects.core.domain)
     implementation(projects.core.data)
     implementation(projects.core.platform)
 
     implementation(libs.androidx.activity.compose)
+    // LocalViewModelStoreOwner, to give each opening of the pack store its own ViewModelStore.
+    implementation(libs.androidx.hilt.lifecycle.viewmodel.compose)
     implementation(libs.androidx.navigation3.runtime)
     implementation(libs.androidx.navigation3.ui)
     // El proveedor de la base de datos (PersistenceModule) expone su tipo de Room a Hilt.
