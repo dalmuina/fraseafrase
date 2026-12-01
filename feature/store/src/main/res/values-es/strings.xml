@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="store_title">Paquetes de frases</string>
+    <string name="store_back">Volver</string>
+    <string name="store_select_all">Seleccionar todo lo no desbloqueado</string>
+    <string name="store_total">Total: %1$s</string>
+    <string name="store_purchase">Comprar</string>
+    <string name="store_owned">Comprado</string>
+    <string name="store_pending">Compra pendiente</string>
+    <string name="store_not_available">No disponible</string>
+    <string name="store_samples_show">Ver muestras</string>
+    <string name="store_samples_hide">Ocultar muestras</string>
+    <string name="store_unavailable">Las compras no están disponibles</string>
+    <string name="store_message_unlocked">Paquetes desbloqueados</string>
+    <string name="store_message_pending">Compra pendiente</string>
+    <string name="store_message_already_owned">Ya tienes esta compra</string>
+    <string name="store_message_error">No se ha podido completar la compra</string>
+</resources>

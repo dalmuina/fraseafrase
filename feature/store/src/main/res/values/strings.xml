@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="store_title">Phrase packs</string>
+    <string name="store_back">Back</string>
+    <string name="store_select_all">Select everything not unlocked</string>
+    <string name="store_total">Total: %1$s</string>
+    <string name="store_purchase">Buy</string>
+    <string name="store_owned">Purchased</string>
+    <string name="store_pending">Purchase pending</string>
+    <string name="store_not_available">Not available</string>
+    <string name="store_samples_show">Show samples</string>
+    <string name="store_samples_hide">Hide samples</string>
+    <string name="store_unavailable">Purchases are not available</string>
+    <string name="store_message_unlocked">Packs unlocked</string>
+    <string name="store_message_pending">Purchase pending</string>
+    <string name="store_message_already_owned">You already own this purchase</string>
+    <string name="store_message_error">The purchase could not be completed</string>
+</resources>

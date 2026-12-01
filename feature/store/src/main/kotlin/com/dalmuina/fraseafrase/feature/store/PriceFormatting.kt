@@ -1,0 +1,17 @@
+package com.dalmuina.fraseafrase.feature.store
+
+import com.dalmuina.fraseafrase.core.domain.purchases.Price
+import java.math.BigDecimal
+import java.text.NumberFormat
+import java.util.Currency
+import java.util.Locale
+
+/** Formats the price in its own currency following the conventions of [locale]. */
+internal fun Price.formatted(locale: Locale): String {
+    val format = NumberFormat.getCurrencyInstance(locale)
+    format.currency = Currency.getInstance(currencyCode)
+    return format.format(BigDecimal.valueOf(amountMicros, MICROS_SCALE))
+}
+
+// A micro is a millionth of the currency unit.
+private const val MICROS_SCALE = 6

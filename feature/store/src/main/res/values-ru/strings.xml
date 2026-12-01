@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="store_title">Наборы фраз</string>
+    <string name="store_back">Назад</string>
+    <string name="store_select_all">Выбрать всё неразблокированное</string>
+    <string name="store_total">Итого: %1$s</string>
+    <string name="store_purchase">Купить</string>
+    <string name="store_owned">Куплено</string>
+    <string name="store_pending">Покупка ожидает подтверждения</string>
+    <string name="store_not_available">Недоступно</string>
+    <string name="store_samples_show">Показать примеры</string>
+    <string name="store_samples_hide">Скрыть примеры</string>
+    <string name="store_unavailable">Покупки недоступны</string>
+    <string name="store_message_unlocked">Наборы разблокированы</string>
+    <string name="store_message_pending">Покупка ожидает подтверждения</string>
+    <string name="store_message_already_owned">Эта покупка у вас уже есть</string>
+    <string name="store_message_error">Не удалось завершить покупку</string>
+</resources>

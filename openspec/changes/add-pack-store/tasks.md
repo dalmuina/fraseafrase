@@ -94,16 +94,16 @@
 
 ## 6. Pantalla de la tienda (`:feature:store`)
 
-- [ ] 6.1 Test rojo `PriceFormattingTest.kt`. Escenarios: ST "Precio de un paquete bloqueado en español" ("0,99 €"),
+- [x] 6.1 Test rojo `PriceFormattingTest.kt`. Escenarios: ST "Precio de un paquete bloqueado en español" ("0,99 €"),
   "Precio de un paquete bloqueado en inglés" ("€0.99"), y 1980000 `EUR` en `es` → "1,98 €". Verifica: no compila.
-- [ ] 6.2 Implementar `Price.formatted(locale)` (D5). Verifica: 6.1 en verde.
-- [ ] 6.3 Test rojo instrumentado `StoreScreenTest.kt` con `StoreScreen` y estados construidos a mano (tags de D5).
+- [x] 6.2 Implementar `Price.formatted(locale)` (D5). Verifica: 6.1 en verde.
+- [x] 6.3 Test rojo instrumentado `StoreScreenTest.kt` con `StoreScreen` y estados construidos a mano (tags de D5).
   El precio solo se comprueba como visible (`store-pack-<id>-price`) junto a la casilla: su texto exacto depende del
   idioma del dispositivo y lo cubre 6.1. Escenarios: ST "Precio de un paquete bloqueado en español", "Paquete comprado", "Paquete pendiente", "Paquete sin
   oferta", "Desplegar las muestras", "Oferta sin compras disponibles", "Las muestras se ven sin compras disponibles",
   "Sin selección el botón está deshabilitado", "Volver con el botón de la barra superior" (callback `onBack`). Verifica:
   no compila.
-- [ ] 6.4 Implementar `StoreScreen`, `StoreRoute`, `StorePackCard`, las previews `@PreviewLightDark` y los textos en
+- [x] 6.4 Implementar `StoreScreen`, `StoreRoute`, `StorePackCard`, las previews `@PreviewLightDark` y los textos en
   los 7 `strings.xml` (D5, D6). Verifica: `./gradlew :feature:store:check` en verde y
   `./gradlew :feature:store:connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.dalmuina.fraseafrase.feature.store.StoreScreenTest`
   en verde.
