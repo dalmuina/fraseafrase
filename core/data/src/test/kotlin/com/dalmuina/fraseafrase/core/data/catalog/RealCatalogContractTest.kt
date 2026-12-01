@@ -3,6 +3,7 @@ package com.dalmuina.fraseafrase.core.data.catalog
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import io.kotest.matchers.collections.shouldBeEmpty
 import io.kotest.matchers.collections.shouldContain
+import io.kotest.matchers.collections.shouldHaveSize
 import io.kotest.matchers.collections.shouldNotContain
 import io.kotest.matchers.maps.shouldBeEmpty
 import io.kotest.matchers.shouldBe
@@ -35,7 +36,19 @@ internal class RealCatalogContractTest {
         @JvmStatic
         fun catalogTrees(): List<Arguments> =
             listOf(Arguments.of(named("release", tree)), Arguments.of(named("debug", debugTree)))
+
+        @JvmStatic
+        fun catalogTreesWithResources(): List<Arguments> = listOf(
+            Arguments.of(named("release", tree), listOf(File("src/main/res"))),
+            Arguments.of(named("debug", debugTree), listOf(File("src/main/res"), File("src/debug/res"))),
+        )
     }
+
+    // The debug build merges the main resources with its own
+    private fun stringNamesByLocale(resDirs: List<File>): Map<String, Set<String>> =
+        resDirs.map(PackTextResources::read).reduce { merged, next ->
+            merged.mapValues { (locale, names) -> names + next.getValue(locale) }
+        }
 
     private fun documentOf(source: String, locale: String) =
         debugTree.documentsOf(source).single { it.locale == locale }
@@ -196,6 +209,45 @@ internal class RealCatalogContractTest {
         CatalogContract.isUnreadableRegistry(tree.registryText, tree.packs) shouldBe false
         CatalogContract.registryViolations(tree.packs, blockRegistry().blocks).shouldBeEmpty()
         CatalogContract.unregisteredPackDirs(tree.packDirs, tree.packs).shouldBeEmpty()
+    }
+
+    // Scenario: El registro de publicación cumple el contrato (spec: phrase-catalog)
+    // Scenario: El registro de depuración cumple el contrato (spec: phrase-catalog)
+    @ParameterizedTest
+    @MethodSource("catalogTrees")
+    fun `given the packaged registry when checking its samples then there are no violations`(
+        tree: CatalogTree,
+    ) {
+        // When
+        val violations = CatalogContract.sampleViolations(tree.packs, tree.documents)
+
+        // Then
+        violations.shouldBeEmpty()
+    }
+
+    // Scenario: El registro de publicación cumple el contrato (spec: phrase-catalog)
+    // Scenario: El registro de depuración cumple el contrato (spec: phrase-catalog)
+    @ParameterizedTest
+    @MethodSource("catalogTreesWithResources")
+    fun `given the packaged registry when checking its text keys then there are no violations`(
+        tree: CatalogTree,
+        resDirs: List<File>,
+    ) {
+        // When
+        val violations = CatalogContract.textKeyViolations(tree.packs, stringNamesByLocale(resDirs))
+
+        // Then
+        violations.shouldBeEmpty()
+    }
+
+    // Scenario: El registro de depuración cumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given the debug registry when reading the debug pack then it has 10 samples`() {
+        // When
+        val debugPack = debugTree.packs.single { it.id == DEBUG_PACK }
+
+        // Then
+        debugPack.sampleIds shouldHaveSize 10
     }
 
     // Scenario: Los documentos empaquetados contienen solo bloques de su fuente (spec: phrase-catalog)

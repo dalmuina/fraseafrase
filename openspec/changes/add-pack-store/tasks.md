@@ -57,11 +57,11 @@
 > los contratos sobre los assets reales van aquí porque solo pasan con el contenido nuevo. 3.3 solo conecta en
 > `RealCatalogContractTest` las funciones probadas con TDD en 2.3–2.6, sin lógica nueva.
 
-- [ ] 3.1 Añadir `sampleIds` (D10) al paquete `debug` de `core/data/src/debug/assets/catalog/packs-debug.json` (con
+- [x] 3.1 Añadir `sampleIds` (D10) al paquete `debug` de `core/data/src/debug/assets/catalog/packs-debug.json` (con
   Python, no `jq`).
-- [ ] 3.2 Quitar `translatable="false"` de `pack_debug_name` y `pack_debug_description` y traducirlos en
+- [x] 3.2 Quitar `translatable="false"` de `pack_debug_name` y `pack_debug_description` y traducirlos en
   `core/data/src/debug/res/values-{es,pt,fr,de,it,ru}/strings.xml`.
-- [ ] 3.3 Ejecutar los contratos de muestras y de textos en `RealCatalogContractTest.kt` sobre publicación y depuración.
+- [x] 3.3 Ejecutar los contratos de muestras y de textos en `RealCatalogContractTest.kt` sobre publicación y depuración.
   Escenarios: PC "El registro de publicación cumple el contrato", "El registro de depuración cumple el contrato".
   Verifica: `./gradlew :core:data:check` en verde.
 

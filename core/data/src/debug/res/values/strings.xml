@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="pack_debug_name" translatable="false">Debug pack</string>
-    <string name="pack_debug_description" translatable="false">Sample phrases to test phrase packs in debug builds.</string>
+    <string name="pack_debug_name">Debug pack</string>
+    <string name="pack_debug_description">Sample phrases to test phrase packs in debug builds.</string>
 </resources>
