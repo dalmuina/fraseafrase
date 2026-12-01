@@ -140,9 +140,9 @@
 
 ## 9. Verificación final (sesión principal)
 
-- [ ] 9.1 `./gradlew check -PwarningsAsErrors=true` en verde (tests, detekt/ktlint, lint sin `MissingTranslation`).
-- [ ] 9.2 `./gradlew koverVerify` en verde (dominio 90 %, presentación 80 %, global 70 %).
-- [ ] 9.3 Prueba manual en el emulador (build `debug`): abrir la tienda, ver muestras, comprar con los resultados
+- [x] 9.1 `./gradlew check -PwarningsAsErrors=true` en verde (tests, detekt/ktlint, lint sin `MissingTranslation`).
+- [x] 9.2 `./gradlew koverVerify` en verde (dominio 90 %, presentación 80 %, global 70 %).
+- [x] 9.3 Prueba manual en el emulador (build `debug`): abrir la tienda, ver muestras, comprar con los resultados
   "completar", "dejar pendiente" y "fallar", y reembolsar por broadcast con la tienda abierta.
 
 ## Workflow follow-up
