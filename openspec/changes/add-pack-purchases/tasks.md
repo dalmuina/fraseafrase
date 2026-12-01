@@ -105,7 +105,7 @@
 > Nota: 7.5 borra `UnavailablePurchaseDataSource` de `:core:data` en el mismo commit en que `release` deja de usarlo
 > (si se separara, `:app:compileReleaseKotlin` fallaría); 7.1 va aquí porque solo lo consume el cableado de 7.4.
 
-- [ ] 7.1 Implementar `PlayBillingGateway` (D2) en `:core:data`. Sin TDD (adaptador sin lógica). Verifica: `./gradlew :core:data:check` en verde.
+- [x] 7.1 Implementar `PlayBillingGateway` (D2) en `:core:data`. Sin TDD (adaptador sin lógica). Verifica: `./gradlew :core:data:check` en verde.
 - [ ] 7.2 Test rojo `ForegroundActivityTrackerTest.kt` (JVM, `mockk<Activity>()`): sin actividad → `null`; tras
   `onActivityResumed(a)` → `a`; `onActivityPaused(a)` → `null`; `onActivityPaused(b)` con `a` en primer plano → `a`.
   Escenario: PP "Compra sin pantalla en primer plano". Verifica: no compila.
