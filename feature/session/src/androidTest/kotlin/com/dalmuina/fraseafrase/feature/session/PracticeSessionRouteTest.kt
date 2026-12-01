@@ -20,6 +20,9 @@ import com.dalmuina.fraseafrase.core.domain.catalog.DeviceLocaleProvider
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.catalog.ObtainCatalogPhrasesForActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.catalog.ObtainSourceLanguage
+import com.dalmuina.fraseafrase.core.domain.catalog.ObtainUnlockedCatalogPhrases
+import com.dalmuina.fraseafrase.core.domain.catalog.ObtainUnlockedSources
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.catalog.Topic
 import com.dalmuina.fraseafrase.core.domain.practice.ActiveBatch
 import com.dalmuina.fraseafrase.core.domain.practice.AnswerPhrase
@@ -31,8 +34,13 @@ import com.dalmuina.fraseafrase.core.domain.practice.PracticeRepository
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeSnapshot
 import com.dalmuina.fraseafrase.core.domain.practice.RegenerateActiveBatchForLevel
 import com.dalmuina.fraseafrase.core.domain.practice.RevertLastAnswer
+import com.dalmuina.fraseafrase.core.domain.purchases.EntitlementRepository
+import com.dalmuina.fraseafrase.core.domain.purchases.Entitlements
+import com.dalmuina.fraseafrase.core.domain.settings.AppliedSettings
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainActiveLanguage
+import com.dalmuina.fraseafrase.core.domain.settings.ObtainEffectiveSources
 import com.dalmuina.fraseafrase.core.domain.settings.SettingsRepository
+import com.dalmuina.fraseafrase.core.domain.settings.SourceFilterRepository
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.ComposeNextBatch
@@ -40,6 +48,8 @@ import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseProgress
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
@@ -207,15 +217,19 @@ class PracticeSessionRouteTest {
             catalogRepository = catalogRepository,
         )
         val composeNextBatch = ComposeNextBatch()
+        val obtainUnlockedSources = ObtainUnlockedSources(TestEntitlementRepository())
+        val obtainUnlockedCatalogPhrases = ObtainUnlockedCatalogPhrases(obtainCatalogPhrases, obtainUnlockedSources)
+        val obtainEffectiveSources = ObtainEffectiveSources(obtainUnlockedSources, TestSourceFilterRepository())
         val regenerateActiveBatchForLevel = RegenerateActiveBatchForLevel(
             practiceRepository = practice,
             composeNextBatch = composeNextBatch,
-            obtainCatalogPhrases = obtainCatalogPhrases,
+            obtainUnlockedCatalogPhrases = obtainUnlockedCatalogPhrases,
         )
         val obtainActiveBatch = ObtainActiveBatch(
             settingsRepository = settingsRepository,
             practiceRepository = practice,
             regenerateActiveBatchForLevel = regenerateActiveBatchForLevel,
+            obtainEffectiveSources = obtainEffectiveSources,
         )
         return PracticeSessionViewModel(
             obtainPracticeSession = ObtainPracticeSession(obtainActiveBatch, obtainCatalogPhrases, practice),
@@ -223,8 +237,9 @@ class PracticeSessionRouteTest {
             generateSession = GenerateSession(
                 practiceRepository = practice,
                 composeNextBatch = composeNextBatch,
-                obtainCatalogPhrases = obtainCatalogPhrases,
+                obtainUnlockedCatalogPhrases = obtainUnlockedCatalogPhrases,
                 settingsRepository = settingsRepository,
+                obtainEffectiveSources = obtainEffectiveSources,
             ),
             playPhraseAudio = PlayPhraseAudio(TestPhrasePlayer()),
             revertLastAnswer = RevertLastAnswer(practice),
@@ -266,6 +281,16 @@ class PracticeSessionRouteTest {
             transact(LanguageTag("pt-PT"), change)
     }
 
+    private class TestEntitlementRepository : EntitlementRepository {
+        override val entitlements: StateFlow<Entitlements> = MutableStateFlow(Entitlements.NONE)
+        override suspend fun refresh() = Unit
+    }
+
+    private class TestSourceFilterRepository : SourceFilterRepository {
+        override suspend fun excludedSources(): Set<PhraseSource> = emptySet()
+        override suspend fun saveExcludedSources(sources: Set<PhraseSource>) = Unit
+    }
+
     private class TestCatalogRepository(private val result: CatalogLoadResult) : CatalogRepository {
         override suspend fun availableTargetLocales(): List<LanguageTag> = listOf(LanguageTag("pt-PT"))
         override suspend fun phrases(targetLocale: LanguageTag, sourceLocale: LanguageTag): CatalogLoadResult = result
@@ -277,16 +302,16 @@ class PracticeSessionRouteTest {
 
     private class TestSettingsRepository(initial: UserSettings = UserSettings.DEFAULT) : SettingsRepository {
         private var settings: UserSettings = initial
-        private var applied: UserSettings? = null
+        private var applied: AppliedSettings? = null
         override suspend fun settings(targetLocale: LanguageTag): UserSettings = settings
         override suspend fun save(targetLocale: LanguageTag, settings: UserSettings) {
             this.settings = settings
         }
         override suspend fun activeTargetLocale(): LanguageTag = LanguageTag("pt-PT")
         override suspend fun setActiveTargetLocale(targetLocale: LanguageTag) = Unit
-        override suspend fun appliedSettings(targetLocale: LanguageTag): UserSettings? = applied
-        override suspend fun recordAppliedSettings(targetLocale: LanguageTag, settings: UserSettings) {
-            applied = settings
+        override suspend fun appliedSettings(targetLocale: LanguageTag): AppliedSettings? = applied
+        override suspend fun recordAppliedSettings(targetLocale: LanguageTag, applied: AppliedSettings) {
+            this.applied = applied
         }
     }
 

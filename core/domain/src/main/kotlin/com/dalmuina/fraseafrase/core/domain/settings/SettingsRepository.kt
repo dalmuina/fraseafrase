@@ -21,12 +21,12 @@ interface SettingsRepository {
     suspend fun setActiveTargetLocale(targetLocale: LanguageTag)
 
     /**
-     * Los ajustes con los que se compuso la tanda activa vigente de [targetLocale] (spec
+     * Los ajustes y las fuentes con los que se compuso la tanda activa vigente de [targetLocale] (spec
      * `practice-persistence`, "Registro de los ajustes aplicados al componer"). `null` significa que no hay
      * ninguno registrado todavía.
      */
-    suspend fun appliedSettings(targetLocale: LanguageTag): UserSettings?
+    suspend fun appliedSettings(targetLocale: LanguageTag): AppliedSettings?
 
-    /** Registra [settings] como los ajustes aplicados de [targetLocale] (spec `practice-persistence`). */
-    suspend fun recordAppliedSettings(targetLocale: LanguageTag, settings: UserSettings)
+    /** Registra [applied] como los ajustes aplicados de [targetLocale] (spec `practice-persistence`). */
+    suspend fun recordAppliedSettings(targetLocale: LanguageTag, applied: AppliedSettings)
 }

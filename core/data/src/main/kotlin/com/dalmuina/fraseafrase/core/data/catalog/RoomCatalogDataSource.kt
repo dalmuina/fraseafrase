@@ -12,7 +12,6 @@ import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import java.io.FileNotFoundException
 import java.security.MessageDigest
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -118,13 +117,7 @@ class RoomCatalogDataSource internal constructor(
 
         fun packagedDocumentsOf(context: Context) = PackagedCatalogDocuments(
             list = { dir -> context.assets.list(dir).orEmpty().toList() },
-            read = { path ->
-                try {
-                    context.assets.open(path).bufferedReader().use { it.readText() }
-                } catch (_: FileNotFoundException) {
-                    null
-                }
-            },
+            read = context::readAssetOrNull,
         )
     }
 }

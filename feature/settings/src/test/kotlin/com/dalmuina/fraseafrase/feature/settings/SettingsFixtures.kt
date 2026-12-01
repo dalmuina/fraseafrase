@@ -4,11 +4,15 @@ import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.DefaultSourceLocale
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.catalog.ObtainSourceLanguage
+import com.dalmuina.fraseafrase.core.domain.catalog.ObtainUnlockedSources
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainAvailableLanguages
+import com.dalmuina.fraseafrase.core.domain.settings.ObtainEffectiveSources
+import com.dalmuina.fraseafrase.core.domain.settings.ObtainSourceFilter
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainUserSettings
 import com.dalmuina.fraseafrase.core.domain.settings.SaveUserSettings
 import com.dalmuina.fraseafrase.core.domain.settings.SelectActiveLanguage
+import com.dalmuina.fraseafrase.core.domain.settings.SetSourceActive
 import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
 import com.dalmuina.fraseafrase.core.testing.FakeDeviceLocaleProvider
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
@@ -25,6 +29,7 @@ internal fun settingsViewModel(
     catalog: CatalogLoadResult = CatalogLoadResult.Loaded(emptyList()),
     availableTargetLocales: List<LanguageTag> = listOf(FakeSettingsRepository.DEFAULT_LOCALE),
     deviceLocale: FakeDeviceLocaleProvider = FakeDeviceLocaleProvider(LanguageTag("es-ES")),
+    sources: SourceFakes = SourceFakes(),
 ): SettingsViewModel {
     val catalogRepository = FakeCatalogRepository.withCatalogs(
         availableTargetLocales.associateWith { catalog },
@@ -35,12 +40,17 @@ internal fun settingsViewModel(
         catalogRepository,
         DefaultSourceLocale(LanguageTag("es-ES")),
     )
+    val obtainUnlockedSources = ObtainUnlockedSources(sources.entitlements)
+    val obtainEffectiveSources = ObtainEffectiveSources(obtainUnlockedSources, sources.filter)
     return SettingsViewModel(
-        obtainUserSettings = ObtainUserSettings(repository),
-        saveUserSettings = SaveUserSettings(repository),
+        userSettings = UserSettingsUseCases(ObtainUserSettings(repository), SaveUserSettings(repository)),
         obtainActiveLanguage = ObtainActiveLanguage(repository, obtainSourceLanguage, catalogRepository),
         obtainAvailableLanguages = obtainAvailableLanguages,
         selectActiveLanguage = SelectActiveLanguage(obtainAvailableLanguages, obtainSourceLanguage, repository),
         obtainSourceLanguage = obtainSourceLanguage,
+        sourceFilter = SourceFilterUseCases(
+            ObtainSourceFilter(sources.packs, obtainUnlockedSources, obtainEffectiveSources),
+            SetSourceActive(sources.filter, obtainEffectiveSources),
+        ),
     )
 }

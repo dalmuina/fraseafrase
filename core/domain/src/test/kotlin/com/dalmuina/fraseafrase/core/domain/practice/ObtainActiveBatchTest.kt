@@ -4,18 +4,24 @@ import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadError
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.purchases.Entitlements
+import com.dalmuina.fraseafrase.core.domain.purchases.PackId
+import com.dalmuina.fraseafrase.core.domain.settings.AppliedSettings
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
-import com.dalmuina.fraseafrase.core.domain.spacedrepetition.ComposeNextBatch
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
+import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseProgress
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
 import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
+import com.dalmuina.fraseafrase.core.testing.FakeEntitlementRepository
 import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
+import com.dalmuina.fraseafrase.core.testing.FakeSourceFilterRepository
 import com.dalmuina.fraseafrase.core.testing.aCatalogPhrase
 import com.dalmuina.fraseafrase.core.testing.aPhraseProgress
-import com.dalmuina.fraseafrase.core.testing.anObtainCatalogPhrases
+import com.dalmuina.fraseafrase.core.testing.anObtainActiveBatch
 import io.kotest.matchers.collections.shouldContain
 import io.kotest.matchers.collections.shouldContainAll
 import io.kotest.matchers.collections.shouldContainExactlyInAnyOrder
@@ -33,15 +39,7 @@ class ObtainActiveBatchTest {
         practice: FakePracticeRepository,
         catalog: CatalogLoadResult,
         settingsRepository: FakeSettingsRepository = FakeSettingsRepository(),
-    ) = ObtainActiveBatch(
-        settingsRepository = settingsRepository,
-        practiceRepository = practice,
-        regenerateActiveBatchForLevel = RegenerateActiveBatchForLevel(
-            practiceRepository = practice,
-            composeNextBatch = ComposeNextBatch(),
-            obtainCatalogPhrases = anObtainCatalogPhrases(FakeCatalogRepository(catalog)),
-        ),
-    )
+    ) = anObtainActiveBatch(practice, FakeCatalogRepository(catalog), settingsRepository)
 
     private fun a1Catalog(count: Int) = CatalogLoadResult.Loaded(
         (1..count).map { aCatalogPhrase(id = "a1-%02d".format(it), level = CefrLevel.A1) },
@@ -175,7 +173,7 @@ class ObtainActiveBatchTest {
         runTest {
             // Given: tanda activa compuesta con A1/N10, registrada como aplicada, y una frase con racha 2
             val settingsRepository = FakeSettingsRepository(UserSettings(CefrLevel.B1, BatchSize(10)))
-            settingsRepository.recordAppliedSettings(targetLocale, UserSettings(CefrLevel.A1, BatchSize(10)))
+            settingsRepository.recordAppliedSettings(targetLocale, baseApplied(CefrLevel.A1, 10))
             val trackedPhrase = aPhraseProgress(id = "A", level = Level(2), streak = Streak(2), dueAtSession = 5)
             val practice = FakePracticeRepository(
                 PracticeSnapshot(
@@ -208,7 +206,7 @@ class ObtainActiveBatchTest {
         runTest {
             // Given: tanda activa compuesta con B1/N20, registrada como aplicada y vigente
             val settingsRepository = FakeSettingsRepository(UserSettings(CefrLevel.B1, BatchSize(20)))
-            settingsRepository.recordAppliedSettings(targetLocale, UserSettings(CefrLevel.B1, BatchSize(20)))
+            settingsRepository.recordAppliedSettings(targetLocale, baseApplied(CefrLevel.B1, 20))
             val practice = FakePracticeRepository(
                 PracticeSnapshot(
                     progress = listOf(aPhraseProgress(id = "A")),
@@ -246,7 +244,7 @@ class ObtainActiveBatchTest {
             // Then
             val existing = result.shouldBeInstanceOf<ActiveBatchResult.Existing>()
             existing.batch.entries.map { it.id.value } shouldBe listOf("A")
-            settingsRepository.appliedSettings(targetLocale) shouldBe UserSettings(CefrLevel.B1, BatchSize(20))
+            settingsRepository.appliedSettings(targetLocale) shouldBe baseApplied(CefrLevel.B1, 20)
         }
 
     // Scenario: Tras registrarse, un cambio posterior de ajustes ya recompone (spec: practice-persistence)
@@ -286,7 +284,7 @@ class ObtainActiveBatchTest {
             // Given: tanda activa compuesta con A1, registrada como aplicada, y un cambio posterior de los
             // ajustes guardados a B1 sin volver a obtener la tanda activa
             val settingsRepository = FakeSettingsRepository(UserSettings(CefrLevel.A1, BatchSize(10)))
-            settingsRepository.recordAppliedSettings(targetLocale, UserSettings(CefrLevel.A1, BatchSize(10)))
+            settingsRepository.recordAppliedSettings(targetLocale, baseApplied(CefrLevel.A1, 10))
             val practice = FakePracticeRepository(
                 PracticeSnapshot(
                     progress = listOf(aPhraseProgress(id = "A")),
@@ -322,7 +320,7 @@ class ObtainActiveBatchTest {
             useCase(practice, a1Catalog(15), settingsRepository).invoke(targetLocale)
 
             // Then
-            settingsRepository.appliedSettings(targetLocale) shouldBe UserSettings(CefrLevel.A1, BatchSize(20))
+            settingsRepository.appliedSettings(targetLocale) shouldBe baseApplied(CefrLevel.A1, 20)
         }
 
     // Scenario: Dos obtenciones simultáneas sin tanda activa componen una sola tanda
@@ -349,7 +347,7 @@ class ObtainActiveBatchTest {
         stored.progress.map { it.id } shouldContainExactlyInAnyOrder order
         order shouldContainAll previous.map { it.id }
         stored.sessionCount shouldBe 0
-        settingsRepository.appliedSettings(targetLocale) shouldBe UserSettings(CefrLevel.A1, BatchSize(10))
+        settingsRepository.appliedSettings(targetLocale) shouldBe baseApplied(CefrLevel.A1, 10)
     }
 
     // Scenario: Dos obtenciones simultáneas tras un cambio de ajustes recomponen una sola vez
@@ -368,7 +366,7 @@ class ObtainActiveBatchTest {
             ),
         )
         val settingsRepository = FakeSettingsRepository(UserSettings(CefrLevel.B1, BatchSize(10)))
-        settingsRepository.recordAppliedSettings(targetLocale, UserSettings(CefrLevel.A1, BatchSize(10)))
+        settingsRepository.recordAppliedSettings(targetLocale, baseApplied(CefrLevel.A1, 10))
         val catalog = CatalogLoadResult.Loaded(
             a1Ids.map { aCatalogPhrase(id = it, level = CefrLevel.A1) } +
                 (1..30).map { aCatalogPhrase(id = "b1-%02d".format(it), level = CefrLevel.B1) },
@@ -389,7 +387,7 @@ class ObtainActiveBatchTest {
         val added = stored.progress.map { it.id } - previous.map { it.id }.toSet()
         added.size shouldBe 6
         order shouldContainAll added
-        settingsRepository.appliedSettings(targetLocale) shouldBe UserSettings(CefrLevel.B1, BatchSize(10))
+        settingsRepository.appliedSettings(targetLocale) shouldBe baseApplied(CefrLevel.B1, 10)
     }
 
     // Scenario: La obtención que llega tarde sin tanda vigente devuelve que no hay frases (design D1, rama que no
@@ -399,7 +397,7 @@ class ObtainActiveBatchTest {
         runTest {
             // Given: tanda activa con sus ajustes aplicados al día
             val settingsRepository = FakeSettingsRepository(UserSettings(CefrLevel.A1, BatchSize(10)))
-            settingsRepository.recordAppliedSettings(targetLocale, UserSettings(CefrLevel.A1, BatchSize(10)))
+            settingsRepository.recordAppliedSettings(targetLocale, baseApplied(CefrLevel.A1, 10))
             val practice = FakePracticeRepository(
                 PracticeSnapshot(
                     progress = listOf(aPhraseProgress(id = "a1-01")),
@@ -409,15 +407,7 @@ class ObtainActiveBatchTest {
             )
             val interleaving = InterleavingPracticeRepository(practice)
             interleaving.afterFirstRead = { clearActiveBatch(practice) }
-            val obtain = ObtainActiveBatch(
-                settingsRepository = settingsRepository,
-                practiceRepository = interleaving,
-                regenerateActiveBatchForLevel = RegenerateActiveBatchForLevel(
-                    practiceRepository = interleaving,
-                    composeNextBatch = ComposeNextBatch(),
-                    obtainCatalogPhrases = anObtainCatalogPhrases(FakeCatalogRepository(a1Catalog(3))),
-                ),
-            )
+            val obtain = anObtainActiveBatch(interleaving, FakeCatalogRepository(a1Catalog(3)), settingsRepository)
 
             // When: la tanda se vacía justo después de la primera lectura
             val result = obtain(targetLocale)
@@ -437,15 +427,7 @@ class ObtainActiveBatchTest {
         settingsRepository: FakeSettingsRepository,
     ): Pair<ActiveBatchResult, ActiveBatchResult> {
         val interleaving = InterleavingPracticeRepository(practice)
-        val obtain = ObtainActiveBatch(
-            settingsRepository = settingsRepository,
-            practiceRepository = interleaving,
-            regenerateActiveBatchForLevel = RegenerateActiveBatchForLevel(
-                practiceRepository = interleaving,
-                composeNextBatch = ComposeNextBatch(),
-                obtainCatalogPhrases = anObtainCatalogPhrases(FakeCatalogRepository(catalog)),
-            ),
-        )
+        val obtain = anObtainActiveBatch(interleaving, FakeCatalogRepository(catalog), settingsRepository)
         var winner: ActiveBatchResult? = null
         interleaving.afterFirstRead = { winner = obtain(targetLocale) }
         val late = obtain(targetLocale)
@@ -467,4 +449,148 @@ class ObtainActiveBatchTest {
             return snapshot
         }
     }
+
+    private val packId = PackId("p1")
+    private val pack = PhraseSource.Pack(packId)
+    private val unlockedP1 = Entitlements(unlocked = setOf(packId), pending = emptySet())
+    private val baseAndPackCatalog = CatalogLoadResult.Loaded(
+        listOf(aCatalogPhrase(id = "base-1"), aCatalogPhrase(id = "pack-1", catalogSource = pack)),
+    )
+
+    private suspend fun a1SettingsAppliedWith(vararg sources: PhraseSource): FakeSettingsRepository {
+        val applied = AppliedSettings(UserSettings(CefrLevel.A1, BatchSize(10)), sources.toSet())
+        val settingsRepository = FakeSettingsRepository(applied.settings)
+        settingsRepository.recordAppliedSettings(targetLocale, applied)
+        return settingsRepository
+    }
+
+    private fun practiceWithBatch(vararg progress: PhraseProgress) = FakePracticeRepository(
+        PracticeSnapshot(
+            progress = progress.toList(),
+            activeBatch = ActiveBatch(order = progress.map { it.id }, capacity = BatchSize(10)),
+            sessionCount = 3,
+        ),
+    )
+
+    private fun ActiveBatchResult.createdIds() =
+        shouldBeInstanceOf<ActiveBatchResult.Created>().batch.entries.map { it.id.value }
+
+    // Scenario: Desbloquear un paquete recompone la tanda (spec: practice-persistence)
+    @Test
+    fun `given a base only batch when a pack is unlocked then it recomposes with both sources`() = runTest {
+        // Given
+        val settingsRepository = a1SettingsAppliedWith(PhraseSource.Base)
+        val answered = aPhraseProgress(id = "base-1", level = Level(1), streak = Streak(2), dueAtSession = 5)
+        val practice = practiceWithBatch(answered)
+        val entitlements = FakeEntitlementRepository()
+        val obtain = anObtainActiveBatch(
+            practice,
+            FakeCatalogRepository(baseAndPackCatalog),
+            settingsRepository,
+            entitlements,
+        )
+
+        // When
+        entitlements.setEntitlements(unlockedP1)
+        val result = obtain(targetLocale)
+
+        // Then
+        result.createdIds() shouldContainExactlyInAnyOrder listOf("base-1", "pack-1")
+        val stored = practice.read()
+        stored.sessionCount shouldBe 3
+        val kept = stored.progress.single { it.id.value == "base-1" }
+        kept.level shouldBe Level(1)
+        kept.streak shouldBe Streak(2)
+        kept.dueAtSession shouldBe 5
+        settingsRepository.appliedSettings(targetLocale)?.sources shouldBe setOf(PhraseSource.Base, pack)
+    }
+
+    // Scenario: Perder el derecho de un paquete recompone la tanda sin sus frases (spec: practice-persistence)
+    @Test
+    fun `given a batch with pack phrases when the entitlement is lost then it recomposes without them`() = runTest {
+        // Given
+        val settingsRepository = a1SettingsAppliedWith(PhraseSource.Base, pack)
+        val packProgress = aPhraseProgress(id = "pack-1", level = Level(2), streak = Streak(1), dueAtSession = 6)
+        val practice = practiceWithBatch(aPhraseProgress(id = "base-1"), packProgress)
+        val obtain = anObtainActiveBatch(practice, FakeCatalogRepository(baseAndPackCatalog), settingsRepository)
+
+        // When
+        val result = obtain(targetLocale)
+
+        // Then
+        result.createdIds() shouldBe listOf("base-1")
+        practice.read().progress.single { it.id.value == "pack-1" } shouldBe packProgress
+        settingsRepository.appliedSettings(targetLocale)?.sources shouldBe setOf<PhraseSource>(PhraseSource.Base)
+    }
+
+    // Scenario: Cambiar el filtro de fuentes recompone la tanda (spec: practice-persistence)
+    @Test
+    fun `given a batch of both sources when the base is excluded then it recomposes with the pack only`() = runTest {
+        // Given
+        val settingsRepository = a1SettingsAppliedWith(PhraseSource.Base, pack)
+        val practice = practiceWithBatch(aPhraseProgress(id = "base-1"), aPhraseProgress(id = "pack-1"))
+        val filter = FakeSourceFilterRepository()
+        val obtain = anObtainActiveBatch(
+            practice,
+            FakeCatalogRepository(baseAndPackCatalog),
+            settingsRepository,
+            FakeEntitlementRepository(unlockedP1),
+            filter,
+        )
+
+        // When
+        filter.saveExcludedSources(setOf(PhraseSource.Base))
+        val result = obtain(targetLocale)
+
+        // Then
+        result.createdIds() shouldBe listOf("pack-1")
+        settingsRepository.appliedSettings(targetLocale)?.sources shouldBe setOf<PhraseSource>(pack)
+    }
+
+    // Scenario: Un filtro que no cambia las fuentes efectivas no recompone (spec: practice-persistence)
+    @Test
+    fun `given an excluded pack without entitlement when obtaining the batch then it does not recompose`() = runTest {
+        // Given
+        val settingsRepository = a1SettingsAppliedWith(PhraseSource.Base)
+        val practice = practiceWithBatch(aPhraseProgress(id = "base-1"))
+        val filter = FakeSourceFilterRepository()
+        val obtain = anObtainActiveBatch(
+            practice,
+            FakeCatalogRepository(baseAndPackCatalog),
+            settingsRepository,
+            sourceFilterRepository = filter,
+        )
+        val before = practice.read()
+
+        // When
+        filter.saveExcludedSources(setOf(pack))
+        val result = obtain(targetLocale)
+
+        // Then
+        result.shouldBeInstanceOf<ActiveBatchResult.Existing>()
+        practice.read() shouldBe before
+    }
+
+    // Requirement: Registro de los ajustes aplicados al componer (spec: practice-persistence), first use with the
+    // effective sources
+    @Test
+    fun `given an unlocked pack when obtaining the first batch then it records both sources`() = runTest {
+        // Given
+        val settingsRepository = FakeSettingsRepository(UserSettings(CefrLevel.A1, BatchSize(10)))
+        val obtain = anObtainActiveBatch(
+            FakePracticeRepository(),
+            FakeCatalogRepository(baseAndPackCatalog),
+            settingsRepository,
+            FakeEntitlementRepository(unlockedP1),
+        )
+
+        // When
+        obtain(targetLocale)
+
+        // Then
+        settingsRepository.appliedSettings(targetLocale)?.sources shouldBe setOf(PhraseSource.Base, pack)
+    }
+
+    private fun baseApplied(level: CefrLevel, size: Int) =
+        AppliedSettings(UserSettings(level, BatchSize(size)), setOf(PhraseSource.Base))
 }

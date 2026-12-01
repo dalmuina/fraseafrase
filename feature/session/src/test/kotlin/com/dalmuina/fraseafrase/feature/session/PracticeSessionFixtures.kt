@@ -10,27 +10,26 @@ import com.dalmuina.fraseafrase.core.domain.catalog.ObtainCatalogPhrasesForActiv
 import com.dalmuina.fraseafrase.core.domain.catalog.ObtainSourceLanguage
 import com.dalmuina.fraseafrase.core.domain.practice.ActiveBatch
 import com.dalmuina.fraseafrase.core.domain.practice.AnswerPhrase
-import com.dalmuina.fraseafrase.core.domain.practice.GenerateSession
-import com.dalmuina.fraseafrase.core.domain.practice.ObtainActiveBatch
 import com.dalmuina.fraseafrase.core.domain.practice.ObtainPracticeSession
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeSnapshot
-import com.dalmuina.fraseafrase.core.domain.practice.RegenerateActiveBatchForLevel
 import com.dalmuina.fraseafrase.core.domain.practice.RevertLastAnswer
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
-import com.dalmuina.fraseafrase.core.domain.spacedrepetition.ComposeNextBatch
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseProgress
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
 import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
 import com.dalmuina.fraseafrase.core.testing.FakeDeviceLocaleProvider
+import com.dalmuina.fraseafrase.core.testing.FakeEntitlementRepository
 import com.dalmuina.fraseafrase.core.testing.FakePhrasePlayer
 import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
 import com.dalmuina.fraseafrase.core.testing.aCatalogPhrase
+import com.dalmuina.fraseafrase.core.testing.aGenerateSession
 import com.dalmuina.fraseafrase.core.testing.aPhraseProgress
+import com.dalmuina.fraseafrase.core.testing.anObtainActiveBatch
 import io.kotest.matchers.types.shouldBeInstanceOf
 
 /** Snapshot con una tanda activa de frases [order], en ese orden, y el progreso dado (por defecto, sin respuestas). */
@@ -114,16 +113,22 @@ internal class SwitchableCatalogRepository(var result: CatalogLoadResult) : Cata
     override suspend fun phrases(targetLocale: LanguageTag, sourceLocale: LanguageTag): CatalogLoadResult = result
 }
 
+/** Dobles del entorno que un test puede cambiar: idioma del dispositivo y derechos sobre paquetes. */
+internal data class SessionEnvironment(
+    val deviceLocaleProvider: FakeDeviceLocaleProvider = FakeDeviceLocaleProvider(LanguageTag("es-ES")),
+    val entitlementRepository: FakeEntitlementRepository = FakeEntitlementRepository(),
+)
+
 /** Igual que [sessionViewModel], pero con un catálogo cualquiera, por ejemplo uno que cambia durante el test. */
 internal fun sessionViewModelWith(
     practice: FakePracticeRepository,
     catalogRepository: CatalogRepository,
     settingsRepository: FakeSettingsRepository = FakeSettingsRepository(UserSettings.DEFAULT),
     phrasePlayer: FakePhrasePlayer = FakePhrasePlayer(),
-    deviceLocaleProvider: FakeDeviceLocaleProvider = FakeDeviceLocaleProvider(LanguageTag("es-ES")),
+    environment: SessionEnvironment = SessionEnvironment(),
 ): PracticeSessionViewModel {
     val obtainSourceLanguage = ObtainSourceLanguage(
-        deviceLocaleProvider,
+        environment.deviceLocaleProvider,
         catalogRepository,
         DefaultSourceLocale(LanguageTag("es-ES")),
     )
@@ -131,26 +136,12 @@ internal fun sessionViewModelWith(
         obtainSourceLanguage = obtainSourceLanguage,
         catalogRepository = catalogRepository,
     )
-    val composeNextBatch = ComposeNextBatch()
-    val regenerateActiveBatchForLevel = RegenerateActiveBatchForLevel(
-        practiceRepository = practice,
-        composeNextBatch = composeNextBatch,
-        obtainCatalogPhrases = obtainCatalogPhrases,
-    )
-    val obtainActiveBatch = ObtainActiveBatch(
-        settingsRepository = settingsRepository,
-        practiceRepository = practice,
-        regenerateActiveBatchForLevel = regenerateActiveBatchForLevel,
-    )
+    val entitlements = environment.entitlementRepository
+    val obtainActiveBatch = anObtainActiveBatch(practice, catalogRepository, settingsRepository, entitlements)
     return PracticeSessionViewModel(
         obtainPracticeSession = ObtainPracticeSession(obtainActiveBatch, obtainCatalogPhrases, practice),
         answerPhrase = AnswerPhrase(practice),
-        generateSession = GenerateSession(
-            practiceRepository = practice,
-            composeNextBatch = composeNextBatch,
-            obtainCatalogPhrases = obtainCatalogPhrases,
-            settingsRepository = settingsRepository,
-        ),
+        generateSession = aGenerateSession(practice, catalogRepository, settingsRepository, entitlements),
         playPhraseAudio = PlayPhraseAudio(phrasePlayer),
         revertLastAnswer = RevertLastAnswer(practice),
         obtainActiveLanguage = ObtainActiveLanguage(settingsRepository, obtainSourceLanguage, catalogRepository),

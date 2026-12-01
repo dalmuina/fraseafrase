@@ -3,6 +3,7 @@ package com.dalmuina.fraseafrase.core.testing
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogPhrase
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.catalog.Topic
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 
@@ -25,3 +26,10 @@ fun aCatalogPhrase(
     target = target,
     source = source,
 )
+
+/** Same builder for a phrase of a given [catalogSource]; without it the phrase belongs to the base. */
+fun aCatalogPhrase(
+    id: String,
+    catalogSource: PhraseSource,
+    level: CefrLevel = CefrLevel.A1,
+): CatalogPhrase = aCatalogPhrase(id = id, level = level).copy(catalogSource = catalogSource)

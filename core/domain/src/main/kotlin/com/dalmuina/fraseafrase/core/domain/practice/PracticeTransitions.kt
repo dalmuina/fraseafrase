@@ -12,7 +12,8 @@ internal fun PracticeSnapshot.currentBatchResult(): ActiveBatchResult =
 /**
  * Compone la tanda siguiente a partir de [snapshot] y la guarda, o deja [snapshot] sin cambios si no
  * hay frases disponibles (ADR-0021, ADR-0026). Transición pura compartida por [GenerateSession],
- * [RegenerateActiveBatchForLevel] y [ObtainActiveBatch].
+ * [RegenerateActiveBatchForLevel] y [ObtainActiveBatch]. [catalog] contiene solo las frases de las fuentes con las
+ * que se compone: el progreso de las demás no entra en la composición y se conserva sin cambios (ADR-0033).
  */
 internal fun composeNextBatchInto(
     composeNextBatch: ComposeNextBatch,
@@ -21,8 +22,9 @@ internal fun composeNextBatchInto(
     settings: UserSettings,
     currentSession: Int,
 ): PracticeChange<ActiveBatchResult> {
+    val catalogIds = catalog.mapTo(HashSet()) { it.id }
     val composed = composeNextBatch(
-        snapshot.progress,
+        snapshot.progress.filter { it.id in catalogIds },
         catalog,
         settings.cefrLevel,
         settings.batchSize,

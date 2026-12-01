@@ -1,5 +1,8 @@
 package com.dalmuina.fraseafrase.core.data.catalog
 
+/** Assets directory of the catalog. */
+internal const val CATALOG_DIR = "catalog"
+
 /** Text of a catalog document, with the source it belongs to and the place of that source in the catalog. */
 internal data class CatalogDocument(
     val catalogSource: String,
@@ -17,7 +20,7 @@ internal class PackagedCatalogDocuments(
 ) {
 
     fun load(): List<CatalogDocument> {
-        val packs = PackRegistryJson.merge(read("$CATALOG_DIR/packs.json"), read("$CATALOG_DIR/packs-debug.json"))
+        val packs = PackRegistryJson.packaged(read)
         return documentsIn(CATALOG_DIR, BASE_CATALOG_SOURCE, BASE_SOURCE_ORDER) +
             packs.flatMapIndexed { index, pack ->
                 documentsIn("$CATALOG_DIR/packs/${pack.id}", pack.id, BASE_SOURCE_ORDER + index + 1)
@@ -31,7 +34,6 @@ internal class PackagedCatalogDocuments(
             .map { text -> CatalogDocument(catalogSource, catalogSourceOrder, text) }
 
     private companion object {
-        const val CATALOG_DIR = "catalog"
         const val BASE_SOURCE_ORDER = 0
     }
 }

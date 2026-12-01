@@ -3,6 +3,9 @@ package com.dalmuina.fraseafrase.core.domain.practice
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.purchases.Entitlements
+import com.dalmuina.fraseafrase.core.domain.purchases.PackId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.ComposeNextBatch
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
@@ -10,11 +13,12 @@ import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseProgress
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
 import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
+import com.dalmuina.fraseafrase.core.testing.FakeEntitlementRepository
 import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.aCatalogPhrase
 import com.dalmuina.fraseafrase.core.testing.aPhraseProgress
 import com.dalmuina.fraseafrase.core.testing.anAnswerHistory
-import com.dalmuina.fraseafrase.core.testing.anObtainCatalogPhrases
+import com.dalmuina.fraseafrase.core.testing.anObtainUnlockedCatalogPhrases
 import io.kotest.matchers.shouldBe
 import io.kotest.matchers.types.shouldBeInstanceOf
 import kotlinx.coroutines.test.runTest
@@ -24,11 +28,21 @@ import org.junit.jupiter.api.Test
 class RegenerateActiveBatchForLevelTest {
 
     private val targetLocale = LanguageTag("pt-PT")
+    private val base = setOf<PhraseSource>(PhraseSource.Base)
+    private val packId = PackId("p1")
+    private val pack = PhraseSource.Pack(packId)
 
-    private fun useCase(practice: FakePracticeRepository, catalog: CatalogLoadResult) = RegenerateActiveBatchForLevel(
+    private fun useCase(
+        practice: FakePracticeRepository,
+        catalog: CatalogLoadResult,
+        entitlements: FakeEntitlementRepository = FakeEntitlementRepository(),
+    ) = RegenerateActiveBatchForLevel(
         practiceRepository = practice,
         composeNextBatch = ComposeNextBatch(),
-        obtainCatalogPhrases = anObtainCatalogPhrases(FakeCatalogRepository(catalog)),
+        obtainUnlockedCatalogPhrases = anObtainUnlockedCatalogPhrases(
+            FakeCatalogRepository(catalog),
+            entitlements,
+        ),
     )
 
     private fun snapshot(order: List<String>, progress: List<PhraseProgress>, sessionCount: Int = 9) =
@@ -57,6 +71,7 @@ class RegenerateActiveBatchForLevelTest {
                 targetLocale,
                 CefrLevel.B1,
                 BatchSize(10),
+                base,
                 practice.read().activeBatch,
             )
             result.shouldBeInstanceOf<ActiveBatchResult.Created>()
@@ -91,6 +106,7 @@ class RegenerateActiveBatchForLevelTest {
             targetLocale,
             CefrLevel.B1,
             BatchSize(10),
+            base,
             practice.read().activeBatch,
         )
 
@@ -111,7 +127,13 @@ class RegenerateActiveBatchForLevelTest {
         val catalog = CatalogLoadResult.Loaded(listOf(aCatalogPhrase(id = "A", level = CefrLevel.B1)))
 
         // When
-        useCase(practice, catalog).invoke(targetLocale, CefrLevel.B1, BatchSize(10), practice.read().activeBatch)
+        useCase(practice, catalog).invoke(
+            targetLocale,
+            CefrLevel.B1,
+            BatchSize(10),
+            base,
+            practice.read().activeBatch,
+        )
 
         // Then
         practice.read().sessionCount shouldBe 9
@@ -139,6 +161,7 @@ class RegenerateActiveBatchForLevelTest {
                 targetLocale,
                 CefrLevel.B1,
                 BatchSize(20),
+                base,
                 practice.read().activeBatch,
             )
 
@@ -167,11 +190,17 @@ class RegenerateActiveBatchForLevelTest {
             val sut = useCase(practice, catalog)
 
             // When: el usuario cambia el nivel CEFR elegido a A1, practica (compone con A1), y después vuelve a B1
-            val switchedToA1 = sut.invoke(targetLocale, CefrLevel.A1, BatchSize(10), practice.read().activeBatch)
+            val switchedToA1 = sut.invoke(targetLocale, CefrLevel.A1, BatchSize(10), base, practice.read().activeBatch)
             val switchedToA1Batch = switchedToA1.shouldBeInstanceOf<ActiveBatchResult.Created>()
             switchedToA1Batch.batch.entries.map { it.id.value } shouldBe listOf("a1-phrase")
 
-            val switchedBackToB1 = sut.invoke(targetLocale, CefrLevel.B1, BatchSize(10), practice.read().activeBatch)
+            val switchedBackToB1 = sut.invoke(
+                targetLocale,
+                CefrLevel.B1,
+                BatchSize(10),
+                base,
+                practice.read().activeBatch,
+            )
 
             // Then: la frase de B1 conserva su nivel de consolidación y racha, y vuelve a ser candidata a la tanda
             val switchedBackBatch = switchedBackToB1.shouldBeInstanceOf<ActiveBatchResult.Created>()
@@ -194,10 +223,57 @@ class RegenerateActiveBatchForLevelTest {
             val catalog = CatalogLoadResult.Loaded(listOf(aCatalogPhrase(id = "A", level = CefrLevel.B1)))
 
             // When
-            useCase(practice, catalog).invoke(targetLocale, CefrLevel.B1, BatchSize(10), practice.read().activeBatch)
+            useCase(practice, catalog).invoke(
+                targetLocale,
+                CefrLevel.B1,
+                BatchSize(10),
+                base,
+                practice.read().activeBatch,
+            )
 
             // Then: el desglose de la tanda anterior no se arrastra a la nueva composición
             practice.read().batchOutcome shouldBe BatchOutcome(hits = 0, misses = 0, levelUps = 0)
+        }
+
+    private fun baseAndPackCatalog() = CatalogLoadResult.Loaded(
+        listOf(aCatalogPhrase(id = "base-1"), aCatalogPhrase(id = "pack-1", catalogSource = pack)),
+    )
+
+    // Scenario: Una frase de una fuente excluida no entra (spec: practice-batch)
+    @Test
+    fun `given only the pack among the sources when regenerating then the base phrase does not enter`() = runTest {
+        // Given
+        val practice = FakePracticeRepository()
+        val unlocked = FakeEntitlementRepository(Entitlements(unlocked = setOf(packId), pending = emptySet()))
+
+        // When
+        val result = useCase(practice, baseAndPackCatalog(), unlocked)
+            .invoke(targetLocale, CefrLevel.A1, BatchSize(10), setOf(pack), null)
+
+        // Then
+        val created = result.shouldBeInstanceOf<ActiveBatchResult.Created>()
+        created.batch.entries.map { it.id.value } shouldBe listOf("pack-1")
+    }
+
+    // Scenarios: Una pendiente de un paquete bloqueado no entra; El progreso de un paquete reembolsado no se borra
+    // (spec: practice-batch)
+    @Test
+    fun `given a refunded pack phrase in the active batch when regenerating then only its progress remains`() =
+        runTest {
+            // Given
+            val refunded = aPhraseProgress(id = "pack-1", level = Level(3), streak = Streak(1), dueAtSession = 8)
+            val practice = FakePracticeRepository(
+                snapshot(order = listOf("pack-1"), progress = listOf(refunded), sessionCount = 8),
+            )
+
+            // When
+            val result = useCase(practice, baseAndPackCatalog())
+                .invoke(targetLocale, CefrLevel.A1, BatchSize(10), base, practice.read().activeBatch)
+
+            // Then
+            val created = result.shouldBeInstanceOf<ActiveBatchResult.Created>()
+            created.batch.entries.map { it.id.value } shouldBe listOf("base-1")
+            practice.read().progress.single { it.id.value == "pack-1" } shouldBe refunded
         }
 
     // Scenario: La obtención que llega tarde no recompone la tanda ya compuesta (spec: practice-persistence)
@@ -211,7 +287,7 @@ class RegenerateActiveBatchForLevelTest {
             val catalog = CatalogLoadResult.Loaded((ids + "new").map { aCatalogPhrase(it) })
 
             // When
-            val result = useCase(practice, catalog).invoke(targetLocale, CefrLevel.A1, BatchSize(10), null)
+            val result = useCase(practice, catalog).invoke(targetLocale, CefrLevel.A1, BatchSize(10), base, null)
 
             // Then
             val existing = result.shouldBeInstanceOf<ActiveBatchResult.Existing>()
@@ -230,7 +306,7 @@ class RegenerateActiveBatchForLevelTest {
         val catalog = CatalogLoadResult.Loaded(listOf("A", "B", "new").map { aCatalogPhrase(it) })
 
         // When
-        val result = useCase(practice, catalog).invoke(targetLocale, CefrLevel.A1, BatchSize(10), observed)
+        val result = useCase(practice, catalog).invoke(targetLocale, CefrLevel.A1, BatchSize(10), base, observed)
 
         // Then
         val existing = result.shouldBeInstanceOf<ActiveBatchResult.Existing>()
@@ -253,7 +329,7 @@ class RegenerateActiveBatchForLevelTest {
             val catalog = CatalogLoadResult.Loaded(listOf("A", "new").map { aCatalogPhrase(it) })
 
             // When
-            val result = useCase(practice, catalog).invoke(targetLocale, CefrLevel.A1, BatchSize(10), observed)
+            val result = useCase(practice, catalog).invoke(targetLocale, CefrLevel.A1, BatchSize(10), base, observed)
 
             // Then
             result shouldBe ActiveBatchResult.NothingAvailable

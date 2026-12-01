@@ -33,8 +33,8 @@ Sobre D2: el historial no muestra que la detección por idioma llegara a impleme
 
 En este orden: A1 (resembrado), A2 (ids nuevos) y A3 (versión 1) van seguidos.
 
-**Siguiente (2026-11-30):** A6 y A8 (incluye A9) ya están hechos. De la MVP2, B1a–B1c están hechos y B2 está en
-curso; después va B3. A11 y A10 cierran la versión, después de B7.
+**Siguiente (2026-12-01):** A6 y A8 (incluye A9) ya están hechos. De la MVP2, B1a–B1c, B2 y B3 están hechos; después va
+B5 (B4 se hace tras B5). A11 y A10 cierran la versión, después de B7.
 
 | # | Cambio (rama `1.0.0/…`) | Tipo | Contenido | Hecho cuando |
 |---|---|---|---|---|
@@ -133,3 +133,37 @@ La temática de los paquetes, incluido el primero, está por decidir.
   usuarios.
 - Con 1000 frases por bloque, decidir si un paquete puede crecer después de venderse.
 - Cada idioma nuevo obliga a traducir la base y todos los paquetes.
+
+## Pendientes anotados al cerrar B3 (2026-12-01)
+
+Ninguno bloqueó `add-pack-composition`. Los que tocan lógica necesitan su propio cambio.
+
+### Posibles fallos (deducidos del código o vistos en revisión, sin test)
+
+- `PracticeSessionViewModel.revertLast()` no actualiza `loadedBatch`: un `Resume` justo después de revertir puede ocultar
+  la traducción y volver a la posición 1; si los derechos cambian entre autoevaluar y revertir, la siguiente
+  autoevaluación no ofrece revertir. Arreglo propuesto: asignarlo en la rama `Ready`, con su test. Candidato a cambio ligero.
+- `PracticeSessionViewModel` no limpia `loadedBatch` al pasar a `NothingToPractice`: una tanda idéntica recompuesta
+  después se ignora en `Resume` (solo posible con un paquete sin algún nivel CEFR).
+- Si la composición da `NothingAvailable` (p. ej. el filtro deja solo un paquete sin frases del nivel elegido), no se
+  registran ajustes aplicados y cada obtención reintenta componer.
+- Tras recomponerse la tanda al autoevaluar, el indicador de posición sigue desde el anterior. La spec no lo cubre.
+- `registryViolations` no reserva el id de paquete `base`: un paquete así pisaría las frases de la base. Añadirlo con el
+  contrato de ids de paquete publicados.
+- Compras simuladas (solo debug): un pendiente reembolsado y sin reconciliar vuelve a quedar desbloqueado al completar.
+  La spec no cubre el caso.
+
+### Antes de publicar
+
+- Revisar los textos `settings_sources_title` y `settings_sources_base` en los 7 idiomas (redactados por Claude).
+- B7: `release` recorta recursos y los nombres de paquete se resuelven con `getIdentifier`; comprobar sobre un APK de
+  `release` que no se eliminan (probable `keep.xml`).
+
+### Mejoras menores
+
+- Ajustes: revisar en pantalla el margen de la tarjeta de fuentes.
+- Progreso, fila de nivel 0: muestra "Sin rango" dos veces y su barra queda muy corta (vía rápida).
+- `DebugPackReceiver`: `android:permission="android.permission.DUMP"` quitaría el aviso `ExportedReceiver` (sin probar;
+  requiere cambiar D10 del diseño archivado).
+- Compose BOM 2026.11.01 (Compose 1.13) exige `compileSdk` 37.1 y migrar `ExposedDropdownMenu` en `DsLanguageOptions`.
+- MockK no se usa en ningún test, pero figura en ADR-0014: quitarlo requiere un ADR nuevo.

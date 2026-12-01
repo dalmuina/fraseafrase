@@ -8,4 +8,6 @@
     <string name="settings_batch_size_error">Muss eine ganze Zahl zwischen 10 und 30 sein</string>
     <string name="settings_batch_size_decrease">Rundengröße verringern</string>
     <string name="settings_batch_size_increase">Rundengröße erhöhen</string>
+    <string name="settings_sources_title">Satzquellen</string>
+    <string name="settings_sources_base">Basissätze</string>
 </resources>

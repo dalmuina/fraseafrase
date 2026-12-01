@@ -3,7 +3,7 @@ package com.dalmuina.fraseafrase.core.domain.progress
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogPhrase
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
-import com.dalmuina.fraseafrase.core.domain.catalog.ObtainCatalogPhrasesForActiveLanguage
+import com.dalmuina.fraseafrase.core.domain.catalog.ObtainUnlockedCatalogPhrases
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeRepository
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeSnapshot
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainUserSettings
@@ -13,17 +13,18 @@ import javax.inject.Inject
 /**
  * Lee el resumen de progreso (ADR-0018): el total disponible de frases del catálogo del nivel CEFR
  * vigente, ese mismo nivel CEFR y el total por nivel de consolidación; ninguno de los tres depende
- * de si hay tanda activa. Combina [ObtainCatalogPhrasesForActiveLanguage], [PracticeRepository.read] y
- * [ObtainUserSettings]; no modifica ninguno de los tres.
+ * de si hay tanda activa. Solo cuentan las frases de fuentes desbloqueadas (ADR-0033). Combina
+ * [ObtainUnlockedCatalogPhrases], [PracticeRepository.read] y [ObtainUserSettings]; no modifica
+ * ninguno de los tres.
  */
 class ObtainProgressOverview @Inject constructor(
-    private val obtainCatalogPhrases: ObtainCatalogPhrasesForActiveLanguage,
+    private val obtainUnlockedCatalogPhrases: ObtainUnlockedCatalogPhrases,
     private val practiceRepository: PracticeRepository,
     private val obtainUserSettings: ObtainUserSettings,
 ) {
 
     suspend operator fun invoke(targetLocale: LanguageTag): ProgressOverviewResult =
-        when (val loaded = obtainCatalogPhrases(targetLocale)) {
+        when (val loaded = obtainUnlockedCatalogPhrases(targetLocale)) {
             is CatalogLoadResult.Failed -> ProgressOverviewResult.CatalogUnavailable(loaded.error)
             is CatalogLoadResult.Loaded -> available(targetLocale, loaded)
         }

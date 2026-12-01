@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pack name keys are only referenced from the pack registry asset and resolved by name. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@string/pack_*" />

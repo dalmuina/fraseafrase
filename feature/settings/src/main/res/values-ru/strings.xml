@@ -8,4 +8,6 @@
     <string name="settings_batch_size_error">Должно быть целое число от 10 до 30</string>
     <string name="settings_batch_size_decrease">Уменьшить размер набора</string>
     <string name="settings_batch_size_increase">Увеличить размер набора</string>
+    <string name="settings_sources_title">Источники фраз</string>
+    <string name="settings_sources_base">Базовые фразы</string>
 </resources>

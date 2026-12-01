@@ -8,4 +8,6 @@
     <string name="settings_batch_size_error">Must be a whole number between 10 and 30</string>
     <string name="settings_batch_size_decrease">Decrease batch size</string>
     <string name="settings_batch_size_increase">Increase batch size</string>
+    <string name="settings_sources_title">Phrase sources</string>
+    <string name="settings_sources_base">Base phrases</string>
 </resources>

@@ -8,4 +8,6 @@
     <string name="settings_batch_size_error">Deve essere un numero intero tra 10 e 30</string>
     <string name="settings_batch_size_decrease">Riduci la dimensione della serie</string>
     <string name="settings_batch_size_increase">Aumenta la dimensione della serie</string>
+    <string name="settings_sources_title">Fonti delle frasi</string>
+    <string name="settings_sources_base">Frasi di base</string>
 </resources>

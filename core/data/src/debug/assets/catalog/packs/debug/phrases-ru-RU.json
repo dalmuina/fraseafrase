@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "targetLocale": "ru-RU",
+  "phrases": [
+    {
+      "id": "9000-a1-saludos-001",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Приятно познакомиться."
+    },
+    {
+      "id": "9000-a1-familia-001",
+      "level": "A1",
+      "topic": "familia",
+      "target": "У меня два брата."
+    },
+    {
+      "id": "9000-a1-comida-001",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Хлеб на столе."
+    },
+    {
+      "id": "9000-a1-casa-001",
+      "level": "A1",
+      "topic": "casa",
+      "target": "Мой дом маленький."
+    },
+    {
+      "id": "9000-a1-colores-001",
+      "level": "A1",
+      "topic": "colores",
+      "target": "Машина синяя."
+    },
+    {
+      "id": "9000-a2-viajes-001",
+      "level": "A2",
+      "topic": "viajes",
+      "target": "В прошлом году мы ездили на пляж."
+    },
+    {
+      "id": "9000-a2-compras-001",
+      "level": "A2",
+      "topic": "compras",
+      "target": "Можно оплатить картой?"
+    },
+    {
+      "id": "9000-a2-transporte-001",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "Автобус придёт через пять минут."
+    },
+    {
+      "id": "9000-a2-clima-001",
+      "level": "A2",
+      "topic": "clima",
+      "target": "Завтра будет сильный дождь."
+    },
+    {
+      "id": "9000-a2-restaurante-001",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Нам нужен столик на четверых."
+    },
+    {
+      "id": "9000-b1-trabajo-001",
+      "level": "B1",
+      "topic": "trabajo",
+      "target": "Я работаю в этой компании уже три года."
+    },
+    {
+      "id": "9000-b1-salud-001",
+      "level": "B1",
+      "topic": "salud",
+      "target": "Если у тебя болит голова, тебе стоит отдохнуть."
+    },
+    {
+      "id": "9000-b1-tecnologia-001",
+      "level": "B1",
+      "topic": "tecnologia",
+      "target": "У меня сломался компьютер."
+    },
+    {
+      "id": "9000-b1-educacion-001",
+      "level": "B1",
+      "topic": "educacion",
+      "target": "Я хочу записаться на кулинарные курсы."
+    },
+    {
+      "id": "9000-b1-medioambiente-001",
+      "level": "B1",
+      "topic": "medioambiente",
+      "target": "Мы стараемся перерабатывать всё, что можем."
+    },
+    {
+      "id": "9000-b2-economia-001",
+      "level": "B2",
+      "topic": "economia",
+      "target": "Цены выросли сильнее, чем зарплаты."
+    },
+    {
+      "id": "9000-b2-sociedad-001",
+      "level": "B2",
+      "topic": "sociedad",
+      "target": "Всё больше людей живут в одиночестве."
+    },
+    {
+      "id": "9000-b2-politica-001",
+      "level": "B2",
+      "topic": "politica",
+      "target": "Правительство объявило о спорной реформе."
+    },
+    {
+      "id": "9000-b2-ciencia-001",
+      "level": "B2",
+      "topic": "ciencia",
+      "target": "Результаты исследования пока не окончательны."
+    },
+    {
+      "id": "9000-b2-medios-001",
+      "level": "B2",
+      "topic": "medios",
+      "target": "Не стоит верить всему, что публикуют."
+    },
+    {
+      "id": "9000-c1-filosofia-001",
+      "level": "C1",
+      "topic": "filosofia",
+      "target": "Свобода без ответственности — это иллюзия."
+    },
+    {
+      "id": "9000-c1-linguistica-001",
+      "level": "C1",
+      "topic": "linguistica",
+      "target": "Языки меняются, даже если никто к этому не стремится."
+    },
+    {
+      "id": "9000-c1-globalizacion-001",
+      "level": "C1",
+      "topic": "globalizacion",
+      "target": "Глобализация размыла многие экономические границы."
+    },
+    {
+      "id": "9000-c1-derecho-001",
+      "level": "C1",
+      "topic": "derecho",
+      "target": "Любой обвиняемый считается невиновным, пока не доказано обратное."
+    },
+    {
+      "id": "9000-c1-urbanismo-001",
+      "level": "C1",
+      "topic": "urbanismo",
+      "target": "Хорошее городское планирование способствует добрососедству."
+    }
+  ]
+}

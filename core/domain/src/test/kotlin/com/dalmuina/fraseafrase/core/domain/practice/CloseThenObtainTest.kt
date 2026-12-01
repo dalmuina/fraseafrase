@@ -5,7 +5,6 @@ import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
-import com.dalmuina.fraseafrase.core.domain.spacedrepetition.ComposeNextBatch
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
@@ -14,7 +13,7 @@ import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
 import com.dalmuina.fraseafrase.core.testing.aCatalogPhrase
 import com.dalmuina.fraseafrase.core.testing.aPhraseProgress
-import com.dalmuina.fraseafrase.core.testing.anObtainCatalogPhrases
+import com.dalmuina.fraseafrase.core.testing.anObtainActiveBatch
 import io.kotest.matchers.collections.shouldContainExactly
 import io.kotest.matchers.shouldBe
 import io.kotest.matchers.types.shouldBeInstanceOf
@@ -34,14 +33,10 @@ class CloseThenObtainTest {
     )
 
     private fun obtain(practice: FakePracticeRepository, catalogResult: CatalogLoadResult = catalog) =
-        ObtainActiveBatch(
-            settingsRepository = FakeSettingsRepository(UserSettings.DEFAULT),
+        anObtainActiveBatch(
             practiceRepository = practice,
-            regenerateActiveBatchForLevel = RegenerateActiveBatchForLevel(
-                practiceRepository = practice,
-                composeNextBatch = ComposeNextBatch(),
-                obtainCatalogPhrases = anObtainCatalogPhrases(FakeCatalogRepository(catalogResult)),
-            ),
+            catalogRepository = FakeCatalogRepository(catalogResult),
+            settingsRepository = FakeSettingsRepository(UserSettings.DEFAULT),
         )
 
     private suspend fun close(practice: FakePracticeRepository) {

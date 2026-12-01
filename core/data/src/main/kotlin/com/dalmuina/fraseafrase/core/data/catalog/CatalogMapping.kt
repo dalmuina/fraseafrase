@@ -15,6 +15,7 @@ internal fun CatalogPhraseWithSource.toDomain(): CatalogPhrase = CatalogPhrase(
     sourceLocale = LanguageTag(sourceLocale),
     target = phrase.target,
     source = source,
+    catalogSource = phrase.catalogSource.toPhraseSource(),
 )
 
 internal fun TargetPhrase.toEntity(
