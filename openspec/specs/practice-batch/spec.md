@@ -279,11 +279,11 @@ relativo de las demás frases entre sí.
 
 ### Requirement: Candidatas a la tanda nueva
 
-La tanda nueva MUST componerse solo con frases del nivel CEFR exactamente igual al elegido (ADR-0021) de tres
-tipos: pendientes (con progreso y `dueAtSession` igual o anterior a la sesión actual), nuevas (sin progreso) y
-repaso adelantado (con progreso y `dueAtSession` posterior a la sesión actual). Cada tipo MUST entrar en el tramo
-que le corresponde según la composición por tramos (ADR-0027); las frases en descanso solo MUST entrar en el
-último tramo.
+La tanda nueva MUST componerse solo con frases del nivel CEFR exactamente igual al elegido (ADR-0021) y de una fuente
+efectiva (`phrase-sources`, ADR-0033), de tres tipos: pendientes (con progreso y `dueAtSession` igual o anterior a la
+sesión actual), nuevas (sin progreso) y repaso adelantado (con progreso y `dueAtSession` posterior a la sesión actual).
+Cada tipo MUST entrar en el tramo que le corresponde según la composición por tramos (ADR-0027); las frases en descanso
+solo MUST entrar en el último tramo.
 
 #### Scenario: Una frase pendiente vuelve a estar disponible en su sesión
 
@@ -335,6 +335,33 @@ que le corresponde según la composición por tramos (ADR-0027); las frases en d
   elegido, sin frases nuevas del nivel elegido, con N igual a 20
 - **WHEN** se compone la tanda
 - **THEN** la tanda tiene exactamente esas dos frases
+
+#### Scenario: Una frase de un paquete bloqueado no entra
+
+- **GIVEN** el nivel elegido A1, una frase nueva A1 de la base y una frase nueva A1 del paquete `p1`, con `p1` sin
+  derecho
+- **WHEN** se compone la tanda
+- **THEN** la tanda es solo la frase de la base
+
+#### Scenario: Una pendiente de un paquete bloqueado no entra
+
+- **GIVEN** el nivel elegido A1, una pendiente A1 de la base y una pendiente A1 del paquete `p1`, con `p1` sin derecho
+- **WHEN** se compone la tanda
+- **THEN** la tanda es solo la pendiente de la base
+
+#### Scenario: Una frase de una fuente excluida no entra
+
+- **GIVEN** el nivel elegido A1, la base y `p1` desbloqueadas, la base excluida del filtro, una frase nueva A1 de la
+  base y una frase nueva A1 de `p1`
+- **WHEN** se compone la tanda
+- **THEN** la tanda es solo la frase de `p1`
+
+#### Scenario: Las nuevas de un paquete desbloqueado entran después de las de la base
+
+- **GIVEN** el nivel elegido A1, N igual a 10, ningún progreso, dos frases nuevas A1 de la base y dos del paquete `p1`
+  desbloqueado
+- **WHEN** se compone la tanda
+- **THEN** la tanda contiene las dos frases de la base y después las dos de `p1`
 
 ### Requirement: Prioridad de las pendientes
 
@@ -626,3 +653,20 @@ caso. Solo el tramo 6 MUST añadir más nuevas, en orden de catálogo (ADR-0027)
   frases nuevas disponibles
 - **WHEN** se compone la tanda
 - **THEN** la tanda contiene 3 pendientes y 7 nuevas
+
+### Requirement: El progreso fuera de las fuentes efectivas se conserva
+
+Componer la tanda MUST NOT borrar ni cambiar el progreso de las frases que no son de una fuente efectiva. Si su fuente
+vuelve a ser efectiva, MUST volver a ser candidata con el mismo nivel, racha y `dueAtSession`.
+
+#### Scenario: El progreso de un paquete reembolsado no se borra
+
+- **GIVEN** una frase del paquete `p1` con nivel 3, racha 1 y `dueAtSession` igual a 8, y `p1` sin derecho
+- **WHEN** se compone la tanda
+- **THEN** la frase no está en la tanda y su progreso sigue con nivel 3, racha 1 y `dueAtSession` igual a 8
+
+#### Scenario: Al recuperar el derecho la frase vuelve con su progreso
+
+- **GIVEN** la misma frase, con su nivel CEFR igual al elegido, y `p1` desbloqueado de nuevo en la sesión actual 8
+- **WHEN** se compone la tanda
+- **THEN** la frase entra en la tanda como pendiente con nivel 3, racha 1 y `dueAtSession` igual a 8
