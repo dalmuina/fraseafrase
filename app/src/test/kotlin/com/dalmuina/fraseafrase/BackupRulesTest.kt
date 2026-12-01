@@ -29,6 +29,8 @@ private val expectedCatalogExclusions = listOf(
 
 private val simulatedPurchasesExclusion = Exclusion("file", "datastore/simulated_purchases.preferences_pb")
 
+private val entitlementsCacheExclusion = Exclusion("file", "datastore/entitlements.preferences_pb")
+
 // The settings store itself, or the whole folder that holds it.
 private val settingsStorePaths = listOf("datastore/settings.preferences_pb", "datastore", "datastore/")
 
@@ -175,5 +177,35 @@ class BackupRulesTest {
 
         // Then
         exclusions shouldContain simulatedPurchasesExclusion
+    }
+
+    // Scenario: "Copia en la nube excluye la caché de derechos" (spec: data-backup)
+    @Test
+    fun `given the data extraction rules when reading cloud backup then entitlements cache is excluded`() {
+        // Given / When
+        val exclusions = cloudBackupExclusions()
+
+        // Then
+        exclusions shouldContain entitlementsCacheExclusion
+    }
+
+    // Scenario: "Transferencia entre dispositivos excluye la caché de derechos" (spec: data-backup)
+    @Test
+    fun `given the data extraction rules when reading device transfer then entitlements cache is excluded`() {
+        // Given / When
+        val exclusions = deviceTransferExclusions()
+
+        // Then
+        exclusions shouldContain entitlementsCacheExclusion
+    }
+
+    // Scenario: "Copia completa excluye la caché de derechos" (spec: data-backup)
+    @Test
+    fun `given the backup rules when reading full backup then entitlements cache is excluded`() {
+        // Given / When
+        val exclusions = fullBackupExclusions()
+
+        // Then
+        exclusions shouldContain entitlementsCacheExclusion
     }
 }

@@ -5,6 +5,7 @@ import com.dalmuina.fraseafrase.core.domain.purchases.PackId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import io.kotest.matchers.collections.shouldBeEmpty
 import io.kotest.matchers.collections.shouldContainExactly
+import io.kotest.matchers.shouldBe
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.TestScope
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
@@ -125,5 +126,34 @@ class AssetPackDataSourceTest {
 
         // Then
         packs.shouldBeEmpty()
+    }
+
+    // Spec pack-purchases: "Paquete fuera del registro", only registry packs have a Play product
+    @Test
+    fun `given a registry with two packs when listing product ids then each pack maps to its product`() = runTest {
+        // Given
+        val products = registry("p1", "p2")
+            .replace(""""productId": "p1"""", """"productId": "pack_p1"""")
+            .replace(""""productId": "p2"""", """"productId": "pack_p2"""")
+        val source = dataSource(assets = mapOf("catalog/packs.json" to products))
+
+        // When
+        val productIds = source.productIds()
+
+        // Then
+        productIds shouldBe mapOf(PackId("p1") to "pack_p1", PackId("p2") to "pack_p2")
+    }
+
+    // Spec pack-purchases: "Paquete fuera del registro"
+    @Test
+    fun `given an empty registry when listing product ids then there are none`() = runTest {
+        // Given
+        val source = dataSource(assets = mapOf("catalog/packs.json" to "[]"))
+
+        // When
+        val productIds = source.productIds()
+
+        // Then
+        productIds shouldBe emptyMap()
     }
 }
