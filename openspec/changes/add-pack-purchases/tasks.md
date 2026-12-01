@@ -70,13 +70,13 @@
 
 ## 5. Reconciliación y derechos (`:core:data`)
 
-- [ ] 5.1 Test rojo `OfflineFirstEntitlementRepositoryTest.kt`: `entitlements` refleja la caché; `refresh` con éxito
+- [x] 5.1 Test rojo `OfflineFirstEntitlementRepositoryTest.kt`: `entitlements` refleja la caché; `refresh` con éxito
   sustituye la caché (restauración y reembolso) y confirma una vez cada `PURCHASED` no confirmada; `connect` o
   `queryPurchases` fallidos no cambian la caché ni lanzan; caché ilegible no lanza; con `queryPurchases` suspendido (sin `p1`), una entrega `PURCHASED` de `p1` y
   después la respuesta de la consulta → `p1` desbloqueado. Escenarios: PP "Restauración desde
   Play", "Reembolso detectado al reconciliar", "Entrega durante una reconciliación", "Consulta fallida", "Reconciliación con una compra sin confirmar",
   "Compras que no se confirman". Verifica: no compila.
-- [ ] 5.2 Implementar `OfflineFirstEntitlementRepository` (D5). Verifica: 5.1 en verde y `./gradlew :core:data:check`
+- [x] 5.2 Implementar `OfflineFirstEntitlementRepository` (D5). Verifica: 5.1 en verde y `./gradlew :core:data:check`
   en verde.
 
 ## 6. Compra con Play (`:core:data`)

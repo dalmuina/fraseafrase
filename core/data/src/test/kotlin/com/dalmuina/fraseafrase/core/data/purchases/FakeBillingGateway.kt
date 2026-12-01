@@ -1,6 +1,7 @@
 package com.dalmuina.fraseafrase.core.data.purchases
 
 import android.app.Activity
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableSharedFlow
 
@@ -47,7 +48,13 @@ class FakeBillingGateway : BillingGateway {
         return launchResponse
     }
 
-    override suspend fun queryPurchases(): Pair<BillingResponse, List<PlayPurchase>> = queryResponse to purchases
+    /** When set, [queryPurchases] suspends until it completes. */
+    var queryGate: CompletableDeferred<Unit>? = null
+
+    override suspend fun queryPurchases(): Pair<BillingResponse, List<PlayPurchase>> {
+        queryGate?.await()
+        return queryResponse to purchases
+    }
 
     override suspend fun acknowledge(purchaseToken: String): BillingResponse {
         acknowledgedTokens += purchaseToken
