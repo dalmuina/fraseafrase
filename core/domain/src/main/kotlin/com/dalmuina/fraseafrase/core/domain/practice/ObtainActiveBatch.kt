@@ -9,9 +9,8 @@ import javax.inject.Inject
 /**
  * Devuelve la tanda activa de [targetLocale], recomponiéndola de inmediato si sus ajustes aplicados
  * (`SettingsRepository`) difieren de los ajustes guardados o de las fuentes efectivas vigentes, o componiendo la
- * primera si no hay
- * ninguna (ADR-0026, ADR-0019, spec `practice-persistence`, design D2 de `remove-settings-save-button`). La
- * comparación se repite en cada obtención para que sobreviva al cierre de la app.
+ * primera si no hay ninguna (ADR-0026, ADR-0019, spec `practice-persistence`, design D2 de
+ * `remove-settings-save-button`). La comparación se repite en cada obtención para que sobreviva al cierre de la app.
  *
  * La recomposición se condiciona a la tanda leída aquí: si al escribir ya es otra, se devuelve la vigente sin
  * recomponerla (ver [RegenerateActiveBatchForLevel]).

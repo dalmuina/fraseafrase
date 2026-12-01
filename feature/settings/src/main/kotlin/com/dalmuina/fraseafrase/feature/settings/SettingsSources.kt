@@ -20,8 +20,8 @@ import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.settings.SourceFilterOption
 
 /**
- * Tarjeta del filtro de fuentes de frases, con una fila por opción. Toda la fila es el control conmutable, para
- * que su nombre y su estado se anuncien juntos; el interruptor de la única fuente activa está deshabilitado.
+ * Card of the phrase source filter, with one row per option. The whole row is the toggleable control, so that its
+ * name and state are announced together; the switch of the only active source is disabled.
  */
 @Composable
 internal fun SourcesCard(
@@ -33,7 +33,8 @@ internal fun SourcesCard(
         shape = MaterialTheme.shapes.large,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
     ) {
-        Column(modifier = Modifier.padding(vertical = AppTheme.spacing.m)) {
+        // ListItem already insets its content by spacing.m: s + m matches the spacing.l of the other cards.
+        Column(modifier = Modifier.padding(horizontal = AppTheme.spacing.s, vertical = AppTheme.spacing.l)) {
             Text(
                 text = stringResource(R.string.settings_sources_title),
                 style = MaterialTheme.typography.titleMedium,

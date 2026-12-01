@@ -4,7 +4,7 @@ import com.dalmuina.fraseafrase.core.domain.settings.ObtainSourceFilter
 import com.dalmuina.fraseafrase.core.domain.settings.SetSourceActive
 import javax.inject.Inject
 
-/** Casos de uso del filtro de fuentes que usa la pantalla de ajustes: leer las opciones y cambiar una. */
+/** Source filter use cases of the settings screen: reading the options and changing one. */
 class SourceFilterUseCases @Inject constructor(
     val obtainOptions: ObtainSourceFilter,
     val setActive: SetSourceActive,

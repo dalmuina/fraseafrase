@@ -4,7 +4,7 @@ import com.dalmuina.fraseafrase.core.domain.settings.ObtainUserSettings
 import com.dalmuina.fraseafrase.core.domain.settings.SaveUserSettings
 import javax.inject.Inject
 
-/** Casos de uso de los ajustes por idioma destino que usa la pantalla de ajustes: leerlos y guardarlos. */
+/** Per target language settings use cases of the settings screen: reading and saving them. */
 class UserSettingsUseCases @Inject constructor(
     val obtain: ObtainUserSettings,
     val save: SaveUserSettings,
