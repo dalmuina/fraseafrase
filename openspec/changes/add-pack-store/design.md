@@ -165,6 +165,9 @@ Activity actual), que se pasa explícitamente si el owner propio no la ofrece. `
 `:feature:store`; `app/build.gradle.kts` y el `kover(...)` del `build.gradle.kts` raíz lo añaden. Test instrumentado en
 `app/src/androidTest/.../ui/StoreNavigationTest.kt` (build `debug`, con el paquete `debug` en el registro).
 
+`:app` declara además `libs.androidx.hilt.lifecycle.viewmodel.compose` (entrada del catálogo que ya usan las features,
+no una librería nueva) para disponer de `LocalViewModelStoreOwner`.
+
 Alternativa descartada: Navigation 3 (ya en el catálogo de versiones). Introducirla para una sola pantalla apilada
 cambia toda la navegación de pestañas, que no está en el alcance.
 

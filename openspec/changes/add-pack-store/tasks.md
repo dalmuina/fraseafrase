@@ -123,13 +123,13 @@
 
 ## 8. Navegación apilada (`:app`)
 
-- [ ] 8.1 Añadir `implementation(projects.feature.store)` a `app/build.gradle.kts`. Verifica:
+- [x] 8.1 Añadir `implementation(projects.feature.store)` a `app/build.gradle.kts`. Verifica:
   `./gradlew :app:assembleDebug`.
-- [ ] 8.2 Test rojo instrumentado `ui/StoreNavigationTest.kt` (build `debug`, paquete `debug` en el registro).
+- [x] 8.2 Test rojo instrumentado `ui/StoreNavigationTest.kt` (build `debug`, paquete `debug` en el registro).
   Escenarios: ST "Abrir la tienda desde Ajustes", "Volver con el botón de la barra superior", "Volver con el botón
   atrás del sistema", "Elegir otra pestaña cierra la tienda", "Reabrir la tienda empieza de cero"; SS "Tocar la fila
   abre la tienda". Verifica: falla porque la fila no abre nada.
-- [ ] 8.3 Implementar `isStoreOpen`, `StoreRoute` con un `ViewModelStoreOwner` propio por apertura y `BackHandler` en
+- [x] 8.3 Implementar `isStoreOpen`, `StoreRoute` con un `ViewModelStoreOwner` propio por apertura y `BackHandler` en
   `FraseAFraseApp` (D8). Verifica:
   `./gradlew :app:check` en verde y `StoreNavigationTest` en verde.
 
