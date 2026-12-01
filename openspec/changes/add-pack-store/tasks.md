@@ -67,7 +67,7 @@
 
 ## 4. Iconos de la tienda (`:core:designsystem`)
 
-- [ ] 4.1 Añadir `ic_arrow_back.xml` e `ic_pending.xml` (D6). Cambio visual sin test rojo. Verifica:
+- [x] 4.1 Añadir `ic_arrow_back.xml` e `ic_pending.xml` (D6). Cambio visual sin test rojo. Verifica:
   `./gradlew :core:designsystem:check` en verde.
 
 ## 5. Módulo y ViewModel de la tienda (`:feature:store`)
