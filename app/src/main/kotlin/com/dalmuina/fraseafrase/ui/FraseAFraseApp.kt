@@ -27,7 +27,6 @@ import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -63,7 +62,7 @@ fun FraseAFraseApp(modifier: Modifier = Modifier) {
     var selectedDestination by remember {
         mutableStateOf<BottomDestination>(BottomDestination.Practice)
     }
-    var isStoreOpen by rememberSaveable { mutableStateOf(false) }
+    var isStoreOpen by remember { mutableStateOf(false) }
     val selectDestination: (BottomDestination) -> Unit = {
         isStoreOpen = false
         selectedDestination = it

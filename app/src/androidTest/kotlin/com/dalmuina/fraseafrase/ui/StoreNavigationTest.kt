@@ -128,6 +128,24 @@ class StoreNavigationTest {
             .assertTextEquals(composeTestRule.activity.getString(StoreR.string.store_samples_show))
     }
 
+    // design D8: the open store is forgotten together with the selected tab when the activity is recreated.
+    @Test
+    fun givenOpenStore_whenRecreatingTheActivityAndReturningToSettings_thenSettingsIsShownInsteadOfTheStore() {
+        openSettings()
+        openStore()
+
+        composeTestRule.activityRule.scenario.recreate()
+        composeTestRule.waitForIdle()
+
+        // The app is back on Practice: a store still open there would silently swallow the first system back.
+        val recreatedActivity = composeTestRule.activity
+        composeTestRule.runOnIdle {
+            assertFalse(recreatedActivity.onBackPressedDispatcher.hasEnabledCallbacks())
+        }
+        openSettings()
+        composeTestRule.onNodeWithTag(STORE_BACK_TAG).assertDoesNotExist()
+    }
+
     private fun openSettings() {
         composeTestRule.onNodeWithTag(NAV_TAG_SETTINGS).performClick()
         waitForTag(SETTINGS_ROW_TAG)

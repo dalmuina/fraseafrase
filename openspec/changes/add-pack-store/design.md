@@ -148,10 +148,15 @@ ViewModel (detekt `LongParameterList`).
 
 ### D8. Navegación apilada en `:app`
 
-`FraseAFraseApp` añade `var isStoreOpen by rememberSaveable { mutableStateOf(false) }`. Con `Settings` seleccionado y
+`FraseAFraseApp` añade `var isStoreOpen by remember { mutableStateOf(false) }`. Con `Settings` seleccionado y
 `isStoreOpen`, compone `StoreRoute(onBack = { isStoreOpen = false })` en lugar de `SettingsRoute`; un
 `BackHandler(enabled = isStoreOpen)` lo cierra con el atrás del sistema. Elegir cualquier pestaña pone
 `isStoreOpen = false`. La barra inferior no cambia (`app-navigation` sin delta).
+
+`isStoreOpen` usa `remember`, igual que la pestaña seleccionada: si Android recrea la Activity, los dos se pierden a la
+vez y la app vuelve a Práctica con la tienda cerrada. Con `rememberSaveable` la tienda quedaba abierta sin verse (el
+primer "atrás" no hacía nada visible y podía aparecer al ir a Ajustes con los botones
+internos de Práctica o Progreso, que no la cierran). Conservar la pestaña queda fuera de este cambio.
 
 **Un ViewModel por apertura.** Sin pila de navegación, `hiltViewModel()` usaría la Activity como
 `ViewModelStoreOwner` y el `StoreViewModel` sobreviviría entre aperturas (selección, desplegados, idioma de las
@@ -203,8 +208,8 @@ de D9.
   en `es` y `en-GB`; no se prueban otros locales.
 - [La tienda carga el catálogo completo del idioma para 10 muestras por paquete] → misma consulta que ya hace la tanda;
   se hace una vez por apertura, fuera del hilo principal (dispatcher del repositorio).
-- [Estado de la tienda abierta tras recrear la actividad] → `rememberSaveable` conserva `isStoreOpen`; la selección se
-  pierde al morir el proceso, aceptable.
+- [Estado de la tienda abierta tras recrear la actividad] → la tienda se cierra y la app vuelve a Práctica, como ya
+  ocurre desde cualquier pestaña; se pierde la selección, aceptable.
 
 ## Migration Plan
 

@@ -133,6 +133,11 @@
   `FraseAFraseApp` (D8). Verifica:
   `./gradlew :app:check` en verde y `StoreNavigationTest` en verde.
 
+- [x] 8.4 Test rojo instrumentado en `StoreNavigationTest.kt`: con la tienda abierta, tras recrear la Activity no queda
+  ningún "atrás" activo y Ajustes no muestra la tienda (D8). Verifica: falla porque la tienda sigue abierta.
+- [x] 8.5 Cambiar `isStoreOpen` a `remember` en `FraseAFraseApp` (D8). Verifica: `./gradlew :app:check` en verde y
+  `StoreNavigationTest` en verde.
+
 ## 9. Verificación final (sesión principal)
 
 - [ ] 9.1 `./gradlew check -PwarningsAsErrors=true` en verde (tests, detekt/ktlint, lint sin `MissingTranslation`).
