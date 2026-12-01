@@ -43,6 +43,7 @@ de la tienda (B5) y de Play Billing (B4), que dependen de ellas. Es B3 de `docs/
 - `user-settings`: persistencia del filtro de fuentes (global) y fuentes efectivas dentro de los ajustes aplicados.
 - `progress-overview`: el progreso y el total disponible cuentan solo frases de fuentes desbloqueadas.
 - `settings-screen`: sección del filtro de fuentes.
+- `practice-session`: no se ofrece revertir una autoevaluación si la tanda se ha recompuesto.
 - `phrase-catalog`: paquete de depuración y su contrato.
 - `pack-purchases`: desbloqueo y reembolso por broadcast en la build de depuración.
 
@@ -71,5 +72,6 @@ de la tienda (B5) y de Play Billing (B4), que dependen de ellas. Es B3 de `docs/
   `strings.xml` de depuración, contrato del catálogo de depuración.
 - `:core:testing`: fakes de los puertos nuevos o cambiados.
 - `:feature:settings`: sección de fuentes y sus textos en los 7 idiomas.
+- `:feature:session`: descarta la reversión pendiente tras una recomposición.
 - `:app`: receptor de broadcast de depuración y enlaces de DI.
 - Sin librerías nuevas ni cambios en `practice.db`.

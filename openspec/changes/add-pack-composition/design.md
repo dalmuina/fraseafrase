@@ -69,6 +69,11 @@ data class CatalogPhrase(..., val source: String, val catalogSource: PhraseSourc
   catálogo filtrado, `requireNotNull` lanzaría, y ADR-0033 exige que perder un derecho no sea un error. Con el catálogo
   completo esa lectura muestra la tanda anterior una vez y la siguiente obtención la recompone. El comportamiento
   especificado es el mismo.
+- La autoevaluación con la práctica en pantalla también puede ver la recomposición: la lectura posterior a
+  `AnswerPhrase` devuelve una tanda nueva. `PracticeSessionViewModel` solo conserva `pendingUndo` si la tanda leída es
+  la continuación de la cargada (la cargada sin la frase respondida, con esa frase al final); si no, la descarta, porque
+  `RevertLastAnswer` lanzaría sobre una tanda que no termina en esa frase. Comparar solo el último id no basta: la
+  recomposición también pone a cero el resultado de la tanda.
 
 ### D3. Filtro de fuentes: puerto `SourceFilterRepository` (`:core:domain`, paquete `settings`)
 
@@ -161,6 +166,8 @@ sealed interface SetSourceResult { data object Applied; data object RejectedLast
   tipografías literales; espaciado con `AppTheme.spacing`. No se crea componente `Ds`: solo lo usa una feature.
 - Cadenas nuevas (`settings_sources_title`, `settings_sources_base`) en `values/` y `values-{es,pt,fr,de,it,ru}`.
 - `testTag` por fila: `source_switch_base` y `source_switch_<packId>`.
+- Por los umbrales de detekt, la tarjeta vive en `SettingsSources.kt` y el constructor de `SettingsViewModel` agrupa
+  sus casos de uso en `UserSettingsUseCases` y `SourceFilterUseCases`.
 
 - Al entrar en la pantalla, `SettingsRoute` lanza `SettingsAction.Resume` con `LaunchedEffect(Unit)` (mismo patrón que
   `ProgressRoute`) y el `ViewModel` relee **solo** `sourceOptions`, sin pisar el texto de N en edición. Sin `NavHost` el
@@ -218,6 +225,8 @@ sealed interface SetSourceResult { data object Applied; data object RejectedLast
   completo; la siguiente obtención recompone.
 - [Un receptor exportado permite a cualquier app cambiar los derechos simulados] → solo en depuración, sobre el sistema
   simulado; la build de publicación no lo declara (comprobado sobre el manifiesto fusionado de `release`).
+- [`release` recorta recursos y las `nameKey` solo aparecen en un asset] → `app/src/main/res/raw/keep.xml` conserva
+  `@string/pack_*`; con el primer paquete real (B7) se comprueba sobre el APK de `release`.
 - [El paquete `debug` aumenta el APK de depuración] → 175 frases; irrelevante.
 
 ## Migration Plan
