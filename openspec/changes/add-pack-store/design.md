@@ -129,7 +129,8 @@ Estrategia de test: unitarios del ViewModel con `MainDispatcherExtension`, Turbi
 (ST: selección, total, resultados, reactividad, sin compras); unitarios de `PriceFormatting` (es y en-GB); un
 `StoreScreenTest` instrumentado con `createComposeRule` para lo visual observable (casilla/precio por estado, muestras
 plegadas y desplegadas, aviso, botón deshabilitado, mensaje), con `testTag` estables (`store-pack-<id>`,
-`store-pack-<id>-checkbox`, `store-pack-<id>-price`, `store-pack-<id>-status`, `store-pack-<id>-samples-toggle`,
+`store-pack-<id>-checkbox`, `store-pack-<id>-price`, `store-pack-<id>-status`, `store-pack-<id>-status-icon`,
+`store-pack-<id>-samples-toggle`,
 `store-select-all`, `store-total`, `store-purchase`, `store-unavailable-banner`, `store-back`).
 
 ### D6. Iconos en `:core:designsystem`

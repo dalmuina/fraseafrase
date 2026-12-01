@@ -13,6 +13,7 @@ import com.dalmuina.fraseafrase.core.domain.store.StorePackStatus
 
 private val PreviewPrice = Price(amountMicros = 990_000, currencyCode = "EUR")
 
+// Preview-only data. It is @Composable, without composing anything, so that Kover's UI exclusion also covers it.
 @Composable
 private fun previewPacks() = listOf(
     previewPack("travel", "Viajes", StorePackStatus.ForSale(PreviewPrice)),

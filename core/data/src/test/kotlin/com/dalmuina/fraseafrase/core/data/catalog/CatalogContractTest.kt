@@ -467,6 +467,21 @@ class CatalogContractTest {
         violations shouldContain SampleViolation("p1", SampleViolationReason.DUPLICATE, sampleId = repeated)
     }
 
+    // Scenario: Un nivel con una sola muestra incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a registered pack without documents when checking samples then every level is reported empty`() {
+        // Given
+        val packs = listOf(samplePack(emptyList()))
+
+        // When
+        val violations = CatalogContract.sampleViolations(packs, emptyList())
+
+        // Then
+        violations shouldContainExactly CefrLevel.entries.map {
+            SampleViolation("p1", SampleViolationReason.LEVEL_COUNT, level = it, count = 0)
+        }
+    }
+
     // Scenario: Textos completos (spec: phrase-catalog)
     @Test
     fun `given both keys in the seven string files when checking pack texts then there are no violations`(

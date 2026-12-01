@@ -173,7 +173,9 @@ object CatalogContract {
                 SampleViolation(pack.id, SampleViolationReason.MISSING_IN_LOCALE, sampleId = it, locale = locale)
             }
         }
-        duplicates + foreign + missing + levelCountViolations(pack.id, samples, levelsByLocale.values)
+        // A pack without documents still has to be reported: it is checked as a single locale with no phrases.
+        val levels = levelsByLocale.values.ifEmpty { listOf(emptyMap()) }
+        duplicates + foreign + missing + levelCountViolations(pack.id, samples, levels)
     }
 
     /** A sample absent from a locale keeps the level of the others there, as its absence is reported on its own. */

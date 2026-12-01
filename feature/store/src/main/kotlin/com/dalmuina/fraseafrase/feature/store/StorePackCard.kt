@@ -63,6 +63,7 @@ internal fun StorePackCard(
                 purchasesAvailable = purchasesAvailable,
                 locale = locale,
                 onToggleSelection = onToggleSelection,
+                tag = tag,
             )
             Text(
                 text = pack.description,
@@ -95,8 +96,8 @@ private fun PackHeader(
     purchasesAvailable: Boolean,
     locale: Locale,
     onToggleSelection: () -> Unit,
+    tag: String,
 ) {
-    val tag = "store-pack-${pack.id.value}"
     Row(
         horizontalArrangement = Arrangement.spacedBy(AppTheme.spacing.s),
         verticalAlignment = Alignment.CenterVertically,
