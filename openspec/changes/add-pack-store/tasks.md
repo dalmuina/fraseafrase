@@ -34,21 +34,21 @@
 
 ## 2. Registro con muestras y descripción, y contratos (`:core:data`)
 
-- [ ] 2.1 Tests rojos en `PackRegistryJsonTest.kt` (`sampleIds` leído en orden; registro sin `sampleIds` → sin
+- [x] 2.1 Tests rojos en `PackRegistryJsonTest.kt` (`sampleIds` leído en orden; registro sin `sampleIds` → sin
   muestras) y `AssetPackDataSourceTest.kt` (descripción resuelta; claves inexistentes → nombre = id, descripción
   vacía). Escenarios: PC "Un paquete con muestras", "Un paquete sin muestras", "Claves existentes", "Claves
   inexistentes". Verifica: no compila porque `PackRegistryEntry` no tiene `sampleIds`.
-- [ ] 2.2 Implementar `PackRegistryEntry.sampleIds` y la descripción y las muestras en `AssetPackDataSource` (D1).
+- [x] 2.2 Implementar `PackRegistryEntry.sampleIds` y la descripción y las muestras en `AssetPackDataSource` (D1).
   Verifica: 2.1 en verde.
-- [ ] 2.3 Test rojo en `CatalogContractTest.kt` para `sampleViolations` con datos en memoria. Escenarios: PC "Muestras
+- [x] 2.3 Test rojo en `CatalogContractTest.kt` para `sampleViolations` con datos en memoria. Escenarios: PC "Muestras
   correctas", "Un nivel con una sola muestra incumple el contrato", "Una muestra de otro bloque incumple el contrato",
   "Una muestra que falta en un idioma incumple el contrato", "Una muestra repetida incumple el contrato". Verifica: no
   compila porque no existe `sampleViolations`.
-- [ ] 2.4 Implementar `sampleViolations` y `SampleViolation` en `CatalogContract.kt` (D9). Verifica: 2.3 en verde.
-- [ ] 2.5 Test rojo en `CatalogContractTest.kt` para `textKeyViolations` y el lector de `strings.xml`
+- [x] 2.4 Implementar `sampleViolations` y `SampleViolation` en `CatalogContract.kt` (D9). Verifica: 2.3 en verde.
+- [x] 2.5 Test rojo en `CatalogContractTest.kt` para `textKeyViolations` y el lector de `strings.xml`
   (`PackTextResources.kt`) sobre ficheros temporales. Escenarios: PC "Textos completos", "Una clave que falta en un
   idioma incumple el contrato". Verifica: no compila.
-- [ ] 2.6 Implementar `textKeyViolations` y `PackTextResources` (D9). Verifica: 2.5 en verde y
+- [x] 2.6 Implementar `textKeyViolations` y `PackTextResources` (D9). Verifica: 2.5 en verde y
   `./gradlew :core:data:check` en verde.
 
 ## 3. Contenido del paquete `debug` y contratos reales (sesión principal, sin TDD)
