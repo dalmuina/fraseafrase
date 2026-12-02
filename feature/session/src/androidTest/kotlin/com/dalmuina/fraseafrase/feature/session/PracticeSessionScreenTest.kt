@@ -459,23 +459,6 @@ class PracticeSessionScreenTest {
         composeTestRule.onNodeWithTag("listen_icon", useUnmergedTree = true).assertIsDisplayed()
     }
 
-    // Scenario: Revelar muestra el control de escuchar (spec: phrase-audio) - reestilizado: el control se
-    // mueve a la cabecera de la tarjeta, junto a las pastillas de nivel CEFR e insignia de rango (design -
-    // redesign-app-ui); desde fix-redesign-ui-mismatches (design D5) es un icono simple, sin texto visible
-    @Test
-    fun givenRevealedPhrase_whenScreenShown_thenListenButtonIsAtTheSameHeightAsTheCefrPill() {
-        // Given: la pantalla muestra una frase de nivel CEFR B1 revelada
-        composeTestRule.setScreen(practicing(current = item(cefrLevel = CefrLevel.B1), revealed = true))
-
-        // When: la pantalla se muestra (estado dado)
-
-        // Then: el control de escuchar queda en la cabecera, a la misma altura que la pastilla del nivel
-        // CEFR, no debajo de la traducción
-        val cefrTop = composeTestRule.onNodeWithText("B1").getUnclippedBoundsInRoot().top
-        val listenTop = composeTestRule.onNodeWithContentDescription("Escuchar").getUnclippedBoundsInRoot().top
-        assertTrue(abs((listenTop - cefrTop).value) <= ROW_ALIGNMENT_TOLERANCE_DP)
-    }
-
     // Scenario: Falta un acierto en español (spec: interface-localization)
     @Test
     fun givenOneRemainingHit_whenShowingIt_thenTheBannerUsesTheSingularForm() {

@@ -155,8 +155,9 @@ pantalla.
 6. **Hecho (`fix-store-layout`).** Tienda: cuando no queda nada a la venta, en lugar del total se explica por qué
    "Comprar" está desactivado; "Ver muestras" queda alineado con la descripción; la columna de nivel de las muestras
    tiene el ancho del nivel más ancho.
-7. **Tarjeta de práctica:** el botón de escuchar aparece al revelar y la cabecera salta; está junto a la frase de origen
-   aunque lee la traducción. Vía rápida; falta decidir si va en la tarjeta de traducción.
+7. **Hecho (`fix-practice-card-listen`).** Tarjeta de práctica: el botón de escuchar aparecía al revelar y la
+   cabecera saltaba; estaba junto a la frase de origen aunque lee la traducción. Ahora va dentro de la tarjeta de
+   traducción, a la derecha del texto que lee, y la cabecera no cambia al revelar.
 8. **Hecho (`fix-settings-layout`).** Interruptor de la única fuente activa: está bloqueado por la spec (siempre queda una fuente activa, así que no
    hace falta un estado "sin paquetes activos"), pero el `Switch` deshabilitado se ve gris y no parece activado, aún
    menos en oscuro. Pintarlo con el primario y añadir "Debe quedar al menos una fuente activa". Vía rápida (settings),

@@ -77,8 +77,6 @@ internal fun PhraseCard(
                     isNew = item.isNew,
                     fromPack = item.catalogSource is PhraseSource.Pack,
                     badgeChange = badgeChange,
-                    revealed = revealed,
-                    enabled = enabled,
                     onAction = onAction,
                 )
                 Text(text = item.source, style = MaterialTheme.typography.headlineSmall)
@@ -90,7 +88,7 @@ internal fun PhraseCard(
             }
         }
         if (revealed) {
-            TranslationCard(target = item.target, onAction = onAction)
+            TranslationCard(target = item.target, enabled = enabled, onAction = onAction)
         }
     }
 }
@@ -121,12 +119,10 @@ private fun RemainingHitsBanner(level: Level, remainingHitsForNextLevel: Int, ne
 }
 
 /**
- * Cabecera de [PhraseCard] (design `redesign-app-ui`, mock "Alternativa B · audio en la tarjeta"): a la
- * izquierda, la pastilla del nivel CEFR ([CefrLevelPill]) y la insignia de rango (o su transición
- * animada, [BadgeChangeIndicator]); a la derecha, el control de escuchar como icono simple
- * ([ListenButton]), solo mientras la frase está revelada. El control vivía bajo la traducción, dentro de
- * `TranslationCard`; se mueve aquí para que combine visualmente con las otras dos pastillas, sin
- * cambiar ninguna de sus condiciones de visibilidad o habilitación (spec: phrase-audio).
+ * Cabecera de [PhraseCard]: la pastilla del nivel CEFR ([CefrLevelPill]), la insignia de rango (o su
+ * transición animada, [BadgeChangeIndicator]) y, si la frase viene de un paquete, su marca. No cambia al
+ * revelar: el control de escuchar, que estuvo aquí (design `redesign-app-ui`), vive en [TranslationCard],
+ * junto al texto que lee (hallazgo 7 de la revisión B6b).
  */
 @Composable
 private fun PhraseCardHeader(
@@ -135,31 +131,20 @@ private fun PhraseCardHeader(
     isNew: Boolean,
     fromPack: Boolean,
     badgeChange: BadgeChange?,
-    revealed: Boolean,
-    enabled: Boolean,
     onAction: (PracticeSessionAction) -> Unit,
 ) {
     Row(
-        modifier = Modifier.fillMaxWidth(),
-        horizontalArrangement = Arrangement.SpaceBetween,
+        horizontalArrangement = Arrangement.spacedBy(AppTheme.spacing.s),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Row(
-            horizontalArrangement = Arrangement.spacedBy(AppTheme.spacing.s),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            CefrLevelPill(cefrLevel = cefrLevel)
-            when {
-                badgeChange != null -> BadgeChangeIndicator(badgeChange = badgeChange, onAction = onAction)
-                isNew -> DsNewPhraseBadge(Modifier.testTag("practice_new_phrase_badge"))
-                else -> DsLevelBadge(level = level)
-            }
-            if (fromPack) {
-                DsPackBadge(Modifier.testTag("practice_pack_badge"))
-            }
+        CefrLevelPill(cefrLevel = cefrLevel)
+        when {
+            badgeChange != null -> BadgeChangeIndicator(badgeChange = badgeChange, onAction = onAction)
+            isNew -> DsNewPhraseBadge(Modifier.testTag("practice_new_phrase_badge"))
+            else -> DsLevelBadge(level = level)
         }
-        if (revealed) {
-            ListenButton(enabled = enabled, onAction = onAction)
+        if (fromPack) {
+            DsPackBadge(Modifier.testTag("practice_pack_badge"))
         }
     }
 }
@@ -235,14 +220,17 @@ private fun ListenButton(enabled: Boolean, onAction: (PracticeSessionAction) -> 
 private val TranslationLabelLetterSpacing = 0.8.sp
 
 /**
- * Panel de la traducción revelada (spec: practice-session); el control de escuchar vive en la cabecera.
- * Fondo `accentSoft`, radio `AppCornerShapes.Panel` (20dp) y etiqueta "TRADUCCIÓN" en mayúsculas sobre
- * ella (adopt-reference-mock-ui, design - decisión 2, tarea 5.1), con el enlace "Ocultar" junto a esa
- * etiqueta, en su esquina superior derecha, que vuelve a ocultar la traducción (adopt-reference-mock-ui,
- * tarea 12.3: inverso de "Mostrar traducción", mismo efecto que no haber revelado todavía).
+ * Panel de la traducción revelada (spec: practice-session). Fondo `accentSoft`, radio
+ * `AppCornerShapes.Panel` (20dp) y etiqueta "TRADUCCIÓN" en mayúsculas sobre ella (adopt-reference-mock-ui,
+ * design - decisión 2, tarea 5.1), con el enlace "Ocultar" junto a esa etiqueta, en su esquina superior
+ * derecha, que vuelve a ocultar la traducción (adopt-reference-mock-ui, tarea 12.3: inverso de "Mostrar
+ * traducción", mismo efecto que no haber revelado todavía). El control de escuchar ([ListenButton]) va a
+ * la derecha de la traducción que lee; solo existe con el panel, así que aparece al revelar sin mover la
+ * cabecera de [PhraseCard] (hallazgo 7 de la revisión B6b; spec: phrase-audio, sin cambiar sus
+ * condiciones de visibilidad ni de habilitación).
  */
 @Composable
-private fun TranslationCard(target: String, onAction: (PracticeSessionAction) -> Unit) {
+private fun TranslationCard(target: String, enabled: Boolean, onAction: (PracticeSessionAction) -> Unit) {
     Surface(
         modifier = Modifier
             .fillMaxWidth()
@@ -273,11 +261,18 @@ private fun TranslationCard(target: String, onAction: (PracticeSessionAction) ->
                         .testTag("practice_hide_translation_link"),
                 )
             }
-            Text(
-                text = target,
-                style = MaterialTheme.typography.titleSmall,
-                color = MaterialTheme.colorScheme.onSurface,
-            )
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(AppTheme.spacing.m),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text(
+                    text = target,
+                    style = MaterialTheme.typography.titleSmall,
+                    color = MaterialTheme.colorScheme.onSurface,
+                    modifier = Modifier.weight(1f),
+                )
+                ListenButton(enabled = enabled, onAction = onAction)
+            }
         }
     }
 }
