@@ -8,13 +8,13 @@
 > Nota: los tests usan `FakePracticeRepository`, `FakeCatalogRepository` y `CatalogPhraseBuilders` de `:core:testing`,
 > que ya bastan.
 
-- [ ] 1.1 Test rojo en `practice/ObtainPracticeSessionTest.kt`: una entrada sin `answerHistory` da `isNew = true`; una
+- [x] 1.1 Test rojo en `practice/ObtainPracticeSessionTest.kt`: una entrada sin `answerHistory` da `isNew = true`; una
   con `answerHistory` (fallo en una sesión anterior, nivel 0) da `isNew = false`; una frase con
   `catalogSource = PhraseSource.Pack(PackId("p1"))` da ese mismo `catalogSource`, y una de la base da
   `PhraseSource.Base`. Escenarios: PI "Una frase nunca autoevaluada muestra "Nueva"", "Una frase de nivel 0
   autoevaluada en una sesión anterior muestra "sin rango"", "Una frase de paquete muestra "Paquete"", "Una frase de la
   base no muestra marca de origen". Verifica: no compila porque `PracticeItem` no tiene `isNew` ni `catalogSource`.
-- [ ] 1.2 Añadir `catalogSource` e `isNew` a `PracticeItem` con valores por defecto y rellenarlos en
+- [x] 1.2 Añadir `catalogSource` e `isNew` a `PracticeItem` con valores por defecto y rellenarlos en
   `ObtainPracticeSession.items` (D1). Verifica: 1.1 en verde y `./gradlew :core:domain:check`.
 
 ## 2. Marcas `Ds` (`:core:designsystem`)

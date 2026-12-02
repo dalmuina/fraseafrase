@@ -56,6 +56,8 @@ class ObtainPracticeSession @Inject constructor(
                 cefrLevel = phrase.level,
                 streak = entry.streak,
                 level = entry.level,
+                catalogSource = phrase.catalogSource,
+                isNew = entry.answerHistory == null,
             )
         }
     }
