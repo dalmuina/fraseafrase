@@ -19,11 +19,11 @@
 
 ## 2. Marcas `Ds` (`:core:designsystem`)
 
-- [ ] 2.1 Test rojo instrumentado `component/DsPhraseTagTest.kt` (`androidTest`, `LocalizedContent` en español):
+- [x] 2.1 Test rojo instrumentado `component/DsPhraseTagTest.kt` (`androidTest`, `LocalizedContent` en español):
   `DsNewPhraseBadge` muestra "Nueva" y un nodo con tag `ds-new-phrase-badge-icon`; `DsPackBadge` muestra "Paquete" y
   un nodo con tag `ds-pack-badge-icon`; los dos tags de icono son distintos. Escenarios: PI "Cada marca tiene icono y
   texto", "Las dos marcas no comparten icono". Verifica: no compila porque no existen los componentes.
-- [ ] 2.2 Crear `ic_new_phrase.xml`, `ic_pack.xml`, los textos `ds_new_phrase_badge`/`ds_pack_badge` en `values` y en
+- [x] 2.2 Crear `ic_new_phrase.xml`, `ic_pack.xml`, los textos `ds_new_phrase_badge`/`ds_pack_badge` en `values` y en
   los seis `values-<idioma>`, y `DsPhraseTag.kt` con `DsNewPhraseBadge`, `DsPackBadge` y su `@PreviewLightDark` (D2).
   Verifica: 2.1 en verde (`-Pandroid.testInstrumentationRunnerArguments.class=...DsPhraseTagTest`) y
   `./gradlew :core:designsystem:check`. Los textos van en la misma tarea porque `DsPhraseTag.kt` los referencia
