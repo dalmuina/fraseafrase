@@ -115,6 +115,34 @@ class FraseAFraseAppTest {
         composeTestRule.onNodeWithTag(SETTINGS_LANGUAGE_CARD_TAG).assertExists()
     }
 
+    // Scenario: Progreso se conserva al recrear la actividad (spec: app-navigation)
+    @Test
+    fun givenProgressScreen_whenRecreatingTheActivity_thenProgressIsStillShownAndSelected() {
+        waitForPracticeScreen()
+        composeTestRule.onNodeWithTag(NAV_TAG_PROGRESS).performClick()
+        waitForProgressScreen()
+
+        composeTestRule.activityRule.scenario.recreate()
+        composeTestRule.waitForIdle()
+
+        composeTestRule.onNodeWithTag(NAV_TAG_PROGRESS).assertIsSelected()
+        waitForProgressScreen()
+    }
+
+    // Scenario: Ajustes se conserva al recrear la actividad (spec: app-navigation)
+    @Test
+    fun givenSettingsScreen_whenRecreatingTheActivity_thenSettingsIsStillShownAndSelected() {
+        waitForPracticeScreen()
+        composeTestRule.onNodeWithTag(NAV_TAG_SETTINGS).performClick()
+        waitForSettingsScreen()
+
+        composeTestRule.activityRule.scenario.recreate()
+        composeTestRule.waitForIdle()
+
+        composeTestRule.onNodeWithTag(NAV_TAG_SETTINGS).assertIsSelected()
+        waitForSettingsScreen()
+    }
+
     // Scenario: Volver a la práctica desde cualquier destino (spec: app-navigation)
     @Test
     fun givenProgressScreen_whenSelectingPractice_thenPracticeIsShownAndSelected() {

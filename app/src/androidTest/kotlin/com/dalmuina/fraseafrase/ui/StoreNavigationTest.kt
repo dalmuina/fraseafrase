@@ -18,6 +18,7 @@ import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -128,22 +129,38 @@ class StoreNavigationTest {
             .assertTextEquals(composeTestRule.activity.getString(StoreR.string.store_samples_show))
     }
 
-    // design D8: the open store is forgotten together with the selected tab when the activity is recreated.
+    // Scenario: La tienda sigue abierta tras recrear la actividad (spec: pack-store)
     @Test
-    fun givenOpenStore_whenRecreatingTheActivityAndReturningToSettings_thenSettingsIsShownInsteadOfTheStore() {
+    fun givenOpenStore_whenRecreatingTheActivity_thenTheStoreIsStillShownWithSettingsSelected() {
         openSettings()
         openStore()
 
         composeTestRule.activityRule.scenario.recreate()
         composeTestRule.waitForIdle()
 
-        // The app is back on Practice: a store still open there would silently swallow the first system back.
+        waitForTag(PACK_TAG)
+        composeTestRule.onNodeWithTag(STORE_BACK_TAG).assertExists()
+        composeTestRule.onNodeWithTag(NAV_TAG_SETTINGS).assertIsSelected()
+    }
+
+    // Scenario: Atrás cierra la tienda tras recrear la actividad (spec: pack-store)
+    @Test
+    fun givenOpenStoreAndRecreatedActivity_whenPressingSystemBack_thenSettingsIsShown() {
+        openSettings()
+        openStore()
+        composeTestRule.activityRule.scenario.recreate()
+        composeTestRule.waitForIdle()
+        waitForTag(PACK_TAG)
+
         val recreatedActivity = composeTestRule.activity
         composeTestRule.runOnIdle {
-            assertFalse(recreatedActivity.onBackPressedDispatcher.hasEnabledCallbacks())
+            assertTrue(recreatedActivity.onBackPressedDispatcher.hasEnabledCallbacks())
         }
-        openSettings()
+        Espresso.pressBack()
+
+        waitForTag(SETTINGS_ROW_TAG)
         composeTestRule.onNodeWithTag(STORE_BACK_TAG).assertDoesNotExist()
+        assertFalse(composeTestRule.activity.isFinishing)
     }
 
     private fun openSettings() {
