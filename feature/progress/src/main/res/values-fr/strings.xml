@@ -8,10 +8,5 @@
         <item quantity="many">%1$d de phrases</item>
         <item quantity="other">%1$d phrases</item>
     </plurals>
-    <plurals name="progress_no_rank_format">
-        <item quantity="one">Sans rang&#160;: %1$d phrase</item>
-        <item quantity="many">Sans rang&#160;: %1$d de phrases</item>
-        <item quantity="other">Sans rang&#160;: %1$d phrases</item>
-    </plurals>
     <string name="progress_catalog_error">Les progrès ne sont pas disponibles</string>
 </resources>

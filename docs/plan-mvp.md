@@ -143,9 +143,10 @@ pantalla.
 
 1. **Hecho (`fix-dark-theme-colors`).** Los tokens propios (`AppColors`) no tenían variante oscura: la traducción no se
    leía, las barras parecían llenas y los textos secundarios eran casi invisibles.
-2. **La navegación se pierde al recrear la actividad** (giro, cambio de tema o de idioma): `FraseAFraseApp` guarda la
-   pestaña y la tienda abierta con `remember`, no con `rememberSaveable`. Vuelve a Practicar. Ligero (navegación).
-3. **Progreso, fila de nivel 0:** "Sin rango" dos veces y barra corta (ya anotado abajo). Vía rápida.
+2. **Hecho (`fix-navigation-saveable`).** La navegación se perdía al recrear la actividad (giro, cambio de tema o de
+   idioma): la pestaña y la tienda abierta se guardaban con `remember`, no con `rememberSaveable`.
+3. **Hecho (`fix-progress-level-zero-row`).** Progreso, fila de nivel 0: "Sin rango" dos veces y barra corta. Ahora la
+   cifra usa "N frases" en todos los niveles y la barra va debajo, a todo el ancho.
 4. **Márgenes del título:** Practicar tiene más margen que Progreso y Ajustes. Vía rápida.
 5. **Ajustes:** la tarjeta de idioma no tiene título; el campo del tamaño de tanda es más alto que los botones −/+;
    hueco inferior de más en las tarjetas; "Paquetes de frases" no parece pulsable. Vía rápida.
@@ -189,7 +190,6 @@ Ninguno bloqueó `add-pack-composition`. Los que tocan lógica necesitan su prop
 ### Mejoras menores
 
 - Ajustes: revisar en pantalla el margen de la tarjeta de fuentes.
-- Progreso, fila de nivel 0: muestra "Sin rango" dos veces y su barra queda muy corta (vía rápida).
 - `DebugPackReceiver`: `android:permission="android.permission.DUMP"` quitaría el aviso `ExportedReceiver` (sin probar;
   requiere cambiar D10 del diseño archivado).
 - Compose BOM 2026.11.01 (Compose 1.13) exige `compileSdk` 37.1 y migrar `ExposedDropdownMenu` en `DsLanguageOptions`.

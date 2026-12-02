@@ -95,40 +95,55 @@ private fun ContentState(
             decoration = { HeroDecoration() },
         )
 
-        Column(verticalArrangement = Arrangement.spacedBy(AppTheme.spacing.s)) {
+        Column(verticalArrangement = Arrangement.spacedBy(AppTheme.spacing.m)) {
             for (value in 0..Level.MAX_LEVEL) {
-                val count = state.byLevel[Level(value)] ?: 0
-                val proportion = if (state.totalAvailable > 0) count / state.totalAvailable.toFloat() else 0f
-                Row(
-                    modifier = Modifier.testTag("progress_level_row_$value"),
-                    horizontalArrangement = Arrangement.spacedBy(AppTheme.spacing.s),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    DsLevelBadge(value)
-                    DsProgressBar(
-                        progress = proportion,
-                        color = levelBadgeAccentColor(value) ?: MaterialTheme.colorScheme.primary,
-                        trackColor = AppColors.TrackSoft,
-                        modifier = Modifier
-                            .weight(1f)
-                            .height(AppTheme.dimensions.rankBarHeight)
-                            .testTag("progress_level_bar_$value"),
-                    )
-                    val countFormat = if (value == 0) {
-                        R.plurals.progress_no_rank_format
-                    } else {
-                        R.plurals.progress_phrases_count_format
-                    }
-                    Text(
-                        text = pluralStringResource(countFormat, count, count),
-                        style = MaterialTheme.typography.titleMedium.copy(
-                            fontSize = RankRowCountFontSize,
-                            fontWeight = FontWeight.Bold,
-                        ),
-                    )
-                }
+                LevelRow(
+                    level = value,
+                    count = state.byLevel[Level(value)] ?: 0,
+                    totalAvailable = state.totalAvailable,
+                )
             }
         }
+    }
+}
+
+/**
+ * Fila de un nivel de consolidación: la insignia (que ya nombra el rango, también "Sin rango" en el
+ * nivel 0) y la cifra en una línea, y debajo la barra a todo el ancho. Así todas las barras miden lo
+ * mismo, sea cual sea la longitud de la etiqueta de la insignia en cada idioma.
+ */
+@Composable
+private fun LevelRow(level: Int, count: Int, totalAvailable: Int) {
+    val proportion = if (totalAvailable > 0) count / totalAvailable.toFloat() else 0f
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag("progress_level_row_$level"),
+        verticalArrangement = Arrangement.spacedBy(AppTheme.spacing.xs),
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            DsLevelBadge(level)
+            Text(
+                text = pluralStringResource(R.plurals.progress_phrases_count_format, count, count),
+                style = MaterialTheme.typography.titleMedium.copy(
+                    fontSize = RankRowCountFontSize,
+                    fontWeight = FontWeight.Bold,
+                ),
+            )
+        }
+        DsProgressBar(
+            progress = proportion,
+            color = levelBadgeAccentColor(level) ?: MaterialTheme.colorScheme.primary,
+            trackColor = AppColors.TrackSoft,
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(AppTheme.dimensions.rankBarHeight)
+                .testTag("progress_level_bar_$level"),
+        )
     }
 }
 
