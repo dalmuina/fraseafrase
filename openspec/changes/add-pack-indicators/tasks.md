@@ -34,7 +34,7 @@
 > Nota: los tests instrumentados amplían la fixture `item()` de `PracticeSessionScreenFixtures.kt` con `isNew` y
 > `catalogSource`. Los unitarios usan `activeBatchSnapshot`/`sessionViewModel` de `PracticeSessionFixtures.kt`.
 
-- [ ] 3.1 Tests rojos instrumentados en `PracticeSessionScreenTest.kt`: frase nueva muestra
+- [x] 3.1 Tests rojos instrumentados en `PracticeSessionScreenTest.kt`: frase nueva muestra
   `practice_new_phrase_badge` con "Nueva" y no "sin rango", también revelada; frase de paquete de nivel 2 muestra
   "Plata" y `practice_pack_badge` con "Paquete"; frase nueva de paquete muestra las dos marcas; frase de la base sin
   `practice_pack_badge`; con la interfaz en inglés, "New" y "Pack". Escenarios: PI "Una frase nunca autoevaluada
@@ -42,9 +42,9 @@
   paquete nunca autoevaluada muestra "Nueva" y "Paquete"", "Una frase de la base no muestra marca de origen", "Marca
   "Nueva" en el idioma de la interfaz", "Marca "Paquete" en el idioma de la interfaz"; PS "Insignia sin rango en nivel
   0". Verifica: falla porque la cabecera no pinta las marcas.
-- [ ] 3.2 Pintar las marcas en `PhraseCardHeader` (D3) y añadir a `PracticeSessionScreenPreviews.kt` una preview con
+- [x] 3.2 Pintar las marcas en `PhraseCardHeader` (D3) y añadir a `PracticeSessionScreenPreviews.kt` una preview con
   frase nueva de paquete. Verifica: 3.1 en verde (clase filtrada).
-- [ ] 3.3 Tests unitarios en `PracticeSessionViewModelTest.kt` y `PracticeSessionRevertTest.kt`: tanda A (sin
+- [x] 3.3 Tests unitarios en `PracticeSessionViewModelTest.kt` y `PracticeSessionRevertTest.kt`: tanda A (sin
   registro) y B; tras acierto de A y de B, `current` es A con `isNew = false`; ídem con fallo de A; la primera
   autoevaluación de A deja `badgeChange == null` y avanza a B; tras revertir el primer acierto de A, `current` es A con
   `isNew = true`; con A de paquete y B de la base, tras autoevaluar A `current.catalogSource` es `Base`. Escenarios: PI
@@ -55,7 +55,8 @@
   parar y avisar. Comprobar por mutación (forzar `isNew = true` en `ObtainPracticeSession`) que los de `isNew` fallan, y
   anotarlo aquí como evidencia, nombrando los tests que fallan; hacer lo mismo con la mutación contraria
   (`isNew = false` forzado).
-- [ ] 3.4 `./gradlew :feature:session:check`.
+  Evidencia (mutación en `ObtainPracticeSession`): con `isNew = true` forzado fallan `PracticeSessionIndicatorsTest` "...hit and the batch comes back..." y "...missed and the batch comes back..."; con `isNew = false` forzado fallan esa misma de acierto y `PracticeSessionRevertTest` "given a first hit on a new phrase when reverting...".
+- [x] 3.4 `./gradlew :feature:session:check`.
 
 ## 4. Verificación final (sesión principal)
 

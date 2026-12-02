@@ -31,12 +31,15 @@ import androidx.compose.ui.unit.sp
 import com.dalmuina.fraseafrase.core.designsystem.component.DsInfoBanner
 import com.dalmuina.fraseafrase.core.designsystem.component.DsLevelBadge
 import com.dalmuina.fraseafrase.core.designsystem.component.DsLevelBadgeChange
+import com.dalmuina.fraseafrase.core.designsystem.component.DsNewPhraseBadge
+import com.dalmuina.fraseafrase.core.designsystem.component.DsPackBadge
 import com.dalmuina.fraseafrase.core.designsystem.component.levelBadgeLabelRes
 import com.dalmuina.fraseafrase.core.designsystem.motion.Motion
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppColors
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppCornerShapes
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeItem
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import kotlinx.coroutines.delay
@@ -71,6 +74,8 @@ internal fun PhraseCard(
                 PhraseCardHeader(
                     cefrLevel = item.cefrLevel,
                     level = item.level.value,
+                    isNew = item.isNew,
+                    fromPack = item.catalogSource is PhraseSource.Pack,
                     badgeChange = badgeChange,
                     revealed = revealed,
                     enabled = enabled,
@@ -127,6 +132,8 @@ private fun RemainingHitsBanner(level: Level, remainingHitsForNextLevel: Int, ne
 private fun PhraseCardHeader(
     cefrLevel: CefrLevel,
     level: Int,
+    isNew: Boolean,
+    fromPack: Boolean,
     badgeChange: BadgeChange?,
     revealed: Boolean,
     enabled: Boolean,
@@ -142,10 +149,13 @@ private fun PhraseCardHeader(
             verticalAlignment = Alignment.CenterVertically,
         ) {
             CefrLevelPill(cefrLevel = cefrLevel)
-            if (badgeChange != null) {
-                BadgeChangeIndicator(badgeChange = badgeChange, onAction = onAction)
-            } else {
-                DsLevelBadge(level = level)
+            when {
+                badgeChange != null -> BadgeChangeIndicator(badgeChange = badgeChange, onAction = onAction)
+                isNew -> DsNewPhraseBadge(Modifier.testTag("practice_new_phrase_badge"))
+                else -> DsLevelBadge(level = level)
+            }
+            if (fromPack) {
+                DsPackBadge(Modifier.testTag("practice_pack_badge"))
             }
         }
         if (revealed) {

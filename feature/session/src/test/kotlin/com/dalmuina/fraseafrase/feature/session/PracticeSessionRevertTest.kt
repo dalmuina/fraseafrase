@@ -47,6 +47,26 @@ class PracticeSessionRevertTest {
         viewModel.practicing().canRevertLastAnswer shouldBe true
     }
 
+    // Scenario: Revertir la primera autoevaluación vuelve a mostrar "Nueva" (spec: phrase-indicators)
+    @Test
+    fun `given a first hit on a new phrase when reverting then that phrase is new again`() = runTest {
+        // Given: tanda A (sin registro), B y C; acierto de A
+        val practice = FakePracticeRepository(activeBatchSnapshot(order = listOf("A", "B", "C")))
+        val viewModel = sessionViewModel(practice, catalogOf("A", "B", "C"))
+        advanceUntilIdle()
+        viewModel.onAction(PracticeSessionAction.Reveal)
+        viewModel.onAction(PracticeSessionAction.Answer(SelfAssessment.HIT))
+        advanceUntilIdle()
+
+        // When
+        viewModel.onAction(PracticeSessionAction.RevertLastAnswer)
+        advanceUntilIdle()
+
+        // Then
+        viewModel.practicing().current.id.value shouldBe "A"
+        viewModel.practicing().current.isNew shouldBe true
+    }
+
     // Scenario: El botón no aparece durante la transición de cambio de insignia (spec: practice-session)
     @Test
     fun `given a hit that certifies then canRevertLastAnswer is false until badge change is consumed`() = runTest {
