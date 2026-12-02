@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_title">Einstellungen</string>
+    <string name="settings_language_label">Zu lernende Sprache</string>
     <string name="settings_cefr_level_label">GER-Niveau</string>
     <string name="settings_cefr_level_help">Wähle dein Niveau. Du siehst nur Sätze dieses Niveaus.</string>
     <string name="settings_batch_size_label">Rundengröße (N)</string>
@@ -10,5 +11,6 @@
     <string name="settings_batch_size_increase">Rundengröße erhöhen</string>
     <string name="settings_sources_title">Satzquellen</string>
     <string name="settings_sources_base">Basissätze</string>
+    <string name="settings_sources_last_active">Mindestens eine Quelle muss aktiv bleiben</string>
     <string name="settings_pack_store">Satzpakete</string>
 </resources>

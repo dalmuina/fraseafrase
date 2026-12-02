@@ -149,13 +149,14 @@ pantalla.
    cifra usa "N frases" en todos los niveles y la barra va debajo, a todo el ancho.
 4. **Hecho (`fix-title-margins`).** Márgenes del título: Practicar tenía más margen que Progreso y Ajustes. Ahora las
    tres cabeceras dejan el título a `spacing.l` del borde superior y de los laterales.
-5. **Ajustes:** la tarjeta de idioma no tiene título; el campo del tamaño de tanda es más alto que los botones −/+;
-   hueco inferior de más en las tarjetas; "Paquetes de frases" no parece pulsable. Vía rápida.
+5. **Hecho (`fix-settings-layout`).** Ajustes: la tarjeta de idioma tiene título ("Idioma que aprendes"); el campo
+   del tamaño de tanda tiene el alto de los botones −/+ y el error va debajo; sin hueco inferior de más;
+   "Paquetes de frases" lleva un chevron.
 6. **Tienda:** "Comprar" desactivado sin explicación cuando todo está comprado; "Ver muestras" sangrado respecto al
    texto; la columna de nivel de las muestras no tiene ancho fijo. Vía rápida.
 7. **Tarjeta de práctica:** el botón de escuchar aparece al revelar y la cabecera salta; está junto a la frase de origen
    aunque lee la traducción. Vía rápida; falta decidir si va en la tarjeta de traducción.
-8. **Interruptor de la única fuente activa:** está bloqueado por la spec (siempre queda una fuente activa, así que no
+8. **Hecho (`fix-settings-layout`).** Interruptor de la única fuente activa: está bloqueado por la spec (siempre queda una fuente activa, así que no
    hace falta un estado "sin paquetes activos"), pero el `Switch` deshabilitado se ve gris y no parece activado, aún
    menos en oscuro. Pintarlo con el primario y añadir "Debe quedar al menos una fuente activa". Vía rápida (settings),
    con el 5.

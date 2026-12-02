@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_title">Settings</string>
+    <string name="settings_language_label">Language to learn</string>
     <string name="settings_cefr_level_label">CEFR level</string>
     <string name="settings_cefr_level_help">Choose your level. You will only see phrases from this level.</string>
     <string name="settings_batch_size_label">Batch size (N)</string>
@@ -10,5 +11,6 @@
     <string name="settings_batch_size_increase">Increase batch size</string>
     <string name="settings_sources_title">Phrase sources</string>
     <string name="settings_sources_base">Base phrases</string>
+    <string name="settings_sources_last_active">At least one source must stay active</string>
     <string name="settings_pack_store">Phrase packs</string>
 </resources>

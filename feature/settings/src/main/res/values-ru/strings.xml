@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_title">Настройки</string>
+    <string name="settings_language_label">Изучаемый язык</string>
     <string name="settings_cefr_level_label">Уровень CEFR</string>
     <string name="settings_cefr_level_help">Выберите свой уровень. Вы будете видеть только фразы этого уровня.</string>
     <string name="settings_batch_size_label">Размер набора (N)</string>
@@ -10,5 +11,6 @@
     <string name="settings_batch_size_increase">Увеличить размер набора</string>
     <string name="settings_sources_title">Источники фраз</string>
     <string name="settings_sources_base">Базовые фразы</string>
+    <string name="settings_sources_last_active">Хотя бы один источник должен оставаться активным</string>
     <string name="settings_pack_store">Наборы фраз</string>
 </resources>
