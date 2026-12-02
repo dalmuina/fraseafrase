@@ -60,6 +60,6 @@
 
 ## 4. Verificación final (sesión principal)
 
-- [ ] 4.1 `./gradlew check -PwarningsAsErrors=true` y `./gradlew koverVerify` en verde.
-- [ ] 4.2 Revisar en el emulador una frase nueva de paquete (`debug`) en claro y oscuro, en español y alemán, y que la
+- [x] 4.1 `./gradlew check -PwarningsAsErrors=true` y `./gradlew koverVerify` en verde.
+- [x] 4.2 Revisar en el emulador una frase nueva de paquete (`debug`) en claro y oscuro, en español y alemán, y que la
   cabecera cabe con el botón de escuchar visible.
