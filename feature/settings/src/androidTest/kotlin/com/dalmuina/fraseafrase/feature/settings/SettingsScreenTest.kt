@@ -229,6 +229,48 @@ class SettingsScreenTest {
         assertEquals(textFieldTop.value, increaseTop.value, BOUNDS_TOLERANCE)
     }
 
+    // B6b finding 5 (fix-settings-layout): the batch size field is as tall as the stepper buttons
+    @Test
+    fun givenLoadedSettings_whenShowingTheScreen_thenBatchSizeFieldIsAsTallAsTheStepperButtons() {
+        // Given/When: la pantalla muestra un tamaño de tanda válido
+        setScreen(loaded(batchSizeText = "20", isBatchSizeValid = true))
+
+        // Then: el campo y el botón de disminuir tienen la misma altura
+        val textFieldBounds = composeTestRule.onNodeWithText("20").getBoundsInRoot()
+        val decreaseBounds = composeTestRule.onNodeWithContentDescription("Disminuir tamaño de tanda")
+            .getBoundsInRoot()
+
+        assertEquals(
+            (decreaseBounds.bottom - decreaseBounds.top).value,
+            (textFieldBounds.bottom - textFieldBounds.top).value,
+            BOUNDS_TOLERANCE,
+        )
+    }
+
+    // B6b finding 5 (fix-settings-layout): the error moves below the stepper and is still shown
+    @Test
+    fun givenAnInvalidBatchSize_whenShowingTheScreen_thenTheErrorTextIsShownBelowTheStepper() {
+        // Given/When: la pantalla muestra un tamaño de tanda no válido
+        setScreen(loaded(batchSizeText = "5", isBatchSizeValid = false))
+
+        // Then: el texto de error aparece debajo del campo
+        val error = composeTestRule.onNodeWithText("Debe ser un número entero entre 10 y 30")
+            .assertIsDisplayed()
+            .getBoundsInRoot()
+        val textFieldBottom = composeTestRule.onNodeWithText("5").getBoundsInRoot().bottom
+        assertTrue(error.top >= textFieldBottom)
+    }
+
+    // B6b finding 5 (fix-settings-layout): the language card has a title like the other cards
+    @Test
+    fun givenLoadedSettings_whenShowingTheScreen_thenTheLanguageCardHasATitle() {
+        // Given/When: la pantalla cargada
+        setScreen(loaded())
+
+        // Then: la tarjeta de idioma muestra su título
+        composeTestRule.onNodeWithText("Idioma que aprendes").assertIsDisplayed()
+    }
+
     // Scenario: Estilo de tarjeta del selector de idioma destino (spec: settings-screen) - cubre las
     // tareas 4.3/4.4 (remove-settings-save-button): el selector de idioma destino tiene el mismo fondo
     // que las tarjetas de nivel CEFR y de tamaño de tanda, en vez de quedar suelto sobre el fondo de la
@@ -534,6 +576,36 @@ class SettingsScreenTest {
         // Then: el de "Viajes" está activado y deshabilitado; el de la base, desactivado y habilitado
         composeTestRule.onNodeWithTag("source_switch_p1").assertIsOn().assertIsNotEnabled()
         composeTestRule.onNodeWithTag("source_switch_base").assertIsOff().assertIsEnabled()
+    }
+
+    // B6b finding 8 (fix-settings-layout): the locked switch explains why it cannot be turned off
+    @Test
+    fun givenASingleActiveSource_whenShowingTheScreen_thenOnlyItsRowExplainsTheLock() {
+        // Given/When: la base desactivada y "Viajes" como única fuente activa
+        setScreen(
+            loaded().copy(
+                sourceOptions = listOf(
+                    baseOption(isActive = false),
+                    packOption(canDeactivate = false),
+                ),
+            ),
+        )
+
+        // Then: solo la fila de "Viajes" dice que debe quedar una fuente activa
+        composeTestRule.onNodeWithTag("source_switch_p1")
+            .performScrollTo()
+            .assertTextContains("Debe quedar al menos una fuente activa")
+        composeTestRule.onAllNodesWithText("Debe quedar al menos una fuente activa").assertCountEquals(1)
+    }
+
+    // B6b finding 8 (fix-settings-layout): with several active sources there is no lock hint
+    @Test
+    fun givenSeveralActiveSources_whenShowingTheScreen_thenNoRowExplainsALock() {
+        // Given/When: la base y "Viajes", ambas activas y desactivables
+        setScreen(loaded().copy(sourceOptions = listOf(baseOption(), packOption())))
+
+        // Then: no aparece el aviso
+        composeTestRule.onAllNodesWithText("Debe quedar al menos una fuente activa").assertCountEquals(0)
     }
 
     // Scenario: Desactivar la base (spec: settings-screen)

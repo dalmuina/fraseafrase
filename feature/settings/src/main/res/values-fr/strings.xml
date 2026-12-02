@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_title">Réglages</string>
+    <string name="settings_language_label">Langue à apprendre</string>
     <string name="settings_cefr_level_label">Niveau CECRL</string>
     <string name="settings_cefr_level_help">Choisis ton niveau. Tu ne verras que des phrases de ce niveau.</string>
     <string name="settings_batch_size_label">Taille de la série (N)</string>
@@ -10,5 +11,6 @@
     <string name="settings_batch_size_increase">Augmenter la taille de la série</string>
     <string name="settings_sources_title">Sources de phrases</string>
     <string name="settings_sources_base">Phrases de base</string>
+    <string name="settings_sources_last_active">Au moins une source doit rester active</string>
     <string name="settings_pack_store">Packs de phrases</string>
 </resources>

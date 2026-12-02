@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_title">Impostazioni</string>
+    <string name="settings_language_label">Lingua da imparare</string>
     <string name="settings_cefr_level_label">Livello QCER</string>
     <string name="settings_cefr_level_help">Scegli il tuo livello. Vedrai solo frasi di questo livello.</string>
     <string name="settings_batch_size_label">Dimensione della serie (N)</string>
@@ -10,5 +11,6 @@
     <string name="settings_batch_size_increase">Aumenta la dimensione della serie</string>
     <string name="settings_sources_title">Fonti delle frasi</string>
     <string name="settings_sources_base">Frasi di base</string>
+    <string name="settings_sources_last_active">Almeno una fonte deve restare attiva</string>
     <string name="settings_pack_store">Pacchetti di frasi</string>
 </resources>

@@ -7,14 +7,17 @@ import androidx.compose.foundation.selection.toggleable
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ListItem
+import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Switch
+import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import com.dalmuina.fraseafrase.core.designsystem.theme.AppColors
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.settings.SourceFilterOption
@@ -33,8 +36,16 @@ internal fun SourcesCard(
         shape = MaterialTheme.shapes.large,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
     ) {
-        // ListItem already insets its content by spacing.m: s + m matches the spacing.l of the other cards.
-        Column(modifier = Modifier.padding(horizontal = AppTheme.spacing.s, vertical = AppTheme.spacing.l)) {
+        // ListItem already insets its content by spacing.m horizontally and spacing.s vertically: s + m matches the
+        // spacing.l of the other cards on the sides, and m + s at the bottom.
+        Column(
+            modifier = Modifier.padding(
+                start = AppTheme.spacing.s,
+                end = AppTheme.spacing.s,
+                top = AppTheme.spacing.l,
+                bottom = AppTheme.spacing.m,
+            ),
+        ) {
             Text(
                 text = stringResource(R.string.settings_sources_title),
                 style = MaterialTheme.typography.titleMedium,
@@ -57,7 +68,23 @@ private fun SourceRow(
     }
     ListItem(
         headlineContent = { Text(text = option.packName ?: stringResource(R.string.settings_sources_base)) },
-        trailingContent = { Switch(checked = option.isActive, onCheckedChange = null, enabled = enabled) },
+        supportingContent = if (enabled) {
+            null
+        } else {
+            { Text(text = stringResource(R.string.settings_sources_last_active)) }
+        },
+        trailingContent = {
+            Switch(
+                checked = option.isActive,
+                onCheckedChange = null,
+                enabled = enabled,
+                colors = lockedSwitchColors(),
+            )
+        },
+        colors = ListItemDefaults.colors(
+            containerColor = MaterialTheme.colorScheme.surface,
+            supportingColor = AppColors.TextSecondary,
+        ),
         modifier = Modifier
             .testTag("source_switch_$testTagSuffix")
             .toggleable(
@@ -68,3 +95,15 @@ private fun SourceRow(
             ),
     )
 }
+
+/**
+ * The only active source is locked on: its disabled switch keeps the checked colors, so that it still reads as
+ * active instead of the grey disabled look (B6b finding 8).
+ */
+@Composable
+private fun lockedSwitchColors() = SwitchDefaults.colors(
+    disabledCheckedThumbColor = MaterialTheme.colorScheme.onPrimary,
+    disabledCheckedTrackColor = MaterialTheme.colorScheme.primary,
+    disabledCheckedBorderColor = MaterialTheme.colorScheme.primary,
+    disabledCheckedIconColor = MaterialTheme.colorScheme.primary,
+)

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_title">Definições</string>
+    <string name="settings_language_label">Língua a aprender</string>
     <string name="settings_cefr_level_label">Nível QECR</string>
     <string name="settings_cefr_level_help">Escolhe o teu nível. Só verás frases deste nível.</string>
     <string name="settings_batch_size_label">Tamanho do lote (N)</string>
@@ -10,5 +11,6 @@
     <string name="settings_batch_size_increase">Aumentar o tamanho do lote</string>
     <string name="settings_sources_title">Fontes de frases</string>
     <string name="settings_sources_base">Frases base</string>
+    <string name="settings_sources_last_active">Tem de ficar pelo menos uma fonte ativa</string>
     <string name="settings_pack_store">Pacotes de frases</string>
 </resources>

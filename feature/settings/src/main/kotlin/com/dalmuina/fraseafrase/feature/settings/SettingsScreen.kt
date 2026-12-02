@@ -17,6 +17,7 @@ import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -25,7 +26,6 @@ import androidx.compose.material3.FilledIconButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -103,7 +103,14 @@ private fun LoadedContent(
             shape = MaterialTheme.shapes.large,
             colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
         ) {
-            Column(modifier = Modifier.padding(AppTheme.spacing.l)) {
+            Column(
+                modifier = Modifier.padding(AppTheme.spacing.l),
+                verticalArrangement = Arrangement.spacedBy(AppTheme.spacing.m),
+            ) {
+                Text(
+                    text = stringResource(R.string.settings_language_label),
+                    style = MaterialTheme.typography.titleMedium,
+                )
                 DsLanguageOptions(
                     options = state.availableTargetLocales.map { it.toDsLanguageOption() },
                     selectedCode = state.activeTargetLocale.value,
@@ -134,7 +141,10 @@ private fun LoadedContent(
     }
 }
 
-/** Row that opens the phrase pack store; the whole card is the clickable control. */
+/**
+ * Row that opens the phrase pack store; the whole card is the clickable control. The trailing chevron marks it as a
+ * navigation row, which a plain title card did not convey.
+ */
 @Composable
 private fun PackStoreCard(onClick: () -> Unit) {
     Card(
@@ -145,11 +155,21 @@ private fun PackStoreCard(onClick: () -> Unit) {
         shape = MaterialTheme.shapes.large,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
     ) {
-        Text(
-            text = stringResource(R.string.settings_pack_store),
-            style = MaterialTheme.typography.titleMedium,
+        Row(
             modifier = Modifier.padding(AppTheme.spacing.l),
-        )
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Text(
+                text = stringResource(R.string.settings_pack_store),
+                style = MaterialTheme.typography.titleMedium,
+                modifier = Modifier.weight(1f),
+            )
+            Icon(
+                imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.primary,
+            )
+        }
     }
 }
 
@@ -260,30 +280,37 @@ private fun BatchSizeCard(
                 color = AppColors.TextSecondary,
             )
             val currentBatchSize = batchSizeText.toIntOrNull()
+            val errorText = stringResource(R.string.settings_batch_size_error)
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.Top,
+                verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(AppTheme.spacing.s),
             ) {
                 DecreaseBatchSizeButton(
                     enabled = currentBatchSize != null && currentBatchSize > BatchSize.MIN,
                     onClick = { onBatchSizeTextChange(steppedBatchSizeText(batchSizeText, -1)) },
                 )
-                OutlinedTextField(
-                    modifier = Modifier.weight(1f),
+                BatchSizeTextField(
                     value = batchSizeText,
-                    onValueChange = onBatchSizeTextChange,
-                    shape = MaterialTheme.shapes.medium,
                     isError = !isValid,
-                    supportingText = {
-                        if (!isValid) {
-                            Text(text = stringResource(R.string.settings_batch_size_error))
-                        }
-                    },
+                    errorText = errorText,
+                    onValueChange = onBatchSizeTextChange,
+                    modifier = Modifier.weight(1f),
                 )
                 IncreaseBatchSizeButton(
                     enabled = currentBatchSize != null && currentBatchSize < BatchSize.MAX,
                     onClick = { onBatchSizeTextChange(steppedBatchSizeText(batchSizeText, 1)) },
+                )
+            }
+            // The error goes below the stepper, so that no space is reserved for it while the value is valid.
+            if (!isValid) {
+                Text(
+                    text = errorText,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.error,
+                    modifier = Modifier.padding(
+                        start = AppTheme.dimensions.settingsControlHeight + AppTheme.spacing.s + AppTheme.spacing.m,
+                    ),
                 )
             }
         }
