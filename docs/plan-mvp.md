@@ -147,7 +147,8 @@ pantalla.
    idioma): la pestaña y la tienda abierta se guardaban con `remember`, no con `rememberSaveable`.
 3. **Hecho (`fix-progress-level-zero-row`).** Progreso, fila de nivel 0: "Sin rango" dos veces y barra corta. Ahora la
    cifra usa "N frases" en todos los niveles y la barra va debajo, a todo el ancho.
-4. **Márgenes del título:** Practicar tiene más margen que Progreso y Ajustes. Vía rápida.
+4. **Hecho (`fix-title-margins`).** Márgenes del título: Practicar tenía más margen que Progreso y Ajustes. Ahora las
+   tres cabeceras dejan el título a `spacing.l` del borde superior y de los laterales.
 5. **Ajustes:** la tarjeta de idioma no tiene título; el campo del tamaño de tanda es más alto que los botones −/+;
    hueco inferior de más en las tarjetas; "Paquetes de frases" no parece pulsable. Vía rápida.
 6. **Tienda:** "Comprar" desactivado sin explicación cuando todo está comprado; "Ver muestras" sangrado respecto al
