@@ -118,6 +118,7 @@ La temática de los paquetes, incluido el primero, está por decidir.
 | B4 | `add-pack-purchases` | normal | Play Billing detrás del puerto de B1c: caché sin conexión, compra pendiente, confirmación con reintentos, restauración, reembolso y compra de varios paquetes en un solo flujo (D11). Se hace después de B5, con la tienda ya probada sobre el sistema simulado |
 | B5 | `add-pack-store` | normal | `:feature:store` y navegación: lista con descripción y muestras (D10: campo de muestras en el registro y comprobación de las claves de `strings.xml`), selector múltiple con "seleccionar todo lo no desbloqueado", precio localizado por paquete y total, estados (bloqueado, pendiente, comprado) y aviso sin Play |
 | B6 | `add-pack-indicators` | ligero | Componente `Ds` con color **e** icono o texto (el color solo no basta). Marca "Nueva" a partir de `last_answered_session` vacío |
+| B6b | Revisión previa a B7 | revisión | **Antes de empezar B7 (nota de 2026-12-01).** Revisar el trabajo hecho hasta ahora, recorrer la interfaz en el dispositivo y corregir los elementos manuales que se vean (textos, traducciones, aspecto de la tienda, tema oscuro). No se empiezan los bloques de frases hasta cerrar estos detalles. Lo que salga se clasifica por Tipo (vía rápida, ligero o normal) | Interfaz revisada y detalles corregidos o anotados |
 | B7 | Contenido del primer paquete | contenido | Temática por decidir. 1000 frases × 7 idiomas, repartidas entre A1–C1, sin duplicados contra la base, con revisión lingüística |
 
 ### Por qué la versión 1 aguanta la MVP2

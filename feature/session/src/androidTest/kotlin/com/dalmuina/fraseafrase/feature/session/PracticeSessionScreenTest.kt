@@ -430,10 +430,10 @@ class PracticeSessionScreenTest {
         composeTestRule.onNodeWithText("Oro").assertDoesNotExist()
     }
 
-    // Scenario: Sin insignia en nivel 0 (spec: practice-session)
+    // Scenario: Insignia sin rango en nivel 0 (spec: practice-session)
     @Test
     fun givenPhraseWithConsolidationLevel0_whenScreenShown_thenNoRankBadgeIsDisplayed() {
-        // Given: una frase nueva con nivel de consolidación 0
+        // Given: una frase de nivel 0 con autoevaluación registrada (isNew = false)
         composeTestRule.setScreen(practicing(current = item().copy(level = Level(0))))
 
         // When: la pantalla la muestra (estado dado)

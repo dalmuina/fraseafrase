@@ -6,4 +6,6 @@
     <string name="ds_level_badge_3">Or</string>
     <string name="ds_level_badge_4">Platine</string>
     <string name="ds_level_badge_5">Diamant</string>
+    <string name="ds_new_phrase_badge">Nouvelle</string>
+    <string name="ds_pack_badge">Pack</string>
 </resources>

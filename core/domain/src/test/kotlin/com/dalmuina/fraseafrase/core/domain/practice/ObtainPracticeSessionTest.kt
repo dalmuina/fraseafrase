@@ -5,6 +5,8 @@ import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogPhrase
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.purchases.PackId
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
@@ -16,6 +18,7 @@ import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
 import com.dalmuina.fraseafrase.core.testing.aCatalogPhrase
 import com.dalmuina.fraseafrase.core.testing.aPhraseProgress
+import com.dalmuina.fraseafrase.core.testing.anAnswerHistory
 import com.dalmuina.fraseafrase.core.testing.anObtainActiveBatch
 import com.dalmuina.fraseafrase.core.testing.anObtainCatalogPhrases
 import io.kotest.assertions.throwables.shouldThrow
@@ -60,6 +63,49 @@ class ObtainPracticeSessionTest {
 
     private suspend fun clearActiveBatch(practice: FakePracticeRepository) {
         practice.transact { snapshot -> PracticeChange(snapshot.copy(activeBatch = null), Unit) }
+    }
+
+    private suspend fun itemsOf(progress: List<PhraseProgress>, vararg phrases: CatalogPhrase): List<PracticeItem> {
+        val practice = FakePracticeRepository(activeBatch(progress.map { it.id.value }, progress))
+        val result = useCase(practice, loaded(*phrases)).invoke(targetLocale)
+        return result.shouldBeInstanceOf<PracticeSessionResult.Ready>().items
+    }
+
+    // Scenario: Una frase nunca autoevaluada muestra "Nueva" (spec: phrase-indicators)
+    @Test
+    fun `given an entry without answer history when opening the session then the item is new`() = runTest {
+        val items = itemsOf(listOf(aPhraseProgress(id = "A")), aCatalogPhrase(id = "A"))
+
+        items.single().isNew shouldBe true
+    }
+
+    // Scenario: Una frase de nivel 0 autoevaluada en una sesión anterior muestra "sin rango" (spec: phrase-indicators)
+    @Test
+    fun `given a level 0 entry answered before when opening the session then the item is not new`() = runTest {
+        val progress = aPhraseProgress(id = "A", level = Level(0))
+            .copy(answerHistory = anAnswerHistory(lastAnsweredSession = 1, lastMissSession = 1))
+
+        val items = itemsOf(listOf(progress), aCatalogPhrase(id = "A"))
+
+        items.single().isNew shouldBe false
+    }
+
+    // Scenario: Una frase de paquete muestra "Paquete" (spec: phrase-indicators)
+    @Test
+    fun `given a pack phrase when opening the session then the item carries the pack source`() = runTest {
+        val pack = PhraseSource.Pack(PackId("p1"))
+
+        val items = itemsOf(listOf(aPhraseProgress(id = "A")), aCatalogPhrase(id = "A", catalogSource = pack))
+
+        items.single().catalogSource shouldBe pack
+    }
+
+    // Scenario: Una frase de la base no muestra marca de origen (spec: phrase-indicators)
+    @Test
+    fun `given a base phrase when opening the session then the item carries the base source`() = runTest {
+        val items = itemsOf(listOf(aPhraseProgress(id = "A")), aCatalogPhrase(id = "A"))
+
+        items.single().catalogSource shouldBe PhraseSource.Base
     }
 
     // Scenario: Al abrir la práctica se muestra la primera frase en español (spec: practice-session)

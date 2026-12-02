@@ -6,4 +6,6 @@
     <string name="ds_level_badge_3">Золото</string>
     <string name="ds_level_badge_4">Платина</string>
     <string name="ds_level_badge_5">Бриллиант</string>
+    <string name="ds_new_phrase_badge">Новая</string>
+    <string name="ds_pack_badge">Пакет</string>
 </resources>

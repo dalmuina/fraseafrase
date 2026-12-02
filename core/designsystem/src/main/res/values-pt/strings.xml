@@ -6,4 +6,6 @@
     <string name="ds_level_badge_3">Ouro</string>
     <string name="ds_level_badge_4">Platina</string>
     <string name="ds_level_badge_5">Diamante</string>
+    <string name="ds_new_phrase_badge">Nova</string>
+    <string name="ds_pack_badge">Pacote</string>
 </resources>

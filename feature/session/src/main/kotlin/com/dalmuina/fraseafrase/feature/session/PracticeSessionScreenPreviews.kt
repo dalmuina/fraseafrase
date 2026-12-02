@@ -5,7 +5,9 @@ import androidx.compose.ui.tooling.preview.PreviewLightDark
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeItem
+import com.dalmuina.fraseafrase.core.domain.purchases.PackId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
@@ -53,6 +55,30 @@ private fun PracticeSessionScreenHiddenPreview() {
                 index = 1,
                 total = 2,
                 remainingHitsForNextLevel = 2,
+                nextLevel = 1,
+                activeTargetLocale = LanguageTag("pt-PT"),
+            ),
+            onAction = {},
+        )
+    }
+}
+
+@PreviewLightDark
+@Composable
+private fun PracticeSessionScreenNewPackPhrasePreview() {
+    AppTheme {
+        PracticeSessionScreen(
+            uiState = PracticeSessionUiState.Practicing(
+                current = newItem.copy(
+                    isNew = true,
+                    catalogSource = PhraseSource.Pack(PackId("preview-pack")),
+                ),
+                revealed = false,
+                busy = false,
+                completed = false,
+                index = 1,
+                total = 2,
+                remainingHitsForNextLevel = 3,
                 nextLevel = 1,
                 activeTargetLocale = LanguageTag("pt-PT"),
             ),
