@@ -14,8 +14,8 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.unit.dp
-import com.dalmuina.fraseafrase.core.designsystem.theme.AppColors
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
+import com.dalmuina.fraseafrase.core.designsystem.theme.LightAppColors
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Rule
@@ -111,7 +111,7 @@ class PracticeSessionTranslationRevealedScreenTest {
 
         // Then: el panel de traducción usa el color de fondo `accentSoft`
         val backgroundColor = centerPixelColor(TRANSLATION_CARD_TAG)
-        assertEquals(AppColors.AccentSoft, backgroundColor)
+        assertEquals(LightAppColors.accentSoft, backgroundColor)
     }
 
     // Scenario: Revelar muestra la traducción en portugués (spec: practice-session); el botón
@@ -125,7 +125,7 @@ class PracticeSessionTranslationRevealedScreenTest {
 
         // Then: el botón Fallo usa el color de fondo `errorBg`
         val backgroundColor = topEdgeBackgroundPixelColor(MISS_BUTTON_TAG)
-        assertEquals(AppColors.ErrorBg, backgroundColor)
+        assertEquals(LightAppColors.errorBg, backgroundColor)
     }
 
     // Scenario: Revelar muestra la traducción en portugués (spec: practice-session); el botón
@@ -139,7 +139,7 @@ class PracticeSessionTranslationRevealedScreenTest {
 
         // Then: el botón Acierto usa el color de fondo `success`
         val backgroundColor = topEdgeBackgroundPixelColor(HIT_BUTTON_TAG)
-        assertEquals(AppColors.Success, backgroundColor)
+        assertEquals(LightAppColors.success, backgroundColor)
     }
 
     // Scenario: los de phrase-audio sobre el control icono-solo (adopt-reference-mock-ui, design -

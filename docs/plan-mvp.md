@@ -33,8 +33,9 @@ Sobre D2: el historial no muestra que la detección por idioma llegara a impleme
 
 En este orden: A1 (resembrado), A2 (ids nuevos) y A3 (versión 1) van seguidos.
 
-**Siguiente (2026-12-01):** A6 y A8 (incluye A9) ya están hechos. De la MVP2, B1a–B1c, B2 y B3 están hechos; después va
-B5 (B4 se hace tras B5). A11 y A10 cierran la versión, después de B7.
+**Siguiente (2026-12-02):** A6 y A8 (incluye A9) ya están hechos. De la MVP2, B1a–B1c y B2–B6 están hechos. B6b
+(revisión en dispositivo) está en curso: sus hallazgos están en "Hallazgos de la revisión B6b" y se cierran antes de
+B7. A11 y A10 cierran la versión, después de B7.
 
 | # | Cambio (rama `1.0.0/…`) | Tipo | Contenido | Hecho cuando |
 |---|---|---|---|---|
@@ -134,6 +135,31 @@ La temática de los paquetes, incluido el primero, está por decidir.
   usuarios.
 - Con 1000 frases por bloque, decidir si un paquete puede crecer después de venderse.
 - Cada idioma nuevo obliga a traducir la base y todos los paquetes.
+
+## Hallazgos de la revisión B6b (2026-12-02)
+
+Recorrido en el emulador (es-ES → de-DE, tema claro y oscuro). Orden acordado: 1, 2 y después un vía rápida por
+pantalla.
+
+1. **Hecho (`fix-dark-theme-colors`).** Los tokens propios (`AppColors`) no tenían variante oscura: la traducción no se
+   leía, las barras parecían llenas y los textos secundarios eran casi invisibles.
+2. **La navegación se pierde al recrear la actividad** (giro, cambio de tema o de idioma): `FraseAFraseApp` guarda la
+   pestaña y la tienda abierta con `remember`, no con `rememberSaveable`. Vuelve a Practicar. Ligero (navegación).
+3. **Progreso, fila de nivel 0:** "Sin rango" dos veces y barra corta (ya anotado abajo). Vía rápida.
+4. **Márgenes del título:** Practicar tiene más margen que Progreso y Ajustes. Vía rápida.
+5. **Ajustes:** la tarjeta de idioma no tiene título; el campo del tamaño de tanda es más alto que los botones −/+;
+   hueco inferior de más en las tarjetas; "Paquetes de frases" no parece pulsable. Vía rápida.
+6. **Tienda:** "Comprar" desactivado sin explicación cuando todo está comprado; "Ver muestras" sangrado respecto al
+   texto; la columna de nivel de las muestras no tiene ancho fijo. Vía rápida.
+7. **Tarjeta de práctica:** el botón de escuchar aparece al revelar y la cabecera salta; está junto a la frase de origen
+   aunque lee la traducción. Vía rápida; falta decidir si va en la tarjeta de traducción.
+8. **Interruptor de la única fuente activa:** está bloqueado por la spec (siempre queda una fuente activa, así que no
+   hace falta un estado "sin paquetes activos"), pero el `Switch` deshabilitado se ve gris y no parece activado, aún
+   menos en oscuro. Pintarlo con el primario y añadir "Debe quedar al menos una fuente activa". Vía rápida (settings),
+   con el 5.
+9. **Menores, solo anotados:** el arranque en frío muestra el indicador de carga varios segundos; la etiqueta "Paquete"
+   de la tarjeta no dice cuál; en claro, el texto blanco del botón "Acierto" sobre `#0B8A4A` da 4.42:1, por debajo de
+   4.5:1 (valor del mock; en oscuro ya se usa `#0B7A42`).
 
 ## Pendientes anotados al cerrar B3 (2026-12-01)
 
