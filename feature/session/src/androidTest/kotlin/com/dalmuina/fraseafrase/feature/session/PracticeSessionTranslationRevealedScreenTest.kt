@@ -167,6 +167,22 @@ class PracticeSessionTranslationRevealedScreenTest {
         assertEquals(expectedBackground, backgroundColor)
     }
 
+    // Scenario: Botón de escuchar tras revelar (spec: phrase-audio); el control vive dentro del panel de
+    // traducción, junto al texto que lee, no en la cabecera de la tarjeta (hallazgo 7 de la revisión B6b)
+    @Test
+    fun givenRevealedPhraseWhenShowingTheScreenThenListenButtonIsInsideTheTranslationCard() {
+        // Given: la pantalla muestra una frase revelada
+        composeTestRule.setScreen(practicing(current = item(), revealed = true))
+
+        // When: la pantalla se muestra (estado dado)
+
+        // Then: los límites del botón Escuchar quedan dentro de los del panel de traducción
+        val card = composeTestRule.onNodeWithTag(TRANSLATION_CARD_TAG).getUnclippedBoundsInRoot()
+        val button = composeTestRule.onNodeWithTag(LISTEN_BUTTON_TAG).getUnclippedBoundsInRoot()
+        assertTrue(button.left >= card.left && button.right <= card.right)
+        assertTrue(button.top >= card.top && button.bottom <= card.bottom)
+    }
+
     /** Color del píxel central del nodo con [tag], igual que `DsStatTileTest` en `:core:designsystem`. */
     private fun centerPixelColor(tag: String): Color {
         val pixelMap = composeTestRule.onNodeWithTag(tag).captureToImage().toPixelMap()
