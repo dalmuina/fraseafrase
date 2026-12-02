@@ -154,8 +154,12 @@ private fun LevelRow(level: Int, count: Int, totalAvailable: Int) {
  */
 @Composable
 private fun ProgressHeader(languageCode: String, onNavigateToSettings: () -> Unit) {
+    // The content column already pads by `spacing.m`; the extra `spacing.s` puts the title at `spacing.l`
+    // from the top and sides, the same margins as `PracticeHeader` (design/mock/design-tokens.md "Cabecera").
     Row(
-        modifier = Modifier.fillMaxWidth(),
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(start = AppTheme.spacing.s, end = AppTheme.spacing.s, top = AppTheme.spacing.s),
         horizontalArrangement = Arrangement.SpaceBetween,
         verticalAlignment = Alignment.CenterVertically,
     ) {
