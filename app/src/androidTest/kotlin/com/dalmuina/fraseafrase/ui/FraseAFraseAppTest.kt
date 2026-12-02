@@ -23,7 +23,7 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.dalmuina.fraseafrase.MainActivity
 import com.dalmuina.fraseafrase.R
-import com.dalmuina.fraseafrase.core.designsystem.theme.AppColors
+import com.dalmuina.fraseafrase.core.designsystem.theme.LightAppColors
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
 import org.junit.Assert.assertEquals
@@ -254,8 +254,8 @@ class FraseAFraseAppTest {
         val progressLabelColor = darkestPixelColor(NAV_TAG_PROGRESS_LABEL)
         val settingsLabelColor = darkestPixelColor(NAV_TAG_SETTINGS_LABEL)
 
-        assertColorCloseTo(AppColors.TextSecondary, progressLabelColor)
-        assertColorCloseTo(AppColors.TextSecondary, settingsLabelColor)
+        assertColorCloseTo(LightAppColors.textSecondary, progressLabelColor)
+        assertColorCloseTo(LightAppColors.textSecondary, settingsLabelColor)
     }
 
     /** Color del píxel más oscuro del nodo con [tag]: aproxima el color de tinta del texto sin

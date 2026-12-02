@@ -21,7 +21,8 @@ fun AppTheme(darkTheme: Boolean = isSystemInDarkTheme(), content: @Composable ()
     CompositionLocalProvider(
         LocalSpacing provides Spacing(),
         LocalMotion provides Motion(),
-        LocalDimensions provides Dimensions()
+        LocalDimensions provides Dimensions(),
+        LocalAppColors provides if (darkTheme) DarkAppColors else LightAppColors,
     ) {
         MaterialTheme(
             colorScheme = if (darkTheme) DarkColors else LightColors,

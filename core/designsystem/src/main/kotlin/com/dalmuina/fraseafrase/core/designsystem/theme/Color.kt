@@ -3,6 +3,10 @@ package com.dalmuina.fraseafrase.core.designsystem.theme
 import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Immutable
+import androidx.compose.runtime.ReadOnlyComposable
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 
 // Paleta definitiva fijada en el cambio de OpenSpec new-style (design D1), actualizada por
@@ -61,33 +65,186 @@ internal val DarkColors: ColorScheme = darkColorScheme(
 )
 
 /**
- * Tokens de color del mock de referencia que no corresponden a ningún rol estándar de
- * `ColorScheme` de Material 3 (adopt-reference-mock-ui, design - decisión 2). Los valores salen
- * literalmente de `design/mock/design-tokens.md`; `textSecondary` unifica la inconsistencia del
- * propio mock entre `#5A5670` y `#5A6070` en el primero. `accent` (`#5B3DF5`) y `fab`
- * (`#FF7A50`) ya existen como [LightColors.primary]/[LightColors.secondary]: no se duplican aquí.
- * Sin variante oscura: el mock no define una (design - Non-Goals).
+ * Paleta de los tokens de color propios, los que no corresponden a ningún rol estándar de `ColorScheme` de
+ * Material 3 (adopt-reference-mock-ui, design - decisión 2). Hay una por tema: [LightAppColors] y [DarkAppColors].
+ * Las pantallas los leen con [AppColors], que devuelve los del tema activo.
  */
-object AppColors {
-    val AccentStrong: Color = Color(0xFF3A1FC2)
-    val AccentSoft: Color = Color(0xFFECE7FF)
-    val TextSecondary: Color = Color(0xFF5A5670)
-    val TextOnLevel: Color = Color(0xFF3A404D)
-    val Track: Color = Color(0xFFE4DFF5)
-    val TrackSoft: Color = Color(0xFFEFECF8)
-    val DashedBorder: Color = Color(0xFFD3CCF0)
-    val Disabled: Color = Color(0xFF8A909C)
-    val HintBg: Color = Color(0xFFFFF1EA)
-    val HintText: Color = Color(0xFF5C2A12)
-    val RankUpText: Color = Color(0xFF9A3412)
-    val FabContent: Color = Color(0xFF2B0E02)
-    val Success: Color = Color(0xFF0B8A4A)
-    val SuccessBg: Color = Color(0xFFE3F6EC)
-    val SuccessText: Color = Color(0xFF08693A)
-    val Error: Color = Color(0xFFD92D3F)
-    val ErrorBg: Color = Color(0xFFFFECEE)
-    val ErrorText: Color = Color(0xFFB4232F)
+@Immutable
+data class AppColorTokens(
+    val accentStrong: Color,
+    val accentSoft: Color,
+    val textSecondary: Color,
+    val textOnLevel: Color,
+    val track: Color,
+    val trackSoft: Color,
+    val dashedBorder: Color,
+    val disabled: Color,
+    val hintBg: Color,
+    val hintText: Color,
+    val rankUpText: Color,
+    val fabContent: Color,
+    val success: Color,
+    val successBg: Color,
+    val successText: Color,
+    val error: Color,
+    val errorBg: Color,
+    val errorText: Color,
+    /** Color del mensaje "Ajustes guardados" (adopt-reference-mock-ui, tarea 9.4). */
+    val successStatus: Color,
+)
 
-    // `successStatus`: color del mensaje "Ajustes guardados" (adopt-reference-mock-ui, tarea 9.4).
-    val SuccessStatus: Color = Color(0xFF1B6B44)
+/**
+ * Valores literales de `design/mock/design-tokens.md`; `textSecondary` unifica la inconsistencia del propio mock
+ * entre `#5A5670` y `#5A6070` en el primero. `accent` (`#5B3DF5`) y `fab` (`#FF7A50`) ya existen como
+ * [LightColors.primary]/[LightColors.secondary]: no se duplican aquí. Pública para que los tests instrumentados de
+ * otros módulos, que se ejecutan en tema claro, comparen colores fuera de la composición.
+ */
+val LightAppColors: AppColorTokens = AppColorTokens(
+    accentStrong = Color(0xFF3A1FC2),
+    accentSoft = Color(0xFFECE7FF),
+    textSecondary = Color(0xFF5A5670),
+    textOnLevel = Color(0xFF3A404D),
+    track = Color(0xFFE4DFF5),
+    trackSoft = Color(0xFFEFECF8),
+    dashedBorder = Color(0xFFD3CCF0),
+    disabled = Color(0xFF8A909C),
+    hintBg = Color(0xFFFFF1EA),
+    hintText = Color(0xFF5C2A12),
+    rankUpText = Color(0xFF9A3412),
+    fabContent = Color(0xFF2B0E02),
+    success = Color(0xFF0B8A4A),
+    successBg = Color(0xFFE3F6EC),
+    successText = Color(0xFF08693A),
+    error = Color(0xFFD92D3F),
+    errorBg = Color(0xFFFFECEE),
+    errorText = Color(0xFFB4232F),
+    successStatus = Color(0xFF1B6B44),
+)
+
+/**
+ * Variante oscura sin mock de referencia (fix-dark-theme-colors): mismos matices que [LightAppColors], con fondos
+ * oscuros y textos claros. Contraste verificado en `AppColorsTest`: 4.5:1 para texto y 3:1 para bordes y pistas
+ * sobre [DarkColors]. `disabled` y `fabContent` no cambian: ya contrastan con la superficie oscura y con el
+ * `secondary` oscuro del botón de revertir.
+ */
+internal val DarkAppColors: AppColorTokens = AppColorTokens(
+    accentStrong = Color(0xFFCFC6FF),
+    accentSoft = Color(0xFF2C2566),
+    textSecondary = Color(0xFFA3A0B8),
+    textOnLevel = Color(0xFFD0D3DE),
+    track = Color(0xFF6E7390),
+    trackSoft = Color(0xFF2B2F42),
+    dashedBorder = Color(0xFF6E68A8),
+    disabled = Color(0xFF8A909C),
+    hintBg = Color(0xFF5C2A12),
+    hintText = Color(0xFFFFF1EA),
+    rankUpText = Color(0xFFFFB899),
+    fabContent = Color(0xFF2B0E02),
+    success = Color(0xFF0B7A42),
+    successBg = Color(0xFF0C4D27),
+    successText = Color(0xFFE3F6EC),
+    error = Color(0xFFF07F88),
+    errorBg = Color(0xFF5C0F17),
+    errorText = Color(0xFFFFECEE),
+    successStatus = Color(0xFF7FCBA0),
+)
+
+internal val LocalAppColors = staticCompositionLocalOf { LightAppColors }
+
+/** Tokens de color propios del tema activo, provistos por [AppTheme]: `AppColors.AccentSoft`. */
+object AppColors {
+    val AccentStrong: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.accentStrong
+
+    val AccentSoft: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.accentSoft
+
+    val TextSecondary: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.textSecondary
+
+    val TextOnLevel: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.textOnLevel
+
+    val Track: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.track
+
+    val TrackSoft: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.trackSoft
+
+    val DashedBorder: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.dashedBorder
+
+    val Disabled: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.disabled
+
+    val HintBg: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.hintBg
+
+    val HintText: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.hintText
+
+    val RankUpText: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.rankUpText
+
+    val FabContent: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.fabContent
+
+    val Success: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.success
+
+    val SuccessBg: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.successBg
+
+    val SuccessText: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.successText
+
+    val Error: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.error
+
+    val ErrorBg: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.errorBg
+
+    val ErrorText: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.errorText
+
+    val SuccessStatus: Color
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppColors.current.successStatus
 }

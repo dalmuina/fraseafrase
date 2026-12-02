@@ -21,8 +21,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.PreviewLightDark
 import androidx.compose.ui.unit.dp
 import com.dalmuina.fraseafrase.core.designsystem.R
-import com.dalmuina.fraseafrase.core.designsystem.theme.AppColors
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
+import com.dalmuina.fraseafrase.core.designsystem.theme.LightAppColors
 
 /**
  * Insignia visual de un nivel de consolidación (0 a 5, ADR-0012/ADR-0015). Recibe un [Int] en vez
@@ -145,7 +145,8 @@ private val DiamanteExterior = Color(0xFF4F7DF0)
 private val DiamanteFacetas = Color(0xFFC9D8FF)
 
 internal fun levelBadgeColors(level: Int): LevelBadgeColors? = when (level) {
-    LEVEL_SIN_RANGO -> LevelBadgeColors(exterior = AppColors.Disabled, interior = null)
+    // Same disabled grey in both themes, like the other rank colours, so the light palette is the source.
+    LEVEL_SIN_RANGO -> LevelBadgeColors(exterior = LightAppColors.disabled, interior = null)
     LEVEL_BRONCE -> LevelBadgeColors(exterior = BronceExterior, interior = BronceInterior)
     LEVEL_PLATA -> LevelBadgeColors(exterior = PlataExterior, interior = PlataInterior)
     LEVEL_ORO -> LevelBadgeColors(exterior = OroExterior, interior = OroInterior)
