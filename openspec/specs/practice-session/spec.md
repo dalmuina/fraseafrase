@@ -337,7 +337,8 @@ o sin revelar. El nivel mostrado MUST ser el nivel CEFR de esa frase en el catá
 
 La pantalla de práctica MUST mostrar la insignia de nivel de consolidación (`level-badges`) de la
 frase actual, revelada o sin revelar, junto a su nivel CEFR. La insignia mostrada MUST corresponder
-al nivel de consolidación actual de esa frase, incluida la insignia "sin rango" en nivel 0.
+al nivel de consolidación actual de esa frase, incluida la insignia "sin rango" en nivel 0. Una frase
+sin ninguna autoevaluación registrada muestra en su lugar la marca "Nueva" (`phrase-indicators`).
 
 #### Scenario: Insignia visible sin revelar
 
@@ -353,7 +354,7 @@ al nivel de consolidación actual de esa frase, incluida la insignia "sin rango"
 
 #### Scenario: Insignia sin rango en nivel 0
 
-- **GIVEN** una frase nueva con nivel de consolidación 0
+- **GIVEN** una frase con nivel de consolidación 0 que ya tiene alguna autoevaluación registrada
 - **WHEN** la pantalla la muestra
 - **THEN** la pantalla muestra la insignia "sin rango" para esa frase
 
