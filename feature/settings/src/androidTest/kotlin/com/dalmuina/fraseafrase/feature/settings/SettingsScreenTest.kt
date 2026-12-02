@@ -255,6 +255,7 @@ class SettingsScreenTest {
 
         // Then: el texto de error aparece debajo del campo
         val error = composeTestRule.onNodeWithText("Debe ser un número entero entre 10 y 30")
+            .performScrollTo()
             .assertIsDisplayed()
             .getBoundsInRoot()
         val textFieldBottom = composeTestRule.onNodeWithText("5").getBoundsInRoot().bottom
