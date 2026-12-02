@@ -204,7 +204,7 @@ class ProgressScreenTest {
         composeTestRule.onNodeWithText("Frases disponibles").assertIsDisplayed()
         composeTestRule.onNodeWithText("6").assertIsDisplayed()
         composeTestRule.onNodeWithText("Nivel actual: B1").assertIsDisplayed()
-        composeTestRule.onNodeWithText("Sin rango: 6 frases").assertIsDisplayed()
+        composeTestRule.onNodeWithText("6 frases").assertIsDisplayed()
     }
 
     // Scenario: Catálogo ilegible al abrir el progreso (spec: progress-overview)
@@ -215,7 +215,7 @@ class ProgressScreenTest {
 
         // Then: se muestra un error y no se muestra ningún nivel con número
         composeTestRule.onNodeWithText("El progreso no está disponible").assertIsDisplayed()
-        composeTestRule.onAllNodesWithText("Sin rango: 0 frases").assertCountEquals(0)
+        composeTestRule.onAllNodesWithText("0 frases").assertCountEquals(0)
     }
 
     // Scenario: Catálogo con frases en varios niveles (spec: progress-overview)
@@ -254,7 +254,8 @@ class ProgressScreenTest {
         // etiqueta de nivel visible; el nivel 1 a 5 siempre muestran su propia insignia, spec
         // `level-badges`)
         composeTestRule.onNodeWithText("Sin rango").assertIsDisplayed()
-        composeTestRule.onNodeWithText("Sin rango: 6 frases").assertIsDisplayed()
+        composeTestRule.onNodeWithText("6 frases").assertIsDisplayed()
+        composeTestRule.onAllNodesWithText("Sin rango", substring = true).assertCountEquals(1)
     }
 
     // Scenario: La fila de nivel 0 no muestra insignia ni número de nivel (spec: progress-overview)
@@ -290,6 +291,27 @@ class ProgressScreenTest {
         // Then: la fila del nivel 2 muestra una barra de progreso proporcional (3 de 10)
         composeTestRule.onNodeWithTag("progress_level_bar_2")
             .assertRangeInfoEquals(ProgressBarRangeInfo(current = 0.3f, range = 0f..1f))
+    }
+
+    // Scenario: Total de frases por nivel (spec: progress-overview): todas las barras miden lo mismo,
+    // también la del nivel 0, sea cual sea la longitud de la etiqueta de su insignia
+    @Test
+    fun givenACatalogWithPhrasesInSeveralLevels_whenShowingTheScreen_thenAllLevelBarsHaveTheSameWidth() {
+        // Given/When: frases en los niveles 0, 2 y 5
+        setScreen(
+            aContent(
+                totalAvailable = 10,
+                cefrLevel = CefrLevel.B1,
+                byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(5) to 1),
+            ),
+        )
+
+        // Then: el ancho de la barra de cada nivel es igual al de la barra del nivel 0
+        val widths = (0..Level.MAX_LEVEL).map { value ->
+            val bounds = composeTestRule.onNodeWithTag("progress_level_bar_$value").getUnclippedBoundsInRoot()
+            bounds.right - bounds.left
+        }
+        assertEquals(List(widths.size) { widths.first() }, widths)
     }
 
     // Scenario: recuento por nivel con insignias visualmente distinguibles (spec:
@@ -433,8 +455,8 @@ class ProgressScreenTest {
             ),
         )
 
-        // Then: la fila indica "Sin rango: 1 frase"
-        composeTestRule.onNodeWithText("Sin rango: 1 frase").assertIsDisplayed()
+        // Then: la fila indica "1 frase"
+        composeTestRule.onNodeWithText("1 frase").assertIsDisplayed()
     }
 
     // Scenario: Progreso en italiano (spec: interface-localization)

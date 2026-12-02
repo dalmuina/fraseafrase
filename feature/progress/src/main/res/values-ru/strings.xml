@@ -9,11 +9,5 @@
         <item quantity="many">%1$d фраз</item>
         <item quantity="other">%1$d фразы</item>
     </plurals>
-    <plurals name="progress_no_rank_format">
-        <item quantity="one">Без ранга: %1$d фраза</item>
-        <item quantity="few">Без ранга: %1$d фразы</item>
-        <item quantity="many">Без ранга: %1$d фраз</item>
-        <item quantity="other">Без ранга: %1$d фразы</item>
-    </plurals>
     <string name="progress_catalog_error">Прогресс недоступен</string>
 </resources>

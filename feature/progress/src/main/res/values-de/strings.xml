@@ -7,9 +7,5 @@
         <item quantity="one">%1$d Satz</item>
         <item quantity="other">%1$d Sätze</item>
     </plurals>
-    <plurals name="progress_no_rank_format">
-        <item quantity="one">Ohne Rang: %1$d Satz</item>
-        <item quantity="other">Ohne Rang: %1$d Sätze</item>
-    </plurals>
     <string name="progress_catalog_error">Der Fortschritt ist nicht verfügbar</string>
 </resources>

@@ -32,7 +32,6 @@ import org.junit.Rule
 import org.junit.Test
 import java.util.Locale
 import kotlin.math.abs
-import com.dalmuina.fraseafrase.feature.progress.R as ProgressR
 import com.dalmuina.fraseafrase.feature.session.R as SessionR
 
 /**
@@ -324,17 +323,14 @@ class FraseAFraseAppTest {
         }
     }
 
-    // La fila de nivel 0 ("Sin rango: N frases" en español) existe siempre en el estado con contenido
-    // (ADR-0012/add-level-badges D5), tanto con tanda activa como sin ella: a diferencia de "No hay
-    // tanda activa", no asume que la práctica no haya creado ya una tanda (`ObtainPracticeSession`
-    // compone una al leer la sesión, incluso sin interacción del usuario).
+    // La fila de nivel 0 existe siempre en el estado con contenido (ADR-0012/add-level-badges D5),
+    // tanto con tanda activa como sin ella: a diferencia de "No hay tanda activa", no asume que la
+    // práctica no haya creado ya una tanda (`ObtainPracticeSession` compone una al leer la sesión,
+    // incluso sin interacción del usuario). Se busca por su etiqueta de test, porque la insignia
+    // "Sin rango" también aparece en la pantalla de práctica.
     private fun waitForProgressScreen() {
-        // El número de frases depende del estado: se busca solo el texto que precede a la cifra.
-        val noRankPrefix = composeTestRule.activity.resources
-            .getQuantityString(ProgressR.plurals.progress_no_rank_format, 0, 0)
-            .substringBefore("0")
         composeTestRule.waitUntil(timeoutMillis = WAIT_TIMEOUT_MILLIS) {
-            composeTestRule.onAllNodesWithText(noRankPrefix, substring = true).fetchSemanticsNodes().isNotEmpty()
+            composeTestRule.onAllNodesWithTag("progress_level_row_0").fetchSemanticsNodes().isNotEmpty()
         }
     }
 
