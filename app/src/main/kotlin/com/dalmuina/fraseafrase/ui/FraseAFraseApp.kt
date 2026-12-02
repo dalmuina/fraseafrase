@@ -27,6 +27,7 @@ import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -55,14 +56,14 @@ import com.dalmuina.fraseafrase.core.designsystem.R as DesignSystemR
  * Barra de navegación inferior de tres destinos de igual nivel (design.md - Decisions, "Barra de
  * navegación inferior en `:app`"): práctica, progreso y ajustes. Cambiar de pestaña selecciona qué
  * `Route` se compone, sin pila de navegación (ADR-0010: solo `:app` conoce las features). La tienda de
- * paquetes se apila sobre Ajustes (add-pack-store design D8) sin cambiar la barra inferior.
+ * paquetes se apila sobre Ajustes (add-pack-store design D8) sin cambiar la barra inferior. La pestaña
+ * y la tienda abierta se guardan con `rememberSaveable` y sobreviven a la recreación de la actividad
+ * (fix-navigation-saveable, design D1); la tienda restaurada empieza de cero por dentro (design D3).
  */
 @Composable
 fun FraseAFraseApp(modifier: Modifier = Modifier) {
-    var selectedDestination by remember {
-        mutableStateOf<BottomDestination>(BottomDestination.Practice)
-    }
-    var isStoreOpen by remember { mutableStateOf(false) }
+    var selectedDestination by rememberSaveable { mutableStateOf(BottomDestination.Practice) }
+    var isStoreOpen by rememberSaveable { mutableStateOf(false) }
     val selectDestination: (BottomDestination) -> Unit = {
         isStoreOpen = false
         selectedDestination = it
