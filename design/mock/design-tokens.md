@@ -21,7 +21,7 @@ Fuente: mock «App de frases – Mock» (5 pantallas de 390×844). **1 px del mo
 | `disabled` | `#8A909C` | Icono deshabilitado, «Sin rango» |
 | `fab` / `fabContent` | `#FF7A50` / `#2B0E02` | Botón flotante de volver a la frase anterior |
 | `hintBg` / `hintText` | `#FFF1EA` / `#5C2A12` | Mensaje «Te faltan N aciertos…» |
-| `success` / `successBg` / `successText` | `#0B8A4A` / `#E3F6EC` / `#08693A` | Botón Acierto, estadística Aciertos |
+| `success` / `successBg` / `successText` | `#0B8A4A` / `#E3F6EC` / `#08693A` | Botón Acierto, estadística Aciertos. En la app, `success` es `#0B7A42` (contraste 4.5:1 con texto blanco) |
 | `successStatus` | `#1B6B44` | «Ajustes guardados» |
 | `error` / `errorBg` / `errorText` | `#D92D3F` / `#FFECEE` / `#B4232F` | Botón Fallo (borde, fondo, texto), estadística Fallos |
 | `rankUpText` | `#9A3412` | Estadística «Suben de rango» (fondo `hintBg`) |

@@ -163,8 +163,8 @@ pantalla.
    menos en oscuro. Pintarlo con el primario y añadir "Debe quedar al menos una fuente activa". Vía rápida (settings),
    con el 5.
 9. **Menores, solo anotados:** el arranque en frío muestra el indicador de carga varios segundos; la etiqueta "Paquete"
-   de la tarjeta no dice cuál; en claro, el texto blanco del botón "Acierto" sobre `#0B8A4A` da 4.42:1, por debajo de
-   4.5:1 (valor del mock; en oscuro ya se usa `#0B7A42`).
+   de la tarjeta no dice cuál. **Hecho (`fix-success-button-contrast`):** en claro, el texto blanco del botón
+   "Acierto" sobre `#0B8A4A` daba 4.42:1; ahora `success` es `#0B7A42` en los dos temas.
 
 ## Pendientes anotados al cerrar B3 (2026-12-01)
 
