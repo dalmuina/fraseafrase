@@ -22,8 +22,8 @@ Módulo: `:app`. Tests instrumentados (`androidTest`); ejecutar cada clase por s
 
 ## 2. Verificación final (sesión principal)
 
-- [ ] 2.1 `./gradlew check -PwarningsAsErrors=true` y `./gradlew koverVerify` en verde.
-- [ ] 2.2 Comprobación manual en el emulador: abrir Progreso, Ajustes y la tienda, girar la pantalla y cambiar de tema;
+- [x] 2.1 `./gradlew check -PwarningsAsErrors=true` y `./gradlew koverVerify` en verde.
+- [x] 2.2 Comprobación manual en el emulador: abrir Progreso, Ajustes y la tienda, girar la pantalla y cambiar de tema;
   la pantalla se conserva y atrás cierra la tienda.
 
 ## Workflow follow-up
