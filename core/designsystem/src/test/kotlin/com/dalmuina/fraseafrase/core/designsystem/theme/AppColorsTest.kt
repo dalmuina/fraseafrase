@@ -15,7 +15,7 @@ import org.junit.jupiter.api.Test
 class AppColorsTest {
 
     // Scenario: cada token de la paleta clara existe con el valor hexadecimal exacto de design-tokens.md,
-    // incluido textSecondary unificado a #5A5670 (no #5A6070)
+    // incluido textSecondary unificado a #5A5670 (no #5A6070) y success oscurecido a #0B7A42 por contraste
     @Test
     fun `given light app colors when reading tokens then they match the mock hex values`() {
         LightAppColors.accentStrong shouldBe Color(0xFF3A1FC2)
@@ -30,13 +30,20 @@ class AppColorsTest {
         LightAppColors.hintText shouldBe Color(0xFF5C2A12)
         LightAppColors.rankUpText shouldBe Color(0xFF9A3412)
         LightAppColors.fabContent shouldBe Color(0xFF2B0E02)
-        LightAppColors.success shouldBe Color(0xFF0B8A4A)
+        LightAppColors.success shouldBe Color(0xFF0B7A42)
         LightAppColors.successBg shouldBe Color(0xFFE3F6EC)
         LightAppColors.successText shouldBe Color(0xFF08693A)
         LightAppColors.error shouldBe Color(0xFFD92D3F)
         LightAppColors.errorBg shouldBe Color(0xFFFFECEE)
         LightAppColors.errorText shouldBe Color(0xFFB4232F)
         LightAppColors.successStatus shouldBe Color(0xFF1B6B44)
+    }
+
+    // Scenario: el texto blanco del botón "Acierto" cumple 4.5:1 también en tema claro
+    // (hallazgo 9 de B6b: el #0B8A4A del mock daba 4.42:1)
+    @Test
+    fun `given light app colors when pairing white text and success then contrast is at least AA`() {
+        contrast(Color.White, LightAppColors.success) shouldBeGreaterThanOrEqual TEXT_CONTRAST
     }
 
     // Scenario: en tema oscuro los fondos claros del mock no se reutilizan (la traducción era ilegible)

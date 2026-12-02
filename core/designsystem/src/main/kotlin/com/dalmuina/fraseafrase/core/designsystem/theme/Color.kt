@@ -112,7 +112,8 @@ val LightAppColors: AppColorTokens = AppColorTokens(
     hintText = Color(0xFF5C2A12),
     rankUpText = Color(0xFF9A3412),
     fabContent = Color(0xFF2B0E02),
-    success = Color(0xFF0B8A4A),
+    // #0B8A4A en el mock; oscurecido para que el texto blanco del botón "Acierto" llegue a 4.5:1.
+    success = Color(0xFF0B7A42),
     successBg = Color(0xFFE3F6EC),
     successText = Color(0xFF08693A),
     error = Color(0xFFD92D3F),
