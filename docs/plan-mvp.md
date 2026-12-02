@@ -152,8 +152,9 @@ pantalla.
 5. **Hecho (`fix-settings-layout`).** Ajustes: la tarjeta de idioma tiene título ("Idioma que aprendes"); el campo
    del tamaño de tanda tiene el alto de los botones −/+ y el error va debajo; sin hueco inferior de más;
    "Paquetes de frases" lleva un chevron.
-6. **Tienda:** "Comprar" desactivado sin explicación cuando todo está comprado; "Ver muestras" sangrado respecto al
-   texto; la columna de nivel de las muestras no tiene ancho fijo. Vía rápida.
+6. **Hecho (`fix-store-layout`).** Tienda: cuando no queda nada a la venta, en lugar del total se explica por qué
+   "Comprar" está desactivado; "Ver muestras" queda alineado con la descripción; la columna de nivel de las muestras
+   tiene el ancho del nivel más ancho.
 7. **Tarjeta de práctica:** el botón de escuchar aparece al revelar y la cabecera salta; está junto a la frase de origen
    aunque lee la traducción. Vía rápida; falta decidir si va en la tarjeta de traducción.
 8. **Hecho (`fix-settings-layout`).** Interruptor de la única fuente activa: está bloqueado por la spec (siempre queda una fuente activa, así que no

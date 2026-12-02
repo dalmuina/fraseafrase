@@ -5,6 +5,7 @@
     <string name="store_select_all">Выбрать всё неразблокированное</string>
     <string name="store_total">Итого: %1$s</string>
     <string name="store_purchase">Купить</string>
+    <string name="store_nothing_for_sale">У вас уже есть все продаваемые наборы</string>
     <string name="store_owned">Куплено</string>
     <string name="store_pending">Покупка ожидает подтверждения</string>
     <string name="store_not_available">Недоступно</string>

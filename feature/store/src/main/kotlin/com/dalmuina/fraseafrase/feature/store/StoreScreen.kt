@@ -185,7 +185,10 @@ private fun UnavailableBanner() {
     )
 }
 
-/** Total of the selection, absent when nothing is for sale, and the purchase button. */
+/**
+ * Total of the selection and the purchase button. When nothing is for sale the total gives way to a line that
+ * explains why the button stays disabled.
+ */
 @Composable
 private fun PurchaseSummary(
     total: Price?,
@@ -204,6 +207,13 @@ private fun PurchaseSummary(
                 text = stringResource(R.string.store_total, total.formatted(locale)),
                 style = MaterialTheme.typography.titleMedium,
                 modifier = Modifier.testTag("store-total"),
+            )
+        } else {
+            Text(
+                text = stringResource(R.string.store_nothing_for_sale),
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.testTag("store-nothing-for-sale"),
             )
         }
         Button(

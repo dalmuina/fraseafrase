@@ -176,6 +176,7 @@ class StoreScreenTest {
         // Then
         composeTestRule.onNodeWithTag("store-total").assertIsDisplayed()
         composeTestRule.onNodeWithTag("store-purchase").assertIsNotEnabled()
+        assertAbsent("store-nothing-for-sale")
         assertAbsent("store-unavailable-banner")
     }
 
@@ -218,6 +219,8 @@ class StoreScreenTest {
         assertAbsent("store-select-all")
         assertAbsent("store-total")
         composeTestRule.onNodeWithTag("store-purchase").assertIsNotEnabled()
+        composeTestRule.onNodeWithTag("store-nothing-for-sale")
+            .assertTextEquals("Ya tienes todos los paquetes a la venta")
     }
 
     // Scenario: Compra en curso (spec: pack-store)

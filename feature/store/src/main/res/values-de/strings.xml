@@ -5,6 +5,7 @@
     <string name="store_select_all">Alle nicht freigeschalteten auswählen</string>
     <string name="store_total">Gesamt: %1$s</string>
     <string name="store_purchase">Kaufen</string>
+    <string name="store_nothing_for_sale">Du hast bereits alle angebotenen Pakete</string>
     <string name="store_owned">Gekauft</string>
     <string name="store_pending">Kauf ausstehend</string>
     <string name="store_not_available">Nicht verfügbar</string>
