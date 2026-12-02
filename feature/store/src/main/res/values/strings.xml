@@ -5,6 +5,7 @@
     <string name="store_select_all">Select everything not unlocked</string>
     <string name="store_total">Total: %1$s</string>
     <string name="store_purchase">Buy</string>
+    <string name="store_nothing_for_sale">You already have every pack on sale</string>
     <string name="store_owned">Purchased</string>
     <string name="store_pending">Purchase pending</string>
     <string name="store_not_available">Not available</string>

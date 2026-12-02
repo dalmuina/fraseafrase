@@ -4,9 +4,11 @@ import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Checkbox
@@ -15,15 +17,20 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.rememberTextMeasurer
+import androidx.compose.ui.unit.Dp
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
+import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.store.PackSample
 import com.dalmuina.fraseafrase.core.domain.store.StorePack
 import com.dalmuina.fraseafrase.core.domain.store.StorePackStatus
@@ -74,6 +81,8 @@ internal fun StorePackCard(
             TextButton(
                 onClick = onToggleSamples,
                 modifier = Modifier.testTag("$tag-samples-toggle"),
+                // No inner padding, so the label lines up with the description above it.
+                contentPadding = PaddingValues(),
             ) {
                 Text(
                     text = stringResource(
@@ -82,7 +91,8 @@ internal fun StorePackCard(
                 )
             }
             if (isExpanded) {
-                pack.samples.forEach { SampleRow(it) }
+                val levelWidth = levelColumnWidth()
+                pack.samples.forEach { SampleRow(sample = it, levelWidth = levelWidth) }
             }
         }
     }
@@ -181,13 +191,25 @@ private fun IconStatus(
     }
 }
 
+/** Width of the widest CEFR level label, so the sample texts start at the same place whatever their level. */
 @Composable
-private fun SampleRow(sample: PackSample) {
+private fun levelColumnWidth(): Dp {
+    val measurer = rememberTextMeasurer()
+    val style = MaterialTheme.typography.labelMedium
+    val widest = remember(measurer, style) {
+        CefrLevel.entries.maxOf { measurer.measure(it.name, style).size.width }
+    }
+    return with(LocalDensity.current) { widest.toDp() }
+}
+
+@Composable
+private fun SampleRow(sample: PackSample, levelWidth: Dp) {
     Row(horizontalArrangement = Arrangement.spacedBy(AppTheme.spacing.s)) {
         Text(
             text = sample.level.name,
             style = MaterialTheme.typography.labelMedium,
             color = MaterialTheme.colorScheme.primary,
+            modifier = Modifier.width(levelWidth),
         )
         Column {
             Text(text = sample.target, style = MaterialTheme.typography.bodyLarge)

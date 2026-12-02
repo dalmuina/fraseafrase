@@ -5,6 +5,7 @@
     <string name="store_select_all">Sélectionner tout ce qui n’est pas débloqué</string>
     <string name="store_total">Total : %1$s</string>
     <string name="store_purchase">Acheter</string>
+    <string name="store_nothing_for_sale">Vous avez déjà tous les packs en vente</string>
     <string name="store_owned">Acheté</string>
     <string name="store_pending">Achat en attente</string>
     <string name="store_not_available">Non disponible</string>
