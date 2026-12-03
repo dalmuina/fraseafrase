@@ -12,7 +12,7 @@ Orden: el trabajo pendiente de la MVP1 que no depende de los paquetes, después 
 - La MVP1 se publica con las bases de datos en **versión 1** y sin migraciones.
 - Desde la publicación, `practice.db` solo cambia con migración y test. `catalog.db` es una caché y puede recrearse.
 - El paquete de una frase se **deduce de su id**. No se añade ningún campo a la base de datos para ello.
-- Los paquetes son temáticos (viajes, negocios…), con la temática por decidir. El campo `topic` actual se mantiene como está.
+- Los paquetes son temáticos (viajes, negocios…), el primero es Viajes y la de los siguientes está por decidir. El campo `topic` actual se mantiene como está.
 - Los ids son permanentes desde la publicación: su formato se decide **antes**.
 
 ## Decisiones de la MVP1
@@ -49,7 +49,7 @@ B7. A11 y A10 cierran la versión, después de B7.
 | A8 | `localize-interface` | normal | D3. `values/` en inglés (`en-GB`, por defecto) y `values-{es,pt,fr,de,it,ru}`; origen por defecto `en-GB`. Mover a recursos las insignias de `DsLevelBadge`. Rehacer "Te faltan N aciertos…" (hoy en dos trozos) con plurales | Sin textos fijos y sin `MissingTranslation` |
 | A9 | `remove-hardcoded-locales` | — | **Incluido en A8** (2026-11-28) | — |
 | A10 | `prepare-release-1-0` | ligero | **Después de B7 y A11.** Icono de la app (el manifiesto no declara ninguno), `versionName = 1.0.0`, prueba de `release` con R8 en dispositivo. Productos de los paquetes dados de alta en Play Console, testers de licencia y prueba de compra, reembolso y restauración desde la pista interna (Play Billing no se puede probar de verdad fuera de una pista) | APK firmado probado de principio a fin, compra incluida |
-| A11 | `freeze-released-ids` | contenido | **Después de B7.** Rellenar los `released-ids-*.txt` de la base y del primer paquete (bloque `1000`). Último cambio de contenido antes de publicar | El contrato protege las 7 × 1000 frases de la base y las del primer paquete |
+| A11 | `freeze-released-ids` | contenido | **Después de B7.** Antes de congelar los ids del paquete Viajes, revisión lingüística por hablantes nativos de sus 500 frases en los 7 idiomas. En esa revisión, mirar `1000-b2-turismo-012` en de-DE («machen wir auch die Weinstraße» suena poco idiomático). Rellenar los `released-ids-*.txt` de la base y del primer paquete (bloque `1000`). Último cambio de contenido antes de publicar | El contrato protege las 7 × 1000 frases de la base y las del primer paquete |
 
 ### Avisos
 
@@ -74,7 +74,7 @@ El bloque del id dice de qué paquete viene una frase; la categoría, de qué tr
 
 ## MVP2: paquetes temáticos de pago (dentro de la 1.0.0)
 
-La temática de los paquetes, incluido el primero, está por decidir.
+El primer paquete es **Viajes**; la temática de los siguientes está por decidir.
 
 ### Decisiones de la MVP2
 
@@ -120,7 +120,7 @@ La temática de los paquetes, incluido el primero, está por decidir.
 | B5 | `add-pack-store` | normal | `:feature:store` y navegación: lista con descripción y muestras (D10: campo de muestras en el registro y comprobación de las claves de `strings.xml`), selector múltiple con "seleccionar todo lo no desbloqueado", precio localizado por paquete y total, estados (bloqueado, pendiente, comprado) y aviso sin Play |
 | B6 | `add-pack-indicators` | ligero | Componente `Ds` con color **e** icono o texto (el color solo no basta). Marca "Nueva" a partir de `last_answered_session` vacío |
 | B6b | Revisión previa a B7 | revisión | **Antes de empezar B7 (nota de 2026-12-01).** Revisar el trabajo hecho hasta ahora, recorrer la interfaz en el dispositivo y corregir los elementos manuales que se vean (textos, traducciones, aspecto de la tienda, tema oscuro). No se empiezan los bloques de frases hasta cerrar estos detalles. Lo que salga se clasifica por Tipo (vía rápida, ligero o normal) | Interfaz revisada y detalles corregidos o anotados |
-| B7 | Contenido del primer paquete | contenido | Temática por decidir. 1000 frases × 7 idiomas, repartidas entre A1–C1, sin duplicados contra la base, con revisión lingüística |
+| B7 | `add-travel-pack` | ligero | **Viajes** (decidido el 2026-12-03). Ligero y no contenido porque cambia el escenario "El registro empaquetado de la app está vacío". 500 frases × 7 idiomas, 100 por nivel A1–C1, en el bloque `1000`, sin duplicados contra la base; revisión lingüística nativa pendiente, antes de A11. Los paquetes son de 500 frases (100 por nivel), no de 1000 |
 
 ### Por qué la versión 1 aguanta la MVP2
 
@@ -133,7 +133,9 @@ La temática de los paquetes, incluido el primero, está por decidir.
 
 - El filtro CEFR es de nivel exacto (ADR-0021): un paquete sin reparto por niveles queda invisible para parte de los
   usuarios.
-- Con 1000 frases por bloque, decidir si un paquete puede crecer después de venderse.
+- Con 1000 frases por bloque, decidir si un paquete puede crecer después de venderse. (Resuelto en ADR-0033: puede
+  crecer dentro de su bloque. Desde el 2026-12-03 los paquetes son de 500 frases, lo que no afecta a los ids: el
+  tamaño no forma parte del id y `nnn` se numera por bloque, nivel y tema, hasta 999.)
 - Cada idioma nuevo obliga a traducir la base y todos los paquetes.
 
 ## Hallazgos de la revisión B6b (2026-12-02)
@@ -188,6 +190,9 @@ Ninguno bloqueó `add-pack-composition`. Los que tocan lógica necesitan su prop
 ### Antes de publicar
 
 - Revisar los textos `settings_sources_title` y `settings_sources_base` en los 7 idiomas (redactados por Claude).
+- `settings-screen`, escenario "Registro vacío": dice "como en la build de publicación actual", y desde B7 la build de
+  publicación tiene el paquete Viajes. El escenario sigue siendo válido (usa un fake); corregir la frase con un delta en
+  el próximo cambio que toque esa spec.
 - B7: `release` recorta recursos y los nombres de paquete se resuelven con `getIdentifier`; comprobar sobre un APK de
   `release` que no se eliminan (probable `keep.xml`).
 

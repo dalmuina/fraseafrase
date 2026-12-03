@@ -28,6 +28,7 @@ desigualdad_social
 dias_semana
 dinero
 direcciones
+documentacion
 economia
 educacion
 emociones
@@ -51,6 +52,7 @@ hogar
 horario
 hoteles
 igualdad
+imprevistos
 inmigracion
 innovacion
 inteligencia_artificial
@@ -82,6 +84,7 @@ politica_internacional
 politica_local
 profesiones
 psicologia
+reclamaciones
 redes_sociales
 relaciones
 restaurante
@@ -105,6 +108,7 @@ tiempo
 trabajo
 transporte
 transporte_publico
+turismo
 turismo_sostenible
 union_europea
 urbanismo

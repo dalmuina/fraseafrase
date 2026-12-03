@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pack_travel_name">Путешествия</string>
+    <string name="pack_travel_description">Фразы для любого этапа поездки: транспорт, жильё, экскурсии, непредвиденные ситуации и жалобы.</string>
+</resources>

@@ -1,0 +1,3006 @@
+{
+  "schemaVersion": 1,
+  "targetLocale": "en-GB",
+  "phrases": [
+    {
+      "id": "1000-a1-viajes-001",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "I'm going on holiday in August."
+    },
+    {
+      "id": "1000-a1-viajes-002",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "I really like travelling."
+    },
+    {
+      "id": "1000-a1-viajes-003",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "My suitcase is blue."
+    },
+    {
+      "id": "1000-a1-viajes-004",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "My passport is in my backpack."
+    },
+    {
+      "id": "1000-a1-viajes-005",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "We travel with our children."
+    },
+    {
+      "id": "1000-a1-viajes-006",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "It's my first trip to Lisbon."
+    },
+    {
+      "id": "1000-a1-viajes-007",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "We're staying in Porto for a week."
+    },
+    {
+      "id": "1000-a1-viajes-008",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "The journey is very long."
+    },
+    {
+      "id": "1000-a1-viajes-009",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "I'm here on holiday."
+    },
+    {
+      "id": "1000-a1-viajes-010",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "We're tourists."
+    },
+    {
+      "id": "1000-a1-viajes-011",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "I need a beach towel."
+    },
+    {
+      "id": "1000-a1-viajes-012",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "My flight is tomorrow morning."
+    },
+    {
+      "id": "1000-a1-viajes-013",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "I always travel light."
+    },
+    {
+      "id": "1000-a1-viajes-014",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "The beach is near the hotel."
+    },
+    {
+      "id": "1000-a1-viajes-015",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "It's very hot here in summer."
+    },
+    {
+      "id": "1000-a1-viajes-016",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "I have a new camera."
+    },
+    {
+      "id": "1000-a1-viajes-017",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "I want to go to the beach today."
+    },
+    {
+      "id": "1000-a1-viajes-018",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "We go back home on Sunday."
+    },
+    {
+      "id": "1000-a1-viajes-019",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "I have the tickets on my phone."
+    },
+    {
+      "id": "1000-a1-viajes-020",
+      "level": "A1",
+      "topic": "viajes",
+      "target": "I need sun cream."
+    },
+    {
+      "id": "1000-a1-hoteles-001",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "I have a reservation under the name Silva."
+    },
+    {
+      "id": "1000-a1-hoteles-002",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "I want a room for two nights."
+    },
+    {
+      "id": "1000-a1-hoteles-003",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "Does the room have a bathroom?"
+    },
+    {
+      "id": "1000-a1-hoteles-004",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "What time is breakfast?"
+    },
+    {
+      "id": "1000-a1-hoteles-005",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "What's the wi-fi password?"
+    },
+    {
+      "id": "1000-a1-hoteles-006",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "The room key doesn't work."
+    },
+    {
+      "id": "1000-a1-hoteles-007",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "My room is number twelve."
+    },
+    {
+      "id": "1000-a1-hoteles-008",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "The room is very clean."
+    },
+    {
+      "id": "1000-a1-hoteles-009",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "We need another towel."
+    },
+    {
+      "id": "1000-a1-hoteles-010",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "Does the hotel have parking?"
+    },
+    {
+      "id": "1000-a1-hoteles-011",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "The lift is over there."
+    },
+    {
+      "id": "1000-a1-hoteles-012",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "The room is on the third floor."
+    },
+    {
+      "id": "1000-a1-hoteles-013",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "We want a double bed."
+    },
+    {
+      "id": "1000-a1-hoteles-014",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "What time is check-out?"
+    },
+    {
+      "id": "1000-a1-hoteles-015",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "The air conditioning won't turn on."
+    },
+    {
+      "id": "1000-a1-hoteles-016",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "Can you wake me at seven?"
+    },
+    {
+      "id": "1000-a1-hoteles-017",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "The hotel is small and cosy."
+    },
+    {
+      "id": "1000-a1-hoteles-018",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "There are towels in the wardrobe."
+    },
+    {
+      "id": "1000-a1-hoteles-019",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "Reception closes at midnight."
+    },
+    {
+      "id": "1000-a1-hoteles-020",
+      "level": "A1",
+      "topic": "hoteles",
+      "target": "The room has a balcony."
+    },
+    {
+      "id": "1000-a1-transporte-001",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "Where's the bus stop?"
+    },
+    {
+      "id": "1000-a1-transporte-002",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "A ticket to Coimbra, please."
+    },
+    {
+      "id": "1000-a1-transporte-003",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "How much is the ticket?"
+    },
+    {
+      "id": "1000-a1-transporte-004",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "The train arrives at ten."
+    },
+    {
+      "id": "1000-a1-transporte-005",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "I'm going to the hotel by taxi."
+    },
+    {
+      "id": "1000-a1-transporte-006",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "Does this bus go to the centre?"
+    },
+    {
+      "id": "1000-a1-transporte-007",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "The underground is very fast."
+    },
+    {
+      "id": "1000-a1-transporte-008",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "I want to rent a bike."
+    },
+    {
+      "id": "1000-a1-transporte-009",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "The taxi is at the door."
+    },
+    {
+      "id": "1000-a1-transporte-010",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "Where do I buy the tickets?"
+    },
+    {
+      "id": "1000-a1-transporte-011",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "The next train leaves at three."
+    },
+    {
+      "id": "1000-a1-transporte-012",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "Is this seat free?"
+    },
+    {
+      "id": "1000-a1-transporte-013",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "I'm getting off at the next stop."
+    },
+    {
+      "id": "1000-a1-transporte-014",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "The boat leaves the port at nine."
+    },
+    {
+      "id": "1000-a1-transporte-015",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "Return, please."
+    },
+    {
+      "id": "1000-a1-transporte-016",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "The airport is far from the centre."
+    },
+    {
+      "id": "1000-a1-transporte-017",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "I need a taxi, please."
+    },
+    {
+      "id": "1000-a1-transporte-018",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "The bus is full."
+    },
+    {
+      "id": "1000-a1-transporte-019",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "We're walking to the beach."
+    },
+    {
+      "id": "1000-a1-transporte-020",
+      "level": "A1",
+      "topic": "transporte",
+      "target": "The station is there on the right."
+    },
+    {
+      "id": "1000-a1-restaurante-001",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "A table for four, please."
+    },
+    {
+      "id": "1000-a1-restaurante-002",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "A beer and an orange juice."
+    },
+    {
+      "id": "1000-a1-restaurante-003",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Could you bring the menu?"
+    },
+    {
+      "id": "1000-a1-restaurante-004",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "A bottle of water, please."
+    },
+    {
+      "id": "1000-a1-restaurante-005",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "I don't eat meat."
+    },
+    {
+      "id": "1000-a1-restaurante-006",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "The fish is very good."
+    },
+    {
+      "id": "1000-a1-restaurante-007",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "I have a shellfish allergy."
+    },
+    {
+      "id": "1000-a1-restaurante-008",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "We'd like dessert now."
+    },
+    {
+      "id": "1000-a1-restaurante-009",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "More bread, please."
+    },
+    {
+      "id": "1000-a1-restaurante-010",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Do you take cards?"
+    },
+    {
+      "id": "1000-a1-restaurante-011",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "The restaurant opens at eight."
+    },
+    {
+      "id": "1000-a1-restaurante-012",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "A glass of red wine, please."
+    },
+    {
+      "id": "1000-a1-restaurante-013",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "The soup is cold."
+    },
+    {
+      "id": "1000-a1-restaurante-014",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "What's the dish of the day?"
+    },
+    {
+      "id": "1000-a1-restaurante-015",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "I'm very hungry."
+    },
+    {
+      "id": "1000-a1-restaurante-016",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Everything was great."
+    },
+    {
+      "id": "1000-a1-restaurante-017",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "I'll have the same, please."
+    },
+    {
+      "id": "1000-a1-restaurante-018",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "A coffee without sugar, please."
+    },
+    {
+      "id": "1000-a1-restaurante-019",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "The kitchen closes at eleven."
+    },
+    {
+      "id": "1000-a1-restaurante-020",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Is there a free table?"
+    },
+    {
+      "id": "1000-a1-turismo-001",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "Where's the tourist office?"
+    },
+    {
+      "id": "1000-a1-turismo-002",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "The cathedral opens at nine."
+    },
+    {
+      "id": "1000-a1-turismo-003",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "How much is the entrance fee?"
+    },
+    {
+      "id": "1000-a1-turismo-004",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "Two tickets for the museum, please."
+    },
+    {
+      "id": "1000-a1-turismo-005",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "The church is very old."
+    },
+    {
+      "id": "1000-a1-turismo-006",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "Can we take photos here?"
+    },
+    {
+      "id": "1000-a1-turismo-007",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "We want to visit the castle."
+    },
+    {
+      "id": "1000-a1-turismo-008",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "The guided tour starts at two."
+    },
+    {
+      "id": "1000-a1-turismo-009",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "The viewpoint has a lovely view."
+    },
+    {
+      "id": "1000-a1-turismo-010",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "The museum is closed on Mondays."
+    },
+    {
+      "id": "1000-a1-turismo-011",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "Is there a student discount?"
+    },
+    {
+      "id": "1000-a1-turismo-012",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "I really like this square."
+    },
+    {
+      "id": "1000-a1-turismo-013",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "The bridge is very famous."
+    },
+    {
+      "id": "1000-a1-turismo-014",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "We want to see the sunset."
+    },
+    {
+      "id": "1000-a1-turismo-015",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "The guide speaks very fast."
+    },
+    {
+      "id": "1000-a1-turismo-016",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "The old town is very pretty."
+    },
+    {
+      "id": "1000-a1-turismo-017",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "Where can we buy postcards?"
+    },
+    {
+      "id": "1000-a1-turismo-018",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "The garden is big and green."
+    },
+    {
+      "id": "1000-a1-turismo-019",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "Today we're visiting the market."
+    },
+    {
+      "id": "1000-a1-turismo-020",
+      "level": "A1",
+      "topic": "turismo",
+      "target": "Entry is free on Sundays."
+    },
+    {
+      "id": "1000-a2-aeropuerto-001",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "Where's the check-in desk?"
+    },
+    {
+      "id": "1000-a2-aeropuerto-002",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "I have to check in this suitcase."
+    },
+    {
+      "id": "1000-a2-aeropuerto-003",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "Hand luggage can't weigh more than ten kilos."
+    },
+    {
+      "id": "1000-a2-aeropuerto-004",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "I'd prefer a window seat."
+    },
+    {
+      "id": "1000-a2-aeropuerto-005",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "Boarding starts at half past six."
+    },
+    {
+      "id": "1000-a2-aeropuerto-006",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "Which gate is it?"
+    },
+    {
+      "id": "1000-a2-aeropuerto-007",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "We took the liquids out of the bag."
+    },
+    {
+      "id": "1000-a2-aeropuerto-008",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "My boarding pass is on my phone."
+    },
+    {
+      "id": "1000-a2-aeropuerto-009",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "My suitcase didn't come out on the carousel."
+    },
+    {
+      "id": "1000-a2-aeropuerto-010",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "Is the flight to Madrid on time?"
+    },
+    {
+      "id": "1000-a2-aeropuerto-011",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "We have a stopover in Frankfurt."
+    },
+    {
+      "id": "1000-a2-aeropuerto-012",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "We got through passport control very quickly."
+    },
+    {
+      "id": "1000-a2-aeropuerto-013",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "I had to pay for the extra bag."
+    },
+    {
+      "id": "1000-a2-aeropuerto-014",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "The plane was full."
+    },
+    {
+      "id": "1000-a2-aeropuerto-015",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "We ate something before boarding."
+    },
+    {
+      "id": "1000-a2-aeropuerto-016",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "The flight attendant brought us water."
+    },
+    {
+      "id": "1000-a2-aeropuerto-017",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "Please fasten your seat belts."
+    },
+    {
+      "id": "1000-a2-aeropuerto-018",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "The flight takes three hours."
+    },
+    {
+      "id": "1000-a2-aeropuerto-019",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "Where do you get the bus into town?"
+    },
+    {
+      "id": "1000-a2-aeropuerto-020",
+      "level": "A2",
+      "topic": "aeropuerto",
+      "target": "We missed the flight by five minutes."
+    },
+    {
+      "id": "1000-a2-hoteles-001",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "We booked the room online."
+    },
+    {
+      "id": "1000-a2-hoteles-002",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "The room wasn't ready when we arrived."
+    },
+    {
+      "id": "1000-a2-hoteles-003",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "Can you keep our bags until the afternoon?"
+    },
+    {
+      "id": "1000-a2-hoteles-004",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "The room next door was very noisy."
+    },
+    {
+      "id": "1000-a2-hoteles-005",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "We stayed in a flat near the river."
+    },
+    {
+      "id": "1000-a2-hoteles-006",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "Breakfast was included in the price."
+    },
+    {
+      "id": "1000-a2-hoteles-007",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "Is there a hairdryer in the room?"
+    },
+    {
+      "id": "1000-a2-hoteles-008",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "There's no hot water in the shower."
+    },
+    {
+      "id": "1000-a2-hoteles-009",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "We asked for an extra pillow."
+    },
+    {
+      "id": "1000-a2-hoteles-010",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "The hotel is ten minutes from the beach."
+    },
+    {
+      "id": "1000-a2-hoteles-011",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "The room is cleaned every day."
+    },
+    {
+      "id": "1000-a2-hoteles-012",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "We'd like to stay one more night."
+    },
+    {
+      "id": "1000-a2-hoteles-013",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "The room smelled of smoke."
+    },
+    {
+      "id": "1000-a2-hoteles-014",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "The pool closes at eight in the evening."
+    },
+    {
+      "id": "1000-a2-hoteles-015",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "Does the price include the tourist tax?"
+    },
+    {
+      "id": "1000-a2-hoteles-016",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "We found a cheap hostel in the centre."
+    },
+    {
+      "id": "1000-a2-hoteles-017",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "The safe in the room is locked."
+    },
+    {
+      "id": "1000-a2-hoteles-018",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "The bed was very comfortable."
+    },
+    {
+      "id": "1000-a2-hoteles-019",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "Could you call us a taxi?"
+    },
+    {
+      "id": "1000-a2-hoteles-020",
+      "level": "A2",
+      "topic": "hoteles",
+      "target": "We left the hotel before eleven."
+    },
+    {
+      "id": "1000-a2-transporte-001",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "We missed the last bus."
+    },
+    {
+      "id": "1000-a2-transporte-002",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "You have to validate the ticket before getting on."
+    },
+    {
+      "id": "1000-a2-transporte-003",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "We hired a car at the airport."
+    },
+    {
+      "id": "1000-a2-transporte-004",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "The train stopped halfway."
+    },
+    {
+      "id": "1000-a2-transporte-005",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "How long does the train journey take?"
+    },
+    {
+      "id": "1000-a2-transporte-006",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "You have to change lines at the next station."
+    },
+    {
+      "id": "1000-a2-transporte-007",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "The taxi driver didn't know the way."
+    },
+    {
+      "id": "1000-a2-transporte-008",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "We bought a three-day pass."
+    },
+    {
+      "id": "1000-a2-transporte-009",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "The ferry to the island leaves every hour."
+    },
+    {
+      "id": "1000-a2-transporte-010",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "There's a lot of traffic on the motorway."
+    },
+    {
+      "id": "1000-a2-transporte-011",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "Where can I park the car?"
+    },
+    {
+      "id": "1000-a2-transporte-012",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "Tram twenty-eight goes past the castle."
+    },
+    {
+      "id": "1000-a2-transporte-013",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "We travelled at night to save time."
+    },
+    {
+      "id": "1000-a2-transporte-014",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "The train ticket is cheaper online."
+    },
+    {
+      "id": "1000-a2-transporte-015",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "We need to get petrol."
+    },
+    {
+      "id": "1000-a2-transporte-016",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "The petrol station is twenty kilometres away."
+    },
+    {
+      "id": "1000-a2-transporte-017",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "The night bus comes at one."
+    },
+    {
+      "id": "1000-a2-transporte-018",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "The dining car is at the back of the train."
+    },
+    {
+      "id": "1000-a2-transporte-019",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "We left a bag in the taxi."
+    },
+    {
+      "id": "1000-a2-transporte-020",
+      "level": "A2",
+      "topic": "transporte",
+      "target": "The bus journey was very tiring."
+    },
+    {
+      "id": "1000-a2-turismo-001",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "We went on a guided tour of the old town."
+    },
+    {
+      "id": "1000-a2-turismo-002",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "The museum was full of tourists."
+    },
+    {
+      "id": "1000-a2-turismo-003",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "We climbed the tower and saw the whole city."
+    },
+    {
+      "id": "1000-a2-turismo-004",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "You need to book your ticket in advance."
+    },
+    {
+      "id": "1000-a2-turismo-005",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "We went on a trip to the mountains."
+    },
+    {
+      "id": "1000-a2-turismo-006",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "We took lots of photos in the garden."
+    },
+    {
+      "id": "1000-a2-turismo-007",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "The palace was built in the eighteenth century."
+    },
+    {
+      "id": "1000-a2-turismo-008",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "The queue for the cathedral was huge."
+    },
+    {
+      "id": "1000-a2-turismo-009",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "Can you recommend a traditional restaurant?"
+    },
+    {
+      "id": "1000-a2-turismo-010",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "We walked along the seafront in the early evening."
+    },
+    {
+      "id": "1000-a2-turismo-011",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "The ticket includes entry to three museums."
+    },
+    {
+      "id": "1000-a2-turismo-012",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "We saw a fado show."
+    },
+    {
+      "id": "1000-a2-turismo-013",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "The tour takes about an hour."
+    },
+    {
+      "id": "1000-a2-turismo-014",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "The audio guide is included in the price."
+    },
+    {
+      "id": "1000-a2-turismo-015",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "This neighbourhood is known for its tiles."
+    },
+    {
+      "id": "1000-a2-turismo-016",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "Yesterday we went to a very quiet beach."
+    },
+    {
+      "id": "1000-a2-turismo-017",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "The palace gardens were closed."
+    },
+    {
+      "id": "1000-a2-turismo-018",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "We want to take a boat trip on the river."
+    },
+    {
+      "id": "1000-a2-turismo-019",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "The historic centre is a World Heritage Site."
+    },
+    {
+      "id": "1000-a2-turismo-020",
+      "level": "A2",
+      "topic": "turismo",
+      "target": "We haven't visited the monastery yet."
+    },
+    {
+      "id": "1000-a2-compras-001",
+      "level": "A2",
+      "topic": "compras",
+      "target": "We bought souvenirs for the family."
+    },
+    {
+      "id": "1000-a2-compras-002",
+      "level": "A2",
+      "topic": "compras",
+      "target": "How much are these magnets?"
+    },
+    {
+      "id": "1000-a2-compras-003",
+      "level": "A2",
+      "topic": "compras",
+      "target": "Could you give me a discount?"
+    },
+    {
+      "id": "1000-a2-compras-004",
+      "level": "A2",
+      "topic": "compras",
+      "target": "The street market is on Saturdays."
+    },
+    {
+      "id": "1000-a2-compras-005",
+      "level": "A2",
+      "topic": "compras",
+      "target": "This wine is from the region."
+    },
+    {
+      "id": "1000-a2-compras-006",
+      "level": "A2",
+      "topic": "compras",
+      "target": "Could you gift-wrap it?"
+    },
+    {
+      "id": "1000-a2-compras-007",
+      "level": "A2",
+      "topic": "compras",
+      "target": "The souvenir shops are very expensive."
+    },
+    {
+      "id": "1000-a2-compras-008",
+      "level": "A2",
+      "topic": "compras",
+      "target": "We bought olive oil and cheese at the market."
+    },
+    {
+      "id": "1000-a2-compras-009",
+      "level": "A2",
+      "topic": "compras",
+      "target": "This plate is hand-painted."
+    },
+    {
+      "id": "1000-a2-compras-010",
+      "level": "A2",
+      "topic": "compras",
+      "target": "Can I get a VAT refund?"
+    },
+    {
+      "id": "1000-a2-compras-011",
+      "level": "A2",
+      "topic": "compras",
+      "target": "The shop closes at lunchtime."
+    },
+    {
+      "id": "1000-a2-compras-012",
+      "level": "A2",
+      "topic": "compras",
+      "target": "Nothing else fits in the suitcase."
+    },
+    {
+      "id": "1000-a2-compras-013",
+      "level": "A2",
+      "topic": "compras",
+      "target": "We spent too much money on presents."
+    },
+    {
+      "id": "1000-a2-compras-014",
+      "level": "A2",
+      "topic": "compras",
+      "target": "This jumper is made of local wool."
+    },
+    {
+      "id": "1000-a2-compras-015",
+      "level": "A2",
+      "topic": "compras",
+      "target": "Do you have this postcard in another size?"
+    },
+    {
+      "id": "1000-a2-compras-016",
+      "level": "A2",
+      "topic": "compras",
+      "target": "The local crafts are very beautiful."
+    },
+    {
+      "id": "1000-a2-compras-017",
+      "level": "A2",
+      "topic": "compras",
+      "target": "We paid cash because they didn't take cards."
+    },
+    {
+      "id": "1000-a2-compras-018",
+      "level": "A2",
+      "topic": "compras",
+      "target": "This hat is perfect for the beach."
+    },
+    {
+      "id": "1000-a2-compras-019",
+      "level": "A2",
+      "topic": "compras",
+      "target": "Where is there a cash machine?"
+    },
+    {
+      "id": "1000-a2-compras-020",
+      "level": "A2",
+      "topic": "compras",
+      "target": "Prices here are lower than in the centre."
+    },
+    {
+      "id": "1000-b1-viajes-001",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "If we had more days, we'd also visit the Alentejo."
+    },
+    {
+      "id": "1000-b1-viajes-002",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "We planned the trip three months in advance."
+    },
+    {
+      "id": "1000-b1-viajes-003",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "Travelling alone teaches you a lot."
+    },
+    {
+      "id": "1000-b1-viajes-004",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "Since we moved, we travel much less."
+    },
+    {
+      "id": "1000-b1-viajes-005",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "The itinerary changed because of the rain."
+    },
+    {
+      "id": "1000-b1-viajes-006",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "We walked the Camino de Santiago last year."
+    },
+    {
+      "id": "1000-b1-viajes-007",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "The best part of the trip was meeting local people."
+    },
+    {
+      "id": "1000-b1-viajes-008",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "Before setting off, it's a good idea to check the forecast."
+    },
+    {
+      "id": "1000-b1-viajes-009",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "We were thinking of going to the Azores in May."
+    },
+    {
+      "id": "1000-b1-viajes-010",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "As soon as we arrived, we went for a walk round the town."
+    },
+    {
+      "id": "1000-b1-viajes-011",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "Travelling by train is slower, but much more pleasant."
+    },
+    {
+      "id": "1000-b1-viajes-012",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "We brought too many clothes and hardly wore them."
+    },
+    {
+      "id": "1000-b1-viajes-013",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "If the weather's good, we'll go to the mountains tomorrow."
+    },
+    {
+      "id": "1000-b1-viajes-014",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "We've already been to Lisbon three times."
+    },
+    {
+      "id": "1000-b1-viajes-015",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "This year we want a quieter trip."
+    },
+    {
+      "id": "1000-b1-viajes-016",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "We ended up spending twice our budget."
+    },
+    {
+      "id": "1000-b1-viajes-017",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "It's the first time we've travelled without the children."
+    },
+    {
+      "id": "1000-b1-viajes-018",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "On the next trip we'll take fewer things."
+    },
+    {
+      "id": "1000-b1-viajes-019",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "Our friends recommended this village to us."
+    },
+    {
+      "id": "1000-b1-viajes-020",
+      "level": "B1",
+      "topic": "viajes",
+      "target": "We stopped halfway for lunch."
+    },
+    {
+      "id": "1000-b1-aeropuerto-001",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "They told us the flight had been cancelled."
+    },
+    {
+      "id": "1000-b1-aeropuerto-002",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "The airline gave us a voucher for dinner."
+    },
+    {
+      "id": "1000-b1-aeropuerto-003",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "We had to run to catch our connection."
+    },
+    {
+      "id": "1000-b1-aeropuerto-004",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "The security officer asked me to open my backpack."
+    },
+    {
+      "id": "1000-b1-aeropuerto-005",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "You have to take your laptop out of the bag."
+    },
+    {
+      "id": "1000-b1-aeropuerto-006",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "When we landed, it was already raining."
+    },
+    {
+      "id": "1000-b1-aeropuerto-007",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "We checked in the day before to choose our seats."
+    },
+    {
+      "id": "1000-b1-aeropuerto-008",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "There was a lot of turbulence during the flight."
+    },
+    {
+      "id": "1000-b1-aeropuerto-009",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "The flight was diverted to another airport."
+    },
+    {
+      "id": "1000-b1-aeropuerto-010",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "Nobody explained the reason for the delay."
+    },
+    {
+      "id": "1000-b1-aeropuerto-011",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "Low-cost flights charge extra for everything."
+    },
+    {
+      "id": "1000-b1-aeropuerto-012",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "They lost our suitcase and only delivered it two days later."
+    },
+    {
+      "id": "1000-b1-aeropuerto-013",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "The security queue wasn't moving."
+    },
+    {
+      "id": "1000-b1-aeropuerto-014",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "We asked for seats with more legroom."
+    },
+    {
+      "id": "1000-b1-aeropuerto-015",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "The pilot announced that we'd land early."
+    },
+    {
+      "id": "1000-b1-aeropuerto-016",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "We waited over half an hour for our suitcase."
+    },
+    {
+      "id": "1000-b1-aeropuerto-017",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "They don't let water bottles through security."
+    },
+    {
+      "id": "1000-b1-aeropuerto-018",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "The airport is huge and we nearly got lost."
+    },
+    {
+      "id": "1000-b1-aeropuerto-019",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "We slept at the airport because the first flight was at six."
+    },
+    {
+      "id": "1000-b1-aeropuerto-020",
+      "level": "B1",
+      "topic": "aeropuerto",
+      "target": "The gate changed at the last minute."
+    },
+    {
+      "id": "1000-b1-hoteles-001",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "The hotel didn't look like the photos on the website."
+    },
+    {
+      "id": "1000-b1-hoteles-002",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "We prefer small guesthouses to big hotels."
+    },
+    {
+      "id": "1000-b1-hoteles-003",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "We asked for a quieter room, away from the lift."
+    },
+    {
+      "id": "1000-b1-hoteles-004",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "The owner left the key for us in a box."
+    },
+    {
+      "id": "1000-b1-hoteles-005",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "We read the reviews before booking."
+    },
+    {
+      "id": "1000-b1-hoteles-006",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "The booking could be cancelled free of charge until yesterday."
+    },
+    {
+      "id": "1000-b1-hoteles-007",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "The room had an amazing view of the mountains."
+    },
+    {
+      "id": "1000-b1-hoteles-008",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "There was nobody at reception when we arrived."
+    },
+    {
+      "id": "1000-b1-hoteles-009",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "We shared the kitchen with other guests."
+    },
+    {
+      "id": "1000-b1-hoteles-010",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "Breakfast was good but not very varied."
+    },
+    {
+      "id": "1000-b1-hoteles-011",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "If you pay now, the price is lower."
+    },
+    {
+      "id": "1000-b1-hoteles-012",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "They told us there were no rooms available."
+    },
+    {
+      "id": "1000-b1-hoteles-013",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "The heating in the room wasn't working properly."
+    },
+    {
+      "id": "1000-b1-hoteles-014",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "We stayed on a farm with animals and a pool."
+    },
+    {
+      "id": "1000-b1-hoteles-015",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "The hotel charged us separately for parking."
+    },
+    {
+      "id": "1000-b1-hoteles-016",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "They moved us to a better room at no extra cost."
+    },
+    {
+      "id": "1000-b1-hoteles-017",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "Is it possible to check in early?"
+    },
+    {
+      "id": "1000-b1-hoteles-018",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "We left a good tip for the cleaner."
+    },
+    {
+      "id": "1000-b1-hoteles-019",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "The house was old but very well kept."
+    },
+    {
+      "id": "1000-b1-hoteles-020",
+      "level": "B1",
+      "topic": "hoteles",
+      "target": "They asked for our passports at check-in."
+    },
+    {
+      "id": "1000-b1-imprevistos-001",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "My wallet was stolen on the underground."
+    },
+    {
+      "id": "1000-b1-imprevistos-002",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "We have to report it to the police."
+    },
+    {
+      "id": "1000-b1-imprevistos-003",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "The car broke down in the middle of the road."
+    },
+    {
+      "id": "1000-b1-imprevistos-004",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "Our phone battery died and we had no map."
+    },
+    {
+      "id": "1000-b1-imprevistos-005",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "My son fell ill during the holidays."
+    },
+    {
+      "id": "1000-b1-imprevistos-006",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "We had to find a late-night pharmacy."
+    },
+    {
+      "id": "1000-b1-imprevistos-007",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "There's a train strike tomorrow."
+    },
+    {
+      "id": "1000-b1-imprevistos-008",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "We got a flat tyre on the way to the beach."
+    },
+    {
+      "id": "1000-b1-imprevistos-009",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "The road was closed because of the snow."
+    },
+    {
+      "id": "1000-b1-imprevistos-010",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "We got lost in the mountains and it was already getting dark."
+    },
+    {
+      "id": "1000-b1-imprevistos-011",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "We called the travel insurance."
+    },
+    {
+      "id": "1000-b1-imprevistos-012",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "Someone took our suitcase by mistake."
+    },
+    {
+      "id": "1000-b1-imprevistos-013",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "The door shut and the key was still inside."
+    },
+    {
+      "id": "1000-b1-imprevistos-014",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "The card was declined and we had no cash."
+    },
+    {
+      "id": "1000-b1-imprevistos-015",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "We had to change our plans because of the storm."
+    },
+    {
+      "id": "1000-b1-imprevistos-016",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "A wasp stung me on the arm."
+    },
+    {
+      "id": "1000-b1-imprevistos-017",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "Luckily we brought the power bank."
+    },
+    {
+      "id": "1000-b1-imprevistos-018",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "The restaurant we booked was closed."
+    },
+    {
+      "id": "1000-b1-imprevistos-019",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "We went to A&E because of a fall."
+    },
+    {
+      "id": "1000-b1-imprevistos-020",
+      "level": "B1",
+      "topic": "imprevistos",
+      "target": "We forgot to book and the campsite was full."
+    },
+    {
+      "id": "1000-b1-documentacion-001",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "My passport expires in two months."
+    },
+    {
+      "id": "1000-b1-documentacion-002",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "You don't need a visa for this country."
+    },
+    {
+      "id": "1000-b1-documentacion-003",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "Within the European Union, your ID card is enough."
+    },
+    {
+      "id": "1000-b1-documentacion-004",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "We made copies of all the documents."
+    },
+    {
+      "id": "1000-b1-documentacion-005",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "The visa application took over a month."
+    },
+    {
+      "id": "1000-b1-documentacion-006",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "Don't forget your European health insurance card."
+    },
+    {
+      "id": "1000-b1-documentacion-007",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "Minors need permission from their parents."
+    },
+    {
+      "id": "1000-b1-documentacion-008",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "At the border they asked us for proof of our hotel booking."
+    },
+    {
+      "id": "1000-b1-documentacion-009",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "To hire a car you need your driving licence."
+    },
+    {
+      "id": "1000-b1-documentacion-010",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "We keep our passports in the hotel safe."
+    },
+    {
+      "id": "1000-b1-documentacion-011",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "The officer checked my passport carefully."
+    },
+    {
+      "id": "1000-b1-documentacion-012",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "Travel insurance is compulsory to enter the country."
+    },
+    {
+      "id": "1000-b1-documentacion-013",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "We had to fill in a form before landing."
+    },
+    {
+      "id": "1000-b1-documentacion-014",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "The name on the ticket must match the one on the passport."
+    },
+    {
+      "id": "1000-b1-documentacion-015",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "We renewed our passports before the trip."
+    },
+    {
+      "id": "1000-b1-documentacion-016",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "At customs they asked if we had anything to declare."
+    },
+    {
+      "id": "1000-b1-documentacion-017",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "The visa lets you stay for ninety days."
+    },
+    {
+      "id": "1000-b1-documentacion-018",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "We always carry a digital copy of our passports."
+    },
+    {
+      "id": "1000-b1-documentacion-019",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "Do we need an international driving permit?"
+    },
+    {
+      "id": "1000-b1-documentacion-020",
+      "level": "B1",
+      "topic": "documentacion",
+      "target": "We lost an hour at border control."
+    },
+    {
+      "id": "1000-b2-viajes-001",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "If we'd left earlier, we wouldn't have hit so much traffic."
+    },
+    {
+      "id": "1000-b2-viajes-002",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "However much you plan, something always goes wrong."
+    },
+    {
+      "id": "1000-b2-viajes-003",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "Travelling with children takes far more patience than I'd imagined."
+    },
+    {
+      "id": "1000-b2-viajes-004",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "Even if the flight is dearer, it's worth it for the time you save."
+    },
+    {
+      "id": "1000-b2-viajes-005",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "We'd like to travel round the world before we retire."
+    },
+    {
+      "id": "1000-b2-viajes-006",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "People who travel a lot end up seeing their own customs in perspective."
+    },
+    {
+      "id": "1000-b2-viajes-007",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "I had no idea the island was so big."
+    },
+    {
+      "id": "1000-b2-viajes-008",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "Should the weather get worse, we'll have to postpone the crossing."
+    },
+    {
+      "id": "1000-b2-viajes-009",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "We'd barely reached the hotel when the storm broke."
+    },
+    {
+      "id": "1000-b2-viajes-010",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "What struck me most was how hospitable people were."
+    },
+    {
+      "id": "1000-b2-viajes-011",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "It would have been better to hire a car from the start."
+    },
+    {
+      "id": "1000-b2-viajes-012",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "The further we go, the more we miss home."
+    },
+    {
+      "id": "1000-b2-viajes-013",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "Before booking, it's worth comparing prices on several sites."
+    },
+    {
+      "id": "1000-b2-viajes-014",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "Despite being tired, it was worth getting up early to see the sunrise."
+    },
+    {
+      "id": "1000-b2-viajes-015",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "We were told the journey would take half the time."
+    },
+    {
+      "id": "1000-b2-viajes-016",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "Since I started working remotely, I can travel more often."
+    },
+    {
+      "id": "1000-b2-viajes-017",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "We'd have stayed longer if the hotel had had rooms free."
+    },
+    {
+      "id": "1000-b2-viajes-018",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "It's best to carry cash, as not everywhere takes cards."
+    },
+    {
+      "id": "1000-b2-viajes-019",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "The journey back was much harder going than the way out."
+    },
+    {
+      "id": "1000-b2-viajes-020",
+      "level": "B2",
+      "topic": "viajes",
+      "target": "Although we didn't speak the language, we managed to communicate."
+    },
+    {
+      "id": "1000-b2-reclamaciones-001",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "I'd like to make a formal complaint."
+    },
+    {
+      "id": "1000-b2-reclamaciones-002",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "Under EU rules, we're entitled to compensation."
+    },
+    {
+      "id": "1000-b2-reclamaciones-003",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "The room was nothing like what we'd been promised."
+    },
+    {
+      "id": "1000-b2-reclamaciones-004",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "We demand a full refund of the booking."
+    },
+    {
+      "id": "1000-b2-reclamaciones-005",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "We've sent three emails already and still haven't had a reply."
+    },
+    {
+      "id": "1000-b2-reclamaciones-006",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "Could you give me the complaints form, please?"
+    },
+    {
+      "id": "1000-b2-reclamaciones-007",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "The agency should have warned us about the change of schedule."
+    },
+    {
+      "id": "1000-b2-reclamaciones-008",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "They charged us twice for the same night."
+    },
+    {
+      "id": "1000-b2-reclamaciones-009",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "If they don't solve the problem, we'll leave a bad review."
+    },
+    {
+      "id": "1000-b2-reclamaciones-010",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "The suitcase arrived damaged, with a broken wheel."
+    },
+    {
+      "id": "1000-b2-reclamaciones-011",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "Keep all the receipts to claim the refund."
+    },
+    {
+      "id": "1000-b2-reclamaciones-012",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "They offered us a voucher instead of refunding the money."
+    },
+    {
+      "id": "1000-b2-reclamaciones-013",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "We don't accept this solution because it breaches the contract."
+    },
+    {
+      "id": "1000-b2-reclamaciones-014",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "The listing said the pool was open all year round."
+    },
+    {
+      "id": "1000-b2-reclamaciones-015",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "We asked to speak to the hotel manager."
+    },
+    {
+      "id": "1000-b2-reclamaciones-016",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "The company's reply was completely unsatisfactory."
+    },
+    {
+      "id": "1000-b2-reclamaciones-017",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "We have photos that prove the state of the flat."
+    },
+    {
+      "id": "1000-b2-reclamaciones-018",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "The deadline for complaints is in a week."
+    },
+    {
+      "id": "1000-b2-reclamaciones-019",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "They apologised but didn't compensate us in any way."
+    },
+    {
+      "id": "1000-b2-reclamaciones-020",
+      "level": "B2",
+      "topic": "reclamaciones",
+      "target": "We're going to turn to a consumer association."
+    },
+    {
+      "id": "1000-b2-imprevistos-001",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "If we hadn't taken out insurance, the hospital stay would have cost a fortune."
+    },
+    {
+      "id": "1000-b2-imprevistos-002",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "The flight was cancelled due to a volcanic eruption."
+    },
+    {
+      "id": "1000-b2-imprevistos-003",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "We were stuck on the island for three days because of rough seas."
+    },
+    {
+      "id": "1000-b2-imprevistos-004",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "We had to improvise because the guide didn't turn up."
+    },
+    {
+      "id": "1000-b2-imprevistos-005",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "We very nearly missed the last ferry."
+    },
+    {
+      "id": "1000-b2-imprevistos-006",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "The girl who helped us refused any reward."
+    },
+    {
+      "id": "1000-b2-imprevistos-007",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "As soon as we heard about the strike, we changed our tickets."
+    },
+    {
+      "id": "1000-b2-imprevistos-008",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "The forest fire forced the campsite to be evacuated."
+    },
+    {
+      "id": "1000-b2-imprevistos-009",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "Even though we were robbed, it didn't spoil the trip."
+    },
+    {
+      "id": "1000-b2-imprevistos-010",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "The consulate issued us a temporary passport in two days."
+    },
+    {
+      "id": "1000-b2-imprevistos-011",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "Who'd have thought a simple storm would leave us without power for two days?"
+    },
+    {
+      "id": "1000-b2-imprevistos-012",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "We were lucky the accident wasn't more serious."
+    },
+    {
+      "id": "1000-b2-imprevistos-013",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "The insurer required a translated medical report."
+    },
+    {
+      "id": "1000-b2-imprevistos-014",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "If it hadn't been for the neighbours' help, we'd have slept in the car."
+    },
+    {
+      "id": "1000-b2-imprevistos-015",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "Our connection was cancelled and we had to spend the night in Paris."
+    },
+    {
+      "id": "1000-b2-imprevistos-016",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "The tow truck took four hours to arrive."
+    },
+    {
+      "id": "1000-b2-imprevistos-017",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "If you lose your documents, contact the embassy immediately."
+    },
+    {
+      "id": "1000-b2-imprevistos-018",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "Food poisoning ruined half our holiday."
+    },
+    {
+      "id": "1000-b2-imprevistos-019",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "We'd have avoided a lot of trouble if we'd read the terms."
+    },
+    {
+      "id": "1000-b2-imprevistos-020",
+      "level": "B2",
+      "topic": "imprevistos",
+      "target": "A stranger offered to take us to the nearest village."
+    },
+    {
+      "id": "1000-b2-turismo-001",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "The old town has lost some of its authenticity to mass tourism."
+    },
+    {
+      "id": "1000-b2-turismo-002",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "It's worth hiring a guide who knows the local history well."
+    },
+    {
+      "id": "1000-b2-turismo-003",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "The restoration work stopped us seeing the altarpiece."
+    },
+    {
+      "id": "1000-b2-turismo-004",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "Many visitors just take photos without understanding what they're seeing."
+    },
+    {
+      "id": "1000-b2-turismo-005",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "The museum has been completely refurbished and is now much more interactive."
+    },
+    {
+      "id": "1000-b2-turismo-006",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "We were advised to avoid the busiest times."
+    },
+    {
+      "id": "1000-b2-turismo-007",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "For many people, the food is the main reason for the trip."
+    },
+    {
+      "id": "1000-b2-turismo-008",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "Night tours of the castle sell out weeks in advance."
+    },
+    {
+      "id": "1000-b2-turismo-009",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "However touristy it is, the neighbourhood keeps its charm."
+    },
+    {
+      "id": "1000-b2-turismo-010",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "The temporary exhibition is devoted to maritime expansion."
+    },
+    {
+      "id": "1000-b2-turismo-011",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "We were struck by the number of baroque churches."
+    },
+    {
+      "id": "1000-b2-turismo-012",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "If we have time, we'll also do the wine route."
+    },
+    {
+      "id": "1000-b2-turismo-013",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "The tourist pass is only worth it if you visit lots of monuments."
+    },
+    {
+      "id": "1000-b2-turismo-014",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "The procession draws thousands of people every year."
+    },
+    {
+      "id": "1000-b2-turismo-015",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "We found the show too commercial for our taste."
+    },
+    {
+      "id": "1000-b2-turismo-016",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "It's remarkable how the town has kept its traditions."
+    },
+    {
+      "id": "1000-b2-turismo-017",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "The tour inside the mine isn't advisable for anyone with claustrophobia."
+    },
+    {
+      "id": "1000-b2-turismo-018",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "The guide told us legends you won't find in books."
+    },
+    {
+      "id": "1000-b2-turismo-019",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "It would have been better to visit the monastery in the morning, when it's quieter."
+    },
+    {
+      "id": "1000-b2-turismo-020",
+      "level": "B2",
+      "topic": "turismo",
+      "target": "Many residents rent their homes to tourists and move to the outskirts."
+    },
+    {
+      "id": "1000-b2-transporte-001",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "Night trains are becoming popular again."
+    },
+    {
+      "id": "1000-b2-transporte-002",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "If you're driving on the left, be very careful at roundabouts."
+    },
+    {
+      "id": "1000-b2-transporte-003",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "The toll can only be paid by card."
+    },
+    {
+      "id": "1000-b2-transporte-004",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "The rental company charged us for a scratch that was already there."
+    },
+    {
+      "id": "1000-b2-transporte-005",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "It's a good idea to photograph the car before picking it up."
+    },
+    {
+      "id": "1000-b2-transporte-006",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "Regional trains rarely run on time."
+    },
+    {
+      "id": "1000-b2-transporte-007",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "We shared a car with strangers through an app."
+    },
+    {
+      "id": "1000-b2-transporte-008",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "The mountain road has some very dangerous bends."
+    },
+    {
+      "id": "1000-b2-transporte-009",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "Even though the coach is slower, it's much cheaper."
+    },
+    {
+      "id": "1000-b2-transporte-010",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "The car insurance didn't cover tyre damage."
+    },
+    {
+      "id": "1000-b2-transporte-011",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "We'd have arrived on time if there hadn't been roadworks on the motorway."
+    },
+    {
+      "id": "1000-b2-transporte-012",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "It's compulsory to carry a high-visibility vest in the car."
+    },
+    {
+      "id": "1000-b2-transporte-013",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "Train tickets go up in price as the date gets closer."
+    },
+    {
+      "id": "1000-b2-transporte-014",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "We got a speeding fine without realising."
+    },
+    {
+      "id": "1000-b2-transporte-015",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "The boat crossing was rougher than we'd expected."
+    },
+    {
+      "id": "1000-b2-transporte-016",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "There are areas of the city where only electric cars are allowed."
+    },
+    {
+      "id": "1000-b2-transporte-017",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "The driver refused to stop anywhere but the bus stop."
+    },
+    {
+      "id": "1000-b2-transporte-018",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "We returned the car with a full tank, as they'd asked."
+    },
+    {
+      "id": "1000-b2-transporte-019",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "The satnav sent us down an impossible dirt track."
+    },
+    {
+      "id": "1000-b2-transporte-020",
+      "level": "B2",
+      "topic": "transporte",
+      "target": "Anyone travelling by bike needs to plan the stages carefully."
+    },
+    {
+      "id": "1000-c1-viajes-001",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "Travelling is less about seeing places than unlearning certainties."
+    },
+    {
+      "id": "1000-c1-viajes-002",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "The rush to see everything ends up stopping us from seeing what matters."
+    },
+    {
+      "id": "1000-c1-viajes-003",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "However much research they do, no traveller arrives free of preconceptions."
+    },
+    {
+      "id": "1000-c1-viajes-004",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "Had it not been for the unplanned stopover, we'd never have discovered that city."
+    },
+    {
+      "id": "1000-c1-viajes-005",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "Coming home is often more disconcerting than setting off."
+    },
+    {
+      "id": "1000-c1-viajes-006",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "Travelling slowly has become almost an act of resistance."
+    },
+    {
+      "id": "1000-c1-viajes-007",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "Anyone who has never left home can hardly understand what it is to be a foreigner."
+    },
+    {
+      "id": "1000-c1-viajes-008",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "Social media has turned travel into a showcase of experiences."
+    },
+    {
+      "id": "1000-c1-viajes-009",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "The moment we set foot in the station, we realised nothing was like the guidebooks."
+    },
+    {
+      "id": "1000-c1-viajes-010",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "Some journeys only make sense years after they're over."
+    },
+    {
+      "id": "1000-c1-viajes-011",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "The authenticity we look for is often our own construct."
+    },
+    {
+      "id": "1000-c1-viajes-012",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "We ought to have allowed some leeway for setbacks."
+    },
+    {
+      "id": "1000-c1-viajes-013",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "The landscape was so barren it looked like another planet."
+    },
+    {
+      "id": "1000-c1-viajes-014",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "Far from wearing us out, the trip gave us back the urge to make plans."
+    },
+    {
+      "id": "1000-c1-viajes-015",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "Contrary to popular belief, travelling on the cheap takes a lot of time."
+    },
+    {
+      "id": "1000-c1-viajes-016",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "We'd given up on finding somewhere to stay when a couple took us in."
+    },
+    {
+      "id": "1000-c1-viajes-017",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "Our initial wonder gave way to a certain melancholy."
+    },
+    {
+      "id": "1000-c1-viajes-018",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "Travelling alone forces you to deal with silence."
+    },
+    {
+      "id": "1000-c1-viajes-019",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "Nobody had warned us that the last stretch was impassable in winter."
+    },
+    {
+      "id": "1000-c1-viajes-020",
+      "level": "C1",
+      "topic": "viajes",
+      "target": "Paradoxical as it may seem, it was abroad that we felt at home."
+    },
+    {
+      "id": "1000-c1-reclamaciones-001",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "I am writing to express my deep dissatisfaction with the service provided."
+    },
+    {
+      "id": "1000-c1-reclamaciones-002",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "The clause the company relies on is manifestly unfair."
+    },
+    {
+      "id": "1000-c1-reclamaciones-003",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "Should we receive no reply within fifteen days, we will take legal action."
+    },
+    {
+      "id": "1000-c1-reclamaciones-004",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "The alleged force majeure doesn't apply to a strike by the company's own staff."
+    },
+    {
+      "id": "1000-c1-reclamaciones-005",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "At no point were we informed of our rights as passengers."
+    },
+    {
+      "id": "1000-c1-reclamaciones-006",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "The compensation offered falls far short of the losses we suffered."
+    },
+    {
+      "id": "1000-c1-reclamaciones-007",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "Please find attached copies of the invoices and the boarding pass."
+    },
+    {
+      "id": "1000-c1-reclamaciones-008",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "We regret that your reply was limited to an automated message."
+    },
+    {
+      "id": "1000-c1-reclamaciones-009",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "The company declined all responsibility, which we consider unacceptable."
+    },
+    {
+      "id": "1000-c1-reclamaciones-010",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "We demand a full refund, plus the accommodation costs we had to bear."
+    },
+    {
+      "id": "1000-c1-reclamaciones-011",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "The listing failed to mention that the building work next door went on day and night."
+    },
+    {
+      "id": "1000-c1-reclamaciones-012",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "We reserve the right to lodge a complaint with the regulator."
+    },
+    {
+      "id": "1000-c1-reclamaciones-013",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "It isn't a question of money but of respect for the customer."
+    },
+    {
+      "id": "1000-c1-reclamaciones-014",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "The delay of over five hours entitled us to assistance we never received."
+    },
+    {
+      "id": "1000-c1-reclamaciones-015",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "We request a copy of the call recording."
+    },
+    {
+      "id": "1000-c1-reclamaciones-016",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "The cancellation policy was only changed after we had paid."
+    },
+    {
+      "id": "1000-c1-reclamaciones-017",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "However much you insist, we will not accept a voucher as compensation."
+    },
+    {
+      "id": "1000-c1-reclamaciones-018",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "It would be advisable for the company to review its customer service procedures."
+    },
+    {
+      "id": "1000-c1-reclamaciones-019",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "We were treated with a carelessness that hardly matches the price we paid."
+    },
+    {
+      "id": "1000-c1-reclamaciones-020",
+      "level": "C1",
+      "topic": "reclamaciones",
+      "target": "We look forward to a swift solution that is satisfactory to both parties."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-001",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "Tourist gentrification is pushing residents out of historic centres."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-002",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "Offsetting a flight's emissions doesn't erase its impact."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-003",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "Many green certifications are nothing more than marketing ploys."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-004",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "Tourist pressure drains the islands' water resources in summer."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-005",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "It would be naive to think sustainable tourism alone solves the problem."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-006",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "Cruise ships unload thousands of visitors who spend very little in the city."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-007",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "Rising rents are directly linked to short-term lets."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-008",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "Some villages have come back to life thanks to low-impact tourism."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-009",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "Restricting access to nature parks is unpopular but necessary."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-010",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "The local economy has become dangerously dependent on the seasons."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-011",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "Travelling mindfully means giving up certain comforts."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-012",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "The benefits of tourism rarely reach those who bear the brunt of it."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-013",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "Overcrowding has distorted festivals that used to be purely local affairs."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-014",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "Swapping the plane for the train is the most effective way to cut your carbon footprint."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-015",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "Some people argue for daily visitor quotas, as in Venice."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-016",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "The tourist tax revenue should go back to the residents."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-017",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "Badly managed ecotourism can be as harmful as conventional tourism."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-018",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "Paradoxically, the more famous an unspoilt place becomes, the less unspoilt it is."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-019",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "The depopulation of the interior contrasts with the overcrowded coast."
+    },
+    {
+      "id": "1000-c1-turismo_sostenible-020",
+      "level": "C1",
+      "topic": "turismo_sostenible",
+      "target": "It's up to the authorities to reconcile tourism with the right to housing."
+    },
+    {
+      "id": "1000-c1-cultura-001",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "Culture shock shows itself above all in small everyday gestures."
+    },
+    {
+      "id": "1000-c1-cultura-002",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "What counts as politeness here may be seen as intrusive elsewhere."
+    },
+    {
+      "id": "1000-c1-cultura-003",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "It's wise to find out about local customs before visiting a temple."
+    },
+    {
+      "id": "1000-c1-cultura-004",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "Tipping, compulsory in some countries, can be offensive in others."
+    },
+    {
+      "id": "1000-c1-cultura-005",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "Stereotypes say more about those who repeat them than about others."
+    },
+    {
+      "id": "1000-c1-cultura-006",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "The notion of punctuality varies considerably from one culture to another."
+    },
+    {
+      "id": "1000-c1-cultura-007",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "Sharing a meal with a local family taught us more than any museum."
+    },
+    {
+      "id": "1000-c1-cultura-008",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "Folklore staged for tourists has little to do with living tradition."
+    },
+    {
+      "id": "1000-c1-cultura-009",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "Learning a few local expressions opens doors that money can't."
+    },
+    {
+      "id": "1000-c1-cultura-010",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "It's easy to mistake servility for hospitality when you're paying for it."
+    },
+    {
+      "id": "1000-c1-cultura-011",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "The architecture reflects centuries of coexistence between different cultures."
+    },
+    {
+      "id": "1000-c1-cultura-012",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "Photographing people without asking is disrespectful, to say the least."
+    },
+    {
+      "id": "1000-c1-cultura-013",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "Some rituals only make sense in the light of local history."
+    },
+    {
+      "id": "1000-c1-cultura-014",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "We haggled out of habit, without realising the prices there were fixed."
+    },
+    {
+      "id": "1000-c1-cultura-015",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "Food is perhaps the most accessible gateway to another culture."
+    },
+    {
+      "id": "1000-c1-cultura-016",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "When we come back, we see our own country through different eyes."
+    },
+    {
+      "id": "1000-c1-cultura-017",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "How people greet each other says a lot about social distance in each culture."
+    },
+    {
+      "id": "1000-c1-cultura-018",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "It isn't always easy to tell genuine curiosity from exoticism."
+    },
+    {
+      "id": "1000-c1-cultura-019",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "Silence, which makes people uneasy here, is a sign of respect there."
+    },
+    {
+      "id": "1000-c1-cultura-020",
+      "level": "C1",
+      "topic": "cultura",
+      "target": "Travelling without giving up your habits is really just staying at home."
+    },
+    {
+      "id": "1000-c1-documentacion-001",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "Visa exemption doesn't exempt you from the electronic travel authorisation."
+    },
+    {
+      "id": "1000-c1-documentacion-002",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "Your passport must be valid for at least six months from the date of entry."
+    },
+    {
+      "id": "1000-c1-documentacion-003",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "The Hague apostille removes the need for consular legalisation of documents."
+    },
+    {
+      "id": "1000-c1-documentacion-004",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "Any mismatch between the details on the ticket and the passport can prevent boarding."
+    },
+    {
+      "id": "1000-c1-documentacion-005",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "The application was turned down for lack of proof of sufficient funds."
+    },
+    {
+      "id": "1000-c1-documentacion-006",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "It's worth checking whether your insurance covers repatriation in case of serious illness."
+    },
+    {
+      "id": "1000-c1-documentacion-007",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "Minors travelling without their parents need a notarised declaration."
+    },
+    {
+      "id": "1000-c1-documentacion-008",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "Dual nationality can complicate entry into certain countries."
+    },
+    {
+      "id": "1000-c1-documentacion-009",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "The entry stamp is the only proof of how long you're allowed to stay."
+    },
+    {
+      "id": "1000-c1-documentacion-010",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "Overstaying the permitted period can lead to a re-entry ban."
+    },
+    {
+      "id": "1000-c1-documentacion-011",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "The new rules require biometric registration at the external border."
+    },
+    {
+      "id": "1000-c1-documentacion-012",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "It's advisable to keep certified copies somewhere other than the originals."
+    },
+    {
+      "id": "1000-c1-documentacion-013",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "Without the vaccination certificate, the authorities could have refused us entry."
+    },
+    {
+      "id": "1000-c1-documentacion-014",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "A foreign driving licence is only valid for the first few months of residence."
+    },
+    {
+      "id": "1000-c1-documentacion-015",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "The work visa depends on a formal job offer."
+    },
+    {
+      "id": "1000-c1-documentacion-016",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "Declaring amounts above the limit avoids trouble at customs."
+    },
+    {
+      "id": "1000-c1-documentacion-017",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "Renewing a passport urgently carries a considerably higher fee."
+    },
+    {
+      "id": "1000-c1-documentacion-018",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "The embassy only sees people by appointment."
+    },
+    {
+      "id": "1000-c1-documentacion-019",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "Although the border was open, checks had been stepped up."
+    },
+    {
+      "id": "1000-c1-documentacion-020",
+      "level": "C1",
+      "topic": "documentacion",
+      "target": "Consular red tape can turn a simple trip into an odyssey."
+    }
+  ]
+}

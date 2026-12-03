@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pack_travel_name">Viajes</string>
+    <string name="pack_travel_description">Frases para cada momento del viaje: transporte, alojamiento, visitas, imprevistos y reclamaciones.</string>
+</resources>

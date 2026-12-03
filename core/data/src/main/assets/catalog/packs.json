@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": "travel",
+    "blocks": [
+      "1000"
+    ],
+    "productId": "pack_travel",
+    "nameKey": "pack_travel_name",
+    "descriptionKey": "pack_travel_description",
+    "sampleIds": [
+      "1000-a1-viajes-001",
+      "1000-a1-restaurante-001",
+      "1000-a2-aeropuerto-001",
+      "1000-a2-turismo-001",
+      "1000-b1-hoteles-001",
+      "1000-b1-imprevistos-001",
+      "1000-b2-reclamaciones-001",
+      "1000-b2-transporte-001",
+      "1000-c1-viajes-001",
+      "1000-c1-cultura-001"
+    ]
+  }
+]

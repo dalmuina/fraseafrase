@@ -27,7 +27,7 @@ import com.dalmuina.fraseafrase.feature.store.R as StoreR
 
 /**
  * Navigation between Settings and the pack store (specs `pack-store` and `settings-screen`), on the real debug graph:
- * the registry holds the `debug` pack and purchases are simulated.
+ * the registry holds the `travel` and `debug` packs and purchases are simulated.
  */
 @HiltAndroidTest
 class StoreNavigationTest {

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pack_travel_name">Reisen</string>
+    <string name="pack_travel_description">Sätze für jede Etappe der Reise: Verkehrsmittel, Unterkunft, Besichtigungen, Zwischenfälle und Beschwerden.</string>
+</resources>
