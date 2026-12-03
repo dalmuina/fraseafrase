@@ -555,7 +555,7 @@ En una frase destino cuyo `id` no figura en el fichero de ids publicados de su (
 - **WHEN** se ejecuta el test de contrato de la etiqueta de nacimiento en cada documento
 - **THEN** ninguna comprobación devuelve ids
 
-### Requirement: Registro de paquetes
+### Requirement: Registro de paquetes y contenido del de publicación
 
 El catálogo MUST incluir un registro ordenado de paquetes, cada uno con id, bloques, `productId`, clave de nombre y
 clave de descripción, todos no vacíos. Un registro de depuración, si existe, MUST añadirse detrás del principal. Un
@@ -600,11 +600,11 @@ registro ilegible MUST tratarse como vacío, sin error, y la base MUST cargarse 
 - **THEN** se devuelven las frases de la base, y la consulta de `pt-PT` con origen `es-ES` devuelve solo las frases de la
   base
 
-#### Scenario: El registro empaquetado de la app está vacío
+#### Scenario: El registro de publicación contiene el paquete Viajes
 
 - **GIVEN** los assets de catálogo empaquetados con la app en la build de publicación
 - **WHEN** se lee el registro de paquetes
-- **THEN** es una lista vacía
+- **THEN** contiene exactamente un paquete, de id `travel`, con los bloques `["1000"]` y el `productId` `pack_travel`
 
 ### Requirement: Contrato del registro de paquetes
 
