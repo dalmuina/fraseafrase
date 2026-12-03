@@ -1,6 +1,8 @@
 package com.dalmuina.fraseafrase.core.data.catalog
 
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
+import java.text.Normalizer
+import java.util.Locale
 
 /** The only block the base catalog may use. */
 internal const val BASE_BLOCK = "0000"
@@ -39,6 +41,9 @@ enum class SampleViolationReason { LEVEL_COUNT, FOREIGN_BLOCK, MISSING_IN_LOCALE
 /** A text key of a pack that [locale] does not declare. */
 data class TextKeyViolation(val packId: String, val key: String, val locale: String)
 
+/** Ids of the phrases of [locale] that share the normalized [text], in order of appearance. */
+data class DuplicateTextViolation(val locale: String, val text: String, val ids: List<String>)
+
 /**
  * Reglas de los ids del catálogo. Permanencia (ADR-0013): un id publicado no se retira ni cambia de posición, y las
  * frases nuevas van al final. Formato (ADR-0029): `<bloque>-<nivel>-<tema>-<nnn>`, con el bloque y el tema registrados.
@@ -47,6 +52,10 @@ data class TextKeyViolation(val packId: String, val key: String, val locale: Str
 object CatalogContract {
 
     private val idFormat = Regex("^([0-9]{4})-(a1|a2|b1|b2|c1)-([a-z]+(?:_[a-z]+)*)-(?!000)([0-9]{3})$")
+    private val punctuation = Regex("\\p{P}")
+
+    /** `\p{Z}` adds the no-break space, which `\s` does not match. */
+    private val spaces = Regex("[\\s\\p{Z}]+")
 
     /** Ids que no cumplen el formato o usan un bloque o un tema sin registrar, con el primer motivo encontrado. */
     fun idFormatViolations(ids: List<String>, blocks: Set<String>, topics: Set<String>): List<IdViolation> =
@@ -206,6 +215,23 @@ object CatalogContract {
                 .map { TextKeyViolation(pack.id, it, locale) }
         }
     }
+
+    /** Texts used by more than one phrase of the same language, across all sources. */
+    internal fun duplicateTextViolations(documents: List<CatalogTreeDocument>): List<DuplicateTextViolation> =
+        documents.groupBy { it.locale }.flatMap { (locale, localeDocuments) ->
+            localeDocuments.flatMap { it.phrases() }
+                .groupBy({ normalizedText(it.target) }, { it.id.value })
+                .filterValues { it.size > 1 }
+                .map { (text, ids) -> DuplicateTextViolation(locale, text, ids) }
+        }
+
+    /** NFC, lowercase, without punctuation and with single spaces. Diacritics are kept on purpose. */
+    internal fun normalizedText(text: String): String =
+        Normalizer.normalize(text, Normalizer.Form.NFC)
+            .lowercase(Locale.ROOT)
+            .replace(punctuation, "")
+            .replace(spaces, " ")
+            .trim()
 
     private fun blockOf(id: String) = id.substringBefore('-')
 

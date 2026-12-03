@@ -24,7 +24,7 @@
       "id": "9000-a1-casa-001",
       "level": "A1",
       "topic": "casa",
-      "target": "Mi casa es pequeña."
+      "target": "La cocina de mi casa es azul."
     },
     {
       "id": "9000-a1-colores-001",
@@ -42,7 +42,7 @@
       "id": "9000-a2-compras-001",
       "level": "A2",
       "topic": "compras",
-      "target": "¿Puedo pagar con tarjeta?"
+      "target": "¿Puedo pagar la mitad en efectivo?"
     },
     {
       "id": "9000-a2-transporte-001",

@@ -531,6 +531,153 @@ class CatalogContractTest {
         )
     }
 
+    // Scenario: Textos distintos cumplen el contrato (spec: phrase-catalog)
+    @Test
+    fun `given two different texts when checking duplicate texts then there are no violations`() {
+        // Given
+        val documents = listOf(
+            textDocument("pt-PT", "0000-a1-saludos-001" to "Bom dia.", "0000-a1-saludos-002" to "Boa tarde."),
+        )
+
+        // When / Then
+        CatalogContract.duplicateTextViolations(documents).shouldBeEmpty()
+    }
+
+    // Scenario: Un texto repetido dentro de un documento incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a text repeated in a document when checking duplicate texts then both ids are reported`() {
+        // Given
+        val documents = listOf(
+            textDocument("pt-PT", "0000-a1-saludos-001" to "Bom dia.", "0000-a1-saludos-002" to "Bom dia."),
+        )
+
+        // When
+        val violations = CatalogContract.duplicateTextViolations(documents)
+
+        // Then
+        violations shouldContainExactly listOf(
+            DuplicateTextViolation("pt-PT", "bom dia", listOf("0000-a1-saludos-001", "0000-a1-saludos-002")),
+        )
+    }
+
+    // Scenario: Un texto repetido entre la base y un paquete incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a text repeated in base and pack when checking duplicate texts then both ids are reported`() {
+        // Given
+        val documents = listOf(
+            textDocument("pt-PT", "0000-a1-saludos-001" to "Bom dia."),
+            textDocument("pt-PT", "1000-a1-viajes-001" to "Bom dia.", source = "travel"),
+        )
+
+        // When
+        val violations = CatalogContract.duplicateTextViolations(documents)
+
+        // Then
+        violations.map { it.locale to it.ids } shouldContainExactly
+            listOf("pt-PT" to listOf("0000-a1-saludos-001", "1000-a1-viajes-001"))
+    }
+
+    // Scenario: Un texto repetido entre dos paquetes incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a text repeated in two packs when checking duplicate texts then both ids are reported`() {
+        // Given
+        val documents = listOf(
+            textDocument("pt-PT", "1000-a1-viajes-001" to "Bom dia.", source = "p1"),
+            textDocument("pt-PT", "2000-a1-viajes-001" to "Bom dia.", source = "p2"),
+        )
+
+        // When
+        val violations = CatalogContract.duplicateTextViolations(documents)
+
+        // Then
+        violations.map { it.locale to it.ids } shouldContainExactly
+            listOf("pt-PT" to listOf("1000-a1-viajes-001", "2000-a1-viajes-001"))
+    }
+
+    // Scenario: El mismo texto en dos idiomas no incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given the same text in two languages when checking duplicate texts then there are no violations`() {
+        // Given
+        val documents = listOf(
+            textDocument("it-IT", "0000-a1-saludos-001" to "Ciao."),
+            textDocument("pt-PT", "0000-a1-saludos-001" to "Ciao."),
+        )
+
+        // When / Then
+        CatalogContract.duplicateTextViolations(documents).shouldBeEmpty()
+    }
+
+    // Scenario: Mayúsculas, puntuación y espacios no distinguen dos textos (spec: phrase-catalog)
+    @Test
+    fun `given texts differing in case punctuation and spaces when checking duplicate texts then they are reported`() {
+        // Given
+        val documents = listOf(
+            textDocument(
+                "es-ES",
+                "0000-a2-compras-001" to "¿Puedo pagar con tarjeta?",
+                "0000-a2-compras-002" to "  puedo PAGAR   con tarjeta. ",
+            ),
+        )
+
+        // When
+        val violations = CatalogContract.duplicateTextViolations(documents)
+
+        // Then
+        violations shouldContainExactly listOf(
+            DuplicateTextViolation(
+                "es-ES",
+                "puedo pagar con tarjeta",
+                listOf("0000-a2-compras-001", "0000-a2-compras-002"),
+            ),
+        )
+    }
+
+    // Scenario: Mayúsculas, puntuación y espacios no distinguen dos textos (spec: phrase-catalog), no-break space
+    @Test
+    fun `given texts differing in a no break space when checking duplicate texts then they are reported`() {
+        // Given
+        val documents = listOf(
+            textDocument("fr-FR", "0000-a1-saludos-001" to "Ça va\u00A0?", "0000-a1-saludos-002" to "Ça va ?"),
+        )
+
+        // When
+        val violations = CatalogContract.duplicateTextViolations(documents)
+
+        // Then
+        violations shouldContainExactly listOf(
+            DuplicateTextViolation("fr-FR", "ça va", listOf("0000-a1-saludos-001", "0000-a1-saludos-002")),
+        )
+    }
+
+    // Requirement: Normalización del texto en el contrato de textos únicos (spec: phrase-catalog), NFC form
+    @Test
+    fun `given composed and decomposed accents when checking duplicate texts then they are reported`() {
+        // Given
+        val documents = listOf(
+            textDocument("pt-PT", "0000-a1-saludos-001" to "Está.", "0000-a1-saludos-002" to "Esta\u0301."),
+        )
+
+        // When
+        val violations = CatalogContract.duplicateTextViolations(documents)
+
+        // Then
+        violations shouldContainExactly listOf(
+            DuplicateTextViolation("pt-PT", "está", listOf("0000-a1-saludos-001", "0000-a1-saludos-002")),
+        )
+    }
+
+    // Scenario: Las letras acentuadas sí distinguen dos textos (spec: phrase-catalog)
+    @Test
+    fun `given texts differing in an accent when checking duplicate texts then there are no violations`() {
+        // Given
+        val documents = listOf(
+            textDocument("pt-PT", "0000-a1-saludos-001" to "Está.", "0000-a1-saludos-002" to "Esta."),
+        )
+
+        // When / Then
+        CatalogContract.duplicateTextViolations(documents).shouldBeEmpty()
+    }
+
     private val textLocales = listOf("default", "es", "pt", "fr", "de", "it", "ru")
 
     private val textPack =
@@ -561,6 +708,20 @@ class CatalogContractTest {
 
     private fun sampleDocuments(ids: List<String>) =
         listOf(sampleDocument("pt-PT", ids), sampleDocument("es-ES", ids))
+
+    /** Document of [source] whose phrases take the level and topic written in their id. */
+    private fun textDocument(
+        locale: String,
+        vararg texts: Pair<String, String>,
+        source: String = "base",
+    ): CatalogTreeDocument {
+        val phrases = texts.joinToString { (id, target) ->
+            val (_, level, topic) = id.split('-')
+            """{ "id": "$id", "level": "${level.uppercase()}", "topic": "$topic", "target": "$target" }"""
+        }
+        val text = """{ "schemaVersion": 1, "targetLocale": "$locale", "phrases": [$phrases] }"""
+        return CatalogTreeDocument(source, locale, text)
+    }
 
     private fun pack(id: String, vararg blocks: String, productId: String = "product_$id") =
         PackRegistryEntry(id, blocks.toList(), productId, nameKey = "name", descriptionKey = "description")

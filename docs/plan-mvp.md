@@ -4,8 +4,12 @@ Estado: **borrador** (2026-11-26; replanificado el 2026-11-29). No sustituye a O
 convierte en un cambio con su rama, creada por el usuario desde `develop`.
 
 **Replanificación (2026-11-29).** La primera versión publicada (1.0.0) ya incluye los paquetes de pago y su compra.
-Orden: el trabajo pendiente de la MVP1 que no depende de los paquetes, después la MVP2 (B1–B7) y, para cerrar, A11
-(congelar ids, incluidos los del primer paquete) y A10 (preparar la release). Publicidad fuera de la 1.0.0 (D12).
+Orden: el trabajo pendiente de la MVP1 que no depende de los paquetes, después la MVP2 (B1–B7 y los 9 paquetes
+restantes) y, para cerrar el contenido, A11 (congelar ids de la base y de los 10 paquetes). Publicidad fuera de la
+1.0.0 (D12).
+
+**La release no es un paso de este plan (2026-12-03).** El usuario indica cuándo se prepara y se publica; hasta
+entonces el plan no tiene punto final. Lo que haya que comprobar al publicar está en "Comprobaciones antes de publicar".
 
 ## Principios
 
@@ -35,7 +39,7 @@ En este orden: A1 (resembrado), A2 (ids nuevos) y A3 (versión 1) van seguidos.
 
 **Siguiente (2026-12-02):** A6 y A8 (incluye A9) ya están hechos. De la MVP2, B1a–B1c y B2–B6 están hechos. B6b
 (revisión en dispositivo) está en curso: sus hallazgos están en "Hallazgos de la revisión B6b" y se cierran antes de
-B7. A11 y A10 cierran la versión, después de B7.
+B7. A11 cierra el contenido, después de los 10 paquetes y de la revisión de calidad (C1–C4).
 
 | # | Cambio (rama `1.0.0/…`) | Tipo | Contenido | Hecho cuando |
 |---|---|---|---|---|
@@ -48,8 +52,8 @@ B7. A11 y A10 cierran la versión, después de B7.
 | A7 | `pick-new-phrases-randomly` | — | **Descartado** (2026-11-28), junto con D7 | — |
 | A8 | `localize-interface` | normal | D3. `values/` en inglés (`en-GB`, por defecto) y `values-{es,pt,fr,de,it,ru}`; origen por defecto `en-GB`. Mover a recursos las insignias de `DsLevelBadge`. Rehacer "Te faltan N aciertos…" (hoy en dos trozos) con plurales | Sin textos fijos y sin `MissingTranslation` |
 | A9 | `remove-hardcoded-locales` | — | **Incluido en A8** (2026-11-28) | — |
-| A10 | `prepare-release-1-0` | ligero | **Después de B7 y A11.** Icono de la app (el manifiesto no declara ninguno), `versionName = 1.0.0`, prueba de `release` con R8 en dispositivo. Productos de los paquetes dados de alta en Play Console, testers de licencia y prueba de compra, reembolso y restauración desde la pista interna (Play Billing no se puede probar de verdad fuera de una pista) | APK firmado probado de principio a fin, compra incluida |
-| A11 | `freeze-released-ids` | contenido | **Después de B7.** Antes de congelar los ids del paquete Viajes, revisión lingüística por hablantes nativos de sus 500 frases en los 7 idiomas. En esa revisión, mirar `1000-b2-turismo-012` en de-DE («machen wir auch die Weinstraße» suena poco idiomático). Rellenar los `released-ids-*.txt` de la base y del primer paquete (bloque `1000`). Último cambio de contenido antes de publicar | El contrato protege las 7 × 1000 frases de la base y las del primer paquete |
+| A10 | `prepare-release-1-0` | — | **Fuera del plan** (2026-12-03): la release la inicia el usuario. Sus comprobaciones pasan a "Comprobaciones antes de publicar" | — |
+| A11 | `freeze-released-ids` | contenido | **Después de los 10 paquetes y de C1–C4.** Rellenar los `released-ids-*.txt` de la base y de los 10 paquetes. Con C2 hecho, congelar ya no es irreversible: una frase sobrante se retira sin borrar su id. La revisión nativa completa deja de ser requisito (C4 la sustituye por una muestra). Último cambio de contenido antes de publicar | El contrato protege las frases de la base y de los 10 paquetes |
 
 ### Avisos
 
@@ -59,7 +63,15 @@ B7. A11 y A10 cierran la versión, después de B7.
   origen usa solo el primero. A6 debe decidir si usa también la lista.
 - **A8:** las traducciones de la interfaz necesitan revisión, sobre todo los plurales en ruso.
 
-### Comprobaciones sin código antes de publicar
+### Comprobaciones antes de publicar
+
+Cuando el usuario indique la release (antiguo A10):
+
+- Icono de la app (el manifiesto no declara ninguno), `versionName = 1.0.0` y prueba de `release` con R8 en dispositivo.
+- Productos de los 10 paquetes dados de alta en Play Console, testers de licencia y prueba de compra, reembolso y
+  restauración desde la pista interna (Play Billing no se puede probar de verdad fuera de una pista).
+
+Sin código:
 
 - Revisión lingüística de las traducciones, sobre todo `pt-PT`.
 - Audio en un dispositivo sin voz instalada para el idioma destino (no verificado).
@@ -74,7 +86,9 @@ El bloque del id dice de qué paquete viene una frase; la categoría, de qué tr
 
 ## MVP2: paquetes temáticos de pago (dentro de la 1.0.0)
 
-El primer paquete es **Viajes**; la temática de los siguientes está por decidir.
+La 1.0.0 sale con **10 paquetes** (decidido el 2026-12-03). El primero es **Viajes**; la temática de los otros 9 está
+por decidir. Cada paquete nuevo es un cambio como B7 (500 frases × 7 idiomas, 100 por nivel A1–C1, bloque propio) y
+pasa por C1 y C3 antes de A11.
 
 ### Decisiones de la MVP2
 
@@ -121,6 +135,18 @@ El primer paquete es **Viajes**; la temática de los siguientes está por decidi
 | B6 | `add-pack-indicators` | ligero | Componente `Ds` con color **e** icono o texto (el color solo no basta). Marca "Nueva" a partir de `last_answered_session` vacío |
 | B6b | Revisión previa a B7 | revisión | **Antes de empezar B7 (nota de 2026-12-01).** Revisar el trabajo hecho hasta ahora, recorrer la interfaz en el dispositivo y corregir los elementos manuales que se vean (textos, traducciones, aspecto de la tienda, tema oscuro). No se empiezan los bloques de frases hasta cerrar estos detalles. Lo que salga se clasifica por Tipo (vía rápida, ligero o normal) | Interfaz revisada y detalles corregidos o anotados |
 | B7 | `add-travel-pack` | ligero | **Viajes** (decidido el 2026-12-03). Ligero y no contenido porque cambia el escenario "El registro empaquetado de la app está vacío". 500 frases × 7 idiomas, 100 por nivel A1–C1, en el bloque `1000`, sin duplicados contra la base; revisión lingüística nativa pendiente, antes de A11. Los paquetes son de 500 frases (100 por nivel), no de 1000 |
+
+### Calidad del contenido (decidido el 2026-12-03)
+
+Con unas 6.000 frases × 7 idiomas no es viable revisarlo todo a mano. Los duplicados se detectan con un test; la
+calidad, con una revisión automática cuya memoria vive en el repositorio y una muestra revisada por nativos.
+
+| # | Cambio | Tipo | Contenido |
+|---|---|---|---|
+| C1 | `check-duplicate-phrases` | ligero | **Hecho (2026-12-03).** Test de contrato: ningún texto normalizado se repite dentro de un documento, entre la base y un paquete ni entre paquetes, en los 7 idiomas. Corregir lo que salga en la base y en Viajes. Sustituye al A5 descartado |
+| C2 | ADR y cambio de retirada de frases | normal | ADR que completa ADR-0013: una frase retirada sale de las tandas, conserva su id y no borra el progreso. Hace que congelar ids (A11) no sea irreversible |
+| C3 | `add-content-review-script` | ligero | Script fuera de la app que revisa con la API de Claude (Batch) cada id con sus 7 traducciones: naturalidad, equivalencia, nivel CEFR, casi duplicados. Memoria versionada: guía de estilo por idioma y registro de lo revisado (id + huella) para revisar solo lo nuevo o cambiado. Informe de hallazgos que se aplica como cambio de contenido. Incluye `1000-b2-turismo-012` en de-DE |
+| C4 | Muestra nativa | revisión | Sin código. Un nativo por idioma revisa una muestra aleatoria y lo marcado por C3, para medir la tasa de errores que se escapan |
 
 ### Por qué la versión 1 aguanta la MVP2
 
