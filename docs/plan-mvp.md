@@ -73,7 +73,6 @@ Cuando el usuario indique la release (antiguo A10):
 
 Sin código:
 
-
 - Revisión lingüística de las traducciones, sobre todo `pt-PT`.
 - Audio en un dispositivo sin voz instalada para el idioma destino (no verificado).
 - Política de privacidad, ficha de Play, cuenta de Play Console y pista de pruebas.

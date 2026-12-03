@@ -637,7 +637,7 @@ class CatalogContractTest {
     fun `given texts differing in a no break space when checking duplicate texts then they are reported`() {
         // Given
         val documents = listOf(
-            textDocument("fr-FR", "0000-a1-saludos-001" to "Ça va ?", "0000-a1-saludos-002" to "Ça va ?"),
+            textDocument("fr-FR", "0000-a1-saludos-001" to "Ça va\u00A0?", "0000-a1-saludos-002" to "Ça va ?"),
         )
 
         // When
@@ -654,7 +654,7 @@ class CatalogContractTest {
     fun `given composed and decomposed accents when checking duplicate texts then they are reported`() {
         // Given
         val documents = listOf(
-            textDocument("pt-PT", "0000-a1-saludos-001" to "Está.", "0000-a1-saludos-002" to "Está."),
+            textDocument("pt-PT", "0000-a1-saludos-001" to "Está.", "0000-a1-saludos-002" to "Esta\u0301."),
         )
 
         // When
