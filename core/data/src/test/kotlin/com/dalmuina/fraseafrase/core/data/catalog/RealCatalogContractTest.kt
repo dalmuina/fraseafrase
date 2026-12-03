@@ -194,6 +194,19 @@ internal class RealCatalogContractTest {
         portuguese shouldBe tree.sources.associateWith { listOf("pt-PT") }
     }
 
+    // Scenario: Los catálogos empaquetados cumplen el contrato de textos únicos (spec: phrase-catalog)
+    @ParameterizedTest
+    @MethodSource("catalogTrees")
+    fun `given the packaged documents when checking unique texts per language then there are no violations`(
+        tree: CatalogTree,
+    ) {
+        // When
+        val violations = CatalogContract.duplicateTextViolations(tree.documents)
+
+        // Then
+        violations.shouldBeEmpty()
+    }
+
     // Scenario: El registro de publicación contiene el paquete Viajes (spec: phrase-catalog)
     @Test
     fun `given the release registry when reading it then it only has the travel pack`() {

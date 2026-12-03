@@ -34,11 +34,15 @@ Sin `tdd-implementer`. No se leen los assets enteros: se editan con Python, busc
 
 Fichero: `core/data/src/test/kotlin/com/dalmuina/fraseafrase/core/data/catalog/RealCatalogContractTest.kt`. Design: D3.
 
-- [ ] 3.1 Añadir el test parametrizado con `catalogTrees` para "Los catálogos empaquetados cumplen el contrato de textos
+- [x] 3.1 Añadir el test parametrizado con `catalogTrees` para "Los catálogos empaquetados cumplen el contrato de textos
   únicos". Verificar que está en verde con los assets del grupo 2 y que, al revertir a mano el cambio de 2.1 en `en-GB`,
   falla e indica `en-GB`, el texto normalizado de `0000-a1-cuerpo-005` ("i have a headache"), `0000-a1-cuerpo-005` y
   `0000-a2-salud-002` (deshacer la reversión después). Sin rojo previo: el contenido del grupo 2 ya cumple el contrato, así
   que la evidencia de mutación, anotada aquí, es la única prueba del escenario.
+  Evidencia (mutación, `RealCatalogContractTest --rerun`): con `target` de `0000-a2-salud-002` en `en-GB` revertido a
+  "I have a headache.", fallan los 2 casos nuevos (`release` y `debug`) de 150 tests con
+  `DuplicateTextViolation(locale=en-GB, text=i have a headache, ids=[0000-a2-salud-002, 0000-a1-cuerpo-005])`.
+  Reversión deshecha; el asset queda sin cambios.
 
 ## 4. Verificación final (sesión principal)
 
