@@ -23,10 +23,10 @@ Ficheros: `core/data/src/test/kotlin/com/dalmuina/fraseafrase/core/data/catalog/
 
 Sin `tdd-implementer`. No se leen los assets enteros: se editan con Python, buscando por id. Design: D4.
 
-- [ ] 2.1 Cambiar `target` de `0000-a2-salud-002` en `phrases-en-GB.json` ("I've got a headache."), `phrases-fr-FR.json`
+- [x] 2.1 Cambiar `target` de `0000-a2-salud-002` en `phrases-en-GB.json` ("I've got a headache."), `phrases-fr-FR.json`
   ("J'ai un mal de tête.") y `phrases-ru-RU.json` ("У меня головная боль.") de `core/data/src/main/assets/catalog/`.
   Verificar: el resto del documento no cambia (diff de una línea por fichero).
-- [ ] 2.2 Cambiar `target` de `9000-a1-casa-001` y `9000-a2-compras-001` en los 7 documentos de
+- [x] 2.2 Cambiar `target` de `9000-a1-casa-001` y `9000-a2-compras-001` en los 7 documentos de
   `core/data/src/debug/assets/catalog/packs/debug/` por frases equivalentes, del mismo nivel y tema, que no estén en la base.
   Verificar: diff de dos líneas por fichero, ids sin cambios.
 
