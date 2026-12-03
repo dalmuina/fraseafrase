@@ -26,6 +26,6 @@ trabajo sin commitear. Estas tareas lo verifican y lo ajustan; no hace falta lee
 
 ## 3. Verificación final (sesión principal)
 
-- [ ] 3.1 `./gradlew check -PwarningsAsErrors=true` y `./gradlew koverVerify`
-- [ ] 3.2 Anotar en `docs/plan-mvp.md`, en la fila de A11, la revisión lingüística nativa del paquete Viajes como paso
+- [x] 3.1 `./gradlew check -PwarningsAsErrors=true` y `./gradlew koverVerify`
+- [x] 3.2 Anotar en `docs/plan-mvp.md`, en la fila de A11, la revisión lingüística nativa del paquete Viajes como paso
   previo a congelar sus ids
