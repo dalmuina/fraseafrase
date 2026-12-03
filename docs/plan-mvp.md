@@ -143,7 +143,7 @@ calidad, con una revisión automática cuya memoria vive en el repositorio y una
 
 | # | Cambio | Tipo | Contenido |
 |---|---|---|---|
-| C1 | `check-duplicate-phrases` | ligero | Test de contrato: ningún texto normalizado se repite dentro de un documento, entre la base y un paquete ni entre paquetes, en los 7 idiomas. Corregir lo que salga en la base y en Viajes. Sustituye al A5 descartado |
+| C1 | `check-duplicate-phrases` | ligero | **Hecho (2026-12-03).** Test de contrato: ningún texto normalizado se repite dentro de un documento, entre la base y un paquete ni entre paquetes, en los 7 idiomas. Corregir lo que salga en la base y en Viajes. Sustituye al A5 descartado |
 | C2 | ADR y cambio de retirada de frases | normal | ADR que completa ADR-0013: una frase retirada sale de las tandas, conserva su id y no borra el progreso. Hace que congelar ids (A11) no sea irreversible |
 | C3 | `add-content-review-script` | ligero | Script fuera de la app que revisa con la API de Claude (Batch) cada id con sus 7 traducciones: naturalidad, equivalencia, nivel CEFR, casi duplicados. Memoria versionada: guía de estilo por idioma y registro de lo revisado (id + huella) para revisar solo lo nuevo o cambiado. Informe de hallazgos que se aplica como cambio de contenido. Incluye `1000-b2-turismo-012` en de-DE |
 | C4 | Muestra nativa | revisión | Sin código. Un nativo por idioma revisa una muestra aleatoria y lo marcado por C3, para medir la tasa de errores que se escapan |
