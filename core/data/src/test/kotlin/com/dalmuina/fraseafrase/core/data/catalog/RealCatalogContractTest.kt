@@ -194,10 +194,11 @@ internal class RealCatalogContractTest {
         portuguese shouldBe tree.sources.associateWith { listOf("pt-PT") }
     }
 
-    // Scenario: El registro empaquetado de la app está vacío (spec: phrase-catalog)
+    // Scenario: El registro de publicación contiene el paquete Viajes (spec: phrase-catalog)
     @Test
-    fun `given the packaged registry when reading it then it is empty`() {
-        tree.packs.shouldBeEmpty()
+    fun `given the release registry when reading it then it only has the travel pack`() {
+        tree.packs.map { Triple(it.id, it.blocks, it.productId) } shouldBe
+            listOf(Triple("travel", listOf("1000"), "pack_travel"))
     }
 
     // Scenario: El registro empaquetado cumple el contrato (spec: phrase-catalog)
