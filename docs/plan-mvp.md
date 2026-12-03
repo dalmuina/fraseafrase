@@ -12,7 +12,7 @@ Orden: el trabajo pendiente de la MVP1 que no depende de los paquetes, después 
 - La MVP1 se publica con las bases de datos en **versión 1** y sin migraciones.
 - Desde la publicación, `practice.db` solo cambia con migración y test. `catalog.db` es una caché y puede recrearse.
 - El paquete de una frase se **deduce de su id**. No se añade ningún campo a la base de datos para ello.
-- Los paquetes son temáticos (viajes, negocios…), con la temática por decidir. El campo `topic` actual se mantiene como está.
+- Los paquetes son temáticos (viajes, negocios…), el primero es Viajes y la de los siguientes está por decidir. El campo `topic` actual se mantiene como está.
 - Los ids son permanentes desde la publicación: su formato se decide **antes**.
 
 ## Decisiones de la MVP1
@@ -74,7 +74,7 @@ El bloque del id dice de qué paquete viene una frase; la categoría, de qué tr
 
 ## MVP2: paquetes temáticos de pago (dentro de la 1.0.0)
 
-La temática de los paquetes, incluido el primero, está por decidir.
+El primer paquete es **Viajes**; la temática de los siguientes está por decidir.
 
 ### Decisiones de la MVP2
 
@@ -120,7 +120,7 @@ La temática de los paquetes, incluido el primero, está por decidir.
 | B5 | `add-pack-store` | normal | `:feature:store` y navegación: lista con descripción y muestras (D10: campo de muestras en el registro y comprobación de las claves de `strings.xml`), selector múltiple con "seleccionar todo lo no desbloqueado", precio localizado por paquete y total, estados (bloqueado, pendiente, comprado) y aviso sin Play |
 | B6 | `add-pack-indicators` | ligero | Componente `Ds` con color **e** icono o texto (el color solo no basta). Marca "Nueva" a partir de `last_answered_session` vacío |
 | B6b | Revisión previa a B7 | revisión | **Antes de empezar B7 (nota de 2026-12-01).** Revisar el trabajo hecho hasta ahora, recorrer la interfaz en el dispositivo y corregir los elementos manuales que se vean (textos, traducciones, aspecto de la tienda, tema oscuro). No se empiezan los bloques de frases hasta cerrar estos detalles. Lo que salga se clasifica por Tipo (vía rápida, ligero o normal) | Interfaz revisada y detalles corregidos o anotados |
-| B7 | `add-travel-pack` | ligero | **Viajes** (decidido el 2026-12-03). Ligero y no contenido porque cambia el escenario "El registro empaquetado de la app está vacío". 500 frases × 7 idiomas, 100 por nivel A1–C1, en el bloque `1000`, sin duplicados contra la base, con revisión lingüística. Los paquetes son de 500 frases (100 por nivel), no de 1000 |
+| B7 | `add-travel-pack` | ligero | **Viajes** (decidido el 2026-12-03). Ligero y no contenido porque cambia el escenario "El registro empaquetado de la app está vacío". 500 frases × 7 idiomas, 100 por nivel A1–C1, en el bloque `1000`, sin duplicados contra la base; revisión lingüística nativa pendiente, antes de A11. Los paquetes son de 500 frases (100 por nivel), no de 1000 |
 
 ### Por qué la versión 1 aguanta la MVP2
 
