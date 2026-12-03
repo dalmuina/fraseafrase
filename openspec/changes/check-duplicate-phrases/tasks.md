@@ -7,16 +7,16 @@ Todo el cambio vive en `:core:data` (`src/test` y assets). Escenarios: `specs/ph
 Ficheros: `core/data/src/test/kotlin/com/dalmuina/fraseafrase/core/data/catalog/CatalogContract.kt` /
 `CatalogContractTest.kt`. Design: D1 y D2.
 
-- [ ] 1.1 Test rojo en `CatalogContractTest` para "Textos distintos cumplen el contrato", "Un texto repetido dentro de un
+- [x] 1.1 Test rojo en `CatalogContractTest` para "Textos distintos cumplen el contrato", "Un texto repetido dentro de un
   documento incumple el contrato", "Un texto repetido entre la base y un paquete incumple el contrato" y "Un texto
   repetido entre dos paquetes incumple el contrato". Debe fallar porque no existen `duplicateTextViolations` ni
   `DuplicateTextViolation`.
-- [ ] 1.2 Implementar `DuplicateTextViolation` y `CatalogContract.duplicateTextViolations` (D1), agrupando por idioma y por
+- [x] 1.2 Implementar `DuplicateTextViolation` y `CatalogContract.duplicateTextViolations` (D1), agrupando por idioma y por
   texto, con los ids en orden de aparición. Verificar: los tests de 1.1 en verde.
-- [ ] 1.3 Test rojo para "El mismo texto en dos idiomas no incumple el contrato", "Mayúsculas, puntuación y espacios no
+- [x] 1.3 Test rojo para "El mismo texto en dos idiomas no incumple el contrato", "Mayúsculas, puntuación y espacios no
   distinguen dos textos" y "Las letras acentuadas sí distinguen dos textos". Incluir un caso con espacio duro (`U+00A0`).
   Deben fallar los de mayúsculas, puntuación y espacio duro, porque aún se compara el texto sin normalizar.
-- [ ] 1.4 Implementar `normalizedText` (D2) y usarlo en `duplicateTextViolations`. Verificar: los tests de 1.1 y 1.3 en
+- [x] 1.4 Implementar `normalizedText` (D2) y usarlo en `duplicateTextViolations`. Verificar: los tests de 1.1 y 1.3 en
   verde y `./gradlew :core:data:check -q --console=plain` en verde.
 
 ## 2. Corrección del contenido (contenido, sin TDD)
