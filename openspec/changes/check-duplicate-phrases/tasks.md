@@ -46,8 +46,8 @@ Fichero: `core/data/src/test/kotlin/com/dalmuina/fraseafrase/core/data/catalog/R
 
 ## 4. Verificación final (sesión principal)
 
-- [ ] 4.1 `./gradlew check -PwarningsAsErrors=true -q --console=plain` en verde.
-- [ ] 4.2 `./gradlew koverVerify -q --console=plain` en verde.
+- [x] 4.1 `./gradlew check -PwarningsAsErrors=true -q --console=plain` en verde.
+- [x] 4.2 `./gradlew koverVerify -q --console=plain` en verde.
 
 ## Workflow follow-up
 
