@@ -1,6 +1,6 @@
 # ADR-0035: Sustitución de frases con revisión
 
-- **Estado:** Propuesto
+- **Estado:** Aceptado
 - **Fecha:** 2026-12-04
 
 ## Contexto
