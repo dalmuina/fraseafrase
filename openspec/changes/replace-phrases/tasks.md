@@ -16,18 +16,19 @@ Escenarios: `specs/<capacidad>/spec.md` de este cambio. Diseño: `design.md` (D1
 
 ## 2. Dominio: tanda activa y resumen de progreso (`:core:domain`)
 
-- [ ] 2.1 Test (rojo) de `PracticeSnapshot.restartingReplaced` y `ObtainPracticeSession`: `practice-batch` → "La frase
+- [x] 2.1 Test (rojo) de `PracticeSnapshot.restartingReplaced` y `ObtainPracticeSession`: `practice-batch` → "La frase
   sustituida de la tanda activa aparece como nueva", "La frase sustituida ya respondida en la tanda sigue respondida". El
   test comprueba también el estado del repositorio tras obtener la sesión (el cambio se persiste); sin entradas
   sustituidas, la instantánea guardada es igual a la inicial (D3).
-- [ ] 2.2 Implementar `PracticeSnapshot.restartingReplaced` y el reinicio en `ObtainPracticeSession` dentro de
+- [x] 2.2 Implementar `PracticeSnapshot.restartingReplaced` y el reinicio en `ObtainPracticeSession` dentro de
   `transact` (D3).
-- [ ] 2.3 Test (rojo) con `AnswerPhrase` sobre una tanda ya reiniciada: `practice-batch` → "Responder la frase
+- [x] 2.3 Test (rojo) con `AnswerPhrase` sobre una tanda ya reiniciada: `practice-batch` → "Responder la frase
   sustituida parte del nivel 0". Si pasa en verde sin código nuevo, anotarlo: cubre el escenario (D3, `record` conserva
   la revisión).
-- [ ] 2.4 Test (rojo) en `ObtainProgressOverviewTest`: `progress-overview` → "La frase sustituida pasa a la fila de
+  Pasó en verde sin código nuevo en `AnswerPhrase`: el test cubre el escenario.
+- [x] 2.4 Test (rojo) en `ObtainProgressOverviewTest`: `progress-overview` → "La frase sustituida pasa a la fila de
   nivel 0", "Leer el resumen no reinicia el progreso guardado".
-- [ ] 2.5 Implementar el recuento con progreso vigente en `ObtainProgressOverview` (D4).
+- [x] 2.5 Implementar el recuento con progreso vigente en `ObtainProgressOverview` (D4).
 
 ## 3. Datos: revisión en el catálogo (`:core:data`)
 

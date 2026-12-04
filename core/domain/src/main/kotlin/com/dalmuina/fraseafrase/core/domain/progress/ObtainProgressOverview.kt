@@ -13,7 +13,8 @@ import javax.inject.Inject
 /**
  * Lee el resumen de progreso (ADR-0018): el total disponible de frases del catálogo del nivel CEFR
  * vigente, ese mismo nivel CEFR y el total por nivel de consolidación; ninguno de los tres depende
- * de si hay tanda activa. Solo cuentan las frases de fuentes desbloqueadas (ADR-0033). Combina
+ * de si hay tanda activa. Solo cuentan las frases de fuentes desbloqueadas (ADR-0033). Una frase sustituida
+ * en el catálogo cuenta en el nivel 0 sin que se modifique su progreso guardado. Combina
  * [ObtainUnlockedCatalogPhrases], [PracticeRepository.read] y [ObtainUserSettings]; no modifica
  * ninguno de los tres.
  */
@@ -46,7 +47,9 @@ class ObtainProgressOverview @Inject constructor(
 
     private fun byLevel(phrases: List<CatalogPhrase>, snapshot: PracticeSnapshot): Map<Level, Int> {
         val progressById = snapshot.progress.associateBy { it.id }
-        val levels = phrases.map { progressById[it.id]?.level ?: Level(0) }
+        val levels = phrases.map { phrase ->
+            progressById[phrase.id]?.takeIf { it.isCurrentAt(phrase.revision) }?.level ?: Level(0)
+        }
         return (0..Level.MAX_LEVEL).associate { value -> Level(value) to levels.count { it == Level(value) } }
     }
 }

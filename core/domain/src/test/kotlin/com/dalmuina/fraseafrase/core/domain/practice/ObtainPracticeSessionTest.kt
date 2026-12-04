@@ -422,4 +422,80 @@ class ObtainPracticeSessionTest {
             // Then
             error.message shouldContain "ghost-phrase"
         }
+
+    // A, B and C in that order; B was practised on revision 1 and the catalog now publishes revision 2
+    private fun batchWithReplacedPhrase(answeredInBatch: Boolean = false) = activeBatch(
+        order = listOf("A", "B", "C"),
+        progress = listOf(
+            aPhraseProgress(id = "A", level = Level(1), streak = Streak(1)),
+            aPhraseProgress(
+                id = "B",
+                level = Level(3),
+                streak = Streak(2),
+                answeredInBatch = answeredInBatch,
+                dueAtSession = 12,
+            ).copy(answerHistory = anAnswerHistory(lastAnsweredSession = 4, lastMissSession = 2)),
+            aPhraseProgress(id = "C", level = Level(2)),
+        ),
+        sessionCount = 9,
+    )
+
+    private val catalogWithReplacedPhrase =
+        loaded(aCatalogPhrase(id = "A"), aCatalogPhrase(id = "B").copy(revision = 2), aCatalogPhrase(id = "C"))
+
+    // Scenario: La frase sustituida de la tanda activa aparece como nueva (spec: practice-batch)
+    @Test
+    fun `given a replaced phrase in the active batch when opening the session then it is shown as new`() = runTest {
+        // Given
+        val initial = batchWithReplacedPhrase()
+        val practice = FakePracticeRepository(initial)
+
+        // When
+        val result = useCase(practice, catalogWithReplacedPhrase).invoke(targetLocale)
+
+        // Then
+        val items = result.shouldBeInstanceOf<PracticeSessionResult.Ready>().items
+        items.map { it.id.value } shouldBe listOf("A", "B", "C")
+        items.map { it.level } shouldBe listOf(Level(1), Level(0), Level(2))
+        items.map { it.streak } shouldBe listOf(Streak(1), Streak(0), Streak(0))
+        items[1].isNew shouldBe true
+        val (a, b, c) = initial.progress
+        practice.read() shouldBe initial.copy(progress = listOf(a, b.restartedAt(2), c))
+    }
+
+    // Scenario: La frase sustituida ya respondida en la tanda sigue respondida (spec: practice-batch)
+    @Test
+    fun `given an answered replaced phrase when opening the session then it is new and still answered`() = runTest {
+        // Given
+        val outcome = BatchOutcome(hits = 1, misses = 1, levelUps = 1)
+        val practice = FakePracticeRepository(
+            batchWithReplacedPhrase(answeredInBatch = true).copy(batchOutcome = outcome),
+        )
+
+        // When
+        val result = useCase(practice, catalogWithReplacedPhrase).invoke(targetLocale)
+
+        // Then
+        val ready = result.shouldBeInstanceOf<PracticeSessionResult.Ready>()
+        ready.items[1].isNew shouldBe true
+        ready.batchOutcome shouldBe outcome
+        val saved = practice.read()
+        saved.progress.first { it.id.value == "B" }.answeredInBatch shouldBe true
+        saved.batchOutcome shouldBe outcome
+    }
+
+    // Design D3: without replaced entries nothing changes
+    @Test
+    fun `given no replaced phrase when opening the session then the saved snapshot is unchanged`() = runTest {
+        // Given
+        val initial = batchWithReplacedPhrase()
+        val practice = FakePracticeRepository(initial)
+        val catalog = loaded(aCatalogPhrase(id = "A"), aCatalogPhrase(id = "B"), aCatalogPhrase(id = "C"))
+
+        // When
+        useCase(practice, catalog).invoke(targetLocale)
+
+        // Then
+        practice.read() shouldBe initial
+    }
 }

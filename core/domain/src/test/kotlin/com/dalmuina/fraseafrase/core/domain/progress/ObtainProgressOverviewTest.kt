@@ -287,4 +287,48 @@ class ObtainProgressOverviewTest {
         val available = result.shouldBeInstanceOf<ProgressOverviewResult.Available>()
         available.totalAvailable shouldBe 10
     }
+
+    // B was practised on revision 1 and the catalog publishes revision 2; C is still on revision 1
+    private fun replacedPractice() = FakePracticeRepository(
+        PracticeSnapshot(
+            progress = listOf("B", "C").map { aPhraseProgress(id = it, level = Level(3), dueAtSession = 5) },
+            activeBatch = null,
+            sessionCount = 0,
+        ),
+    )
+
+    private val replacedCatalog = loaded(
+        aCatalogPhrase(id = "A"),
+        aCatalogPhrase(id = "B").copy(revision = 2),
+        aCatalogPhrase(id = "C"),
+        aCatalogPhrase(id = "D"),
+    )
+
+    // Scenario: La frase sustituida pasa a la fila de nivel 0 (spec: progress-overview)
+    @Test
+    fun `given a replaced phrase when opening progress then it counts in level zero`() = runTest {
+        // When
+        val result = useCase(replacedPractice(), replacedCatalog).invoke(targetLocale)
+
+        // Then
+        val available = result.shouldBeInstanceOf<ProgressOverviewResult.Available>()
+        available.byLevel[Level(0)] shouldBe 3
+        available.byLevel[Level(3)] shouldBe 1
+        available.totalAvailable shouldBe 4
+    }
+
+    // Scenario: Leer el resumen no reinicia el progreso guardado (spec: progress-overview)
+    @Test
+    fun `given a replaced phrase when reading the overview then its saved progress does not change`() = runTest {
+        // Given
+        val practice = replacedPractice()
+
+        // When
+        useCase(practice, replacedCatalog).invoke(targetLocale)
+
+        // Then
+        val saved = practice.read().progress.first { it.id.value == "B" }
+        saved.level shouldBe Level(3)
+        saved.revision shouldBe 1
+    }
 }
