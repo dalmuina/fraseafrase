@@ -67,9 +67,9 @@ Escenarios: `specs/<capacidad>/spec.md` de este cambio. Diseño: `design.md` (D1
 
 ## 5. Documentación (sesión principal)
 
-- [ ] 5.1 Escribir ADR-0035 "Sustitución de frases con revisión" (estado `Propuesto`) y añadirlo a `docs/adr/README.md`.
-- [ ] 5.2 Actualizar `docs/plan-mvp.md`: fila C2 (`replace-phrases`) y el principio de la versión 1 de las bases.
-- [ ] 5.3 Actualizar CLAUDE.md: en la regla de oro 4, "Sustitución de frases con revisión: ADR-0035"; en "No hacer",
+- [x] 5.1 Escribir ADR-0035 "Sustitución de frases con revisión" (estado `Propuesto`) y añadirlo a `docs/adr/README.md`.
+- [x] 5.2 Actualizar `docs/plan-mvp.md`: fila C2 (`replace-phrases`) y el principio de la versión 1 de las bases.
+- [x] 5.3 Actualizar CLAUDE.md: en la regla de oro 4, "Sustitución de frases con revisión: ADR-0035"; en "No hacer",
   "No borres ids del catálogo de frases ni los reutilices salvo por sustitución subiendo `revision` (ADR-0035)".
 
 ## 6. Verificación final (sesión principal)
