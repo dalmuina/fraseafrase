@@ -5,8 +5,17 @@ import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.catalog.Topic
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
+import kotlinx.serialization.KSerializer
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.SerializationException
+import kotlinx.serialization.descriptors.PrimitiveKind
+import kotlinx.serialization.descriptors.PrimitiveSerialDescriptor
+import kotlinx.serialization.encoding.Decoder
+import kotlinx.serialization.encoding.Encoder
 import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonDecoder
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.intOrNull
 
 /**
  * Parseo puro del documento de frases del catálogo JSON (ADR-0023). Convierte el texto en los tipos
@@ -17,6 +26,7 @@ import kotlinx.serialization.json.Json
 object CatalogJson {
 
     private const val SUPPORTED_SCHEMA_VERSION = 1
+    private const val FIRST_REVISION = 1
     private val json = Json { ignoreUnknownKeys = true }
 
     /**
@@ -73,6 +83,7 @@ object CatalogJson {
         raw.level.isNullOrBlank() || CefrLevel.entries.none { it.name == raw.level } -> "level"
         raw.topic.isNullOrBlank() -> "topic"
         raw.target.isNullOrBlank() -> "target"
+        raw.revision != null && raw.revision < FIRST_REVISION -> "revision"
         else -> null
     }
 
@@ -86,6 +97,7 @@ object CatalogJson {
                 topic = Topic(checkNotNull(raw.topic)),
                 targetLocale = targetLocale,
                 target = checkNotNull(raw.target),
+                revision = raw.revision ?: FIRST_REVISION,
             )
         }
     }
@@ -112,4 +124,21 @@ private data class TargetPhraseDocument(
     val level: String? = null,
     val topic: String? = null,
     val target: String? = null,
+    @Serializable(with = StrictIntSerializer::class)
+    val revision: Int? = null,
 )
+
+/**
+ * Only accepts a JSON integer: the default `Int` deserializer also reads a quoted number, even when not lenient.
+ */
+private object StrictIntSerializer : KSerializer<Int> {
+    override val descriptor = PrimitiveSerialDescriptor("StrictInt", PrimitiveKind.INT)
+
+    override fun deserialize(decoder: Decoder): Int {
+        val element = (decoder as JsonDecoder).decodeJsonElement()
+        return (element as? JsonPrimitive)?.takeUnless { it.isString }?.intOrNull
+            ?: throw SerializationException("Not an integer: $element")
+    }
+
+    override fun serialize(encoder: Encoder, value: Int) = encoder.encodeInt(value)
+}

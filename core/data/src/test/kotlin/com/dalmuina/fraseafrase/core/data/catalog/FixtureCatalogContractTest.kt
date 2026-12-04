@@ -192,4 +192,104 @@ class FixtureCatalogContractTest {
             ("fixture" to "pt-PT") to listOf("9000-a1-saludos-002"),
         )
     }
+
+    private val sevenLocales = listOf("pt-PT", "es-ES", "it-IT", "en-GB", "de-DE", "fr-FR", "ru-RU")
+
+    private fun documentOf(source: String, locale: String, vararg phrases: Pair<String, Int?>) = CatalogTreeDocument(
+        source = source,
+        locale = locale,
+        text = phrases.joinToString(
+            prefix = """{ "schemaVersion": 1, "targetLocale": "$locale", "phrases": [""",
+            postfix = "] }",
+        ) { (id, revision) ->
+            val declared = revision?.let { """, "revision": $it""" }.orEmpty()
+            """{ "id": "$id", "level": "A1", "topic": "saludos", "target": "$id $locale"$declared }"""
+        },
+    )
+
+    // Scenario: Revisiones iguales pasan el contrato (spec: phrase-catalog, Revisión igual en todos los idiomas)
+    @Test
+    fun `given an id with revision 2 in every document when checking revisions then there are no mismatches`() {
+        // Given
+        val documents = sevenLocales.map { documentOf("base", it, "0000-a1-saludos-002" to 2) }
+
+        // When
+        val mismatches = CatalogContract.revisionMismatches(documents)
+
+        // Then
+        mismatches.shouldBeEmpty()
+    }
+
+    // Scenario: Una revisión distinta en un idioma falla el contrato (spec: phrase-catalog)
+    @Test
+    fun `given an id with a different revision in one language when checking revisions then it is reported`() {
+        // Given
+        val documents = sevenLocales.map { locale ->
+            documentOf(
+                "base",
+                locale,
+                "0000-a1-saludos-001" to null,
+                "0000-a1-saludos-002" to if (locale == "pt-PT") 2 else 1,
+            )
+        }
+
+        // When
+        val mismatches = CatalogContract.revisionMismatches(documents)
+
+        // Then
+        mismatches shouldContainExactly listOf(
+            RevisionMismatch(
+                source = "base",
+                id = "0000-a1-saludos-002",
+                revisions = sevenLocales.associateWith { if (it == "pt-PT") 2 else 1 },
+            ),
+        )
+    }
+
+    // Each source is checked on its own: the same id with another revision elsewhere is not a mismatch
+    @Test
+    fun `given two sources with different revisions when checking revisions then there are no mismatches`() {
+        // Given
+        val documents = listOf(
+            documentOf("base", "pt-PT", "0000-a1-saludos-001" to 1),
+            documentOf("fixture", "pt-PT", "0000-a1-saludos-001" to 2),
+        )
+
+        // When
+        val mismatches = CatalogContract.revisionMismatches(documents)
+
+        // Then
+        mismatches.shouldBeEmpty()
+    }
+
+    // Scenario: Revisión ausente equivale a revisión 1 (spec: phrase-catalog)
+    @Test
+    fun `given a pack id without revision in one language when checking revisions then it counts as 1`() {
+        // Given
+        val documents = sevenLocales.map { locale ->
+            documentOf("fixture", locale, "9000-a1-saludos-001" to if (locale == "pt-PT") null else 1)
+        }
+
+        // When
+        val mismatches = CatalogContract.revisionMismatches(documents)
+
+        // Then
+        mismatches.shouldBeEmpty()
+    }
+
+    // Scenario: Sustituir una frase publicada conserva su id y su posición (spec: phrase-catalog)
+    @Test
+    fun `given a released phrase replaced with revision 2 when checking its contract then it passes`() {
+        // Given
+        val released = listOf("0000-a1-saludos-001", "0000-a1-saludos-002")
+        val replaced = documentOf("base", "pt-PT", "0000-a1-saludos-001" to null, "0000-a1-saludos-002" to 2)
+
+        // When
+        val current = replaced.ids()
+
+        // Then
+        replaced.phrases().map { it.revision } shouldBe listOf(1, 2)
+        CatalogContract.retiredIds(released, current).shouldBeEmpty()
+        CatalogContract.keepsReleasedPrefix(released, current) shouldBe true
+    }
 }

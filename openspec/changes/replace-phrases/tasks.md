@@ -32,17 +32,18 @@ Escenarios: `specs/<capacidad>/spec.md` de este cambio. Diseño: `design.md` (D1
 
 ## 3. Datos: revisión en el catálogo (`:core:data`)
 
-- [ ] 3.1 Test (rojo) en `CatalogJsonTest`: `phrase-catalog` → "Frase sin revisión tiene revisión 1", "Revisión cero
+- [x] 3.1 Test (rojo) en `CatalogJsonTest`: `phrase-catalog` → "Frase sin revisión tiene revisión 1", "Revisión cero
   rechaza la carga", "Revisión no entera rechaza la carga", y la revisión 3 llega a `TargetPhrase`.
-- [ ] 3.2 Implementar `revision` en `TargetPhraseDocument`, `TargetPhrase` y su validación (D5).
-- [ ] 3.3 Test (rojo) en `RoomCatalogDataSourceTest`: `phrase-catalog` → "La revisión declarada llega a la frase" (desde
+- [x] 3.2 Implementar `revision` en `TargetPhraseDocument`, `TargetPhrase` y su validación (D5).
+- [x] 3.3 Test (rojo) en `RoomCatalogDataSourceTest`: `phrase-catalog` → "La revisión declarada llega a la frase" (desde
   las tablas) y "Una revisión nueva vuelve a sembrar el documento".
-- [ ] 3.4 Implementar la columna `revision` en `CatalogPhraseEntity`, los mapeos y `CatalogDatabase` versión 3 con
+- [x] 3.4 Implementar la columna `revision` en `CatalogPhraseEntity`, los mapeos y `CatalogDatabase` versión 3 con
   `3.json` exportado (D5).
-- [ ] 3.5 Test (rojo) en `FixtureCatalogContractTest`: `phrase-catalog` → "Revisiones iguales pasan el contrato", "Una
+- [x] 3.5 Test (rojo) en `FixtureCatalogContractTest`: `phrase-catalog` → "Revisiones iguales pasan el contrato", "Una
   revisión distinta en un idioma falla el contrato", "Revisión ausente equivale a revisión 1", "Sustituir una frase
   publicada conserva su id y su posición" (si este pasa en verde sin código nuevo, anotarlo: cubre el escenario).
-- [ ] 3.6 Implementar `CatalogContract.revisionMismatches` y aplicarlo al catálogo de publicación y al de depuración en
+  "Sustituir una frase publicada conserva su id y su posición" pasó en verde sin código de contrato nuevo.
+- [x] 3.6 Implementar `CatalogContract.revisionMismatches` y aplicarlo al catálogo de publicación y al de depuración en
   `RealCatalogContractTest` (D5).
 
 ## 4. Datos: `practice.db` versión 2 (`:core:data`)

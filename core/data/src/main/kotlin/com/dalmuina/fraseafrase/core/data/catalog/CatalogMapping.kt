@@ -16,6 +16,7 @@ internal fun CatalogPhraseWithSource.toDomain(): CatalogPhrase = CatalogPhrase(
     target = phrase.target,
     source = source,
     catalogSource = phrase.catalogSource.toPhraseSource(),
+    revision = phrase.revision,
 )
 
 internal fun TargetPhrase.toEntity(
@@ -31,4 +32,5 @@ internal fun TargetPhrase.toEntity(
     level = level.name,
     topic = topic.value,
     target = target,
+    revision = revision,
 )

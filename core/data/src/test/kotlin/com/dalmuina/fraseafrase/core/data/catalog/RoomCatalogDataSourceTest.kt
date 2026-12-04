@@ -201,6 +201,41 @@ class RoomCatalogDataSourceTest {
         result.phrases.map { it.target } shouldBe listOf("Bom dia")
     }
 
+    private fun revisedDocument(targetLocale: String, revision: Int) =
+        phraseDocument(targetLocale = targetLocale).replace("\" }", "\", \"revision\": $revision }")
+
+    private fun CatalogLoadResult.revisions() = (this as CatalogLoadResult.Loaded).phrases.map { it.revision }
+
+    // Scenario: La revisión declarada llega a la frase (spec: phrase-catalog, Revisión de cada frase)
+    @Test
+    fun `given a phrase with revision 3 when reading it from the tables then it has revision 3`() = runTest {
+        // Given
+        val database = inMemoryCatalogDatabase()
+        val documents = { listOf(revisedDocument("pt-PT", 3), revisedDocument("es-ES", 3)) }
+        source(database, documents).phrases(ptPt, esEs)
+
+        // When: a new instance finds the same fingerprints, so it only reads what is stored
+        val result = source(database, documents).phrases(ptPt, esEs)
+
+        // Then
+        result.revisions() shouldBe listOf(3)
+    }
+
+    // Scenario: Una revisión nueva vuelve a sembrar el documento (spec: phrase-catalog, Revisión de cada frase)
+    @Test
+    fun `given a seeded phrase when its document raises the revision then the new revision is returned`() = runTest {
+        // Given
+        val database = inMemoryCatalogDatabase()
+        source(database) { listOf(revisedDocument("pt-PT", 1), revisedDocument("es-ES", 1)) }.phrases(ptPt, esEs)
+
+        // When
+        val result = source(database) { listOf(revisedDocument("pt-PT", 2), revisedDocument("es-ES", 2)) }
+            .phrases(ptPt, esEs)
+
+        // Then
+        result.revisions() shouldBe listOf(2)
+    }
+
     // Scenario: Resembrar un idioma no cambia el progreso guardado (spec: phrase-catalog)
     @Test
     fun `given saved progress when re-seeding its language then the progress is unchanged`() = runTest {
