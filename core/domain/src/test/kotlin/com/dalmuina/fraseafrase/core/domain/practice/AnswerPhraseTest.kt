@@ -72,6 +72,27 @@ class AnswerPhraseTest {
             answered.dueAtSession shouldBe 6
         }
 
+    // Scenario: Responder la frase sustituida parte del nivel 0 (spec: practice-batch)
+    @Test
+    fun `given a restarted replaced phrase when answering with a hit then it starts from level 0`() = runTest {
+        // Given: B practised on revision 1, already restarted at revision 2, in session 9
+        val outdated = PracticeSnapshot(
+            progress = listOf(aPhraseProgress(id = "B", level = Level(3), streak = Streak(2), dueAtSession = 12)),
+            activeBatch = ActiveBatch(order = listOf(PhraseId("B")), capacity = BatchSize(10)),
+            sessionCount = 9,
+        )
+        val practice = FakePracticeRepository(outdated.restartingReplaced(mapOf(PhraseId("B") to 2)))
+
+        // When
+        AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("B"), SelfAssessment.HIT)
+
+        // Then
+        val answered = practice.read().progress.single()
+        answered.level shouldBe Level(0)
+        answered.streak shouldBe Streak(1)
+        answered.revision shouldBe 2
+    }
+
     // Scenario: Responder una frase que no está en la tanda (spec: practice-batch)
     @Test
     fun `given a batch of A and B when answering C then throws IllegalArgumentException`() = runTest {

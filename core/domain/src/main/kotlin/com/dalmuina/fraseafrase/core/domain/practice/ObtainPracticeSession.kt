@@ -4,12 +4,14 @@ import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogPhrase
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.catalog.ObtainCatalogPhrasesForActiveLanguage
+import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PracticeBatch
 import javax.inject.Inject
 
 /**
  * Lee la sesión de práctica: la tanda activa con el texto de cada frase (ADR-0012). Compone la tanda si no existe,
  * a través de [ObtainActiveBatch], y une cada entrada con su frase del catálogo por id, en el orden de la tanda.
+ * Antes de mostrarlas, reinicia y persiste las entradas cuya frase ha sido sustituida en el catálogo.
  */
 class ObtainPracticeSession @Inject constructor(
     private val obtainActiveBatch: ObtainActiveBatch,
@@ -27,20 +29,41 @@ class ObtainPracticeSession @Inject constructor(
 
     private suspend fun withText(targetLocale: LanguageTag, batch: PracticeBatch): PracticeSessionResult =
         when (val loaded = obtainCatalogPhrases(targetLocale)) {
-            is CatalogLoadResult.Loaded -> {
-                val practiceItems = items(batch, loaded.phrases)
-                if (practiceItems.isEmpty()) {
-                    PracticeSessionResult.NothingToPractice
-                } else {
-                    PracticeSessionResult.Ready(
-                        items = practiceItems,
-                        isComplete = batch.entries.all { it.answeredInBatch },
-                        batchOutcome = practiceRepository.read(targetLocale).batchOutcome,
-                    )
-                }
-            }
+            is CatalogLoadResult.Loaded -> session(
+                targetLocale,
+                restartingReplaced(targetLocale, batch, loaded.phrases),
+                loaded.phrases,
+            )
             is CatalogLoadResult.Failed -> PracticeSessionResult.CatalogFailed(loaded.error)
         }
+
+    private suspend fun session(
+        targetLocale: LanguageTag,
+        batch: PracticeBatch?,
+        phrases: List<CatalogPhrase>,
+    ): PracticeSessionResult {
+        if (batch == null || batch.entries.isEmpty()) return PracticeSessionResult.NothingToPractice
+        return PracticeSessionResult.Ready(
+            items = items(batch, phrases),
+            isComplete = batch.entries.all { it.answeredInBatch },
+            batchOutcome = practiceRepository.read(targetLocale).batchOutcome,
+        )
+    }
+
+    /** La tanda con las frases sustituidas reiniciadas; solo escribe si alguna entrada no es vigente. */
+    private suspend fun restartingReplaced(
+        targetLocale: LanguageTag,
+        batch: PracticeBatch,
+        phrases: List<CatalogPhrase>,
+    ): PracticeBatch? {
+        val revisions: Map<PhraseId, Int> = phrases.associate { it.id to it.revision }
+        val isOutdated = batch.entries.any { it.isReplacedIn(revisions) }
+        if (!isOutdated) return batch
+        return practiceRepository.transact(targetLocale) { snapshot ->
+            val next = snapshot.restartingReplaced(revisions)
+            PracticeChange(next, next.batch())
+        }
+    }
 
     private fun items(batch: PracticeBatch, phrases: List<CatalogPhrase>): List<PracticeItem> {
         val byId = phrases.associateBy { it.id }

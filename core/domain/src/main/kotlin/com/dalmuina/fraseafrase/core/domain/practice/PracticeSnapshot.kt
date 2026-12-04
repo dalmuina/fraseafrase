@@ -38,7 +38,28 @@ data class PracticeSnapshot(
             activeBatch = ActiveBatch(order = batch.entries.map { it.id }, capacity = batch.capacity),
         )
     }
+
+    /**
+     * Instantánea en la que cada entrada de la tanda activa cuya revisión es anterior a la de [revisions] vuelve a
+     * empezar como nueva. No cambia el orden, el desglose de la tanda ni el contador de sesiones, y es idempotente.
+     */
+    fun restartingReplaced(revisions: Map<PhraseId, Int>): PracticeSnapshot {
+        val inBatch = activeBatch?.order.orEmpty().toSet()
+        return copy(
+            progress = progress.map { entry ->
+                if (entry.id in inBatch && entry.isReplacedIn(revisions)) {
+                    entry.restartedAt(revisions.getValue(entry.id))
+                } else {
+                    entry
+                }
+            },
+        )
+    }
 }
+
+/** Si la frase de [revisions] con el id de esta entrada es posterior a la revisión practicada. */
+internal fun PhraseProgress.isReplacedIn(revisions: Map<PhraseId, Int>): Boolean =
+    revisions[id]?.let { !isCurrentAt(it) } == true
 
 /** Tanda activa como orden de ids y capacidad. Los datos de cada frase viven en el progreso (sin duplicarlos). */
 data class ActiveBatch(

@@ -13,7 +13,8 @@ entonces el plan no tiene punto final. Lo que haya que comprobar al publicar est
 
 ## Principios
 
-- La MVP1 se publica con las bases de datos en **versión 1** y sin migraciones.
+- La primera publicación sale con `practice.db` en la **versión 2**, con su migración desde la 1 probada (ADR-0030,
+  ADR-0035).
 - Desde la publicación, `practice.db` solo cambia con migración y test. `catalog.db` es una caché y puede recrearse.
 - El paquete de una frase se **deduce de su id**. No se añade ningún campo a la base de datos para ello.
 - Los paquetes son temáticos (viajes, negocios…), el primero es Viajes y la de los siguientes está por decidir. El campo `topic` actual se mantiene como está.
@@ -53,7 +54,7 @@ B7. A11 cierra el contenido, después de los 10 paquetes y de la revisión de ca
 | A8 | `localize-interface` | normal | D3. `values/` en inglés (`en-GB`, por defecto) y `values-{es,pt,fr,de,it,ru}`; origen por defecto `en-GB`. Mover a recursos las insignias de `DsLevelBadge`. Rehacer "Te faltan N aciertos…" (hoy en dos trozos) con plurales | Sin textos fijos y sin `MissingTranslation` |
 | A9 | `remove-hardcoded-locales` | — | **Incluido en A8** (2026-11-28) | — |
 | A10 | `prepare-release-1-0` | — | **Fuera del plan** (2026-12-03): la release la inicia el usuario. Sus comprobaciones pasan a "Comprobaciones antes de publicar" | — |
-| A11 | `freeze-released-ids` | contenido | **Después de los 10 paquetes y de C1–C4.** Rellenar los `released-ids-*.txt` de la base y de los 10 paquetes. Con C2 hecho, congelar ya no es irreversible: una frase sobrante se retira sin borrar su id. La revisión nativa completa deja de ser requisito (C4 la sustituye por una muestra). Último cambio de contenido antes de publicar | El contrato protege las frases de la base y de los 10 paquetes |
+| A11 | `freeze-released-ids` | contenido | **Después de los 10 paquetes y de C1–C4.** Rellenar los `released-ids-*.txt` de la base y de los 10 paquetes. Con C2 hecho, congelar ya no es irreversible: una frase mala se sustituye en su mismo id (ADR-0035). La revisión nativa completa deja de ser requisito (C4 la sustituye por una muestra). Último cambio de contenido antes de publicar | El contrato protege las frases de la base y de los 10 paquetes |
 
 ### Avisos
 
@@ -144,13 +145,13 @@ calidad, con una revisión automática cuya memoria vive en el repositorio y una
 | # | Cambio | Tipo | Contenido |
 |---|---|---|---|
 | C1 | `check-duplicate-phrases` | ligero | **Hecho (2026-12-03).** Test de contrato: ningún texto normalizado se repite dentro de un documento, entre la base y un paquete ni entre paquetes, en los 7 idiomas. Corregir lo que salga en la base y en Viajes. Sustituye al A5 descartado |
-| C2 | ADR y cambio de retirada de frases | normal | ADR que completa ADR-0013: una frase retirada sale de las tandas, conserva su id y no borra el progreso. Hace que congelar ids (A11) no sea irreversible |
+| C2 | `replace-phrases` | normal | **Hecho (2026-12-04).** ADR-0035, que completa la permanencia de ids: una frase publicada puede sustituirse en su mismo id subiendo `revision`, y quien la practicaba la empieza de cero. No se retiran frases y ningún id se borra. `practice.db` sube a la versión 2. Hace que congelar ids (A11) no sea irreversible |
 | C3 | `add-content-review-script` | ligero | Script fuera de la app que revisa con la API de Claude (Batch) cada id con sus 7 traducciones: naturalidad, equivalencia, nivel CEFR, casi duplicados. Memoria versionada: guía de estilo por idioma y registro de lo revisado (id + huella) para revisar solo lo nuevo o cambiado. Informe de hallazgos que se aplica como cambio de contenido. Incluye `1000-b2-turismo-012` en de-DE |
 | C4 | Muestra nativa | revisión | Sin código. Un nativo por idioma revisa una muestra aleatoria y lo marcado por C3, para medir la tasa de errores que se escapan |
 
-### Por qué la versión 1 aguanta la MVP2
+### Por qué el esquema de la primera publicación aguanta la MVP2
 
-- El paquete sale del id, y el progreso ya se guarda por (id, idioma): `practice.db` no necesita cambios.
+- El paquete sale del id, y el progreso ya se guarda por (id, idioma): los paquetes no exigen cambios en `practice.db`.
 - La marca "Nueva" usa columnas que ya existen.
 - Los derechos de compra se cachean fuera de Room (DataStore).
 - Lo que cambie en `catalog.db` es recreable.

@@ -207,6 +207,19 @@ internal class RealCatalogContractTest {
         violations.shouldBeEmpty()
     }
 
+    // Requirement: Revisión igual en todos los idiomas de una fuente (spec: phrase-catalog)
+    @ParameterizedTest
+    @MethodSource("catalogTrees")
+    fun `given the packaged documents when checking revisions per source then every language has the same one`(
+        tree: CatalogTree,
+    ) {
+        // When
+        val mismatches = CatalogContract.revisionMismatches(tree.documents)
+
+        // Then
+        mismatches.shouldBeEmpty()
+    }
+
     // Scenario: El registro de publicación contiene el paquete Viajes (spec: phrase-catalog)
     @Test
     fun `given the release registry when reading it then it only has the travel pack`() {

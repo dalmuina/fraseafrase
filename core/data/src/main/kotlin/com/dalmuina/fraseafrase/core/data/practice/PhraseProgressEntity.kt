@@ -39,4 +39,7 @@ data class PhraseProgressEntity(
     val consecutiveSessions: Int = 0,
     @ColumnInfo(name = "last_miss_session")
     val lastMissSession: Int? = null,
+    /** Catalog revision of the phrase this progress belongs to; rows from version 1 are revision 1. */
+    @ColumnInfo(defaultValue = "1")
+    val revision: Int = 1,
 )

@@ -20,6 +20,7 @@ class CatalogDatabaseTest {
             level = "A1",
             topic = "saludos",
             target = target,
+            revision = 1,
         )
 
     @Test

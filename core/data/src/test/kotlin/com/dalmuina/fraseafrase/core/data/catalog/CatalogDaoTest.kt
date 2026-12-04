@@ -23,6 +23,7 @@ class CatalogDaoTest {
         level = level,
         topic = "saludos",
         target = target,
+        revision = 1,
     )
 
     private fun pack(id: String, catalogSource: String, catalogSourceOrder: Int, targetLocale: String = "pt-PT") =

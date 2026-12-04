@@ -9,7 +9,8 @@ import javax.inject.Inject
 /**
  * Compone la tanda siguiente (ADR-0012, ADR-0027), hasta N frases: las frases con progreso entran por tramos
  * ([BatchTranches]) y las nuevas, limitadas tras la primera tanda del nivel, se reparten entre ellas. Solo
- * sale más pequeña si el nivel CEFR no tiene más frases. Función pura: la sesión actual llega como argumento,
+ * sale más pequeña si el nivel CEFR no tiene más frases. El progreso de una revisión anterior a la del
+ * catálogo no cuenta: la frase es candidata nueva. Función pura: la sesión actual llega como argumento,
  * no de un reloj. Las precondiciones de entrada son errores de programación y lanzan
  * [IllegalArgumentException].
  */
@@ -24,18 +25,19 @@ class ComposeNextBatch @Inject constructor() {
     ): BatchComposition {
         requireConsistentInputs(progress, catalog)
         val catalogById = catalog.associateBy { it.id }
-        val progressIds = progress.map { it.id }.toSet()
+        val current = progress.filter { it.isCurrentAt(catalogById.getValue(it.id).revision) }
+        val currentIds = current.map { it.id }.toSet()
         val catalogIndex = catalog.withIndex().associate { it.value.id to it.index }
 
-        val inLevel = progress.filter { catalogById.getValue(it.id).level == cefrLevel }
-        val newCandidates = catalog.filter { it.level == cefrLevel && it.id !in progressIds }
+        val inLevel = current.filter { catalogById.getValue(it.id).level == cefrLevel }
+        val newCandidates = catalog.filter { it.level == cefrLevel && it.id !in currentIds }
 
         val tranches = BatchTranches(inLevel, currentSession, size.value, catalogIndex)
         val newCount = tranches.newCount(newCandidates.size, firstBatchOfLevel = inLevel.isEmpty())
         val fill = tranches.fill(newCount, newCandidates.size)
         val new = newCandidates
             .take(newCount + fill.extraNew)
-            .map { PhraseProgress(it.id, Level(0), Streak(0), answeredInBatch = false, dueAtSession = 0) }
+            .map { it.asNewProgress() }
 
         val entries = interleave(fill.notNew.map { it.restartedInBatch() }, new)
         if (entries.isEmpty()) return NothingAvailable
@@ -62,6 +64,9 @@ class ComposeNextBatch @Inject constructor() {
         require(catalogIds.size == catalog.size) { "The catalog does not allow duplicate ids" }
         require(progressIds.all { it in catalogIds }) { "Some progress belongs to phrases missing from the catalog" }
     }
+
+    private fun CatalogPhrase.asNewProgress(): PhraseProgress =
+        PhraseProgress(id, Level(0), Streak(0), answeredInBatch = false, dueAtSession = 0, revision = revision)
 
     /**
      * `answeredInBatch` se reinicia a falso al entrar en una tanda recién compuesta (design D0); la racha

@@ -27,4 +27,5 @@ data class TargetPhrase(
     val topic: Topic,
     val targetLocale: LanguageTag,
     val target: String,
+    val revision: Int = 1,
 )

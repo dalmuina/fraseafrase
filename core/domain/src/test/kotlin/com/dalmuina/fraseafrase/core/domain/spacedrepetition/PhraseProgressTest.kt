@@ -453,6 +453,69 @@ class PhraseProgressTest {
         )
     }
 
+    // Scenario: Una frase sustituida de la tanda activa se presenta como nueva, apoyo (spec: practice-batch)
+    @Test
+    fun `given no revision when building the progress then its revision is 1`() {
+        // When
+        val progress = notYetDue(level = 0, streak = 0)
+
+        // Then
+        progress.revision shouldBe 1
+    }
+
+    // Scenario: Una frase sustituida de la tanda activa se presenta como nueva, apoyo (spec: practice-batch)
+    @Test
+    fun `given a revision lower than 1 when building the progress then throws IllegalArgumentException`() {
+        // Given
+        val progress = notYetDue(level = 0, streak = 0)
+
+        // When / Then
+        shouldThrow<IllegalArgumentException> { progress.copy(revision = 0) }
+    }
+
+    // Scenario: El progreso de una revisión anterior no cuenta, apoyo (spec: practice-batch)
+    @Test
+    fun `given a stored revision lower than the catalog one when checking it then it is not current`() {
+        // Given
+        val progress = notYetDue(level = 3, streak = 1).copy(revision = 1)
+
+        // When / Then
+        progress.isCurrentAt(2) shouldBe false
+    }
+
+    // Scenario: Una revisión guardada mayor que la del catálogo cuenta como vigente (spec: practice-batch)
+    @Test
+    fun `given a stored revision equal or greater than the catalog one when checking it then it is current`() {
+        // Given
+        val progress = notYetDue(level = 3, streak = 1).copy(revision = 2)
+
+        // When / Then
+        progress.isCurrentAt(2) shouldBe true
+        progress.isCurrentAt(1) shouldBe true
+    }
+
+    // Scenario: Una frase sustituida de la tanda activa se presenta como nueva, apoyo (spec: practice-batch)
+    @Test
+    fun `given a progress when restarting it at a revision then it is new and keeps being answered in the batch`() {
+        // Given
+        val progress = notYetDue(level = 3, streak = 2)
+            .copy(answeredInBatch = true, answerHistory = anAnswerHistory(10, lastMissSession = 10))
+
+        // When
+        val restarted = progress.restartedAt(2)
+
+        // Then
+        restarted shouldBe PhraseProgress(
+            id = PhraseId("p-1"),
+            level = Level(0),
+            streak = Streak(0),
+            answeredInBatch = true,
+            dueAtSession = 0,
+            answerHistory = null,
+            revision = 2,
+        )
+    }
+
     private fun answered(history: AnswerHistory): PhraseProgress =
         aPhraseProgress(level = Level(2), dueAtSession = 7).copy(answerHistory = history)
 

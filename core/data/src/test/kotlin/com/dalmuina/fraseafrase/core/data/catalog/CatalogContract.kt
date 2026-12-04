@@ -15,6 +15,9 @@ enum class IdViolationReason { MALFORMED, UNKNOWN_BLOCK, UNKNOWN_TOPIC }
 
 data class LocaleMismatch(val missing: List<String>, val extra: List<String>)
 
+/** A phrase id of a source whose documents declare different revisions; [revisions] maps each locale to its one. */
+data class RevisionMismatch(val source: String, val id: String, val revisions: Map<String, Int>)
+
 /** [subject] is a pack id, a block or a product id depending on [reason]; [related] holds the other party, if any. */
 data class RegistryViolation(
     val subject: String,
@@ -215,6 +218,17 @@ object CatalogContract {
                 .map { TextKeyViolation(pack.id, it, locale) }
         }
     }
+
+    /** Ids that do not have the same revision in every document of their source. */
+    internal fun revisionMismatches(documents: List<CatalogTreeDocument>): List<RevisionMismatch> =
+        documents.groupBy { it.source }.flatMap { (source, sourceDocuments) ->
+            sourceDocuments.flatMap { document -> document.phrases().map { document.locale to it } }
+                .groupBy { (_, phrase) -> phrase.id.value }
+                .map { (id, entries) ->
+                    RevisionMismatch(source, id, entries.associate { (locale, phrase) -> locale to phrase.revision })
+                }
+                .filter { it.revisions.values.distinct().size > 1 }
+        }
 
     /** Texts used by more than one phrase of the same language, across all sources. */
     internal fun duplicateTextViolations(documents: List<CatalogTreeDocument>): List<DuplicateTextViolation> =

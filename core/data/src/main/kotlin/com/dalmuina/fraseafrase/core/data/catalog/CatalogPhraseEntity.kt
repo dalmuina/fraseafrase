@@ -31,4 +31,5 @@ data class CatalogPhraseEntity(
     val level: String,
     val topic: String,
     val target: String,
+    val revision: Int,
 )

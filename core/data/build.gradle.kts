@@ -18,6 +18,11 @@ dependencies {
     implementation(libs.play.billing.ktx)
 
     testImplementation(projects.core.testing)
+
+    // ADR-0030: tests de migración de practice.db en dispositivo.
+    androidTestImplementation(libs.room3.testing)
+    androidTestImplementation(libs.androidx.test.ext.junit)
+    androidTestImplementation(libs.kotlinx.coroutines.test)
 }
 
 // ADR-0013: 80 % de líneas en la capa de datos. El código generado por Room se excluye en Quality.kt.
