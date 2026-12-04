@@ -7,7 +7,8 @@ import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
  * `target` es el texto en el idioma que se aprende y `source` el de tu idioma. Ningún campo lleva el nombre de un
  * idioma concreto (ADR-0003). El orden de la lista de catálogo se usa solo como desempate determinista.
  * `catalogSource` es la fuente de la que viene la frase (ADR-0033).
- * Un texto vacío es un dato inválido y lanza [IllegalArgumentException].
+ * `revision` aumenta cuando la frase se sustituye por otra bajo el mismo id.
+ * Un texto vacío o una revisión menor que 1 es un dato inválido y lanza [IllegalArgumentException].
  */
 data class CatalogPhrase(
     val id: PhraseId,
@@ -18,10 +19,12 @@ data class CatalogPhrase(
     val target: String,
     val source: String,
     val catalogSource: PhraseSource = PhraseSource.Base,
+    val revision: Int = 1,
 ) {
 
     init {
         require(target.isNotBlank()) { "The target text cannot be blank" }
         require(source.isNotBlank()) { "The source text cannot be blank" }
+        require(revision >= 1) { "revision must be at least 1, received $revision" }
     }
 }

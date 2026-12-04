@@ -50,4 +50,34 @@ class CatalogPhraseTest {
             )
         }
     }
+
+    // Scenario: Una frase sustituida de la tanda activa se presenta como nueva, apoyo (spec: practice-batch)
+    @Test
+    fun `given no revision when building the phrase then its revision is 1`() {
+        // When
+        val phrase = aPhrase()
+
+        // Then
+        phrase.revision shouldBe 1
+    }
+
+    // Scenario: Una frase sustituida de la tanda activa se presenta como nueva, apoyo (spec: practice-batch)
+    @Test
+    fun `given a revision lower than 1 when building the phrase then throws IllegalArgumentException`() {
+        // Given
+        val phrase = aPhrase()
+
+        // When / Then
+        shouldThrow<IllegalArgumentException> { phrase.copy(revision = 0) }
+    }
+
+    private fun aPhrase(): CatalogPhrase = CatalogPhrase(
+        id = PhraseId("0000-a1-saludos-001"),
+        level = CefrLevel.A1,
+        topic = Topic("saludos"),
+        targetLocale = LanguageTag("pt-PT"),
+        sourceLocale = LanguageTag("es-ES"),
+        target = "Bom dia",
+        source = "Buenos días",
+    )
 }

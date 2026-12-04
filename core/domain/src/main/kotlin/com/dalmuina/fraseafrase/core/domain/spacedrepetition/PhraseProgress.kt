@@ -4,6 +4,7 @@ package com.dalmuina.fraseafrase.core.domain.spacedrepetition
  * Frase dentro de la tanda activa (ADR-0012, ADR-0017). Inmutable y con invariantes validadas al
  * construirla: el nivel y la racha son no negativos (impuesto por sus propios tipos) y [dueAtSession]
  * (la sesión generada a partir de la cual vuelve a estar disponible) no puede ser negativo.
+ * [revision] es la revisión de la frase del catálogo a la que pertenece el progreso; empieza en 1.
  *
  * Un estado incoherente es un error de programación, por eso se lanza [IllegalArgumentException].
  */
@@ -14,10 +15,12 @@ data class PhraseProgress(
     val answeredInBatch: Boolean,
     val dueAtSession: Int,
     val answerHistory: AnswerHistory? = null,
+    val revision: Int = 1,
 ) {
 
     init {
         require(dueAtSession >= 0) { "dueAtSession must not be negative, received $dueAtSession" }
+        require(revision >= 1) { "revision must be at least 1, received $revision" }
     }
 
     /** Certificada si su racha alcanza [CERTIFICATION_STREAK]. */
@@ -30,6 +33,22 @@ data class PhraseProgress(
      * Es una función pura: la sesión llega como dato, nunca de un contador externo.
      */
     fun isPendingAtSession(currentSession: Int): Boolean = dueAtSession <= currentSession
+
+    /**
+     * Vigente frente a la revisión [catalogRevision] del catálogo si no es anterior a ella. Una revisión
+     * guardada mayor también cuenta: nunca se reinicia por volver a una revisión inferior.
+     */
+    fun isCurrentAt(catalogRevision: Int): Boolean = revision >= catalogRevision
+
+    /** La misma frase como nueva en la revisión [revision]; conserva si ya se respondió en la tanda. */
+    fun restartedAt(revision: Int): PhraseProgress = PhraseProgress(
+        id = id,
+        level = Level(0),
+        streak = Streak(0),
+        answeredInBatch = answeredInBatch,
+        dueAtSession = 0,
+        revision = revision,
+    )
 
     /**
      * Registra la autoevaluación de esta frase en la sesión generada [currentSession] y resuelve al

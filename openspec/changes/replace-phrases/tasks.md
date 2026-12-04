@@ -4,15 +4,15 @@ Escenarios: `specs/<capacidad>/spec.md` de este cambio. Diseño: `design.md` (D1
 
 ## 1. Dominio: revisión y composición (`:core:domain`)
 
-- [ ] 1.1 Test (rojo): `CatalogPhrase` y `PhraseProgress` tienen revisión 1 por defecto y rechazan una revisión menor que
+- [x] 1.1 Test (rojo): `CatalogPhrase` y `PhraseProgress` tienen revisión 1 por defecto y rechazan una revisión menor que
   1; `isCurrentAt` es falso solo con una revisión guardada menor; `restartedAt` deja nivel 0, racha 0, `dueAtSession` 0,
   sin registro, con la revisión dada y conserva `answeredInBatch` (D1; apoyo de `practice-batch` "Una frase sustituida
   de la tanda activa se presenta como nueva").
-- [ ] 1.2 Implementar `revision`, `isCurrentAt` y `restartedAt` en `CatalogPhrase` y `PhraseProgress` (D1).
-- [ ] 1.3 Test (rojo) en `ComposeNextBatchTest`: `practice-batch` → "El progreso de una revisión anterior no cuenta",
+- [x] 1.2 Implementar `revision`, `isCurrentAt` y `restartedAt` en `CatalogPhrase` y `PhraseProgress` (D1).
+- [x] 1.3 Test (rojo) en `ComposeNextBatchTest`: `practice-batch` → "El progreso de una revisión anterior no cuenta",
   "Una frase sustituida que no entra conserva su progreso anterior sin contarlo", "Una corrección sin cambio de revisión
   conserva el progreso", "Una revisión guardada mayor que la del catálogo cuenta como vigente".
-- [ ] 1.4 Implementar en `ComposeNextBatch` el filtro de progreso vigente y la revisión del catálogo en las nuevas (D2).
+- [x] 1.4 Implementar en `ComposeNextBatch` el filtro de progreso vigente y la revisión del catálogo en las nuevas (D2).
 
 ## 2. Dominio: tanda activa y resumen de progreso (`:core:domain`)
 

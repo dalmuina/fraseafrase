@@ -797,6 +797,71 @@ class ComposeNextBatchTest {
         result.ids() shouldBe ids("P", 1..3) + "D"
     }
 
+    // Scenario: El progreso de una revisión anterior no cuenta (spec: practice-batch)
+    @Test
+    fun `given progress of an older revision when composing then the phrase enters as new with the catalog one`() {
+        // Given
+        val replaced = aPhraseProgress(id = "B", level = Level(3), streak = Streak(1), dueAtSession = 8)
+            .answeredAt(session = 7)
+        val catalog = listOf(aCatalogPhrase(id = "B").copy(revision = 2), aCatalogPhrase(id = "N"))
+
+        // When
+        val result = compose(progress = listOf(replaced), catalog = catalog, size = BatchSize(10), currentSession = 8)
+
+        // Then
+        result.composed().batch.entries.first() shouldBe
+            aPhraseProgress(id = "B", level = Level(0), streak = Streak(0), dueAtSession = 0).copy(revision = 2)
+    }
+
+    // Scenario: Una frase sustituida que no entra conserva su progreso anterior sin contarlo (spec: practice-batch)
+    @Test
+    fun `given a replaced phrase and no room for new ones when composing then it does not enter`() {
+        // Given: twelve level 0 phrases close the quota of new ones, and the old progress of B has top priority
+        val pending = pendingPhrases(count = 12, level = 0)
+        val replaced = aPhraseProgress(id = "B", level = Level(3), dueAtSession = 10)
+        val catalog = (listOf(replaced) + pending).map { aCatalogPhrase(id = it.id.value) }
+            .map { if (it.id.value == "B") it.copy(revision = 2) else it }
+
+        // When
+        val result = compose(
+            progress = listOf(replaced) + pending,
+            catalog = catalog,
+            size = BatchSize(10),
+            currentSession = 20,
+        )
+
+        // Then
+        result.ids() shouldBe pending.take(10).map { it.id.value }
+    }
+
+    // Scenario: Una corrección sin cambio de revisión conserva el progreso (spec: practice-batch)
+    @Test
+    fun `given a corrected text with the same revision when composing then the phrase keeps its progress`() {
+        // Given
+        val progress = aPhraseProgress(id = "B", level = Level(3), streak = Streak(1), dueAtSession = 8)
+        val catalog = listOf(aCatalogPhrase(id = "B").copy(target = "Texto corrigido"))
+
+        // When
+        val result = compose(progress = listOf(progress), catalog = catalog, currentSession = 8)
+
+        // Then
+        result.composed().batch.entries shouldBe listOf(progress)
+    }
+
+    // Scenario: Una revisión guardada mayor que la del catálogo cuenta como vigente (spec: practice-batch)
+    @Test
+    fun `given a stored revision greater than the catalog one when composing then it enters as pending`() {
+        // Given
+        val progress = aPhraseProgress(id = "B", level = Level(2), dueAtSession = 8).copy(revision = 3)
+        val catalog = listOf(aCatalogPhrase(id = "B").copy(revision = 2))
+
+        // When
+        val result = compose(progress = listOf(progress), catalog = catalog, currentSession = 8)
+
+        // Then
+        result.composed().batch.entries shouldBe listOf(progress)
+    }
+
     private fun ids(prefix: String, range: IntRange): List<String> = range.map { "$prefix$it" }
 
     private fun group(prefix: String, count: Int, level: Int, dueAtSession: Int): List<PhraseProgress> =
