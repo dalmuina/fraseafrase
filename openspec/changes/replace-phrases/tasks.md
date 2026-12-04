@@ -74,6 +74,6 @@ Escenarios: `specs/<capacidad>/spec.md` de este cambio. Diseño: `design.md` (D1
 
 ## 6. Verificación final (sesión principal)
 
-- [ ] 6.1 `./gradlew check -PwarningsAsErrors=true` en verde (tests, ktlint, detekt, lint).
-- [ ] 6.2 `./gradlew koverVerify` en verde.
+- [x] 6.1 `./gradlew check -PwarningsAsErrors=true` en verde (tests, ktlint, detekt, lint).
+- [x] 6.2 `./gradlew koverVerify` en verde.
 - [ ] 6.3 Al archivar: ADR-0035 a `Aceptado`.
