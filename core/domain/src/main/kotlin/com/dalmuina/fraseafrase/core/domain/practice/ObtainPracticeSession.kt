@@ -57,7 +57,7 @@ class ObtainPracticeSession @Inject constructor(
         phrases: List<CatalogPhrase>,
     ): PracticeBatch? {
         val revisions: Map<PhraseId, Int> = phrases.associate { it.id to it.revision }
-        val isOutdated = batch.entries.any { entry -> revisions[entry.id]?.let { !entry.isCurrentAt(it) } == true }
+        val isOutdated = batch.entries.any { it.isReplacedIn(revisions) }
         if (!isOutdated) return batch
         return practiceRepository.transact(targetLocale) { snapshot ->
             val next = snapshot.restartingReplaced(revisions)

@@ -149,7 +149,7 @@ calidad, con una revisión automática cuya memoria vive en el repositorio y una
 | C3 | `add-content-review-script` | ligero | Script fuera de la app que revisa con la API de Claude (Batch) cada id con sus 7 traducciones: naturalidad, equivalencia, nivel CEFR, casi duplicados. Memoria versionada: guía de estilo por idioma y registro de lo revisado (id + huella) para revisar solo lo nuevo o cambiado. Informe de hallazgos que se aplica como cambio de contenido. Incluye `1000-b2-turismo-012` en de-DE |
 | C4 | Muestra nativa | revisión | Sin código. Un nativo por idioma revisa una muestra aleatoria y lo marcado por C3, para medir la tasa de errores que se escapan |
 
-### Por qué la versión 1 aguanta la MVP2
+### Por qué el esquema de la primera publicación aguanta la MVP2
 
 - El paquete sale del id, y el progreso ya se guarda por (id, idioma): los paquetes no exigen cambios en `practice.db`.
 - La marca "Nueva" usa columnas que ya existen.

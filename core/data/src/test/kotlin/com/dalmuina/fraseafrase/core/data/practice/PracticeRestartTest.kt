@@ -151,6 +151,7 @@ class PracticeRestartTest {
         val firstSource = RoomPracticeDataSource(first, UnconfinedTestDispatcher())
         firstSource.transact(ptPt) { snapshot ->
             val practiced = aPhraseProgress(id = "B", level = Level(2), streak = Streak(1))
+                .copy(answerHistory = anAnswerHistory(lastAnsweredSession = 3))
             val batch = ActiveBatch(order = listOf(PhraseId("B")), capacity = BatchSize(10))
             val next = snapshot.copy(progress = listOf(practiced), activeBatch = batch)
             PracticeChange(next = next, result = Unit)

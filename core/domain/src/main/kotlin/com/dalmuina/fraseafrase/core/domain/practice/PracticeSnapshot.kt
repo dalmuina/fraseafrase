@@ -47,9 +47,8 @@ data class PracticeSnapshot(
         val inBatch = activeBatch?.order.orEmpty().toSet()
         return copy(
             progress = progress.map { entry ->
-                val revision = revisions[entry.id]
-                if (entry.id in inBatch && revision != null && !entry.isCurrentAt(revision)) {
-                    entry.restartedAt(revision)
+                if (entry.id in inBatch && entry.isReplacedIn(revisions)) {
+                    entry.restartedAt(revisions.getValue(entry.id))
                 } else {
                     entry
                 }
@@ -57,6 +56,10 @@ data class PracticeSnapshot(
         )
     }
 }
+
+/** Si la frase de [revisions] con el id de esta entrada es posterior a la revisión practicada. */
+internal fun PhraseProgress.isReplacedIn(revisions: Map<PhraseId, Int>): Boolean =
+    revisions[id]?.let { !isCurrentAt(it) } == true
 
 /** Tanda activa como orden de ids y capacidad. Los datos de cada frase viven en el progreso (sin duplicarlos). */
 data class ActiveBatch(
