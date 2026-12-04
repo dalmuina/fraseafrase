@@ -50,17 +50,20 @@ Escenarios: `specs/<capacidad>/spec.md` de este cambio. Diseño: `design.md` (D1
 
 > Toca también `gradle/libs.versions.toml` (dependencia de test que exige ADR-0030); el resto es de `:core:data`.
 
-- [ ] 4.1 Añadir `room3-testing` al catálogo de versiones y, en `core/data/build.gradle.kts`, `androidTestImplementation`
+- [x] 4.1 Añadir `room3-testing` al catálogo de versiones y, en `core/data/build.gradle.kts`, `androidTestImplementation`
   de `room3-testing`, `androidx-test-ext-junit` y `kotlinx-coroutines-test`; schemas como assets de `androidTest` si el
   plugin de Room no lo hace (D7).
-- [ ] 4.2 Test instrumentado (rojo) `PracticeDatabaseMigrationTest`: `practice-persistence` → "El progreso de la
+  El plugin de Room ya copia los schemas a los assets: no hizo falta añadir `srcDir`.
+- [x] 4.2 Test instrumentado (rojo) `PracticeDatabaseMigrationTest`: `practice-persistence` → "El progreso de la
   versión 1 se conserva con revisión 1", "La tanda activa y el contador se conservan tras migrar" (D7).
-- [ ] 4.3 Test JVM (rojo) en `PracticeRestartTest`: `practice-persistence` → "La revisión practicada sobrevive al
+- [x] 4.3 Test JVM (rojo) en `PracticeRestartTest`: `practice-persistence` → "La revisión practicada sobrevive al
   reinicio"; `practice-batch` → "La frase sustituida sigue como nueva tras reiniciar".
-- [ ] 4.4 Implementar la columna `revision` en `PhraseProgressEntity`, los mapeos y `PracticeDatabase` versión 2 con
+- [x] 4.4 Implementar la columna `revision` en `PhraseProgressEntity`, los mapeos y `PracticeDatabase` versión 2 con
   `@AutoMigration(1, 2)` y `2.json` exportado; comprobar que `1.json` no cambia (D6).
-- [ ] 4.5 Ejecutar `PracticeDatabaseMigrationTest` en el emulador filtrado por clase y anotar aquí el resultado como
+- [x] 4.5 Ejecutar `PracticeDatabaseMigrationTest` en el emulador filtrado por clase y anotar aquí el resultado como
   evidencia.
+  Evidencia (2026-12-04, AVD Pixel_7a, Android 17): rojo previo, 2/2 fallan por falta de `2.json`; tras
+  4.4, `PracticeDatabaseMigrationTest` 2 tests, 0 fallos, 0 errores, 0 omitidos.
 
 ## 5. Documentación (sesión principal)
 

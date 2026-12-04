@@ -16,6 +16,7 @@ internal fun PhraseProgressEntity.toDomain(): PhraseProgress = PhraseProgress(
     answeredInBatch = answeredInBatch,
     dueAtSession = dueAtSession,
     answerHistory = answerHistory(),
+    revision = revision,
 )
 
 /** Sin sesión respondida no hay registro; una fila que aun así cuente sesiones o fallos está corrupta. */
@@ -45,6 +46,7 @@ internal fun PhraseProgress.toEntity(targetLocale: String, batchPosition: Int?):
         lastAnsweredSession = answerHistory?.lastAnsweredSession,
         consecutiveSessions = answerHistory?.consecutiveSessions ?: 0,
         lastMissSession = answerHistory?.lastMissSession,
+        revision = revision,
     )
 
 internal fun ActiveBatchEntity.capacity(): BatchSize = BatchSize(capacity)
