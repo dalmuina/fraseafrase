@@ -119,6 +119,21 @@ class PracticeSessionScreenTest {
         composeTestRule.onNodeWithText("Fallo").assertDoesNotExist()
     }
 
+    // Scenario: Antes de revelar no se muestra la transliteración (spec: practice-session)
+    @Test
+    fun givenHiddenPhraseWithRomanization_whenShowingTheScreen_thenNeitherRomanizationNorTargetIsShown() {
+        // Given: la frase A con transliteración, sin revelar
+        val phrase = item(source = "Buenas tardes", target = "Добрый день!")
+            .copy(targetLocale = LanguageTag("ru-RU"), romanization = "Dobryy den'!")
+
+        // When: la pantalla de práctica se muestra
+        composeTestRule.setScreen(practicing(current = phrase))
+
+        // Then: no se muestra ni la transliteración ni el cirílico
+        composeTestRule.onNodeWithText("Dobryy den'!").assertDoesNotExist()
+        composeTestRule.onNodeWithText("Добрый день!").assertDoesNotExist()
+    }
+
     // Scenario: El mensaje de ayuda se muestra sin revelar (spec: practice-session,
     // adopt-reference-mock-ui)
     @Test

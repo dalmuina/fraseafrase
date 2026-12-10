@@ -557,6 +557,36 @@ class PracticeSessionViewModelTest {
             phrasePlayer.calls shouldBe listOf(FakePhrasePlayer.Call("Bom dia", LanguageTag("pt-PT")))
         }
 
+    // Scenario: Escuchar una frase rusa transliterada reproduce el cirílico (spec: phrase-audio)
+    @Test
+    fun `given a revealed romanized phrase when PlayAudio is dispatched then the cyrillic target is played`() =
+        runTest {
+            // Given: tanda A revelada, con "Добрый день!" en ru-RU y su transliteración
+            val russian = LanguageTag("ru-RU")
+            val practice = FakePracticeRepository(activeBatchSnapshot(order = listOf("A")))
+            val catalog = loaded(
+                aCatalogPhrase(id = "A", source = "Buenas tardes", target = "Добрый день!")
+                    .copy(targetLocale = russian, romanization = "Dobryy den'!"),
+            )
+            val phrasePlayer = FakePhrasePlayer()
+            val viewModel = sessionViewModel(
+                practice,
+                catalog,
+                phrasePlayer = phrasePlayer,
+                activeTargetLocale = russian,
+            )
+            advanceUntilIdle()
+            viewModel.onAction(PracticeSessionAction.Reveal)
+            viewModel.practicing().current.displayedTarget shouldBe "Dobryy den'!"
+
+            // When
+            viewModel.onAction(PracticeSessionAction.PlayAudio)
+            advanceUntilIdle()
+
+            // Then
+            phrasePlayer.calls shouldBe listOf(FakePhrasePlayer.Call("Добрый день!", russian))
+        }
+
     // Scenario: Ocupado deshabilita el control de escuchar (spec: phrase-audio)
     @Test
     fun `given a response being registered when PlayAudio is dispatched then PlayPhraseAudio is not invoked`() =

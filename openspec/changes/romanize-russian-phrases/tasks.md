@@ -67,13 +67,13 @@ principal (tipo contenido): sin `tdd-implementer` y sin leer los assets enteros.
 
 ## 6. Presentación: práctica (`:feature:session`)
 
-- [ ] 6.1 Test (rojo) en `PracticeSessionTranslationRevealedScreenTest` (androidTest, filtrado por clase):
+- [x] 6.1 Test (rojo) en `PracticeSessionTranslationRevealedScreenTest` (androidTest, filtrado por clase):
   `practice-session` → "Revelar una frase rusa muestra la transliteración", "Revelar una frase sin transliteración
   muestra su texto destino".
-- [ ] 6.2 Implementar en `PracticeSessionPhraseCard` el texto `item.displayedTarget` en `TranslationCard` (D6).
-- [ ] 6.3 Test en `PracticeSessionScreenTest` (androidTest): `practice-session` → "Antes de revelar no se muestra la
+- [x] 6.2 Implementar en `PracticeSessionPhraseCard` el texto `item.displayedTarget` en `TranslationCard` (D6).
+- [x] 6.3 Test en `PracticeSessionScreenTest` (androidTest): `practice-session` → "Antes de revelar no se muestra la
   transliteración". Es de regresión: puede pasar en verde.
-- [ ] 6.4 Test en `PracticeSessionViewModelTest`: `phrase-audio` → "Escuchar una frase rusa transliterada reproduce el
+- [x] 6.4 Test en `PracticeSessionViewModelTest`: `phrase-audio` → "Escuchar una frase rusa transliterada reproduce el
   cirílico" (`PlayPhraseAudio` recibe `target`). Es de regresión: puede pasar en verde.
 
 ## 7. Verificación final (sesión principal)

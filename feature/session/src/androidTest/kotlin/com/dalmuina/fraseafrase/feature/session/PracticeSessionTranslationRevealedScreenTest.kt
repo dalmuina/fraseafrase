@@ -16,6 +16,7 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.unit.dp
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 import com.dalmuina.fraseafrase.core.designsystem.theme.LightAppColors
+import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Rule
@@ -181,6 +182,36 @@ class PracticeSessionTranslationRevealedScreenTest {
         val button = composeTestRule.onNodeWithTag(LISTEN_BUTTON_TAG).getUnclippedBoundsInRoot()
         assertTrue(button.left >= card.left && button.right <= card.right)
         assertTrue(button.top >= card.top && button.bottom <= card.bottom)
+    }
+
+    // Scenario: Revelar una frase rusa muestra la transliteración (spec: practice-session)
+    @Test
+    fun givenRussianPhraseWithRomanization_whenRevealed_thenRomanizationIsShownInsteadOfCyrillic() {
+        // Given: la frase A en ru-RU con transliteración
+        val phrase = item(source = "Buenas tardes", target = "Добрый день!")
+            .copy(targetLocale = LanguageTag("ru-RU"), romanization = "Dobryy den'!")
+
+        // When: la frase se muestra revelada
+        composeTestRule.setScreen(practicing(current = phrase, revealed = true))
+
+        // Then: se muestra la transliteración junto al texto de origen, y no el cirílico
+        composeTestRule.onNodeWithText("Buenas tardes").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Dobryy den'!").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Добрый день!").assertDoesNotExist()
+    }
+
+    // Scenario: Revelar una frase sin transliteración muestra su texto destino (spec: practice-session)
+    @Test
+    fun givenPhraseWithoutRomanization_whenRevealed_thenTargetTextIsShown() {
+        // Given: la frase A en pt-PT sin transliteración
+        val phrase = item(source = "Buenos días", target = "Bom dia")
+
+        // When: la frase se muestra revelada
+        composeTestRule.setScreen(practicing(current = phrase, revealed = true))
+
+        // Then: se muestra el texto destino junto al texto de origen
+        composeTestRule.onNodeWithText("Buenos días").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Bom dia").assertIsDisplayed()
     }
 
     /** Color del píxel central del nodo con [tag], igual que `DsStatTileTest` en `:core:designsystem`. */

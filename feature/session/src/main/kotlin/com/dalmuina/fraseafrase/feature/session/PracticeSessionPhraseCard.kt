@@ -88,7 +88,7 @@ internal fun PhraseCard(
             }
         }
         if (revealed) {
-            TranslationCard(target = item.target, enabled = enabled, onAction = onAction)
+            TranslationCard(target = item.displayedTarget, enabled = enabled, onAction = onAction)
         }
     }
 }
