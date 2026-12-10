@@ -42,13 +42,13 @@ Escenarios: `specs/<capacidad>/spec.md` de este cambio. Diseño: `design.md` (D1
 
 ## 4. Datos: contratos del catálogo (`:core:data`, tests)
 
-- [ ] 4.1 Test (rojo) en `CatalogContractTest`, con fixtures en memoria: `phrase-catalog` → "Ninguna frase con
+- [x] 4.1 Test (rojo) en `CatalogContractTest`, con fixtures en memoria: `phrase-catalog` → "Ninguna frase con
   transliteración cumple el contrato", "Todas las frases con transliteración cumplen el contrato", "Una frase sin
   transliteración en un documento que la usa incumple el contrato".
-- [ ] 4.2 Implementar `CatalogContract.romanizationPresenceViolations` (D4).
-- [ ] 4.3 Test (rojo) en `CatalogContractTest`: `phrase-catalog` → "Transliteración latina cumple el contrato", "Una
+- [x] 4.2 Implementar `CatalogContract.romanizationPresenceViolations` (D4).
+- [x] 4.3 Test (rojo) en `CatalogContractTest`: `phrase-catalog` → "Transliteración latina cumple el contrato", "Una
   letra cirílica en la transliteración incumple el contrato", "Una letra con diacrítico incumple el contrato".
-- [ ] 4.4 Implementar `CatalogContract.romanizationScriptViolations` (D4).
+- [x] 4.4 Implementar `CatalogContract.romanizationScriptViolations` (D4).
 
 ## 5. Contenido: transliteración del ruso (sesión principal, sin TDD)
 

@@ -678,6 +678,119 @@ class CatalogContractTest {
         CatalogContract.duplicateTextViolations(documents).shouldBeEmpty()
     }
 
+    // Scenario: Ninguna frase con transliteración cumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a document without any romanization when checking presence then there are no violations`() {
+        // Given
+        val documents = listOf(
+            romanizedDocument("pt-PT", "0000-a1-saludos-001" to null, "0000-a1-saludos-002" to null),
+        )
+
+        // When / Then
+        CatalogContract.romanizationPresenceViolations(documents).shouldBeEmpty()
+    }
+
+    // Scenario: Todas las frases con transliteración cumplen el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a document with every phrase romanized when checking presence then there are no violations`() {
+        // Given
+        val documents = listOf(
+            romanizedDocument(
+                "ru-RU",
+                "0000-a1-saludos-001" to "Privet!",
+                "0000-a1-saludos-002" to "Dobryy den'!",
+                "0000-a1-saludos-003" to "Poka!",
+            ),
+        )
+
+        // When / Then
+        CatalogContract.romanizationPresenceViolations(documents).shouldBeEmpty()
+    }
+
+    // Scenario: Una frase sin transliteración en un documento que la usa incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given one phrase without romanization in a romanized document when checking presence then it is reported`() {
+        // Given
+        val documents = listOf(
+            romanizedDocument(
+                "ru-RU",
+                "1000-a1-viajes-001" to "Bilet.",
+                "1000-a1-viajes-002" to null,
+                "1000-a1-viajes-003" to "Poyezd.",
+                source = "travel",
+            ),
+        )
+
+        // When
+        val violations = CatalogContract.romanizationPresenceViolations(documents)
+
+        // Then
+        violations shouldContainExactly
+            listOf(RomanizationPresenceViolation("travel", "ru-RU", listOf("1000-a1-viajes-002")))
+    }
+
+    // Scenario: Transliteración latina cumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a latin romanization when checking its script then there are no violations`() {
+        // Given
+        val documents = listOf(romanizedDocument("ru-RU", "0000-a1-saludos-002" to "Dobryy den'!"))
+
+        // When / Then
+        CatalogContract.romanizationScriptViolations(documents).shouldBeEmpty()
+    }
+
+    // Requirement: La transliteración solo usa alfabeto latino (spec: phrase-catalog), digits and punctuation
+    @Test
+    fun `given ascii digits and unicode punctuation when checking the script then there are no violations`() {
+        // Given
+        val documents = listOf(romanizedDocument("ru-RU", "0000-a1-saludos-002" to "«Ob\\\"yekt» — 25, da?"))
+
+        // When / Then
+        CatalogContract.romanizationScriptViolations(documents).shouldBeEmpty()
+    }
+
+    // Scenario: Una letra cirílica en la transliteración incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a cyrillic letter in a romanization when checking its script then it is reported`() {
+        // Given
+        val documents = listOf(romanizedDocument("ru-RU", "0000-a1-saludos-002" to "Dobryй den'!"))
+
+        // When
+        val violations = CatalogContract.romanizationScriptViolations(documents)
+
+        // Then
+        violations shouldContainExactly
+            listOf(RomanizationScriptViolation("base", "ru-RU", "0000-a1-saludos-002", 'й'))
+    }
+
+    // Scenario: Una letra con diacrítico incumple el contrato (spec: phrase-catalog)
+    @Test
+    fun `given a letter with a diacritic in a romanization when checking its script then it is reported`() {
+        // Given
+        val documents = listOf(romanizedDocument("ru-RU", "0000-a1-saludos-002" to "Dobryĭ den'!"))
+
+        // When
+        val violations = CatalogContract.romanizationScriptViolations(documents)
+
+        // Then
+        violations.map { it.character } shouldContainExactly listOf('ĭ')
+    }
+
+    // Requirement: La transliteración solo usa alfabeto latino (spec: phrase-catalog), non ASCII digits and spaces
+    @Test
+    fun `given non ascii digits or spaces in a romanization when checking its script then they are reported`() {
+        // Given
+        val documents = listOf(
+            romanizedDocument("ru-RU", "0000-a1-saludos-001" to "Dom \u0663", "0000-a1-saludos-002" to "Da\u00A0net"),
+        )
+
+        // When
+        val violations = CatalogContract.romanizationScriptViolations(documents)
+
+        // Then
+        violations.map { it.character } shouldContainExactly listOf('\u0663', '\u00A0')
+    }
+
     private val textLocales = listOf("default", "es", "pt", "fr", "de", "it", "ru")
 
     private val textPack =
@@ -718,6 +831,21 @@ class CatalogContractTest {
         val phrases = texts.joinToString { (id, target) ->
             val (_, level, topic) = id.split('-')
             """{ "id": "$id", "level": "${level.uppercase()}", "topic": "$topic", "target": "$target" }"""
+        }
+        val text = """{ "schemaVersion": 1, "targetLocale": "$locale", "phrases": [$phrases] }"""
+        return CatalogTreeDocument(source, locale, text)
+    }
+
+    /** Document of [source] whose phrases declare the given romanization, or none when it is null. */
+    private fun romanizedDocument(
+        locale: String,
+        vararg romanizations: Pair<String, String?>,
+        source: String = "base",
+    ): CatalogTreeDocument {
+        val phrases = romanizations.joinToString { (id, romanization) ->
+            val (_, level, topic) = id.split('-')
+            val field = romanization?.let { """, "romanization": "$it"""" }.orEmpty()
+            """{ "id": "$id", "level": "${level.uppercase()}", "topic": "$topic", "target": "Да"$field }"""
         }
         val text = """{ "schemaVersion": 1, "targetLocale": "$locale", "phrases": [$phrases] }"""
         return CatalogTreeDocument(source, locale, text)
