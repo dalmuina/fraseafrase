@@ -41,6 +41,7 @@ Un ADR `Propuesto` puede editarse. La única edición permitida a un ADR `Acepta
 | [0033](0033-paquetes-de-frases.md) | Paquetes de frases | Aceptado |
 | [0034](0034-compras-de-paquetes-con-play-billing.md) | Compras de paquetes con Play Billing | Aceptado |
 | [0035](0035-sustitucion-de-frases-con-revision.md) | Sustitución de frases con revisión | Aceptado |
+| [0036](0036-transliteracion-opcional-del-texto-destino.md) | Transliteración opcional del texto destino | Aceptado |
 
 ## Plantilla
 
