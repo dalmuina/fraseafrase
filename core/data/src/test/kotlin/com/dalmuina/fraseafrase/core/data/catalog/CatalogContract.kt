@@ -47,6 +47,12 @@ data class TextKeyViolation(val packId: String, val key: String, val locale: Str
 /** Ids of the phrases of [locale] that share the normalized [text], in order of appearance. */
 data class DuplicateTextViolation(val locale: String, val text: String, val ids: List<String>)
 
+/** Ids without romanization in a document of [source] and [locale] where other phrases declare it. */
+data class RomanizationPresenceViolation(val source: String, val locale: String, val ids: List<String>)
+
+/** [character] is the first one of the romanization of [id] that is not allowed. */
+data class RomanizationScriptViolation(val source: String, val locale: String, val id: String, val character: Char)
+
 /**
  * Reglas de los ids del catálogo. Permanencia (ADR-0013): un id publicado no se retira ni cambia de posición, y las
  * frases nuevas van al final. Formato (ADR-0029): `<bloque>-<nivel>-<tema>-<nnn>`, con el bloque y el tema registrados.
@@ -56,6 +62,9 @@ object CatalogContract {
 
     private val idFormat = Regex("^([0-9]{4})-(a1|a2|b1|b2|c1)-([a-z]+(?:_[a-z]+)*)-(?!000)([0-9]{3})$")
     private val punctuation = Regex("\\p{P}")
+
+    /** Explicit ranges: `isDigit` and `isWhitespace` would also admit non ASCII digits and spaces. */
+    private val romanizationCharacter = Regex("[A-Za-z0-9 \\p{P}]")
 
     /** `\p{Z}` adds the no-break space, which `\s` does not match. */
     private val spaces = Regex("[\\s\\p{Z}]+")
@@ -246,6 +255,28 @@ object CatalogContract {
             .replace(punctuation, "")
             .replace(spaces, " ")
             .trim()
+
+    /** Documents where only some phrases declare a romanization. */
+    internal fun romanizationPresenceViolations(
+        documents: List<CatalogTreeDocument>,
+    ): List<RomanizationPresenceViolation> = documents.mapNotNull { document ->
+        val (romanized, missing) = document.phrases().partition { it.romanization != null }
+        if (romanized.isEmpty() || missing.isEmpty()) {
+            null
+        } else {
+            RomanizationPresenceViolation(document.source, document.locale, missing.map { it.id.value })
+        }
+    }
+
+    /** First character of each romanization that is not an ASCII letter or digit, a space or punctuation. */
+    internal fun romanizationScriptViolations(
+        documents: List<CatalogTreeDocument>,
+    ): List<RomanizationScriptViolation> = documents.flatMap { document ->
+        document.phrases().mapNotNull { phrase ->
+            phrase.romanization?.firstOrNull { !romanizationCharacter.matches(it.toString()) }
+                ?.let { RomanizationScriptViolation(document.source, document.locale, phrase.id.value, it) }
+        }
+    }
 
     private fun blockOf(id: String) = id.substringBefore('-')
 

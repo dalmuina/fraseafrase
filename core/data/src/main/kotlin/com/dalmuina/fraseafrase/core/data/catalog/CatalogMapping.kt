@@ -17,6 +17,7 @@ internal fun CatalogPhraseWithSource.toDomain(): CatalogPhrase = CatalogPhrase(
     source = source,
     catalogSource = phrase.catalogSource.toPhraseSource(),
     revision = phrase.revision,
+    romanization = phrase.romanization,
 )
 
 internal fun TargetPhrase.toEntity(
@@ -33,4 +34,5 @@ internal fun TargetPhrase.toEntity(
     topic = topic.value,
     target = target,
     revision = revision,
+    romanization = romanization,
 )

@@ -81,6 +81,7 @@ class ObtainPracticeSession @Inject constructor(
                 level = entry.level,
                 catalogSource = phrase.catalogSource,
                 isNew = entry.answerHistory == null,
+                romanization = phrase.romanization,
             )
         }
     }

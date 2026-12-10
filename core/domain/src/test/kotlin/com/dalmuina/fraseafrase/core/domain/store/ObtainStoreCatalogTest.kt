@@ -190,6 +190,38 @@ class ObtainStoreCatalogTest {
             samples.map { it.target } shouldBe listOf("Bom dia") + ids.drop(1).map { "pt $it" }
         }
 
+    // Scenario: Muestra de un paquete en ruso (spec: pack-store)
+    @Test
+    fun `given a romanized sample when obtaining the store then it shows the romanization`() = runTest {
+        // Given
+        val id = "1000-a1-saludos-001"
+        packs.registeredPacks = listOf(Pack(p1, "Viajes", sampleIds = listOf(PhraseId(id))))
+        val target = aCatalogPhrase(id = id, target = "Доброе утро").copy(romanization = "Dobroye utro")
+        val source = aCatalogPhrase(id = id, target = "Buenos días")
+
+        // When
+        val catalog = useCase(catalogOf(listOf(target), listOf(source))).current()
+
+        // Then
+        catalog.packs.single().samples.shouldContainExactly(PackSample(CefrLevel.A1, "Dobroye utro", "Buenos días"))
+    }
+
+    // Scenario: Muestra sin transliteración (spec: pack-store)
+    @Test
+    fun `given a sample without romanization when obtaining the store then it shows the target`() = runTest {
+        // Given
+        val id = "1000-a1-saludos-001"
+        packs.registeredPacks = listOf(Pack(p1, "Viajes", sampleIds = listOf(PhraseId(id))))
+        val target = aCatalogPhrase(id = id, target = "Bom dia")
+        val source = aCatalogPhrase(id = id, target = "Buenos días")
+
+        // When
+        val catalog = useCase(catalogOf(listOf(target), listOf(source))).current()
+
+        // Then
+        catalog.packs.single().samples.shouldContainExactly(PackSample(CefrLevel.A1, "Bom dia", "Buenos días"))
+    }
+
     // Scenario: Una muestra que no está en el catálogo se omite
     @Test
     fun `given a sample missing from the catalog when obtaining the store then it is omitted`() = runTest {

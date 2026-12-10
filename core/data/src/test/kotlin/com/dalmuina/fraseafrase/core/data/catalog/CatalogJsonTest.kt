@@ -95,4 +95,44 @@ class CatalogJsonTest {
         // Then
         result shouldBe CatalogParseResult.Failed(CatalogLoadError.MalformedDocument)
     }
+
+    private fun documentWithRomanization(romanization: String) =
+        phraseDocument(phrases = "[ ${targetPhrase.replace(" }", ", \"romanization\": \"$romanization\" }")} ]")
+
+    // Scenario: Frase sin transliteración (spec: phrase-catalog)
+    @Test
+    fun `given a phrase without romanization when parsing then it has no romanization`() {
+        // When
+        val result = CatalogJson.parsePhrases(phraseDocument())
+
+        // Then
+        result.shouldBeInstanceOf<CatalogParseResult.PhrasesParsed>()
+        result.phrases.single().romanization shouldBe null
+    }
+
+    // Scenario: La transliteración declarada llega a la frase (spec: phrase-catalog)
+    @Test
+    fun `given a phrase with romanization when parsing then it has that romanization`() {
+        // When
+        val result = CatalogJson.parsePhrases(documentWithRomanization("Dobryy den'!"))
+
+        // Then
+        result.shouldBeInstanceOf<CatalogParseResult.PhrasesParsed>()
+        result.phrases.single().romanization shouldBe "Dobryy den'!"
+    }
+
+    // Scenario: Transliteración vacía rechaza la carga (spec: phrase-catalog)
+    @ParameterizedTest
+    @ValueSource(strings = ["", "  "])
+    fun `given a phrase with a blank romanization when parsing then it fails indicating the phrase`(
+        romanization: String,
+    ) {
+        // When
+        val result = CatalogJson.parsePhrases(documentWithRomanization(romanization))
+
+        // Then
+        result shouldBe CatalogParseResult.Failed(
+            CatalogLoadError.InvalidPhrase("0000-a1-saludos-001", "romanization"),
+        )
+    }
 }

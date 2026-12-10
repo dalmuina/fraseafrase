@@ -83,6 +83,7 @@ object CatalogJson {
         raw.level.isNullOrBlank() || CefrLevel.entries.none { it.name == raw.level } -> "level"
         raw.topic.isNullOrBlank() -> "topic"
         raw.target.isNullOrBlank() -> "target"
+        raw.romanization?.isBlank() == true -> "romanization"
         raw.revision != null && raw.revision < FIRST_REVISION -> "revision"
         else -> null
     }
@@ -98,6 +99,7 @@ object CatalogJson {
                 targetLocale = targetLocale,
                 target = checkNotNull(raw.target),
                 revision = raw.revision ?: FIRST_REVISION,
+                romanization = raw.romanization,
             )
         }
     }
@@ -126,6 +128,7 @@ private data class TargetPhraseDocument(
     val target: String? = null,
     @Serializable(with = StrictIntSerializer::class)
     val revision: Int? = null,
+    val romanization: String? = null,
 )
 
 /**

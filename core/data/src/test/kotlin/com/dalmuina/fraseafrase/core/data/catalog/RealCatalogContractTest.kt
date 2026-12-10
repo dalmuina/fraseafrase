@@ -220,6 +220,51 @@ internal class RealCatalogContractTest {
         mismatches.shouldBeEmpty()
     }
 
+    // Scenario: Los documentos rusos empaquetados tienen transliteración (spec: phrase-catalog)
+    @ParameterizedTest
+    @MethodSource("catalogTrees")
+    fun `given the russian documents when checking romanization then every phrase declares it`(
+        tree: CatalogTree,
+    ) {
+        // Given
+        val russian = tree.documents.filter { it.locale == "ru-RU" }
+
+        // When
+        val missing = russian.associate { document ->
+            document.source to document.phrases().count { it.romanization == null }
+        }
+
+        // Then
+        russian.isNotEmpty() shouldBe true
+        missing shouldBe russian.associate { it.source to 0 }
+    }
+
+    // Requirement: Transliteración en todas las frases de un documento o en ninguna (spec: phrase-catalog)
+    @ParameterizedTest
+    @MethodSource("catalogTrees")
+    fun `given the packaged documents when checking romanization presence then there are no violations`(
+        tree: CatalogTree,
+    ) {
+        // When
+        val violations = CatalogContract.romanizationPresenceViolations(tree.documents)
+
+        // Then
+        violations.shouldBeEmpty()
+    }
+
+    // Requirement: La transliteración solo usa alfabeto latino (spec: phrase-catalog)
+    @ParameterizedTest
+    @MethodSource("catalogTrees")
+    fun `given the packaged documents when checking romanization characters then there are no violations`(
+        tree: CatalogTree,
+    ) {
+        // When
+        val violations = CatalogContract.romanizationScriptViolations(tree.documents)
+
+        // Then
+        violations.shouldBeEmpty()
+    }
+
     // Scenario: El registro de publicación contiene el paquete Viajes (spec: phrase-catalog)
     @Test
     fun `given the release registry when reading it then it only has the travel pack`() {
