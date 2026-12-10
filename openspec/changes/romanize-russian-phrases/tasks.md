@@ -78,8 +78,8 @@ principal (tipo contenido): sin `tdd-implementer` y sin leer los assets enteros.
 
 ## 7. Verificación final (sesión principal)
 
-- [ ] 7.1 `./gradlew check` en verde (tests, detekt con ktlint y lint).
-- [ ] 7.2 `./gradlew koverVerify` en verde.
+- [x] 7.1 `./gradlew check` en verde (tests, detekt con ktlint y lint).
+- [x] 7.2 `./gradlew koverVerify` en verde.
 - [ ] 7.3 Probar en el emulador con ruso como idioma destino: se ve la transliteración al revelar y el audio se oye en
   ruso.
 
