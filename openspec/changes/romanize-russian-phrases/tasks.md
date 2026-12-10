@@ -9,22 +9,22 @@ Escenarios: `specs/<capacidad>/spec.md` de este cambio. Diseño: `design.md` (D1
 
 ## 2. Dominio: transliteración y texto mostrado (`:core:domain`)
 
-- [ ] 2.1 Test (rojo) en `CatalogPhraseTest`: sin transliteración por defecto; una transliteración en blanco lanza
+- [x] 2.1 Test (rojo) en `CatalogPhraseTest`: sin transliteración por defecto; una transliteración en blanco lanza
   `IllegalArgumentException`; `displayedTarget` es la transliteración si existe y `target` si no (D2; apoyo de
   `phrase-catalog` → "Transliteración vacía rechaza la carga").
-- [ ] 2.2 Implementar `romanization` y `displayedTarget` en `CatalogPhrase` (D2). Actualizar el KDoc: `romanization` es
+- [x] 2.2 Implementar `romanization` y `displayedTarget` en `CatalogPhrase` (D2). Actualizar el KDoc: `romanization` es
   la transliteración opcional que se muestra en lugar de `target` (ADR-0036); el TTS y el texto de origen usan siempre
   `target`.
-- [ ] 2.3 Test (rojo) en `ObtainPracticeSessionTest`: el `PracticeItem` de una frase con transliteración la lleva, su
+- [x] 2.3 Test (rojo) en `ObtainPracticeSessionTest`: el `PracticeItem` de una frase con transliteración la lleva, su
   `displayedTarget` es la transliteración y su `target` sigue siendo el cirílico; sin transliteración, `displayedTarget`
   es `target` (apoyo de `practice-session` → "Revelar una frase rusa muestra la transliteración", "Revelar una frase sin
   transliteración muestra su texto destino"; `phrase-audio` → "Escuchar una frase rusa transliterada reproduce el
   cirílico").
-- [ ] 2.4 Implementar `romanization` y `displayedTarget` en `PracticeItem` y copiarla en `ObtainPracticeSession` (D2).
+- [x] 2.4 Implementar `romanization` y `displayedTarget` en `PracticeItem` y copiarla en `ObtainPracticeSession` (D2).
   Actualizar el KDoc de `PracticeItem`: `displayedTarget` es el texto que se muestra y `target` el que lee el TTS.
-- [ ] 2.5 Test (rojo) en `ObtainStoreCatalogTest`: `pack-store` → "Muestra de un paquete en ruso", "Muestra sin
+- [x] 2.5 Test (rojo) en `ObtainStoreCatalogTest`: `pack-store` → "Muestra de un paquete en ruso", "Muestra sin
   transliteración".
-- [ ] 2.6 Implementar en `ObtainStoreCatalog` la muestra con `displayedTarget` (D2). La UI de la tienda no cambia:
+- [x] 2.6 Implementar en `ObtainStoreCatalog` la muestra con `displayedTarget` (D2). La UI de la tienda no cambia:
   `StorePackCard` ya muestra `PackSample.target`, cubierto por sus tests actuales; el test de 2.5 basta como prueba de
   los escenarios de `pack-store`.
 

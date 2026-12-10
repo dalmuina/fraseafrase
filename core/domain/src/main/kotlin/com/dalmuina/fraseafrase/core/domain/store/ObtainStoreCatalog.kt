@@ -52,7 +52,7 @@ class ObtainStoreCatalog @Inject constructor(
         }
         return packs.associate { pack ->
             pack.id to pack.sampleIds.mapNotNull { id ->
-                phrases[id]?.let { PackSample(it.level, it.target, it.source) }
+                phrases[id]?.let { PackSample(it.level, it.displayedTarget, it.source) }
             }
         }
     }

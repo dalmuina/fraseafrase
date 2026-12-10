@@ -71,6 +71,46 @@ class CatalogPhraseTest {
         shouldThrow<IllegalArgumentException> { phrase.copy(revision = 0) }
     }
 
+    // Scenario: Transliteración vacía rechaza la carga, apoyo (spec: phrase-catalog)
+    @Test
+    fun `given no romanization when building the phrase then it has none`() {
+        // When
+        val phrase = aPhrase()
+
+        // Then
+        phrase.romanization shouldBe null
+    }
+
+    // Scenario: Transliteración vacía rechaza la carga, apoyo (spec: phrase-catalog)
+    @Test
+    fun `given a blank romanization when building the phrase then throws IllegalArgumentException`() {
+        // Given
+        val phrase = aPhrase()
+
+        // When / Then
+        shouldThrow<IllegalArgumentException> { phrase.copy(romanization = "  ") }
+    }
+
+    // Scenario: Revelar una frase rusa muestra la transliteración, apoyo (spec: practice-session)
+    @Test
+    fun `given a romanized phrase when reading the displayed target then it is the romanization`() {
+        // When
+        val phrase = aPhrase().copy(target = "Добрый день!", romanization = "Dobryy den'!")
+
+        // Then
+        phrase.displayedTarget shouldBe "Dobryy den'!"
+    }
+
+    // Scenario: Revelar una frase sin transliteración muestra su texto destino, apoyo (spec: practice-session)
+    @Test
+    fun `given a phrase without romanization when reading the displayed target then it is the target`() {
+        // When
+        val phrase = aPhrase()
+
+        // Then
+        phrase.displayedTarget shouldBe "Bom dia"
+    }
+
     private fun aPhrase(): CatalogPhrase = CatalogPhrase(
         id = PhraseId("0000-a1-saludos-001"),
         level = CefrLevel.A1,

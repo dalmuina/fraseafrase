@@ -71,6 +71,28 @@ class ObtainPracticeSessionTest {
         return result.shouldBeInstanceOf<PracticeSessionResult.Ready>().items
     }
 
+    // Scenario: Revelar una frase rusa muestra la transliteración (spec: practice-session)
+    // Scenario: Escuchar una frase rusa transliterada reproduce el cirílico (spec: phrase-audio)
+    @Test
+    fun `given a romanized phrase when opening the session then the item displays it and keeps the target`() = runTest {
+        val phrase = aCatalogPhrase(id = "A", target = "Добрый день!").copy(romanization = "Dobryy den'!")
+
+        val item = itemsOf(listOf(aPhraseProgress(id = "A")), phrase).single()
+
+        item.romanization shouldBe "Dobryy den'!"
+        item.displayedTarget shouldBe "Dobryy den'!"
+        item.target shouldBe "Добрый день!"
+    }
+
+    // Scenario: Revelar una frase sin transliteración muestra su texto destino (spec: practice-session)
+    @Test
+    fun `given a phrase without romanization when opening the session then the item displays the target`() = runTest {
+        val item = itemsOf(listOf(aPhraseProgress(id = "A")), aCatalogPhrase(id = "A", target = "Bom dia")).single()
+
+        item.romanization shouldBe null
+        item.displayedTarget shouldBe "Bom dia"
+    }
+
     // Scenario: Una frase nunca autoevaluada muestra "Nueva" (spec: phrase-indicators)
     @Test
     fun `given an entry without answer history when opening the session then the item is new`() = runTest {
