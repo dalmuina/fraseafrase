@@ -26,7 +26,7 @@ Offline-first, sin backend ni IA en tiempo de ejecución.
    N con repaso adelantado del ADR-0026. Terminología: tanda, sesión generada, nivel, racha, certificada, pendiente
    (ya no hay frases arrastradas). Ids de frases: ADR-0029. Migraciones de Room: ADR-0030. Copia de seguridad: ADR-0031. Paquetes de frases
    (fuentes, candidatas, orden de catálogo y siembra por documento): ADR-0033. Compras y derechos: ADR-0034. Sustitución de frases
-   con revisión: ADR-0035. Lo que esté fuera es un cambio
+   con revisión: ADR-0035. Transliteración del texto destino: ADR-0036. Lo que esté fuera es un cambio
    posterior, no una mejora "de paso".
 5. **No amplíes el alcance.** Implementa exactamente lo que dice la tarea. Si ves algo mejorable, anótalo y avisa.
 
