@@ -6,151 +6,176 @@
       "id": "9000-a1-saludos-001",
       "level": "A1",
       "topic": "saludos",
-      "target": "Приятно познакомиться."
+      "target": "Приятно познакомиться.",
+      "romanization": "Priyatno poznakomit'sya."
     },
     {
       "id": "9000-a1-familia-001",
       "level": "A1",
       "topic": "familia",
-      "target": "У меня два брата."
+      "target": "У меня два брата.",
+      "romanization": "U menya dva brata."
     },
     {
       "id": "9000-a1-comida-001",
       "level": "A1",
       "topic": "comida",
-      "target": "Хлеб на столе."
+      "target": "Хлеб на столе.",
+      "romanization": "Khleb na stole."
     },
     {
       "id": "9000-a1-casa-001",
       "level": "A1",
       "topic": "casa",
-      "target": "Кухня в моём доме синяя."
+      "target": "Кухня в моём доме синяя.",
+      "romanization": "Kukhnya v moyom dome sinyaya."
     },
     {
       "id": "9000-a1-colores-001",
       "level": "A1",
       "topic": "colores",
-      "target": "Машина синяя."
+      "target": "Машина синяя.",
+      "romanization": "Mashina sinyaya."
     },
     {
       "id": "9000-a2-viajes-001",
       "level": "A2",
       "topic": "viajes",
-      "target": "В прошлом году мы ездили на пляж."
+      "target": "В прошлом году мы ездили на пляж.",
+      "romanization": "V proshlom godu my yezdili na plyazh."
     },
     {
       "id": "9000-a2-compras-001",
       "level": "A2",
       "topic": "compras",
-      "target": "Можно оплатить половину наличными?"
+      "target": "Можно оплатить половину наличными?",
+      "romanization": "Mozhno oplatit' polovinu nalichnymi?"
     },
     {
       "id": "9000-a2-transporte-001",
       "level": "A2",
       "topic": "transporte",
-      "target": "Автобус придёт через пять минут."
+      "target": "Автобус придёт через пять минут.",
+      "romanization": "Avtobus pridyot cherez pyat' minut."
     },
     {
       "id": "9000-a2-clima-001",
       "level": "A2",
       "topic": "clima",
-      "target": "Завтра будет сильный дождь."
+      "target": "Завтра будет сильный дождь.",
+      "romanization": "Zavtra budet sil'nyy dozhd'."
     },
     {
       "id": "9000-a2-restaurante-001",
       "level": "A2",
       "topic": "restaurante",
-      "target": "Нам нужен столик на четверых."
+      "target": "Нам нужен столик на четверых.",
+      "romanization": "Nam nuzhen stolik na chetverykh."
     },
     {
       "id": "9000-b1-trabajo-001",
       "level": "B1",
       "topic": "trabajo",
-      "target": "Я работаю в этой компании уже три года."
+      "target": "Я работаю в этой компании уже три года.",
+      "romanization": "Ya rabotayu v etoy kompanii uzhe tri goda."
     },
     {
       "id": "9000-b1-salud-001",
       "level": "B1",
       "topic": "salud",
-      "target": "Если у тебя болит голова, тебе стоит отдохнуть."
+      "target": "Если у тебя болит голова, тебе стоит отдохнуть.",
+      "romanization": "Yesli u tebya bolit golova, tebe stoit otdokhnut'."
     },
     {
       "id": "9000-b1-tecnologia-001",
       "level": "B1",
       "topic": "tecnologia",
-      "target": "У меня сломался компьютер."
+      "target": "У меня сломался компьютер.",
+      "romanization": "U menya slomalsya komp'yuter."
     },
     {
       "id": "9000-b1-educacion-001",
       "level": "B1",
       "topic": "educacion",
-      "target": "Я хочу записаться на кулинарные курсы."
+      "target": "Я хочу записаться на кулинарные курсы.",
+      "romanization": "Ya khochu zapisat'sya na kulinarnyye kursy."
     },
     {
       "id": "9000-b1-medioambiente-001",
       "level": "B1",
       "topic": "medioambiente",
-      "target": "Мы стараемся перерабатывать всё, что можем."
+      "target": "Мы стараемся перерабатывать всё, что можем.",
+      "romanization": "My starayemsya pererabatyvat' vsyo, chto mozhem."
     },
     {
       "id": "9000-b2-economia-001",
       "level": "B2",
       "topic": "economia",
-      "target": "Цены выросли сильнее, чем зарплаты."
+      "target": "Цены выросли сильнее, чем зарплаты.",
+      "romanization": "Tseny vyrosli sil'neye, chem zarplaty."
     },
     {
       "id": "9000-b2-sociedad-001",
       "level": "B2",
       "topic": "sociedad",
-      "target": "Всё больше людей живут в одиночестве."
+      "target": "Всё больше людей живут в одиночестве.",
+      "romanization": "Vsyo bol'she lyudey zhivut v odinochestve."
     },
     {
       "id": "9000-b2-politica-001",
       "level": "B2",
       "topic": "politica",
-      "target": "Правительство объявило о спорной реформе."
+      "target": "Правительство объявило о спорной реформе.",
+      "romanization": "Pravitel'stvo ob\"yavilo o spornoy reforme."
     },
     {
       "id": "9000-b2-ciencia-001",
       "level": "B2",
       "topic": "ciencia",
-      "target": "Результаты исследования пока не окончательны."
+      "target": "Результаты исследования пока не окончательны.",
+      "romanization": "Rezul'taty issledovaniya poka ne okonchatel'ny."
     },
     {
       "id": "9000-b2-medios-001",
       "level": "B2",
       "topic": "medios",
-      "target": "Не стоит верить всему, что публикуют."
+      "target": "Не стоит верить всему, что публикуют.",
+      "romanization": "Ne stoit verit' vsemu, chto publikuyut."
     },
     {
       "id": "9000-c1-filosofia-001",
       "level": "C1",
       "topic": "filosofia",
-      "target": "Свобода без ответственности — это иллюзия."
+      "target": "Свобода без ответственности — это иллюзия.",
+      "romanization": "Svoboda bez otvetstvennosti — eto illyuziya."
     },
     {
       "id": "9000-c1-linguistica-001",
       "level": "C1",
       "topic": "linguistica",
-      "target": "Языки меняются, даже если никто к этому не стремится."
+      "target": "Языки меняются, даже если никто к этому не стремится.",
+      "romanization": "Yazyki menyayutsya, dazhe yesli nikto k etomu ne stremitsya."
     },
     {
       "id": "9000-c1-globalizacion-001",
       "level": "C1",
       "topic": "globalizacion",
-      "target": "Глобализация размыла многие экономические границы."
+      "target": "Глобализация размыла многие экономические границы.",
+      "romanization": "Globalizatsiya razmyla mnogiye ekonomicheskiye granitsy."
     },
     {
       "id": "9000-c1-derecho-001",
       "level": "C1",
       "topic": "derecho",
-      "target": "Любой обвиняемый считается невиновным, пока не доказано обратное."
+      "target": "Любой обвиняемый считается невиновным, пока не доказано обратное.",
+      "romanization": "Lyuboy obvinyayemyy schitayetsya nevinovnym, poka ne dokazano obratnoye."
     },
     {
       "id": "9000-c1-urbanismo-001",
       "level": "C1",
       "topic": "urbanismo",
-      "target": "Хорошее городское планирование способствует добрососедству."
+      "target": "Хорошее городское планирование способствует добрососедству.",
+      "romanization": "Khorosheye gorodskoye planirovaniye sposobstvuyet dobrososedstvu."
     }
   ]
 }

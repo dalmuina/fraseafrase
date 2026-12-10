@@ -55,15 +55,15 @@ Escenarios: `specs/<capacidad>/spec.md` de este cambio. Diseño: `design.md` (D1
 Nota: este grupo añade el contrato sobre los assets reales y el contenido que lo satisface. Lo ejecuta la sesión
 principal (tipo contenido): sin `tdd-implementer` y sin leer los assets enteros.
 
-- [ ] 5.1 Añadir en `RealCatalogContractTest`, sobre release y debug, los contratos de presencia y de alfabeto y la
+- [x] 5.1 Añadir en `RealCatalogContractTest`, sobre release y debug, los contratos de presencia y de alfabeto y la
   comprobación de que cada documento `ru-RU` declara `romanization` en todas sus frases (`phrase-catalog` → "Los
   documentos rusos empaquetados tienen transliteración"). Comprobar que falla con los assets actuales (D4).
-- [ ] 5.2 Escribir `scripts/romanize_ru.py` con la norma de D5. Probarlo antes con frases de ejemplo: "Добрый день!" →
+- [x] 5.2 Escribir `scripts/romanize_ru.py` con la norma de D5. Probarlo antes con frases de ejemplo: "Добрый день!" →
   "Dobryy den'!", "Я хочу" → "Ya khochu", "Её" → "Yeyo", "объявление" → "ob\"yavleniye", "Щука" → "Shchuka", "ЖКХ" → "ZHKKH".
-- [ ] 5.3 Ejecutar el script sobre los tres documentos `ru-RU` (D5). Comprobar con `git diff --numstat` que hay 3050
+- [x] 5.3 Ejecutar el script sobre los tres documentos `ru-RU` (D5). Comprobar con `git diff --numstat` que hay 3050
   líneas añadidas y 1525 borradas en total, y que las borradas son solo líneas `"target"` que ahora terminan en coma
   (`git diff -U0 | grep '^-' | grep -v '^---' | grep -vc '"target"'` devuelve 0). Revisar una muestra con `grep`/`head`.
-- [ ] 5.4 `./gradlew :core:data:check --rerun` en verde, con los contratos de 5.1.
+- [x] 5.4 `./gradlew :core:data:check --rerun` en verde, con los contratos de 5.1.
 
 ## 6. Presentación: práctica (`:feature:session`)
 
