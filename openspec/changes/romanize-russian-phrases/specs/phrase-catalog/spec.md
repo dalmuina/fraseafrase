@@ -71,8 +71,8 @@ declara. El contrato MUST cumplirse en el catálogo de publicación y en el de d
 
 ### Requirement: La transliteración solo usa alfabeto latino
 
-En el catálogo empaquetado, cada `romanization` MUST contener solo letras del alfabeto latino básico (A-Z, a-z), cifras,
-espacios, signos de puntuación y los apóstrofos `'` y `"`. Un test de contrato MUST fallar e indicar la fuente, el
+En el catálogo empaquetado, cada `romanization` MUST contener solo letras del alfabeto latino básico (A-Z, a-z), cifras
+ASCII (0-9), el espacio U+0020 y signos de puntuación Unicode, incluidos los apóstrofos `'` y `"`. Un test de contrato MUST fallar e indicar la fuente, el
 idioma, el id y el primer carácter no admitido. El contrato MUST cumplirse en el catálogo de publicación y en el de
 depuración.
 

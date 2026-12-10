@@ -80,9 +80,10 @@ ADR-0035), porque un lector antiguo lo ignora (`ignoreUnknownKeys`).
   а a, б b, в v, г g, д d, е e/ye, ё yo, ж zh, з z, и i, й y, к k, л l, м m, н n, о o, п p, р r, с s, т t, у u, ф f,
   х kh, ц ts, ч ch, ш sh, щ shch, ъ ", ы y, ь ', э e, ю yu, я ya.
   `е` se escribe `ye` al principio de palabra y después de vocal, `й`, `ь` o `ъ`; en el resto de casos, `e`.
-  `ё` siempre `yo` (el BGN usa `ë`; se descarta el diacrítico). Mayúsculas: una inicial mayúscula pone en mayúscula solo
-  la primera letra del dígrafo (`Ж` → `Zh`), salvo en una palabra entera en mayúsculas (`ЖКХ` → `ZHKKH`). Los
-  caracteres no cirílicos se copian igual.
+  `ё` siempre `yo` (el BGN usa `ë`; se descarta el diacrítico). Mayúsculas: una letra mayúscula pone en mayúscula solo
+  la primera letra de su dígrafo (`Ж` → `Zh`, `Я` → `Ya`). La excepción es una palabra de dos o más letras cirílicas
+  todas en mayúsculas (`ЖКХ` → `ZHKKH`), en la que va en mayúsculas el dígrafo entero. Los caracteres no cirílicos se
+  copian igual.
 - Documentos: `catalog/phrases-ru-RU.json` (1000), `catalog/packs/travel/phrases-ru-RU.json` (500) y
   `src/debug/assets/catalog/packs/debug/phrases-ru-RU.json` (25). No se leen enteros: el script los procesa y se
   comprueba con el contrato y con `git diff --numstat` (cada `target` gana una coma y se añade una línea `romanization`).

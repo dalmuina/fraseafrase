@@ -21,6 +21,7 @@ Escenarios: `specs/<capacidad>/spec.md` de este cambio. Diseño: `design.md` (D1
   transliteración muestra su texto destino"; `phrase-audio` → "Escuchar una frase rusa transliterada reproduce el
   cirílico").
 - [ ] 2.4 Implementar `romanization` y `displayedTarget` en `PracticeItem` y copiarla en `ObtainPracticeSession` (D2).
+  Actualizar el KDoc de `PracticeItem`: `displayedTarget` es el texto que se muestra y `target` el que lee el TTS.
 - [ ] 2.5 Test (rojo) en `ObtainStoreCatalogTest`: `pack-store` → "Muestra de un paquete en ruso", "Muestra sin
   transliteración".
 - [ ] 2.6 Implementar en `ObtainStoreCatalog` la muestra con `displayedTarget` (D2). La UI de la tienda no cambia:
@@ -58,7 +59,7 @@ principal (tipo contenido): sin `tdd-implementer` y sin leer los assets enteros.
   comprobación de que cada documento `ru-RU` declara `romanization` en todas sus frases (`phrase-catalog` → "Los
   documentos rusos empaquetados tienen transliteración"). Comprobar que falla con los assets actuales (D4).
 - [ ] 5.2 Escribir `scripts/romanize_ru.py` con la norma de D5. Probarlo antes con frases de ejemplo: "Добрый день!" →
-  "Dobryy den'!", "Её" → "Yeyo", "объявление" → "ob\"yavleniye", "Щука" → "Shchuka", "ЖКХ" → "ZHKKH".
+  "Dobryy den'!", "Я хочу" → "Ya khochu", "Её" → "Yeyo", "объявление" → "ob\"yavleniye", "Щука" → "Shchuka", "ЖКХ" → "ZHKKH".
 - [ ] 5.3 Ejecutar el script sobre los tres documentos `ru-RU` (D5). Comprobar con `git diff --numstat` que hay 3050
   líneas añadidas y 1525 borradas en total, y que las borradas son solo líneas `"target"` que ahora terminan en coma
   (`git diff -U0 | grep '^-' | grep -v '^---' | grep -vc '"target"'` devuelve 0). Revisar una muestra con `grep`/`head`.
