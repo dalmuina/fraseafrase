@@ -30,15 +30,15 @@ Escenarios: `specs/<capacidad>/spec.md` de este cambio. Diseño: `design.md` (D1
 
 ## 3. Datos: parseo y persistencia (`:core:data`)
 
-- [ ] 3.1 Test (rojo) en `CatalogJsonTest`: `phrase-catalog` → "Frase sin transliteración", "Transliteración vacía
+- [x] 3.1 Test (rojo) en `CatalogJsonTest`: `phrase-catalog` → "Frase sin transliteración", "Transliteración vacía
   rechaza la carga" (`InvalidPhrase(id, "romanization")`), y una `romanization` declarada llega a `TargetPhrase`.
-- [ ] 3.2 Implementar `romanization` en `TargetPhraseDocument`, `TargetPhrase` y su validación en `CatalogJson` (D1).
-- [ ] 3.3 Test (rojo) en `RoomCatalogDataSourceTest`: `phrase-catalog` → "La transliteración declarada llega a la
+- [x] 3.2 Implementar `romanization` en `TargetPhraseDocument`, `TargetPhrase` y su validación en `CatalogJson` (D1).
+- [x] 3.3 Test (rojo) en `RoomCatalogDataSourceTest`: `phrase-catalog` → "La transliteración declarada llega a la
   frase" (desde las tablas) y "Añadir transliteraciones vuelve a sembrar el documento".
-- [ ] 3.4 Implementar la columna nullable `romanization` en `CatalogPhraseEntity`, los mapeos de `CatalogMapping.kt` y
+- [x] 3.4 Implementar la columna nullable `romanization` en `CatalogPhraseEntity`, los mapeos de `CatalogMapping.kt` y
   `CatalogDatabase` versión 4, exportando `schemas/.../CatalogDatabase/4.json` (D3).
-- [ ] 3.5 Test en `RoomCatalogDataSourceTest`: `phrase-catalog` → "Origen ruso en cirílico". Es de regresión: puede
-  pasar en verde sin código nuevo (D3). Si pasa en verde, anotarlo aquí.
+- [x] 3.5 Test en `RoomCatalogDataSourceTest`: `phrase-catalog` → "Origen ruso en cirílico". Es de regresión: puede
+  pasar en verde sin código nuevo (D3). Si pasa en verde, anotarlo aquí. Resultado: pasó en verde sin código nuevo.
 
 ## 4. Datos: contratos del catálogo (`:core:data`, tests)
 

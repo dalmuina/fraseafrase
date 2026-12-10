@@ -236,6 +236,68 @@ class RoomCatalogDataSourceTest {
         result.revisions() shouldBe listOf(2)
     }
 
+    private val ruRu = LanguageTag("ru-RU")
+
+    private fun russianDocument(romanization: String? = null): String {
+        val document = phraseDocument("ru-RU", id = "0000-a1-saludos-002", target = "Добрый день!")
+        return if (romanization == null) {
+            document
+        } else {
+            document.replace("\" }", "\", \"romanization\": \"$romanization\" }")
+        }
+    }
+
+    private fun portugueseDocument() = phraseDocument(id = "0000-a1-saludos-002", target = "Boa tarde!")
+
+    // Scenario: La transliteración declarada llega a la frase (spec: phrase-catalog)
+    @Test
+    fun `given a phrase with romanization when reading it from the tables then it has that romanization`() = runTest {
+        // Given
+        val database = inMemoryCatalogDatabase()
+        val documents = { listOf(russianDocument("Dobryy den'!"), portugueseDocument()) }
+        source(database, documents).phrases(ruRu, ptPt)
+
+        // When: a new instance finds the same fingerprints, so it only reads what is stored
+        val result = source(database, documents).phrases(ruRu, ptPt)
+
+        // Then
+        result.shouldBeInstanceOf<CatalogLoadResult.Loaded>()
+        result.phrases.map { it.target to it.romanization } shouldBe listOf("Добрый день!" to "Dobryy den'!")
+    }
+
+    // Scenario: Añadir transliteraciones vuelve a sembrar el documento (spec: phrase-catalog)
+    @Test
+    fun `given a seeded phrase when its document adds a romanization then it is returned with the same revision`() =
+        runTest {
+            // Given
+            val database = inMemoryCatalogDatabase()
+            source(database) { listOf(russianDocument(), portugueseDocument()) }.phrases(ruRu, ptPt)
+
+            // When
+            val result = source(database) { listOf(russianDocument("Dobryy den'!"), portugueseDocument()) }
+                .phrases(ruRu, ptPt)
+
+            // Then
+            result.shouldBeInstanceOf<CatalogLoadResult.Loaded>()
+            result.phrases.map { it.romanization to it.revision } shouldBe listOf("Dobryy den'!" to 1)
+        }
+
+    // Scenario: Origen ruso en cirílico (spec: phrase-catalog, El texto de origen nunca es la transliteración)
+    @Test
+    fun `given a romanized source language when reading phrases then the source text is not romanized`() = runTest {
+        // Given
+        val dataSource = source(inMemoryCatalogDatabase()) {
+            listOf(russianDocument("Dobryy den'!"), portugueseDocument())
+        }
+
+        // When
+        val result = dataSource.phrases(ptPt, ruRu)
+
+        // Then
+        result.shouldBeInstanceOf<CatalogLoadResult.Loaded>()
+        result.phrases.single().source shouldBe "Добрый день!"
+    }
+
     // Scenario: Resembrar un idioma no cambia el progreso guardado (spec: phrase-catalog)
     @Test
     fun `given saved progress when re-seeding its language then the progress is unchanged`() = runTest {

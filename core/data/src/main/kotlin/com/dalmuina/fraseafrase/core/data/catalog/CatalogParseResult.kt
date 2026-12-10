@@ -28,4 +28,5 @@ data class TargetPhrase(
     val targetLocale: LanguageTag,
     val target: String,
     val revision: Int = 1,
+    val romanization: String? = null,
 )

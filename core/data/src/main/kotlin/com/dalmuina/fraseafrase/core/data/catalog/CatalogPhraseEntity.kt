@@ -32,4 +32,5 @@ data class CatalogPhraseEntity(
     val topic: String,
     val target: String,
     val revision: Int,
+    val romanization: String? = null,
 )
