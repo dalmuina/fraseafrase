@@ -26,7 +26,7 @@ data class CatalogPhrase(
     val romanization: String? = null,
 ) {
 
-    /** Texto del idioma que se aprende tal como se muestra al usuario. */
+    /** Text in the language being learned, as shown to the user. */
     val displayedTarget: String
         get() = romanization ?: target
 
