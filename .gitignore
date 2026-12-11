@@ -24,6 +24,10 @@ app/release/
 .DS_Store
 Thumbs.db
 
+# Herramienta de contenido (scripts/content/README.md)
+scripts/content/work/
+__pycache__/
+
 # Contexto de sesión (ver CLAUDE.md, "Contexto y sesiones")
 .claude/handoff.md
 docs/pendientes-mvp.md

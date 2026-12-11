@@ -4,8 +4,8 @@ Estado: **borrador** (2026-11-26; replanificado el 2026-11-29). No sustituye a O
 convierte en un cambio con su rama, creada por el usuario desde `develop`.
 
 **Replanificación (2026-11-29).** La primera versión publicada (1.0.0) ya incluye los paquetes de pago y su compra.
-Orden: el trabajo pendiente de la MVP1 que no depende de los paquetes, después la MVP2 (B1–B7 y los 9 paquetes
-restantes) y, para cerrar el contenido, A11 (congelar ids de la base y de los 10 paquetes). Publicidad fuera de la
+Orden: el trabajo pendiente de la MVP1 que no depende de los paquetes, después la MVP2 (B1–B7 y los 4 paquetes
+restantes) y, para cerrar el contenido, A11 (congelar ids de la base y de los 5 paquetes). Publicidad fuera de la
 1.0.0 (D12).
 
 **La release no es un paso de este plan (2026-12-03).** El usuario indica cuándo se prepara y se publica; hasta
@@ -40,7 +40,7 @@ En este orden: A1 (resembrado), A2 (ids nuevos) y A3 (versión 1) van seguidos.
 
 **Siguiente (2026-12-02):** A6 y A8 (incluye A9) ya están hechos. De la MVP2, B1a–B1c y B2–B6 están hechos. B6b
 (revisión en dispositivo) está en curso: sus hallazgos están en "Hallazgos de la revisión B6b" y se cierran antes de
-B7. A11 cierra el contenido, después de los 10 paquetes y de la revisión de calidad (C1–C4).
+B7. A11 cierra el contenido, después de los 5 paquetes y de la revisión de calidad (C1–C4).
 
 | # | Cambio (rama `1.0.0/…`) | Tipo | Contenido | Hecho cuando |
 |---|---|---|---|---|
@@ -54,7 +54,7 @@ B7. A11 cierra el contenido, después de los 10 paquetes y de la revisión de ca
 | A8 | `localize-interface` | normal | D3. `values/` en inglés (`en-GB`, por defecto) y `values-{es,pt,fr,de,it,ru}`; origen por defecto `en-GB`. Mover a recursos las insignias de `DsLevelBadge`. Rehacer "Te faltan N aciertos…" (hoy en dos trozos) con plurales | Sin textos fijos y sin `MissingTranslation` |
 | A9 | `remove-hardcoded-locales` | — | **Incluido en A8** (2026-11-28) | — |
 | A10 | `prepare-release-1-0` | — | **Fuera del plan** (2026-12-03): la release la inicia el usuario. Sus comprobaciones pasan a "Comprobaciones antes de publicar" | — |
-| A11 | `freeze-released-ids` | contenido | **Después de los 10 paquetes y de C1–C4.** Rellenar los `released-ids-*.txt` de la base y de los 10 paquetes. Con C2 hecho, congelar ya no es irreversible: una frase mala se sustituye en su mismo id (ADR-0035). La revisión nativa completa deja de ser requisito (C4 la sustituye por una muestra). Último cambio de contenido antes de publicar | El contrato protege las frases de la base y de los 10 paquetes |
+| A11 | `freeze-released-ids` | contenido | **Después de los 5 paquetes y de C1–C4.** Rellenar los `released-ids-*.txt` de la base y de los 5 paquetes. Con C2 hecho, congelar ya no es irreversible: una frase mala se sustituye en su mismo id (ADR-0035). La revisión nativa completa deja de ser requisito (C4 la sustituye por una muestra). Último cambio de contenido antes de publicar | El contrato protege las frases de la base y de los 5 paquetes |
 
 ### Avisos
 
@@ -69,7 +69,7 @@ B7. A11 cierra el contenido, después de los 10 paquetes y de la revisión de ca
 Cuando el usuario indique la release (antiguo A10):
 
 - Icono de la app (el manifiesto no declara ninguno), `versionName = 1.0.0` y prueba de `release` con R8 en dispositivo.
-- Productos de los 10 paquetes dados de alta en Play Console, testers de licencia y prueba de compra, reembolso y
+- Productos de los 5 paquetes dados de alta en Play Console, testers de licencia y prueba de compra, reembolso y
   restauración desde la pista interna (Play Billing no se puede probar de verdad fuera de una pista).
 
 Sin código:
@@ -87,9 +87,9 @@ El bloque del id dice de qué paquete viene una frase; la categoría, de qué tr
 
 ## MVP2: paquetes temáticos de pago (dentro de la 1.0.0)
 
-La 1.0.0 sale con **10 paquetes** (decidido el 2026-12-03). El primero es **Viajes**; la temática de los otros 9 está
-por decidir. Cada paquete nuevo es un cambio como B7 (500 frases × 7 idiomas, 100 por nivel A1–C1, bloque propio) y
-pasa por C1 y C3 antes de A11.
+La 1.0.0 sale con **5 paquetes** (decidido el 2026-12-11; antes 10). El primero es **Viajes**; los otros 4 son
+`business` (bloque `2000`), `communication` (`3000`), `entertainment` (`4000`) y `food` (`5000`). Cada uno tiene
+500 frases × 7 idiomas, 100 por nivel A1–C1, y pasa por C1 y C3 antes de A11.
 
 ### Decisiones de la MVP2
 
@@ -146,7 +146,7 @@ calidad, con una revisión automática cuya memoria vive en el repositorio y una
 |---|---|---|---|
 | C1 | `check-duplicate-phrases` | ligero | **Hecho (2026-12-03).** Test de contrato: ningún texto normalizado se repite dentro de un documento, entre la base y un paquete ni entre paquetes, en los 7 idiomas. Corregir lo que salga en la base y en Viajes. Sustituye al A5 descartado |
 | C2 | `replace-phrases` | normal | **Hecho (2026-12-04).** ADR-0035, que completa la permanencia de ids: una frase publicada puede sustituirse en su mismo id subiendo `revision`, y quien la practicaba la empieza de cero. No se retiran frases y ningún id se borra. `practice.db` sube a la versión 2. Hace que congelar ids (A11) no sea irreversible |
-| C3 | `add-content-review-script` | ligero | Script fuera de la app que revisa con la API de Claude (Batch) cada id con sus 7 traducciones: naturalidad, equivalencia, nivel CEFR, casi duplicados. Memoria versionada: guía de estilo por idioma y registro de lo revisado (id + huella) para revisar solo lo nuevo o cambiado. Informe de hallazgos que se aplica como cambio de contenido. Incluye `1000-b2-turismo-012` en de-DE |
+| C3 | `add-content-review-script` | ligero | Herramienta fuera de la app (`scripts/content/`) que **genera y revisa** frases con la API de Claude (Batch): Sonnet genera y traduce los paquetes nuevos a partir de un guion; Opus valida los 7 idiomas (naturalidad, equivalencia, nivel CEFR, casi duplicados), también de la base y de Viajes. Comprobaciones locales de repeticiones y forma, y transliteración del ruso al escribir los documentos. Memoria versionada: guía de estilo y registro de lo revisado (id + huella). Calibrada el 2026-12-11 (26/26 errores, 0 falsas alarmas). La revisión de la base y de Viajes, incluido `1000-b2-turismo-012` en de-DE, y los 4 paquetes nuevos son cambios posteriores |
 | C4 | Muestra nativa | revisión | Sin código. Un nativo por idioma revisa una muestra aleatoria y lo marcado por C3, para medir la tasa de errores que se escapan |
 
 ### Por qué el esquema de la primera publicación aguanta la MVP2
