@@ -19,7 +19,7 @@ javaxInject = "1"
 # --- AndroidX ---
 activityCompose = "1.13.0"
 lifecycle = "2.11.1"
-composeBom = "2026.09.00"
+composeBom = "2026.12.00"
 navigation3 = "1.2.2"
 
 # --- Kotlin ---
