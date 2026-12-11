@@ -17,15 +17,15 @@ Tests: `python -m unittest discover -s scripts/content/tests`. Escenarios: `spec
 
 ## 2. API (`scripts/content/`)
 
-- [ ] 2.1 Tests con cliente falso: sin tope, tope insuficiente, falta la clave, corte con lote abierto y saldo agotado a
+- [x] 2.1 Tests con cliente falso: sin tope, tope insuficiente, falta la clave, corte con lote abierto y saldo agotado a
   mitad ("Ningún gasto sin autorización", "Reanudación sin pagar dos veces"). Verificar que fallan
-- [ ] 2.2 `batches.py` hasta que pasen (consultar antes la documentación vigente del SDK para lotes y salida
+- [x] 2.2 `batches.py` hasta que pasen (consultar antes la documentación vigente del SDK para lotes y salida
   estructurada)
-- [ ] 2.3 Tests de generación y validación: respuesta completa, falta un idioma, falta una frase de un tema (con
+- [x] 2.3 Tests de generación y validación: respuesta completa, falta un idioma, falta una frase de un tema (con
   asignación de id), frase con error, frase correcta, informe de calibración (sin tocar `reviewed.jsonl`). Verificar que
   fallan
-- [ ] 2.4 `generate.py` y `review.py` (con `--calibrate`) hasta que pasen
-- [ ] 2.5 `.gitignore` excluye `scripts/content/work/` y `__pycache__/`, y `scripts/content/README.md` documenta los comandos; verificar
+- [x] 2.4 `generate.py` y `review.py` (con `--calibrate`) hasta que pasen
+- [x] 2.5 `.gitignore` excluye `scripts/content/work/` y `__pycache__/`, y `scripts/content/README.md` documenta los comandos; verificar
   que `python scripts/content/generate.py --help` coincide
 
 ## 3. Contenido de la herramienta (sin TDD)
