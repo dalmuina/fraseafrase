@@ -204,7 +204,7 @@
       "id": "1000-a1-hoteles-014",
       "level": "A1",
       "topic": "hoteles",
-      "target": "A que horas é o check-out?"
+      "target": "A que horas é preciso deixar o quarto?"
     },
     {
       "id": "1000-a1-hoteles-015",
@@ -1092,7 +1092,7 @@
       "id": "1000-a2-compras-002",
       "level": "A2",
       "topic": "compras",
-      "target": "Quanto custam estes ímanes?"
+      "target": "Têm ímanes mais baratos do que estes?"
     },
     {
       "id": "1000-a2-compras-003",
@@ -1218,7 +1218,7 @@
       "id": "1000-b1-viajes-003",
       "level": "B1",
       "topic": "viajes",
-      "target": "Viajar sem companhia ensina-nos muito."
+      "target": "Viajar sem companhia ensina-te muito."
     },
     {
       "id": "1000-b1-viajes-004",
@@ -1608,7 +1608,7 @@
       "id": "1000-b1-imprevistos-008",
       "level": "B1",
       "topic": "imprevistos",
-      "target": "Furou-se um pneu a caminho da praia."
+      "target": "Furámos um pneu a caminho da praia."
     },
     {
       "id": "1000-b1-imprevistos-009",
@@ -1902,7 +1902,7 @@
       "id": "1000-b2-viajes-017",
       "level": "B2",
       "topic": "viajes",
-      "target": "Teríamos ficado mais tempo se o hotel tivesse quartos livres."
+      "target": "Teríamos ficado mais tempo se o hotel tivesse tido quartos livres."
     },
     {
       "id": "1000-b2-viajes-018",
@@ -1992,7 +1992,7 @@
       "id": "1000-b2-reclamaciones-012",
       "level": "B2",
       "topic": "reclamaciones",
-      "target": "Ofereceram-nos um vale em vez de devolverem o dinheiro."
+      "target": "Ofereceram-nos um vale em vez de nos devolverem o dinheiro."
     },
     {
       "id": "1000-b2-reclamaciones-013",
@@ -2058,7 +2058,7 @@
       "id": "1000-b2-imprevistos-003",
       "level": "B2",
       "topic": "imprevistos",
-      "target": "Ficámos retidos na ilha três dias por causa do mar."
+      "target": "Ficámos retidos na ilha três dias por causa do mau estado do mar."
     },
     {
       "id": "1000-b2-imprevistos-004",
@@ -2346,7 +2346,7 @@
       "id": "1000-b2-transporte-011",
       "level": "B2",
       "topic": "transporte",
-      "target": "Teríamos chegado a tempo se não houvesse obras na autoestrada."
+      "target": "Teríamos chegado a tempo se não tivesse havido obras na autoestrada."
     },
     {
       "id": "1000-b2-transporte-012",
@@ -2616,7 +2616,7 @@
       "id": "1000-c1-reclamaciones-016",
       "level": "C1",
       "topic": "reclamaciones",
-      "target": "A política de cancelamento só foi alterada depois de termos pago."
+      "target": "A política de cancelamento foi alterada depois de termos pago."
     },
     {
       "id": "1000-c1-reclamaciones-017",
@@ -2688,7 +2688,7 @@
       "id": "1000-c1-turismo_sostenible-008",
       "level": "C1",
       "topic": "turismo_sostenible",
-      "target": "Algumas aldeias recuperaram a vida graças a um turismo de baixo impacto."
+      "target": "Algumas aldeias ganharam nova vida graças a um turismo de baixo impacto."
     },
     {
       "id": "1000-c1-turismo_sostenible-009",
@@ -2922,7 +2922,7 @@
       "id": "1000-c1-documentacion-007",
       "level": "C1",
       "topic": "documentacion",
-      "target": "Os menores que viajem sem os pais necessitam de uma declaração reconhecida."
+      "target": "Os menores que viajem sem os pais necessitam de uma declaração com assinatura reconhecida."
     },
     {
       "id": "1000-c1-documentacion-008",

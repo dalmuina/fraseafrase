@@ -62,8 +62,8 @@
       "id": "0000-a1-comida-005",
       "level": "A1",
       "topic": "comida",
-      "target": "Суп горячий.",
-      "romanization": "Sup goryachiy."
+      "target": "Осторожно, суп очень горячий!",
+      "romanization": "Ostorozhno, sup ochen' goryachiy!"
     },
     {
       "id": "0000-a1-familia-001",
@@ -174,8 +174,8 @@
       "id": "0000-a1-casa-004",
       "level": "A1",
       "topic": "casa",
-      "target": "Где находится ванная?",
-      "romanization": "Gde nakhoditsya vannaya?"
+      "target": "Где туалет?",
+      "romanization": "Gde tualet?"
     },
     {
       "id": "0000-a1-colores-001",
@@ -195,8 +195,8 @@
       "id": "0000-a1-colores-003",
       "level": "A1",
       "topic": "colores",
-      "target": "Рубашка белая.",
-      "romanization": "Rubashka belaya."
+      "target": "У тебя есть белая рубашка?",
+      "romanization": "U tebya yest' belaya rubashka?"
     },
     {
       "id": "0000-a1-animales-001",
@@ -279,8 +279,8 @@
       "id": "0000-a2-trabajo-002",
       "level": "A2",
       "topic": "trabajo",
-      "target": "Собрание начинается в десять.",
-      "romanization": "Sobraniye nachinayetsya v desyat'."
+      "target": "Совещание начинается в десять.",
+      "romanization": "Soveshchaniye nachinayetsya v desyat'."
     },
     {
       "id": "0000-a2-trabajo-003",
@@ -300,8 +300,8 @@
       "id": "0000-a2-salud-001",
       "level": "A2",
       "topic": "salud",
-      "target": "Сегодня я чувствую себя плохо.",
-      "romanization": "Segodnya ya chuvstvuyu sebya plokho."
+      "target": "Сегодня я чувствую себя нехорошо.",
+      "romanization": "Segodnya ya chuvstvuyu sebya nekhorosho."
     },
     {
       "id": "0000-a2-salud-002",
@@ -405,15 +405,15 @@
       "id": "0000-a2-tecnologia-001",
       "level": "A2",
       "topic": "tecnologia",
-      "target": "У моего телефона разрядилась батарея.",
-      "romanization": "U moyego telefona razryadilas' batareya."
+      "target": "Одолжишь мне свою зарядку? У меня телефон разрядился.",
+      "romanization": "Odolzhish' mne svoyu zaryadku? U menya telefon razryadilsya."
     },
     {
       "id": "0000-a2-tecnologia-002",
       "level": "A2",
       "topic": "tecnologia",
-      "target": "Я забыл пароль.",
-      "romanization": "Ya zabyl parol'."
+      "target": "У меня вылетел из головы пароль.",
+      "romanization": "U menya vyletel iz golovy parol'."
     },
     {
       "id": "0000-a2-tecnologia-003",
@@ -454,8 +454,8 @@
       "id": "0000-b1-viajes-001",
       "level": "B1",
       "topic": "viajes",
-      "target": "Я опоздал на стыковочный рейс из-за задержки.",
-      "romanization": "Ya opozdal na stykovochnyy reys iz-za zaderzhki."
+      "target": "Из-за задержки мне не удалось успеть на стыковочный рейс.",
+      "romanization": "Iz-za zaderzhki mne ne udalos' uspet' na stykovochnyy reys."
     },
     {
       "id": "0000-b1-viajes-002",
@@ -503,8 +503,8 @@
       "id": "0000-b1-relaciones-004",
       "level": "B1",
       "topic": "relaciones",
-      "target": "Я вполне доверяю его мнению.",
-      "romanization": "Ya vpolne doveryayu yego mneniyu."
+      "target": "Я вполне доверяю её мнению.",
+      "romanization": "Ya vpolne doveryayu yeyo mneniyu."
     },
     {
       "id": "0000-b1-medioambiente-001",
@@ -566,8 +566,8 @@
       "id": "0000-b1-deportes-001",
       "level": "B1",
       "topic": "deportes",
-      "target": "Игрок получил травму во втором тайме.",
-      "romanization": "Igrok poluchil travmu vo vtorom tayme."
+      "target": "Во втором тайме игрок ушёл с поля с травмой.",
+      "romanization": "Vo vtorom tayme igrok ushyol s polya s travmoy."
     },
     {
       "id": "0000-b1-deportes-002",
@@ -608,8 +608,8 @@
       "id": "0000-b1-educacion-003",
       "level": "B1",
       "topic": "educacion",
-      "target": "Я решил записаться на курс английского языка.",
-      "romanization": "Ya reshil zapisat'sya na kurs angliyskogo yazyka."
+      "target": "Моё решение — записаться на курс английского языка.",
+      "romanization": "Moyo resheniye — zapisat'sya na kurs angliyskogo yazyka."
     },
     {
       "id": "0000-b1-tecnologia-001",
@@ -629,8 +629,8 @@
       "id": "0000-b1-tecnologia-003",
       "level": "B1",
       "topic": "tecnologia",
-      "target": "Я сохранил файлы в облаке для безопасности.",
-      "romanization": "Ya sokhranil fayly v oblake dlya bezopasnosti."
+      "target": "Для безопасности файлы у меня сохранены в облаке.",
+      "romanization": "Dlya bezopasnosti fayly u menya sokhraneny v oblake."
     },
     {
       "id": "0000-b2-politica-001",
@@ -657,8 +657,8 @@
       "id": "0000-b2-politica-004",
       "level": "B2",
       "topic": "politica",
-      "target": "Законопроект вызвал сильную оппозицию в парламенте.",
-      "romanization": "Zakonoproyekt vyzval sil'nuyu oppozitsiyu v parlamente."
+      "target": "Законопроект вызвал сильное сопротивление в парламенте.",
+      "romanization": "Zakonoproyekt vyzval sil'noye soprotivleniye v parlamente."
     },
     {
       "id": "0000-b2-economia-001",
@@ -734,15 +734,15 @@
       "id": "0000-b2-educacion-003",
       "level": "B2",
       "topic": "educacion",
-      "target": "Университет инвестировал в стипендии для студентов с меньшими средствами.",
-      "romanization": "Universitet investiroval v stipendii dlya studentov s men'shimi sredstvami."
+      "target": "Университет инвестировал в стипендии для малообеспеченных студентов.",
+      "romanization": "Universitet investiroval v stipendii dlya maloobespechennykh studentov."
     },
     {
       "id": "0000-b2-educacion-004",
       "level": "B2",
       "topic": "educacion",
-      "target": "Отказ от учёбы снизился за последние пять лет.",
-      "romanization": "Otkaz ot uchyoby snizilsya za posledniye pyat' let."
+      "target": "Число учащихся, бросающих школу, за последние пять лет снизилось.",
+      "romanization": "Chislo uchashchikhsya, brosayushchikh shkolu, za posledniye pyat' let snizilos'."
     },
     {
       "id": "0000-b2-cultura-001",
@@ -755,8 +755,8 @@
       "id": "0000-b2-cultura-002",
       "level": "B2",
       "topic": "cultura",
-      "target": "Историческое наследие города плохо сохраняется.",
-      "romanization": "Istoricheskoye naslediye goroda plokho sokhranyayetsya."
+      "target": "Историческое наследие города находится в плохом состоянии.",
+      "romanization": "Istoricheskoye naslediye goroda nakhoditsya v plokhom sostoyanii."
     },
     {
       "id": "0000-b2-cultura-003",
@@ -923,8 +923,8 @@
       "id": "0000-c1-politica-004",
       "level": "C1",
       "topic": "politica",
-      "target": "Любая институциональная реформа влечёт политические издержки в краткосрочной перспективе.",
-      "romanization": "Lyubaya institutsional'naya reforma vlechyot politicheskiye izderzhki v kratkosrochnoy perspektive."
+      "target": "Любая институциональная реформа влечёт за собой политические издержки в краткосрочной перспективе.",
+      "romanization": "Lyubaya institutsional'naya reforma vlechyot za soboy politicheskiye izderzhki v kratkosrochnoy perspektive."
     },
     {
       "id": "0000-c1-ciencia-001",
@@ -937,8 +937,8 @@
       "id": "0000-c1-ciencia-002",
       "level": "C1",
       "topic": "ciencia",
-      "target": "Развитие геномики ставит этические дилеммы, которые пока остаются без ответа.",
-      "romanization": "Razvitiye genomiki stavit eticheskiye dilemmy, kotoryye poka ostayutsya bez otveta."
+      "target": "Успехи геномики заставляют нас переосмыслить, что мы понимаем под согласием.",
+      "romanization": "Uspekhi genomiki zastavlyayut nas pereosmyslit', chto my ponimayem pod soglasiyem."
     },
     {
       "id": "0000-c1-ciencia-003",
@@ -1021,8 +1021,8 @@
       "id": "0000-c1-medios-002",
       "level": "C1",
       "topic": "medios",
-      "target": "Граница между журналистикой и мнением становится всё более размытой.",
-      "romanization": "Granitsa mezhdu zhurnalistikoy i mneniyem stanovitsya vsyo boleye razmytoy."
+      "target": "Граница между журналистикой и мнением стала всё более размытой.",
+      "romanization": "Granitsa mezhdu zhurnalistikoy i mneniyem stala vsyo boleye razmytoy."
     },
     {
       "id": "0000-c1-medios-003",
@@ -1070,15 +1070,15 @@
       "id": "0000-a1-ropa-003",
       "level": "A1",
       "topic": "ropa",
-      "target": "Он носит чёрное пальто.",
-      "romanization": "On nosit chyornoye pal'to."
+      "target": "На нём чёрное пальто.",
+      "romanization": "Na nyom chyornoye pal'to."
     },
     {
       "id": "0000-a1-ropa-004",
       "level": "A1",
       "topic": "ropa",
-      "target": "Эти брюки слишком большие.",
-      "romanization": "Eti bryuki slishkom bol'shiye."
+      "target": "Эти брюки очень большие.",
+      "romanization": "Eti bryuki ochen' bol'shiye."
     },
     {
       "id": "0000-a1-ropa-005",
@@ -1140,8 +1140,8 @@
       "id": "0000-a1-cuerpo-003",
       "level": "A1",
       "topic": "cuerpo",
-      "target": "Моя рука холодная.",
-      "romanization": "Moya ruka kholodnaya."
+      "target": "У меня холодная рука.",
+      "romanization": "U menya kholodnaya ruka."
     },
     {
       "id": "0000-a1-cuerpo-004",
@@ -1168,8 +1168,8 @@
       "id": "0000-a1-cuerpo-007",
       "level": "A1",
       "topic": "cuerpo",
-      "target": "Моя рука повреждена.",
-      "romanization": "Moya ruka povrezhdena."
+      "target": "У меня повреждена рука.",
+      "romanization": "U menya povrezhdena ruka."
     },
     {
       "id": "0000-a1-cuerpo-008",
@@ -1182,8 +1182,8 @@
       "id": "0000-a1-cuerpo-009",
       "level": "A1",
       "topic": "cuerpo",
-      "target": "У меня нос покраснел от холода.",
-      "romanization": "U menya nos pokrasnel ot kholoda."
+      "target": "У меня красный нос от холода.",
+      "romanization": "U menya krasnyy nos ot kholoda."
     },
     {
       "id": "0000-a1-cuerpo-010",
@@ -1217,8 +1217,8 @@
       "id": "0000-a1-escuela-004",
       "level": "A1",
       "topic": "escuela",
-      "target": "Ученики учатся в библиотеке.",
-      "romanization": "Ucheniki uchatsya v biblioteke."
+      "target": "Ученики занимаются в библиотеке.",
+      "romanization": "Ucheniki zanimayutsya v biblioteke."
     },
     {
       "id": "0000-a1-escuela-005",
@@ -1259,8 +1259,8 @@
       "id": "0000-a1-escuela-010",
       "level": "A1",
       "topic": "escuela",
-      "target": "Я забыл карандаш дома.",
-      "romanization": "Ya zabyl karandash doma."
+      "target": "У меня карандаш остался дома.",
+      "romanization": "U menya karandash ostalsya doma."
     },
     {
       "id": "0000-a1-profesiones-001",
@@ -1441,8 +1441,8 @@
       "id": "0000-a1-meses-006",
       "level": "A1",
       "topic": "meses",
-      "target": "Мы женимся в мае.",
-      "romanization": "My zhenimsya v maye."
+      "target": "Мы поженились в мае.",
+      "romanization": "My pozhenilis' v maye."
     },
     {
       "id": "0000-a1-meses-007",
@@ -1462,8 +1462,8 @@
       "id": "0000-a1-meses-009",
       "level": "A1",
       "topic": "meses",
-      "target": "Я родился в октябре.",
-      "romanization": "Ya rodilsya v oktyabre."
+      "target": "Мой день рождения в октябре.",
+      "romanization": "Moy den' rozhdeniya v oktyabre."
     },
     {
       "id": "0000-a1-meses-010",
@@ -1483,8 +1483,8 @@
       "id": "0000-a1-estaciones-002",
       "level": "A1",
       "topic": "estaciones",
-      "target": "Осенью листья падают.",
-      "romanization": "Osen'yu list'ya padayut."
+      "target": "Осенью опадают листья.",
+      "romanization": "Osen'yu opadayut list'ya."
     },
     {
       "id": "0000-a1-estaciones-003",
@@ -1525,8 +1525,8 @@
       "id": "0000-a1-estaciones-008",
       "level": "A1",
       "topic": "estaciones",
-      "target": "В году четыре сезона.",
-      "romanization": "V godu chetyre sezona."
+      "target": "В году четыре времени года.",
+      "romanization": "V godu chetyre vremeni goda."
     },
     {
       "id": "0000-a1-estaciones-009",
@@ -1567,8 +1567,8 @@
       "id": "0000-a1-ciudad-004",
       "level": "A1",
       "topic": "ciudad",
-      "target": "Площадь находится рядом отсюда.",
-      "romanization": "Ploshchad' nakhoditsya ryadom otsyuda."
+      "target": "Площадь находится недалеко отсюда.",
+      "romanization": "Ploshchad' nakhoditsya nedaleko otsyuda."
     },
     {
       "id": "0000-a1-ciudad-005",
@@ -1721,8 +1721,8 @@
       "id": "0000-a1-deportes_basico-006",
       "level": "A1",
       "topic": "deportes_basico",
-      "target": "Я играю в теннис с моим другом.",
-      "romanization": "Ya igrayu v tennis s moim drugom."
+      "target": "Я играю в теннис с другом.",
+      "romanization": "Ya igrayu v tennis s drugom."
     },
     {
       "id": "0000-a1-deportes_basico-007",
@@ -1882,8 +1882,8 @@
       "id": "0000-a1-mascotas-009",
       "level": "A1",
       "topic": "mascotas",
-      "target": "Мы везём собаку к ветеринару.",
-      "romanization": "My vezyom sobaku k veterinaru."
+      "target": "Отвезём сегодня собаку к ветеринару?",
+      "romanization": "Otvezyom segodnya sobaku k veterinaru?"
     },
     {
       "id": "0000-a1-mascotas-010",
@@ -1945,8 +1945,8 @@
       "id": "0000-a1-naturaleza-008",
       "level": "A1",
       "topic": "naturaleza",
-      "target": "Мы смотрим на звёзды по ночам.",
-      "romanization": "My smotrim na zvyozdy po nocham."
+      "target": "Мы видим звёзды по ночам.",
+      "romanization": "My vidim zvyozdy po nocham."
     },
     {
       "id": "0000-a1-naturaleza-009",
@@ -1966,8 +1966,8 @@
       "id": "0000-a1-emociones-001",
       "level": "A1",
       "topic": "emociones",
-      "target": "Сегодня я очень счастлив.",
-      "romanization": "Segodnya ya ochen' schastliv."
+      "target": "Мне сегодня очень радостно.",
+      "romanization": "Mne segodnya ochen' radostno."
     },
     {
       "id": "0000-a1-emociones-002",
@@ -2008,8 +2008,8 @@
       "id": "0000-a1-emociones-007",
       "level": "A1",
       "topic": "emociones",
-      "target": "Сегодня вечером я чувствую себя спокойно.",
-      "romanization": "Segodnya vecherom ya chuvstvuyu sebya spokoyno."
+      "target": "Сегодня днём я чувствую себя спокойно.",
+      "romanization": "Segodnya dnyom ya chuvstvuyu sebya spokoyno."
     },
     {
       "id": "0000-a1-emociones-008",
@@ -2162,8 +2162,8 @@
       "id": "0000-a1-dinero-009",
       "level": "A1",
       "topic": "dinero",
-      "target": "Я попросил у брата денег в долг.",
-      "romanization": "Ya poprosil u brata deneg v dolg."
+      "target": "Брат одолжил мне денег.",
+      "romanization": "Brat odolzhil mne deneg."
     },
     {
       "id": "0000-a1-dinero-010",
@@ -2190,8 +2190,8 @@
       "id": "0000-a1-telefono-003",
       "level": "A1",
       "topic": "telefono",
-      "target": "Я забыл телефон дома.",
-      "romanization": "Ya zabyl telefon doma."
+      "target": "Одолжишь мне свой телефон? Мой остался дома.",
+      "romanization": "Odolzhish' mne svoy telefon? Moy ostalsya doma."
     },
     {
       "id": "0000-a1-telefono-004",
@@ -2218,8 +2218,8 @@
       "id": "0000-a1-telefono-007",
       "level": "A1",
       "topic": "telefono",
-      "target": "Я отправил тебе сообщение вчера.",
-      "romanization": "Ya otpravil tebe soobshcheniye vchera."
+      "target": "Вчера тебе от меня пришло сообщение.",
+      "romanization": "Vchera tebe ot menya prishlo soobshcheniye."
     },
     {
       "id": "0000-a1-telefono-008",
@@ -2239,15 +2239,15 @@
       "id": "0000-a1-telefono-010",
       "level": "A1",
       "topic": "telefono",
-      "target": "Я пропустил важный звонок.",
-      "romanization": "Ya propustil vazhnyy zvonok."
+      "target": "У меня пропущенный важный звонок.",
+      "romanization": "U menya propushchennyy vazhnyy zvonok."
     },
     {
       "id": "0000-a2-restaurante-001",
       "level": "A2",
       "topic": "restaurante",
-      "target": "Я хотел бы забронировать столик на двоих.",
-      "romanization": "Ya khotel by zabronirovat' stolik na dvoikh."
+      "target": "Мне бы хотелось забронировать столик на двоих.",
+      "romanization": "Mne by khotelos' zabronirovat' stolik na dvoikh."
     },
     {
       "id": "0000-a2-restaurante-002",
@@ -2274,8 +2274,8 @@
       "id": "0000-a2-restaurante-005",
       "level": "A2",
       "topic": "restaurante",
-      "target": "Можем мы сесть на террасе?",
-      "romanization": "Mozhem my sest' na terrase?"
+      "target": "Можно нам сесть на террасе?",
+      "romanization": "Mozhno nam sest' na terrase?"
     },
     {
       "id": "0000-a2-restaurante-006",
@@ -2309,8 +2309,8 @@
       "id": "0000-a2-restaurante-010",
       "level": "A2",
       "topic": "restaurante",
-      "target": "Можем мы заплатить раздельно?",
-      "romanization": "Mozhem my zaplatit' razdel'no?"
+      "target": "Мы можем заплатить раздельно?",
+      "romanization": "My mozhem zaplatit' razdel'no?"
     },
     {
       "id": "0000-a2-hogar-001",
@@ -2414,8 +2414,8 @@
       "id": "0000-a2-citas_medicas-005",
       "level": "A2",
       "topic": "citas_medicas",
-      "target": "Я отменил вчерашний приём.",
-      "romanization": "Ya otmenil vcherashniy priyom."
+      "target": "Вчерашний приём отменён по моей просьбе.",
+      "romanization": "Vcherashniy priyom otmenyon po moyey pros'be."
     },
     {
       "id": "0000-a2-citas_medicas-006",
@@ -2435,15 +2435,15 @@
       "id": "0000-a2-citas_medicas-008",
       "level": "A2",
       "topic": "citas_medicas",
-      "target": "Приёмная была полна.",
-      "romanization": "Priyomnaya byla polna."
+      "target": "Приёмная была полна людей.",
+      "romanization": "Priyomnaya byla polna lyudey."
     },
     {
       "id": "0000-a2-citas_medicas-009",
       "level": "A2",
       "topic": "citas_medicas",
-      "target": "Ночью я поехал в скорую помощь.",
-      "romanization": "Noch'yu ya poyekhal v skoruyu pomoshch'."
+      "target": "Ночью мне пришлось поехать в отделение неотложной помощи.",
+      "romanization": "Noch'yu mne prishlos' poyekhat' v otdeleniye neotlozhnoy pomoshchi."
     },
     {
       "id": "0000-a2-citas_medicas-010",
@@ -2470,8 +2470,8 @@
       "id": "0000-a2-banco-003",
       "level": "A2",
       "topic": "banco",
-      "target": "Я сделал перевод своему брату.",
-      "romanization": "Ya sdelal perevod svoyemu bratu."
+      "target": "Мной сделан перевод брату.",
+      "romanization": "Mnoy sdelan perevod bratu."
     },
     {
       "id": "0000-a2-banco-004",
@@ -2484,8 +2484,8 @@
       "id": "0000-a2-banco-005",
       "level": "A2",
       "topic": "banco",
-      "target": "Я потерял свою дебетовую карту.",
-      "romanization": "Ya poteryal svoyu debetovuyu kartu."
+      "target": "У меня потерялась дебетовая карта.",
+      "romanization": "U menya poteryalas' debetovaya karta."
     },
     {
       "id": "0000-a2-banco-006",
@@ -2512,8 +2512,8 @@
       "id": "0000-a2-banco-009",
       "level": "A2",
       "topic": "banco",
-      "target": "Я снял деньги в банкомате.",
-      "romanization": "Ya snyal den'gi v bankomate."
+      "target": "Мне удалось снять деньги в банкомате.",
+      "romanization": "Mne udalos' snyat' den'gi v bankomate."
     },
     {
       "id": "0000-a2-banco-010",
@@ -2526,8 +2526,8 @@
       "id": "0000-a2-correos-001",
       "level": "A2",
       "topic": "correos",
-      "target": "Я отправил письмо в Испанию.",
-      "romanization": "Ya otpravil pis'mo v Ispaniyu."
+      "target": "Письмо в Испанию отправлено.",
+      "romanization": "Pis'mo v Ispaniyu otpravleno."
     },
     {
       "id": "0000-a2-correos-002",
@@ -2568,8 +2568,8 @@
       "id": "0000-a2-correos-007",
       "level": "A2",
       "topic": "correos",
-      "target": "Сегодня я получил важное письмо.",
-      "romanization": "Segodnya ya poluchil vazhnoye pis'mo."
+      "target": "Сегодня мне пришло важное письмо.",
+      "romanization": "Segodnya mne prishlo vazhnoye pis'mo."
     },
     {
       "id": "0000-a2-correos-008",
@@ -2582,8 +2582,8 @@
       "id": "0000-a2-correos-009",
       "level": "A2",
       "topic": "correos",
-      "target": "Мне нужно отследить мою посылку.",
-      "romanization": "Mne nuzhno otsledit' moyu posylku."
+      "target": "Мне нужно отследить свою посылку.",
+      "romanization": "Mne nuzhno otsledit' svoyu posylku."
     },
     {
       "id": "0000-a2-correos-010",
@@ -2603,8 +2603,8 @@
       "id": "0000-a2-vecinos-002",
       "level": "A2",
       "topic": "vecinos",
-      "target": "Сосед рядом сильно шумит.",
-      "romanization": "Sosed ryadom sil'no shumit."
+      "target": "Сосед за стеной сильно шумит.",
+      "romanization": "Sosed za stenoy sil'no shumit."
     },
     {
       "id": "0000-a2-vecinos-003",
@@ -2617,8 +2617,8 @@
       "id": "0000-a2-vecinos-004",
       "level": "A2",
       "topic": "vecinos",
-      "target": "Я попросил соседа поливать растения.",
-      "romanization": "Ya poprosil soseda polivat' rasteniya."
+      "target": "У меня была к соседу просьба поливать растения.",
+      "romanization": "U menya byla k sosedu pros'ba polivat' rasteniya."
     },
     {
       "id": "0000-a2-vecinos-005",
@@ -2666,8 +2666,8 @@
       "id": "0000-a2-fiestas-001",
       "level": "A2",
       "topic": "fiestas",
-      "target": "Мы устроим день рождения.",
-      "romanization": "My ustroim den' rozhdeniya."
+      "target": "Мы устроим праздник в честь дня рождения.",
+      "romanization": "My ustroim prazdnik v chest' dnya rozhdeniya."
     },
     {
       "id": "0000-a2-fiestas-002",
@@ -2694,8 +2694,8 @@
       "id": "0000-a2-fiestas-005",
       "level": "A2",
       "topic": "fiestas",
-      "target": "Я принёс торт на вечеринку.",
-      "romanization": "Ya prinyos tort na vecherinku."
+      "target": "У меня с собой торт для вечеринки.",
+      "romanization": "U menya s soboy tort dlya vecherinki."
     },
     {
       "id": "0000-a2-fiestas-006",
@@ -2764,8 +2764,8 @@
       "id": "0000-a2-cine-005",
       "level": "A2",
       "topic": "cine",
-      "target": "Сеанс на десять часов был распродан.",
-      "romanization": "Seans na desyat' chasov byl rasprodan."
+      "target": "Билеты на сеанс в десять часов были распроданы.",
+      "romanization": "Bilety na seans v desyat' chasov byli rasprodany."
     },
     {
       "id": "0000-a2-cine-006",
@@ -2799,15 +2799,15 @@
       "id": "0000-a2-cine-010",
       "level": "A2",
       "topic": "cine",
-      "target": "Я пропустил начало фильма.",
-      "romanization": "Ya propustil nachalo fil'ma."
+      "target": "У меня не получилось увидеть начало фильма.",
+      "romanization": "U menya ne poluchilos' uvidet' nachalo fil'ma."
     },
     {
       "id": "0000-a2-supermercado-001",
       "level": "A2",
       "topic": "supermercado",
-      "target": "Я ходил в супермаркет за фруктами.",
-      "romanization": "Ya khodil v supermarket za fruktami."
+      "target": "Мне удалось сходить в супермаркет за фруктами.",
+      "romanization": "Mne udalos' skhodit' v supermarket za fruktami."
     },
     {
       "id": "0000-a2-supermercado-002",
@@ -2820,8 +2820,8 @@
       "id": "0000-a2-supermercado-003",
       "level": "A2",
       "topic": "supermercado",
-      "target": "Я забыл список покупок дома.",
-      "romanization": "Ya zabyl spisok pokupok doma."
+      "target": "Список покупок остался дома.",
+      "romanization": "Spisok pokupok ostalsya doma."
     },
     {
       "id": "0000-a2-supermercado-004",
@@ -2834,8 +2834,8 @@
       "id": "0000-a2-supermercado-005",
       "level": "A2",
       "topic": "supermercado",
-      "target": "Я купил слишком много продуктов в супермаркете.",
-      "romanization": "Ya kupil slishkom mnogo produktov v supermarkete."
+      "target": "Покупок в супермаркете вышло слишком много.",
+      "romanization": "Pokupok v supermarkete vyshlo slishkom mnogo."
     },
     {
       "id": "0000-a2-supermercado-006",
@@ -2848,15 +2848,15 @@
       "id": "0000-a2-supermercado-007",
       "level": "A2",
       "topic": "supermercado",
-      "target": "Я не нашёл то, что искал, в супермаркете.",
-      "romanization": "Ya ne nashyol to, chto iskal, v supermarkete."
+      "target": "Мне не удалось найти в супермаркете то, что мне было нужно.",
+      "romanization": "Mne ne udalos' nayti v supermarkete to, chto mne bylo nuzhno."
     },
     {
       "id": "0000-a2-supermercado-008",
       "level": "A2",
       "topic": "supermercado",
-      "target": "Я взял свою сумку в супермаркет.",
-      "romanization": "Ya vzyal svoyu sumku v supermarket."
+      "target": "У меня в супермаркете была с собой своя сумка.",
+      "romanization": "U menya v supermarkete byla s soboy svoya sumka."
     },
     {
       "id": "0000-a2-supermercado-009",
@@ -2883,15 +2883,15 @@
       "id": "0000-a2-hoteles-002",
       "level": "A2",
       "topic": "hoteles",
-      "target": "Отель предлагает завтрак включённый в стоимость.",
-      "romanization": "Otel' predlagayet zavtrak vklyuchyonnyy v stoimost'."
+      "target": "В отеле завтрак включён в стоимость.",
+      "romanization": "V otele zavtrak vklyuchyon v stoimost'."
     },
     {
       "id": "0000-a2-hoteles-003",
       "level": "A2",
       "topic": "hoteles",
-      "target": "Стойка регистрации отеля открыта 24 часа.",
-      "romanization": "Stoyka registratsii otelya otkryta 24 chasa."
+      "target": "Стойка регистрации в отеле работает круглосуточно.",
+      "romanization": "Stoyka registratsii v otele rabotayet kruglosutochno."
     },
     {
       "id": "0000-a2-hoteles-004",
@@ -2925,8 +2925,8 @@
       "id": "0000-a2-hoteles-008",
       "level": "A2",
       "topic": "hoteles",
-      "target": "Обслуживание в номерах заняло много времени.",
-      "romanization": "Obsluzhivaniye v nomerakh zanyalo mnogo vremeni."
+      "target": "Обслуживание номеров работало очень медленно.",
+      "romanization": "Obsluzhivaniye nomerov rabotalo ochen' medlenno."
     },
     {
       "id": "0000-a2-hoteles-009",
@@ -2960,8 +2960,8 @@
       "id": "0000-a2-aeropuerto-003",
       "level": "A2",
       "topic": "aeropuerto",
-      "target": "Я потерял багаж в аэропорту.",
-      "romanization": "Ya poteryal bagazh v aeroportu."
+      "target": "Мой багаж потерялся в аэропорту.",
+      "romanization": "Moy bagazh poteryalsya v aeroportu."
     },
     {
       "id": "0000-a2-aeropuerto-004",
@@ -2974,8 +2974,8 @@
       "id": "0000-a2-aeropuerto-005",
       "level": "A2",
       "topic": "aeropuerto",
-      "target": "Мы приехали в аэропорт заранее.",
-      "romanization": "My priyekhali v aeroport zaraneye."
+      "target": "Мы приехали в аэропорт с большим запасом времени.",
+      "romanization": "My priyekhali v aeroport s bol'shim zapasom vremeni."
     },
     {
       "id": "0000-a2-aeropuerto-006",
@@ -3023,8 +3023,8 @@
       "id": "0000-a2-ropa_compras-002",
       "level": "A2",
       "topic": "ropa_compras",
-      "target": "Я примерила три разных платья.",
-      "romanization": "Ya primerila tri raznykh plat'ya."
+      "target": "Мне удалось примерить три разных платья.",
+      "romanization": "Mne udalos' primerit' tri raznykh plat'ya."
     },
     {
       "id": "0000-a2-ropa_compras-003",
@@ -3044,8 +3044,8 @@
       "id": "0000-a2-ropa_compras-005",
       "level": "A2",
       "topic": "ropa_compras",
-      "target": "Я поменял свитер на размер больше.",
-      "romanization": "Ya pomenyal sviter na razmer bol'she."
+      "target": "Мне поменяли свитер на размер больше.",
+      "romanization": "Mne pomenyali sviter na razmer bol'she."
     },
     {
       "id": "0000-a2-ropa_compras-006",
@@ -3058,8 +3058,8 @@
       "id": "0000-a2-ropa_compras-007",
       "level": "A2",
       "topic": "ropa_compras",
-      "target": "Я купил новое пальто на распродаже.",
-      "romanization": "Ya kupil novoye pal'to na rasprodazhe."
+      "target": "Мне удалось купить новое пальто на распродаже.",
+      "romanization": "Mne udalos' kupit' novoye pal'to na rasprodazhe."
     },
     {
       "id": "0000-a2-ropa_compras-008",
@@ -3149,8 +3149,8 @@
       "id": "0000-a2-clima-010",
       "level": "A2",
       "topic": "clima",
-      "target": "Это лето более сухое, чем обычно.",
-      "romanization": "Eto leto boleye sukhoye, chem obychno."
+      "target": "В этом году лето суше.",
+      "romanization": "V etom godu leto sushe."
     },
     {
       "id": "0000-a2-internet-001",
@@ -3191,8 +3191,8 @@
       "id": "0000-a2-internet-006",
       "level": "A2",
       "topic": "internet",
-      "target": "Вчера я скачал новое приложение.",
-      "romanization": "Vchera ya skachal novoye prilozheniye."
+      "target": "Вчера мне удалось скачать новое приложение.",
+      "romanization": "Vchera mne udalos' skachat' novoye prilozheniye."
     },
     {
       "id": "0000-a2-internet-007",
@@ -3212,15 +3212,15 @@
       "id": "0000-a2-internet-009",
       "level": "A2",
       "topic": "internet",
-      "target": "Я купил эту книгу в интернет-магазине.",
-      "romanization": "Ya kupil etu knigu v internet-magazine."
+      "target": "Эта книга куплена в интернет-магазине.",
+      "romanization": "Eta kniga kuplena v internet-magazine."
     },
     {
       "id": "0000-a2-internet-010",
       "level": "A2",
       "topic": "internet",
-      "target": "Я создал новую учётную запись на этом сайте.",
-      "romanization": "Ya sozdal novuyu uchyotnuyu zapis' na etom sayte."
+      "target": "У меня теперь новая учётная запись на этом сайте.",
+      "romanization": "U menya teper' novaya uchyotnaya zapis' na etom sayte."
     },
     {
       "id": "0000-a2-mascotas_cuidado-001",
@@ -3240,8 +3240,8 @@
       "id": "0000-a2-mascotas_cuidado-003",
       "level": "A2",
       "topic": "mascotas_cuidado",
-      "target": "Я купил новый корм для собаки.",
-      "romanization": "Ya kupil novyy korm dlya sobaki."
+      "target": "Мне удалось купить новый корм для собаки.",
+      "romanization": "Mne udalos' kupit' novyy korm dlya sobaki."
     },
     {
       "id": "0000-a2-mascotas_cuidado-004",
@@ -3282,8 +3282,8 @@
       "id": "0000-a2-mascotas_cuidado-009",
       "level": "A2",
       "topic": "mascotas_cuidado",
-      "target": "На прошлой неделе я отвёл кота на стерилизацию.",
-      "romanization": "Na proshloy nedele ya otvyol kota na sterilizatsiyu."
+      "target": "На прошлой неделе у меня кот был на кастрации.",
+      "romanization": "Na proshloy nedele u menya kot byl na kastratsii."
     },
     {
       "id": "0000-a2-mascotas_cuidado-010",
@@ -3296,8 +3296,8 @@
       "id": "0000-a2-vida_social-001",
       "level": "A2",
       "topic": "vida_social",
-      "target": "На выходных я встретился со старыми друзьями.",
-      "romanization": "Na vykhodnykh ya vstretilsya so starymi druz'yami."
+      "target": "На выходных у меня была встреча со старыми друзьями.",
+      "romanization": "Na vykhodnykh u menya byla vstrecha so starymi druz'yami."
     },
     {
       "id": "0000-a2-vida_social-002",
@@ -3310,15 +3310,15 @@
       "id": "0000-a2-vida_social-003",
       "level": "A2",
       "topic": "vida_social",
-      "target": "Я потерял связь с некоторыми школьными друзьями.",
-      "romanization": "Ya poteryal svyaz' s nekotorymi shkol'nymi druz'yami."
+      "target": "У меня пропала связь с некоторыми школьными друзьями.",
+      "romanization": "U menya propala svyaz' s nekotorymi shkol'nymi druz'yami."
     },
     {
       "id": "0000-a2-vida_social-004",
       "level": "A2",
       "topic": "vida_social",
-      "target": "Я пригласил друзей поиграть в настольные игры.",
-      "romanization": "Ya priglasil druzey poigrat' v nastol'nyye igry."
+      "target": "По моему приглашению друзья пришли поиграть в настольные игры.",
+      "romanization": "Po moyemu priglasheniyu druz'ya prishli poigrat' v nastol'nyye igry."
     },
     {
       "id": "0000-a2-vida_social-005",
@@ -3352,8 +3352,8 @@
       "id": "0000-a2-vida_social-009",
       "level": "A2",
       "topic": "vida_social",
-      "target": "Я познакомилась с парнем через общего друга.",
-      "romanization": "Ya poznakomilas' s parnem cherez obshchego druga."
+      "target": "Мы с парнем познакомились через общего друга.",
+      "romanization": "My s parnem poznakomilis' cherez obshchego druga."
     },
     {
       "id": "0000-a2-vida_social-010",
@@ -3401,8 +3401,8 @@
       "id": "0000-a2-planes_futuro-006",
       "level": "A2",
       "topic": "planes_futuro",
-      "target": "У меня есть планы скоро поменять работу.",
-      "romanization": "U menya yest' plany skoro pomenyat' rabotu."
+      "target": "Я планирую в ближайшее время сменить работу.",
+      "romanization": "Ya planiruyu v blizhaysheye vremya smenit' rabotu."
     },
     {
       "id": "0000-a2-planes_futuro-007",
@@ -3527,8 +3527,8 @@
       "id": "0000-b1-voluntariado-004",
       "level": "B1",
       "topic": "voluntariado",
-      "target": "Я уделял несколько часов в неделю волонтёрству.",
-      "romanization": "Ya udelyal neskol'ko chasov v nedelyu volontyorstvu."
+      "target": "Несколько часов в неделю у меня уходило на волонтёрство.",
+      "romanization": "Neskol'ko chasov v nedelyu u menya ukhodilo na volontyorstvo."
     },
     {
       "id": "0000-b1-voluntariado-005",
@@ -3590,8 +3590,8 @@
       "id": "0000-b1-inmigracion-003",
       "level": "B1",
       "topic": "inmigracion",
-      "target": "Я выучил язык, чтобы лучше интегрироваться.",
-      "romanization": "Ya vyuchil yazyk, chtoby luchshe integrirovat'sya."
+      "target": "Мне удалось выучить язык, чтобы лучше интегрироваться.",
+      "romanization": "Mne udalos' vyuchit' yazyk, chtoby luchshe integrirovat'sya."
     },
     {
       "id": "0000-b1-inmigracion-004",
@@ -3625,8 +3625,8 @@
       "id": "0000-b1-inmigracion-008",
       "level": "B1",
       "topic": "inmigracion",
-      "target": "Я эмигрировал пять лет назад в поисках лучших возможностей.",
-      "romanization": "Ya emigriroval pyat' let nazad v poiskakh luchshikh vozmozhnostey."
+      "target": "Мне удалось эмигрировать пять лет назад в поисках лучших возможностей.",
+      "romanization": "Mne udalos' emigrirovat' pyat' let nazad v poiskakh luchshikh vozmozhnostey."
     },
     {
       "id": "0000-b1-inmigracion-009",
@@ -3716,8 +3716,8 @@
       "id": "0000-b1-nuevas_tecnologias-001",
       "level": "B1",
       "topic": "nuevas_tecnologias",
-      "target": "В прошлом месяце я купил умные часы.",
-      "romanization": "V proshlom mesyatse ya kupil umnyye chasy."
+      "target": "В прошлом месяце у меня появились умные часы.",
+      "romanization": "V proshlom mesyatse u menya poyavilis' umnyye chasy."
     },
     {
       "id": "0000-b1-nuevas_tecnologias-002",
@@ -3744,8 +3744,8 @@
       "id": "0000-b1-nuevas_tecnologias-005",
       "level": "B1",
       "topic": "nuevas_tecnologias",
-      "target": "В этом году я установил дома солнечные панели.",
-      "romanization": "V etom godu ya ustanovil doma solnechnyye paneli."
+      "target": "В этом году мне удалось поставить дома солнечные панели.",
+      "romanization": "V etom godu mne udalos' postavit' doma solnechnyye paneli."
     },
     {
       "id": "0000-b1-nuevas_tecnologias-006",
@@ -3842,8 +3842,8 @@
       "id": "0000-b1-emprendimiento-009",
       "level": "B1",
       "topic": "emprendimiento",
-      "target": "Наша компания росла быстрее, чем ожидалось.",
-      "romanization": "Nasha kompaniya rosla bystreye, chem ozhidalos'."
+      "target": "Наша компания выросла быстрее, чем ожидалось.",
+      "romanization": "Nasha kompaniya vyrosla bystreye, chem ozhidalos'."
     },
     {
       "id": "0000-b1-emprendimiento-010",
@@ -3877,8 +3877,8 @@
       "id": "0000-b1-ocio_cultural-004",
       "level": "B1",
       "topic": "ocio_cultural",
-      "target": "Мы пошли на джазовый концерт в старом городе.",
-      "romanization": "My poshli na dzhazovyy kontsert v starom gorode."
+      "target": "Мы сходили на джазовый концерт в старом городе.",
+      "romanization": "My skhodili na dzhazovyy kontsert v starom gorode."
     },
     {
       "id": "0000-b1-ocio_cultural-005",
@@ -3898,8 +3898,8 @@
       "id": "0000-b1-ocio_cultural-007",
       "level": "B1",
       "topic": "ocio_cultural",
-      "target": "Я участвовал в фотомастерской в культурном центре.",
-      "romanization": "Ya uchastvoval v fotomasterskoy v kul'turnom tsentre."
+      "target": "Мне удалось поучаствовать в мастер-классе по фотографии в культурном центре.",
+      "romanization": "Mne udalos' pouchastvovat' v master-klasse po fotografii v kul'turnom tsentre."
     },
     {
       "id": "0000-b1-ocio_cultural-008",
@@ -3926,8 +3926,8 @@
       "id": "0000-b1-alimentacion_saludable-001",
       "level": "B1",
       "topic": "alimentacion_saludable",
-      "target": "Я решил сократить потребление сахара.",
-      "romanization": "Ya reshil sokratit' potrebleniye sakhara."
+      "target": "Решение принято: сокращаю потребление сахара.",
+      "romanization": "Resheniye prinyato: sokrashchayu potrebleniye sakhara."
     },
     {
       "id": "0000-b1-alimentacion_saludable-002",
@@ -3968,8 +3968,8 @@
       "id": "0000-b1-alimentacion_saludable-007",
       "level": "B1",
       "topic": "alimentacion_saludable",
-      "target": "Я сократил потребление красного мяса.",
-      "romanization": "Ya sokratil potrebleniye krasnogo myasa."
+      "target": "Теперь я ем меньше красного мяса.",
+      "romanization": "Teper' ya yem men'she krasnogo myasa."
     },
     {
       "id": "0000-b1-alimentacion_saludable-008",
@@ -3989,8 +3989,8 @@
       "id": "0000-b1-alimentacion_saludable-010",
       "level": "B1",
       "topic": "alimentacion_saludable",
-      "target": "Я заменил газировку водой с лимоном.",
-      "romanization": "Ya zamenil gazirovku vodoy s limonom."
+      "target": "Вместо газировки я теперь пью воду с лимоном.",
+      "romanization": "Vmesto gazirovki ya teper' p'yu vodu s limonom."
     },
     {
       "id": "0000-b1-psicologia-001",
@@ -4031,8 +4031,8 @@
       "id": "0000-b1-psicologia-006",
       "level": "B1",
       "topic": "psicologia",
-      "target": "Я обратился за профессиональной помощью после трудного периода.",
-      "romanization": "Ya obratilsya za professional'noy pomoshch'yu posle trudnogo perioda."
+      "target": "После трудного периода мне пришлось обратиться за профессиональной помощью.",
+      "romanization": "Posle trudnogo perioda mne prishlos' obratit'sya za professional'noy pomoshch'yu."
     },
     {
       "id": "0000-b1-psicologia-007",
@@ -4080,8 +4080,8 @@
       "id": "0000-b1-urbanismo-003",
       "level": "B1",
       "topic": "urbanismo",
-      "target": "Они сократили пространство для машин в историческом центре.",
-      "romanization": "Oni sokratili prostranstvo dlya mashin v istoricheskom tsentre."
+      "target": "В историческом центре сократили пространство для машин.",
+      "romanization": "V istoricheskom tsentre sokratili prostranstvo dlya mashin."
     },
     {
       "id": "0000-b1-urbanismo-004",
@@ -4136,15 +4136,15 @@
       "id": "0000-b1-transporte_publico-001",
       "level": "B1",
       "topic": "transporte_publico",
-      "target": "Сегодня утром метро было очень переполнено.",
-      "romanization": "Segodnya utrom metro bylo ochen' perepolneno."
+      "target": "Сегодня утром в метро было очень много народу.",
+      "romanization": "Segodnya utrom v metro bylo ochen' mnogo narodu."
     },
     {
       "id": "0000-b1-transporte_publico-002",
       "level": "B1",
       "topic": "transporte_publico",
-      "target": "Я купил месячный проездной на автобус.",
-      "romanization": "Ya kupil mesyachnyy proyezdnoy na avtobus."
+      "target": "У меня теперь есть месячный проездной на автобус.",
+      "romanization": "U menya teper' yest' mesyachnyy proyezdnoy na avtobus."
     },
     {
       "id": "0000-b1-transporte_publico-003",
@@ -4178,8 +4178,8 @@
       "id": "0000-b1-transporte_publico-007",
       "level": "B1",
       "topic": "transporte_publico",
-      "target": "Между этими районами мало транспортных связей.",
-      "romanization": "Mezhdu etimi rayonami malo transportnykh svyazey."
+      "target": "Между этими районами мало транспортного сообщения.",
+      "romanization": "Mezhdu etimi rayonami malo transportnogo soobshcheniya."
     },
     {
       "id": "0000-b1-transporte_publico-008",
@@ -4255,8 +4255,8 @@
       "id": "0000-b1-igualdad-008",
       "level": "B1",
       "topic": "igualdad",
-      "target": "Доступ к образованию не равен для всех.",
-      "romanization": "Dostup k obrazovaniyu ne raven dlya vsekh."
+      "target": "Доступ к образованию не одинаков для всех.",
+      "romanization": "Dostup k obrazovaniyu ne odinakov dlya vsekh."
     },
     {
       "id": "0000-b1-igualdad-009",
@@ -4325,8 +4325,8 @@
       "id": "0000-b1-familia_moderna-008",
       "level": "B1",
       "topic": "familia_moderna",
-      "target": "Мы решили не заводить детей, и нам так очень хорошо.",
-      "romanization": "My reshili ne zavodit' detey, i nam tak ochen' khorosho."
+      "target": "Мы решили не заводить детей, и нам очень хорошо так.",
+      "romanization": "My reshili ne zavodit' detey, i nam ochen' khorosho tak."
     },
     {
       "id": "0000-b1-familia_moderna-009",
@@ -4346,8 +4346,8 @@
       "id": "0000-b1-redes_sociales-001",
       "level": "B1",
       "topic": "redes_sociales",
-      "target": "Я провожу слишком много времени, смотря видео в социальных сетях.",
-      "romanization": "Ya provozhu slishkom mnogo vremeni, smotrya video v sotsial'nykh setyakh."
+      "target": "Я провожу слишком много времени за просмотром видео в социальных сетях.",
+      "romanization": "Ya provozhu slishkom mnogo vremeni za prosmotrom video v sotsial'nykh setyakh."
     },
     {
       "id": "0000-b1-redes_sociales-002",
@@ -4360,8 +4360,8 @@
       "id": "0000-b1-redes_sociales-003",
       "level": "B1",
       "topic": "redes_sociales",
-      "target": "Я отписался от нескольких аккаунтов, чтобы снизить стресс.",
-      "romanization": "Ya otpisalsya ot neskol'kikh akkauntov, chtoby snizit' stress."
+      "target": "Ради снижения стресса я больше не слежу за несколькими аккаунтами.",
+      "romanization": "Radi snizheniya stressa ya bol'she ne slezhu za neskol'kimi akkauntami."
     },
     {
       "id": "0000-b1-redes_sociales-004",
@@ -4374,8 +4374,8 @@
       "id": "0000-b1-redes_sociales-005",
       "level": "B1",
       "topic": "redes_sociales",
-      "target": "Я опубликовал фотографии из поездки, как только мы приехали.",
-      "romanization": "Ya opublikoval fotografii iz poyezdki, kak tol'ko my priyekhali."
+      "target": "У меня фотографии из поездки были опубликованы сразу, как только мы приехали.",
+      "romanization": "U menya fotografii iz poyezdki byli opublikovany srazu, kak tol'ko my priyekhali."
     },
     {
       "id": "0000-b1-redes_sociales-006",
@@ -4388,8 +4388,8 @@
       "id": "0000-b1-redes_sociales-007",
       "level": "B1",
       "topic": "redes_sociales",
-      "target": "Я решил отключить уведомления во время работы.",
-      "romanization": "Ya reshil otklyuchit' uvedomleniya vo vremya raboty."
+      "target": "Мной было принято решение отключать уведомления во время работы.",
+      "romanization": "Mnoy bylo prinyato resheniye otklyuchat' uvedomleniya vo vremya raboty."
     },
     {
       "id": "0000-b1-redes_sociales-008",
@@ -4409,8 +4409,8 @@
       "id": "0000-b1-redes_sociales-010",
       "level": "B1",
       "topic": "redes_sociales",
-      "target": "Я сделал перерыв в социальных сетях на месяц.",
-      "romanization": "Ya sdelal pereryv v sotsial'nykh setyakh na mesyats."
+      "target": "У меня был месячный перерыв в социальных сетях.",
+      "romanization": "U menya byl mesyachnyy pereryv v sotsial'nykh setyakh."
     },
     {
       "id": "0000-b1-mercado_laboral-001",
@@ -4430,22 +4430,22 @@
       "id": "0000-b1-mercado_laboral-003",
       "level": "B1",
       "topic": "mercado_laboral",
-      "target": "Я ищу работу уже шесть месяцев без успеха.",
-      "romanization": "Ya ishchu rabotu uzhe shest' mesyatsev bez uspekha."
+      "target": "Я уже шесть месяцев безуспешно ищу работу.",
+      "romanization": "Ya uzhe shest' mesyatsev bezuspeshno ishchu rabotu."
     },
     {
       "id": "0000-b1-mercado_laboral-004",
       "level": "B1",
       "topic": "mercado_laboral",
-      "target": "Собеседование прошло лучше, чем я ожидал.",
-      "romanization": "Sobesedovaniye proshlo luchshe, chem ya ozhidal."
+      "target": "Собеседование прошло лучше, чем ожидалось.",
+      "romanization": "Sobesedovaniye proshlo luchshe, chem ozhidalos'."
     },
     {
       "id": "0000-b1-mercado_laboral-005",
       "level": "B1",
       "topic": "mercado_laboral",
-      "target": "Я принял предложение с лучшими условиями.",
-      "romanization": "Ya prinyal predlozheniye s luchshimi usloviyami."
+      "target": "Мной было принято предложение с лучшими условиями.",
+      "romanization": "Mnoy bylo prinyato predlozheniye s luchshimi usloviyami."
     },
     {
       "id": "0000-b1-mercado_laboral-006",
@@ -4458,8 +4458,8 @@
       "id": "0000-b1-mercado_laboral-007",
       "level": "B1",
       "topic": "mercado_laboral",
-      "target": "Я прошёл курс, чтобы улучшить своё резюме.",
-      "romanization": "Ya proshyol kurs, chtoby uluchshit' svoyo rezyume."
+      "target": "Мне удалось пройти курс, чтобы улучшить своё резюме.",
+      "romanization": "Mne udalos' proyti kurs, chtoby uluchshit' svoyo rezyume."
     },
     {
       "id": "0000-b1-mercado_laboral-008",
@@ -4479,22 +4479,22 @@
       "id": "0000-b1-mercado_laboral-010",
       "level": "B1",
       "topic": "mercado_laboral",
-      "target": "Автоматизация устранила некоторые рабочие места.",
-      "romanization": "Avtomatizatsiya ustranila nekotoryye rabochiye mesta."
+      "target": "Автоматизация сократила некоторые рабочие места.",
+      "romanization": "Avtomatizatsiya sokratila nekotoryye rabochiye mesta."
     },
     {
       "id": "0000-b1-turismo_sostenible-001",
       "level": "B1",
       "topic": "turismo_sostenible",
-      "target": "Мы выбрали жильё с устойчивыми практиками.",
-      "romanization": "My vybrali zhil'yo s ustoychivymi praktikami."
+      "target": "Мы выбрали жильё, где придерживаются принципов устойчивого развития.",
+      "romanization": "My vybrali zhil'yo, gde priderzhivayutsya printsipov ustoychivogo razvitiya."
     },
     {
       "id": "0000-b1-turismo_sostenible-002",
       "level": "B1",
       "topic": "turismo_sostenible",
-      "target": "Массовый туризм наносит вред этой зоне.",
-      "romanization": "Massovyy turizm nanosit vred etoy zone."
+      "target": "Массовый туризм наносит вред этому району.",
+      "romanization": "Massovyy turizm nanosit vred etomu rayonu."
     },
     {
       "id": "0000-b1-turismo_sostenible-003",
@@ -4556,8 +4556,8 @@
       "id": "0000-b1-bienestar-001",
       "level": "B1",
       "topic": "bienestar",
-      "target": "Я начал спать больше часов за ночь.",
-      "romanization": "Ya nachal spat' bol'she chasov za noch'."
+      "target": "У меня появилась привычка спать дольше по ночам.",
+      "romanization": "U menya poyavilas' privychka spat' dol'she po nocham."
     },
     {
       "id": "0000-b1-bienestar-002",
@@ -4584,8 +4584,8 @@
       "id": "0000-b1-bienestar-005",
       "level": "B1",
       "topic": "bienestar",
-      "target": "Я научился устанавливать границы на работе.",
-      "romanization": "Ya nauchilsya ustanavlivat' granitsy na rabote."
+      "target": "Теперь я умею устанавливать границы на работе.",
+      "romanization": "Teper' ya umeyu ustanavlivat' granitsy na rabote."
     },
     {
       "id": "0000-b1-bienestar-006",
@@ -4605,8 +4605,8 @@
       "id": "0000-b1-bienestar-008",
       "level": "B1",
       "topic": "bienestar",
-      "target": "Я решил отдавать приоритет отдыху, а не дополнительной работе.",
-      "romanization": "Ya reshil otdavat' prioritet otdykhu, a ne dopolnitel'noy rabote."
+      "target": "Теперь я отдаю приоритет отдыху, а не дополнительной работе.",
+      "romanization": "Teper' ya otdayu prioritet otdykhu, a ne dopolnitel'noy rabote."
     },
     {
       "id": "0000-b1-bienestar-009",
@@ -4626,8 +4626,8 @@
       "id": "0000-b2-sanidad_publica-001",
       "level": "B2",
       "topic": "sanidad_publica",
-      "target": "Система государственного здравоохранения сталкивается с растущими очередями ожидания.",
-      "romanization": "Sistema gosudarstvennogo zdravookhraneniya stalkivayetsya s rastushchimi ocheredyami ozhidaniya."
+      "target": "Система государственного здравоохранения сталкивается с растущими очередями.",
+      "romanization": "Sistema gosudarstvennogo zdravookhraneniya stalkivayetsya s rastushchimi ocheredyami."
     },
     {
       "id": "0000-b2-sanidad_publica-002",
@@ -4822,8 +4822,8 @@
       "id": "0000-b2-cambio_climatico-009",
       "level": "B2",
       "topic": "cambio_climatico",
-      "target": "Экстремальные климатические явления усилились за последнее десятилетие.",
-      "romanization": "Ekstremal'nyye klimaticheskiye yavleniya usililis' za posledneye desyatiletiye."
+      "target": "Экстремальные климатические явления участились за последнее десятилетие.",
+      "romanization": "Ekstremal'nyye klimaticheskiye yavleniya uchastilis' za posledneye desyatiletiye."
     },
     {
       "id": "0000-b2-cambio_climatico-010",
@@ -4990,8 +4990,8 @@
       "id": "0000-b2-desigualdad_social-003",
       "level": "B2",
       "topic": "desigualdad_social",
-      "target": "Доступ к качественному образованию не равен для всех.",
-      "romanization": "Dostup k kachestvennomu obrazovaniyu ne raven dlya vsekh."
+      "target": "Разрыв между богатыми и бедными районами продолжает расти.",
+      "romanization": "Razryv mezhdu bogatymi i bednymi rayonami prodolzhayet rasti."
     },
     {
       "id": "0000-b2-desigualdad_social-004",
@@ -5018,8 +5018,8 @@
       "id": "0000-b2-desigualdad_social-007",
       "level": "B2",
       "topic": "desigualdad_social",
-      "target": "Социальная мобильность стала труднее в последних поколениях.",
-      "romanization": "Sotsial'naya mobil'nost' stala trudneye v poslednikh pokoleniyakh."
+      "target": "За последние поколения социальная мобильность стала более затруднённой.",
+      "romanization": "Za posledniye pokoleniya sotsial'naya mobil'nost' stala boleye zatrudnyonnoy."
     },
     {
       "id": "0000-b2-desigualdad_social-008",
@@ -5109,8 +5109,8 @@
       "id": "0000-b2-globalizacion-010",
       "level": "B2",
       "topic": "globalizacion",
-      "target": "Несколько движений защищают более локальную и устойчивую торговлю.",
-      "romanization": "Neskol'ko dvizheniy zashchishchayut boleye lokal'nuyu i ustoychivuyu torgovlyu."
+      "target": "Несколько движений выступают за более локальную и устойчивую торговлю.",
+      "romanization": "Neskol'ko dvizheniy vystupayut za boleye lokal'nuyu i ustoychivuyu torgovlyu."
     },
     {
       "id": "0000-b2-energias_renovables-001",
@@ -5228,8 +5228,8 @@
       "id": "0000-b2-politica_internacional-007",
       "level": "B2",
       "topic": "politica_internacional",
-      "target": "Международная организация потребовала немедленного прекращения огня.",
-      "romanization": "Mezhdunarodnaya organizatsiya potrebovala nemedlennogo prekrashcheniya ognya."
+      "target": "Международная организация призвала к немедленному прекращению огня.",
+      "romanization": "Mezhdunarodnaya organizatsiya prizvala k nemedlennomu prekrashcheniyu ognya."
     },
     {
       "id": "0000-b2-politica_internacional-008",
@@ -5417,8 +5417,8 @@
       "id": "0000-b2-innovacion-004",
       "level": "B2",
       "topic": "innovacion",
-      "target": "Этот патент представляет собой важный прорыв в отрасли.",
-      "romanization": "Etot patent predstavlyayet soboy vazhnyy proryv v otrasli."
+      "target": "Этот патент представляет собой важный шаг вперёд в отрасли.",
+      "romanization": "Etot patent predstavlyayet soboy vazhnyy shag vperyod v otrasli."
     },
     {
       "id": "0000-b2-innovacion-005",
@@ -5508,8 +5508,8 @@
       "id": "0000-b2-etica_empresarial-007",
       "level": "B2",
       "topic": "etica_empresarial",
-      "target": "Инвесторы всё чаще требуют экологические и социальные критерии.",
-      "romanization": "Investory vsyo chashche trebuyut ekologicheskiye i sotsial'nyye kriterii."
+      "target": "Инвесторы всё чаще требуют соблюдения экологических и социальных критериев.",
+      "romanization": "Investory vsyo chashche trebuyut soblyudeniya ekologicheskikh i sotsial'nykh kriteriyev."
     },
     {
       "id": "0000-b2-etica_empresarial-008",
@@ -5529,8 +5529,8 @@
       "id": "0000-b2-etica_empresarial-010",
       "level": "B2",
       "topic": "etica_empresarial",
-      "target": "Прозрачность зарплат стала всё более востребованным требованием.",
-      "romanization": "Prozrachnost' zarplat stala vsyo boleye vostrebovannym trebovaniyem."
+      "target": "Прозрачность зарплат стала всё более настойчивым требованием.",
+      "romanization": "Prozrachnost' zarplat stala vsyo boleye nastoychivym trebovaniyem."
     },
     {
       "id": "0000-b2-seguridad_informatica-001",
@@ -5690,15 +5690,15 @@
       "id": "0000-b2-justicia_social-003",
       "level": "B2",
       "topic": "justicia_social",
-      "target": "Организации защищают бесплатный доступ к правосудию.",
-      "romanization": "Organizatsii zashchishchayut besplatnyy dostup k pravosudiyu."
+      "target": "Организации выступают за бесплатный доступ к правосудию.",
+      "romanization": "Organizatsii vystupayut za besplatnyy dostup k pravosudiyu."
     },
     {
       "id": "0000-b2-justicia_social-004",
       "level": "B2",
       "topic": "justicia_social",
-      "target": "Перегрузка судов задерживает важные процессы.",
-      "romanization": "Peregruzka sudov zaderzhivayet vazhnyye protsessy."
+      "target": "Перегрузка судов затягивает рассмотрение важных дел.",
+      "romanization": "Peregruzka sudov zatyagivayet rassmotreniye vazhnykh del."
     },
     {
       "id": "0000-b2-justicia_social-005",
@@ -5851,8 +5851,8 @@
       "id": "0000-c1-epistemologia-006",
       "level": "C1",
       "topic": "epistemologia",
-      "target": "Наблюдение никогда не является полностью независимым от теории, которая его обрамляет.",
-      "romanization": "Nablyudeniye nikogda ne yavlyayetsya polnost'yu nezavisimym ot teorii, kotoraya yego obramlyayet."
+      "target": "Наблюдение никогда не бывает полностью независимым от теории, в рамках которой оно ведётся.",
+      "romanization": "Nablyudeniye nikogda ne byvayet polnost'yu nezavisimym ot teorii, v ramkakh kotoroy ono vedyotsya."
     },
     {
       "id": "0000-c1-epistemologia-007",
@@ -5907,8 +5907,8 @@
       "id": "0000-c1-geopolitica-004",
       "level": "C1",
       "topic": "geopolitica",
-      "target": "Соперничество между державами переопределяет глобальную геополитическую карту.",
-      "romanization": "Sopernichestvo mezhdu derzhavami pereopredelyayet global'nuyu geopoliticheskuyu kartu."
+      "target": "Соперничество между державами перекраивает глобальную геополитическую карту.",
+      "romanization": "Sopernichestvo mezhdu derzhavami perekraivayet global'nuyu geopoliticheskuyu kartu."
     },
     {
       "id": "0000-c1-geopolitica-005",
@@ -5928,8 +5928,8 @@
       "id": "0000-c1-geopolitica-007",
       "level": "C1",
       "topic": "geopolitica",
-      "target": "Некоторая инфраструктура сегодня считается объектом национальной безопасности.",
-      "romanization": "Nekotoraya infrastruktura segodnya schitayetsya ob\"yektom natsional'noy bezopasnosti."
+      "target": "Некоторые объекты инфраструктуры сегодня считаются активами национальной безопасности.",
+      "romanization": "Nekotoryye ob\"yekty infrastruktury segodnya schitayutsya aktivami natsional'noy bezopasnosti."
     },
     {
       "id": "0000-c1-geopolitica-008",
@@ -6131,8 +6131,8 @@
       "id": "0000-c1-teoria_economica-006",
       "level": "C1",
       "topic": "teoria_economica",
-      "target": "Экспансивная денежно-кредитная политика имеет разные эффекты в краткосрочной и долгосрочной перспективе.",
-      "romanization": "Ekspansivnaya denezhno-kreditnaya politika imeyet raznyye effekty v kratkosrochnoy i dolgosrochnoy perspektive."
+      "target": "Экспансионистская денежно-кредитная политика оказывает разное воздействие в краткосрочной и долгосрочной перспективе.",
+      "romanization": "Ekspansionistskaya denezhno-kreditnaya politika okazyvayet raznoye vozdeystviye v kratkosrochnoy i dolgosrochnoy perspektive."
     },
     {
       "id": "0000-c1-teoria_economica-007",
@@ -6180,8 +6180,8 @@
       "id": "0000-c1-critica_literaria-003",
       "level": "C1",
       "topic": "critica_literaria",
-      "target": "Интертекстуальность раскрывает диалоги, которые автор не всегда сделал явными.",
-      "romanization": "Intertekstual'nost' raskryvayet dialogi, kotoryye avtor ne vsegda sdelal yavnymi."
+      "target": "Интертекстуальность раскрывает диалоги, которые автор не всегда делал явными.",
+      "romanization": "Intertekstual'nost' raskryvayet dialogi, kotoryye avtor ne vsegda delal yavnymi."
     },
     {
       "id": "0000-c1-critica_literaria-004",
@@ -6397,15 +6397,15 @@
       "id": "0000-c1-linguistica-004",
       "level": "C1",
       "topic": "linguistica",
-      "target": "Усвоение языка следует удивительно похожим закономерностям в разных культурах.",
-      "romanization": "Usvoyeniye yazyka sleduyet udivitel'no pokhozhim zakonomernostyam v raznykh kul'turakh."
+      "target": "Усвоение языка подчиняется удивительно похожим закономерностям в разных культурах.",
+      "romanization": "Usvoyeniye yazyka podchinyayetsya udivitel'no pokhozhim zakonomernostyam v raznykh kul'turakh."
     },
     {
       "id": "0000-c1-linguistica-005",
       "level": "C1",
       "topic": "linguistica",
-      "target": "Контакт между языками порождает явления интерференции, трудно предсказуемые.",
-      "romanization": "Kontakt mezhdu yazykami porozhdayet yavleniya interferentsii, trudno predskazuyemyye."
+      "target": "Контакт между языками порождает явления интерференции, которые трудно предсказать.",
+      "romanization": "Kontakt mezhdu yazykami porozhdayet yavleniya interferentsii, kotoryye trudno predskazat'."
     },
     {
       "id": "0000-c1-linguistica-006",
@@ -6418,8 +6418,8 @@
       "id": "0000-c1-linguistica-007",
       "level": "C1",
       "topic": "linguistica",
-      "target": "Лексическая семантика не всегда совпадает между казалось бы равнозначными переводами.",
-      "romanization": "Leksicheskaya semantika ne vsegda sovpadayet mezhdu kazalos' by ravnoznachnymi perevodami."
+      "target": "Лексическая семантика не всегда совпадает между, казалось бы, равнозначными переводами.",
+      "romanization": "Leksicheskaya semantika ne vsegda sovpadayet mezhdu, kazalos' by, ravnoznachnymi perevodami."
     },
     {
       "id": "0000-c1-linguistica-008",
@@ -6516,8 +6516,8 @@
       "id": "0000-c1-neurociencia-001",
       "level": "C1",
       "topic": "neurociencia",
-      "target": "Пластичность мозга позволяет удивительные реорганизации после травмы.",
-      "romanization": "Plastichnost' mozga pozvolyayet udivitel'nyye reorganizatsii posle travmy."
+      "target": "Пластичность мозга делает возможными удивительные перестройки после травмы.",
+      "romanization": "Plastichnost' mozga delayet vozmozhnymi udivitel'nyye perestroyki posle travmy."
     },
     {
       "id": "0000-c1-neurociencia-002",
@@ -6572,8 +6572,8 @@
       "id": "0000-c1-neurociencia-009",
       "level": "C1",
       "topic": "neurociencia",
-      "target": "Эмоциональная нейронаука изучает, как эмоции организованы в мозге.",
-      "romanization": "Emotsional'naya neyronauka izuchayet, kak emotsii organizovany v mozge."
+      "target": "Аффективная нейронаука изучает, как эмоции организованы в мозге.",
+      "romanization": "Affektivnaya neyronauka izuchayet, kak emotsii organizovany v mozge."
     },
     {
       "id": "0000-c1-neurociencia-010",
@@ -6642,8 +6642,8 @@
       "id": "0000-c1-teoria_politica-009",
       "level": "C1",
       "topic": "teoria_politica",
-      "target": "Деполитизация некоторых технических решений скрывает по сути политический выбор.",
-      "romanization": "Depolitizatsiya nekotorykh tekhnicheskikh resheniy skryvayet po suti politicheskiy vybor."
+      "target": "Деполитизация некоторых технических решений скрывает сугубо политический выбор.",
+      "romanization": "Depolitizatsiya nekotorykh tekhnicheskikh resheniy skryvayet sugubo politicheskiy vybor."
     },
     {
       "id": "0000-c1-teoria_politica-010",
@@ -6712,15 +6712,15 @@
       "id": "0000-c1-estetica-009",
       "level": "C1",
       "topic": "estetica",
-      "target": "Авангард сознательно стремился разрушить установленные конвенции.",
-      "romanization": "Avangard soznatel'no stremilsya razrushit' ustanovlennyye konventsii."
+      "target": "Авангард сознательно стремился порвать с устоявшимися условностями.",
+      "romanization": "Avangard soznatel'no stremilsya porvat' s ustoyavshimisya uslovnostyami."
     },
     {
       "id": "0000-c1-estetica-010",
       "level": "C1",
       "topic": "estetica",
-      "target": "Банализация некоторых образов со временем опустошает их эстетическое воздействие.",
-      "romanization": "Banalizatsiya nekotorykh obrazov so vremenem opustoshayet ikh esteticheskoye vozdeystviye."
+      "target": "Превращение некоторых образов в банальность со временем лишает их эстетического воздействия.",
+      "romanization": "Prevrashcheniye nekotorykh obrazov v banal'nost' so vremenem lishayet ikh esteticheskogo vozdeystviya."
     },
     {
       "id": "0000-c1-logica-001",
@@ -6796,8 +6796,8 @@
       "id": "0000-c1-metafisica-001",
       "level": "C1",
       "topic": "metafisica",
-      "target": "Вопрос о том, что существует, выходит за рамки того, что наука может ответить сама по себе.",
-      "romanization": "Vopros o tom, chto sushchestvuyet, vykhodit za ramki togo, chto nauka mozhet otvetit' sama po sebe."
+      "target": "Вопрос о том, что существует, выходит за рамки того, на что наука может ответить сама по себе.",
+      "romanization": "Vopros o tom, chto sushchestvuyet, vykhodit za ramki togo, na chto nauka mozhet otvetit' sama po sebe."
     },
     {
       "id": "0000-c1-metafisica-002",
@@ -6831,8 +6831,8 @@
       "id": "0000-c1-metafisica-006",
       "level": "C1",
       "topic": "metafisica",
-      "target": "Реализм и идеализм дают несовместимые ответы о природе реальности.",
-      "romanization": "Realizm i idealizm dayut nesovmestimyye otvety o prirode real'nosti."
+      "target": "Реализм и идеализм дают несовместимые ответы на вопрос о природе реальности.",
+      "romanization": "Realizm i idealizm dayut nesovmestimyye otvety na vopros o prirode real'nosti."
     },
     {
       "id": "0000-c1-metafisica-007",
@@ -6852,8 +6852,8 @@
       "id": "0000-c1-metafisica-009",
       "level": "C1",
       "topic": "metafisica",
-      "target": "Отрицание объективного времени не устраняет субъективный опыт длительности.",
-      "romanization": "Otritsaniye ob\"yektivnogo vremeni ne ustranyayet sub\"yektivnyy opyt dlitel'nosti."
+      "target": "Отрицание существования объективного времени не устраняет субъективный опыт длительности.",
+      "romanization": "Otritsaniye sushchestvovaniya ob\"yektivnogo vremeni ne ustranyayet sub\"yektivnyy opyt dlitel'nosti."
     },
     {
       "id": "0000-c1-metafisica-010",
@@ -6866,78 +6866,78 @@
       "id": "0000-c1-retorica-001",
       "level": "C1",
       "topic": "retorica",
-      "target": "Эффективное убеждение сочетает рациональные аргументы с эмоциональными апелляциями.",
-      "romanization": "Effektivnoye ubezhdeniye sochetayet ratsional'nyye argumenty s emotsional'nymi apellyatsiyami."
+      "target": "Если хочешь убедить публику, одних цифр тебе будет мало: придётся ещё и задеть её за живое.",
+      "romanization": "Yesli khochesh' ubedit' publiku, odnikh tsifr tebe budet malo: pridyotsya yeshchyo i zadet' yeyo za zhivoye."
     },
     {
       "id": "0000-c1-retorica-002",
       "level": "C1",
       "topic": "retorica",
-      "target": "Этос оратора влияет на доверие, придаваемое его речи.",
-      "romanization": "Etos oratora vliyayet na doveriye, pridavayemoye yego rechi."
+      "target": "Какой бы хорошей ни была твоя речь, если публика тебе не доверяет, тебе не поверят.",
+      "romanization": "Kakoy by khoroshey ni byla tvoya rech', yesli publika tebe ne doveryayet, tebe ne poveryat."
     },
     {
       "id": "0000-c1-retorica-003",
       "level": "C1",
       "topic": "retorica",
-      "target": "Риторически эффективный аргумент не всегда логически безупречен.",
-      "romanization": "Ritoricheski effektivnyy argument ne vsegda logicheski bezuprechen."
+      "target": "Признаю, этот довод звучит убедительно, но, если спокойно разобраться, он не выдерживает критики.",
+      "romanization": "Priznayu, etot dovod zvuchit ubeditel'no, no, yesli spokoyno razobrat'sya, on ne vyderzhivayet kritiki."
     },
     {
       "id": "0000-c1-retorica-004",
       "level": "C1",
       "topic": "retorica",
-      "target": "Стратегическое повторение усиливает запоминание политического сообщения.",
-      "romanization": "Strategicheskoye povtoreniye usilivayet zapominaniye politicheskogo soobshcheniya."
+      "target": "Замечаешь, что он повторяет один и тот же лозунг на каждом митинге? Он делает это, чтобы лозунг врезался нам в память.",
+      "romanization": "Zamechayesh', chto on povtoryayet odin i tot zhe lozung na kazhdom mitinge? On delayet eto, chtoby lozung vrezalsya nam v pamyat'."
     },
     {
       "id": "0000-c1-retorica-005",
       "level": "C1",
       "topic": "retorica",
-      "target": "Молчание может быть столь же риторически эффективным, как и явное слово.",
-      "romanization": "Molchaniye mozhet byt' stol' zhe ritoricheski effektivnym, kak i yavnoye slovo."
+      "target": "Когда его спросили о скандале, его молчание сказало больше любого ответа.",
+      "romanization": "Kogda yego sprosili o skandale, yego molchaniye skazalo bol'she lyubogo otveta."
     },
     {
       "id": "0000-c1-retorica-006",
       "level": "C1",
       "topic": "retorica",
-      "target": "Выбор аудитории неизбежно определяет построение речи.",
-      "romanization": "Vybor auditorii neizbezhno opredelyayet postroyeniye rechi."
+      "target": "Прежде чем писать речь, тебе стоило бы узнать, кому она адресована, потому что это меняет всё.",
+      "romanization": "Prezhde chem pisat' rech', tebe stoilo by uznat', komu ona adresovana, potomu chto eto menyayet vsyo."
     },
     {
       "id": "0000-c1-retorica-007",
       "level": "C1",
       "topic": "retorica",
-      "target": "Некоторые риторические уловки убеждают, несмотря на то что основаны на слабых предпосылках.",
-      "romanization": "Nekotoryye ritoricheskiye ulovki ubezhdayut, nesmotrya na to chto osnovany na slabykh predposylkakh."
+      "target": "Больше всего меня раздражает, что люди, не моргнув глазом, проглатывают такие слабые софизмы.",
+      "romanization": "Bol'she vsego menya razdrazhayet, chto lyudi, ne morgnuv glazom, proglatyvayut takiye slabyye sofizmy."
     },
     {
       "id": "0000-c1-retorica-008",
       "level": "C1",
       "topic": "retorica",
-      "target": "Ирония требует, чтобы аудитория разделяла общий интерпретационный контекст.",
-      "romanization": "Ironiya trebuyet, chtoby auditoriya razdelyala obshchiy interpretatsionnyy kontekst."
+      "target": "С этой публикой лучше обойтись без иронии: если они не уловят отсылку, то поймут всё буквально.",
+      "romanization": "S etoy publikoy luchshe oboytis' bez ironii: yesli oni ne ulovyat otsylku, to poymut vsyo bukval'no."
     },
     {
       "id": "0000-c1-retorica-009",
       "level": "C1",
       "topic": "retorica",
-      "target": "Классическое ораторское искусство чётко различало совещательный и судебный жанры.",
-      "romanization": "Klassicheskoye oratorskoye iskusstvo chyotko razlichalo soveshchatel'nyy i sudebnyy zhanry."
+      "target": "На завтрашнем экзамене нас наверняка попросят различить совещательный и судебный роды речи.",
+      "romanization": "Na zavtrashnem ekzamene nas navernyaka poprosyat razlichit' soveshchatel'nyy i sudebnyy rody rechi."
     },
     {
       "id": "0000-c1-retorica-010",
       "level": "C1",
       "topic": "retorica",
-      "target": "Хорошо построенная речь предвосхищает и нейтрализует наиболее предсказуемые возражения.",
-      "romanization": "Khorosho postroyennaya rech' predvoskhishchayet i neytralizuyet naiboleye predskazuyemyye vozrazheniya."
+      "target": "Предугадай самые очевидные возражения и разбей их прежде, чем тебе их выскажут.",
+      "romanization": "Predugaday samyye ochevidnyye vozrazheniya i razbey ikh prezhde, chem tebe ikh vyskazhut."
     },
     {
       "id": "0000-c1-hermeneutica-001",
       "level": "C1",
       "topic": "hermeneutica",
-      "target": "Интерпретация текста требует помещения его в исторический горизонт, в котором он был создан.",
-      "romanization": "Interpretatsiya teksta trebuyet pomeshcheniya yego v istoricheskiy gorizont, v kotorom on byl sozdan."
+      "target": "Интерпретация текста требует того, чтобы поместить его в исторический горизонт, в котором он был создан.",
+      "romanization": "Interpretatsiya teksta trebuyet togo, chtoby pomestit' yego v istoricheskiy gorizont, v kotorom on byl sozdan."
     },
     {
       "id": "0000-c1-hermeneutica-002",

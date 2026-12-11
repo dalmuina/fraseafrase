@@ -54,7 +54,7 @@
       "id": "0000-a1-comida-005",
       "level": "A1",
       "topic": "comida",
-      "target": "A sopa está quente."
+      "target": "Cuidado, a sopa está muito quente!"
     },
     {
       "id": "0000-a1-familia-001",
@@ -168,7 +168,7 @@
       "id": "0000-a1-colores-003",
       "level": "A1",
       "topic": "colores",
-      "target": "A camisa é branca."
+      "target": "Tens uma camisa branca?"
     },
     {
       "id": "0000-a1-animales-001",
@@ -342,13 +342,13 @@
       "id": "0000-a2-transporte-003",
       "level": "A2",
       "topic": "transporte",
-      "target": "Prefiro andar de bicicleta."
+      "target": "Prefiro ir de bicicleta."
     },
     {
       "id": "0000-a2-tecnologia-001",
       "level": "A2",
       "topic": "tecnologia",
-      "target": "O meu telemóvel ficou sem bateria."
+      "target": "Emprestas-me o teu carregador? O meu telemóvel ficou sem bateria."
     },
     {
       "id": "0000-a2-tecnologia-002",
@@ -378,7 +378,7 @@
       "id": "0000-b1-trabajo-003",
       "level": "B1",
       "topic": "trabajo",
-      "target": "Temos de cumprir o prazo desta semana."
+      "target": "Temos de cumprir o prazo esta semana."
     },
     {
       "id": "0000-b1-trabajo-004",
@@ -462,7 +462,7 @@
       "id": "0000-b1-cultura-001",
       "level": "B1",
       "topic": "cultura",
-      "target": "Este filme ganhou vários premios internacionais."
+      "target": "Este filme ganhou vários prémios internacionais."
     },
     {
       "id": "0000-b1-cultura-002",
@@ -486,7 +486,7 @@
       "id": "0000-b1-deportes-001",
       "level": "B1",
       "topic": "deportes",
-      "target": "O jogador saiu lesionado no segundo tempo."
+      "target": "O jogador saiu lesionado na segunda parte."
     },
     {
       "id": "0000-b1-deportes-002",
@@ -612,7 +612,7 @@
       "id": "0000-b2-salud-004",
       "level": "B2",
       "topic": "salud",
-      "target": "A prevenção é tão importante quanto o próprio tratamento."
+      "target": "A prevenção é tão importante como o próprio tratamento."
     },
     {
       "id": "0000-b2-educacion-001",
@@ -624,7 +624,7 @@
       "id": "0000-b2-educacion-002",
       "level": "B2",
       "topic": "educacion",
-      "target": "As desigualdades no acesso à educação continuam a preocupar especialistas."
+      "target": "As desigualdades no acesso à educação continuam a preocupar os especialistas."
     },
     {
       "id": "0000-b2-educacion-003",
@@ -804,7 +804,7 @@
       "id": "0000-c1-ciencia-002",
       "level": "C1",
       "topic": "ciencia",
-      "target": "O avanço da genómica levanta dilemas éticos ainda sem resposta."
+      "target": "Os avanços na genómica obrigam-nos a repensar o que entendemos por consentimento."
     },
     {
       "id": "0000-c1-ciencia-003",
@@ -924,7 +924,7 @@
       "id": "0000-a1-ropa-004",
       "level": "A1",
       "topic": "ropa",
-      "target": "Esta calça é muito grande."
+      "target": "Estas calças são muito grandes."
     },
     {
       "id": "0000-a1-ropa-005",
@@ -1002,7 +1002,7 @@
       "id": "0000-a1-cuerpo-007",
       "level": "A1",
       "topic": "cuerpo",
-      "target": "O meu braço está machucado."
+      "target": "O meu braço está magoado."
     },
     {
       "id": "0000-a1-cuerpo-008",
@@ -1314,7 +1314,7 @@
       "id": "0000-a1-estaciones-009",
       "level": "A1",
       "topic": "estaciones",
-      "target": "No inverno, uso casaco quente."
+      "target": "No inverno, uso um casaco quente."
     },
     {
       "id": "0000-a1-estaciones-010",
@@ -1410,7 +1410,7 @@
       "id": "0000-a1-direcciones-005",
       "level": "A1",
       "topic": "direcciones",
-      "target": "É longe daqui a estação?"
+      "target": "A estação fica longe daqui?"
     },
     {
       "id": "0000-a1-direcciones-006",
@@ -1476,7 +1476,7 @@
       "id": "0000-a1-deportes_basico-006",
       "level": "A1",
       "topic": "deportes_basico",
-      "target": "Jogo tênis com o meu amigo."
+      "target": "Jogo ténis com o meu amigo."
     },
     {
       "id": "0000-a1-deportes_basico-007",
@@ -1614,7 +1614,7 @@
       "id": "0000-a1-mascotas-009",
       "level": "A1",
       "topic": "mascotas",
-      "target": "Levamos o cão ao veterinário."
+      "target": "Levamos o cão ao veterinário hoje?"
     },
     {
       "id": "0000-a1-mascotas-010",
@@ -1800,7 +1800,7 @@
       "id": "0000-a1-horario-010",
       "level": "A1",
       "topic": "horario",
-      "target": "Chegamos cedo demais."
+      "target": "Chegámos cedo demais."
     },
     {
       "id": "0000-a1-dinero-001",
@@ -1878,7 +1878,7 @@
       "id": "0000-a1-telefono-003",
       "level": "A1",
       "topic": "telefono",
-      "target": "Esqueci o telefone em casa."
+      "target": "Emprestas-me o teu telefone? Esqueci-me do meu em casa."
     },
     {
       "id": "0000-a1-telefono-004",
@@ -1956,13 +1956,13 @@
       "id": "0000-a2-restaurante-006",
       "level": "A2",
       "topic": "restaurante",
-      "target": "O garçom trouxe a sopa errada."
+      "target": "O empregado de mesa trouxe a sopa errada."
     },
     {
       "id": "0000-a2-restaurante-007",
       "level": "A2",
       "topic": "restaurante",
-      "target": "Gostaríamos de ver a ementa dos vinhos."
+      "target": "Gostaríamos de ver a carta de vinhos."
     },
     {
       "id": "0000-a2-restaurante-008",
@@ -2028,7 +2028,7 @@
       "id": "0000-a2-hogar-008",
       "level": "A2",
       "topic": "hogar",
-      "target": "A torneira da cozinha está a verter."
+      "target": "A torneira da cozinha está a pingar."
     },
     {
       "id": "0000-a2-hogar-009",
@@ -2160,7 +2160,7 @@
       "id": "0000-a2-banco-010",
       "level": "A2",
       "topic": "banco",
-      "target": "O gerente do banco chamou-me hoje."
+      "target": "O gerente do banco ligou-me hoje."
     },
     {
       "id": "0000-a2-correos-001",
@@ -2376,7 +2376,7 @@
       "id": "0000-a2-cine-006",
       "level": "A2",
       "topic": "cine",
-      "target": "Prefiro filmes legendados em vez de dublados."
+      "target": "Prefiro filmes legendados em vez de dobrados."
     },
     {
       "id": "0000-a2-cine-007",
@@ -2388,7 +2388,7 @@
       "id": "0000-a2-cine-008",
       "level": "A2",
       "topic": "cine",
-      "target": "Fomos ao cinema de ar livre no verão."
+      "target": "Fomos ao cinema ao ar livre no verão."
     },
     {
       "id": "0000-a2-cine-009",
@@ -2514,7 +2514,7 @@
       "id": "0000-a2-hoteles-009",
       "level": "A2",
       "topic": "hoteles",
-      "target": "Deixámos a bagagem na recepção."
+      "target": "Deixámos a bagagem na receção."
     },
     {
       "id": "0000-a2-hoteles-010",
@@ -2526,7 +2526,7 @@
       "id": "0000-a2-aeropuerto-001",
       "level": "A2",
       "topic": "aeropuerto",
-      "target": "O voo foi cancelado por causa do tempo."
+      "target": "O voo foi cancelado por causa do mau tempo."
     },
     {
       "id": "0000-a2-aeropuerto-002",
@@ -2604,7 +2604,7 @@
       "id": "0000-a2-ropa_compras-004",
       "level": "A2",
       "topic": "ropa_compras",
-      "target": "Há um saldo de roupa de inverno."
+      "target": "Há saldos de roupa de inverno."
     },
     {
       "id": "0000-a2-ropa_compras-005",
@@ -2970,7 +2970,7 @@
       "id": "0000-b1-politica_local-005",
       "level": "B1",
       "topic": "politica_local",
-      "target": "Os moradores reclamaram da falta de iluminação."
+      "target": "Os moradores queixaram-se da falta de iluminação."
     },
     {
       "id": "0000-b1-politica_local-006",
@@ -3102,7 +3102,7 @@
       "id": "0000-b1-inmigracion-007",
       "level": "B1",
       "topic": "inmigracion",
-      "target": "Saudades da família são comuns entre os imigrantes."
+      "target": "As saudades da família são comuns entre os imigrantes."
     },
     {
       "id": "0000-b1-inmigracion-008",
@@ -3222,7 +3222,7 @@
       "id": "0000-b1-nuevas_tecnologias-007",
       "level": "B1",
       "topic": "nuevas_tecnologias",
-      "target": "Comprámos eletrodomésticos conectados à internet."
+      "target": "Comprámos eletrodomésticos ligados à internet."
     },
     {
       "id": "0000-b1-nuevas_tecnologias-008",
@@ -3294,7 +3294,7 @@
       "id": "0000-b1-emprendimiento-009",
       "level": "B1",
       "topic": "emprendimiento",
-      "target": "A nossa empresa cresceu mais rápido do que previsto."
+      "target": "A nossa empresa cresceu mais rápido do que o previsto."
     },
     {
       "id": "0000-b1-emprendimiento-010",
@@ -3372,7 +3372,7 @@
       "id": "0000-b1-alimentacion_saludable-002",
       "level": "B1",
       "topic": "alimentacion_saludable",
-      "target": "Como mais vegetais desde o ano passado."
+      "target": "Como mais legumes desde o ano passado."
     },
     {
       "id": "0000-b1-alimentacion_saludable-003",
@@ -3600,7 +3600,7 @@
       "id": "0000-b1-transporte_publico-010",
       "level": "B1",
       "topic": "transporte_publico",
-      "target": "O comboio regional liga as duas cidades em uma hora."
+      "target": "O comboio regional liga as duas cidades numa hora."
     },
     {
       "id": "0000-b1-igualdad-001",
@@ -3654,7 +3654,7 @@
       "id": "0000-b1-igualdad-009",
       "level": "B1",
       "topic": "igualdad",
-      "target": "A campanha sensibiliza sobre a igualdade de direitos."
+      "target": "A campanha sensibiliza para a igualdade de direitos."
     },
     {
       "id": "0000-b1-igualdad-010",
@@ -3672,7 +3672,7 @@
       "id": "0000-b1-familia_moderna-002",
       "level": "B1",
       "topic": "familia_moderna",
-      "target": "Dividimos as tarefas de casa de forma mais igual."
+      "target": "Dividimos as tarefas de casa de forma mais igualitária."
     },
     {
       "id": "0000-b1-familia_moderna-003",
@@ -3696,7 +3696,7 @@
       "id": "0000-b1-familia_moderna-006",
       "level": "B1",
       "topic": "familia_moderna",
-      "target": "Tomámos juntos as decisões importantes sobre os filhos."
+      "target": "Tomamos juntos as decisões importantes sobre os filhos."
     },
     {
       "id": "0000-b1-familia_moderna-007",
@@ -3876,7 +3876,7 @@
       "id": "0000-b1-turismo_sostenible-006",
       "level": "B1",
       "topic": "turismo_sostenible",
-      "target": "Apoiámos negócios locais em vez de cadeias internacionais."
+      "target": "Apoiamos negócios locais em vez de cadeias internacionais."
     },
     {
       "id": "0000-b1-turismo_sostenible-007",
@@ -4056,7 +4056,7 @@
       "id": "0000-b2-union_europea-006",
       "level": "B2",
       "topic": "union_europea",
-      "target": "O parlamento europeu votou a favor da nova diretiva."
+      "target": "O Parlamento Europeu votou a favor da nova diretiva."
     },
     {
       "id": "0000-b2-union_europea-007",
@@ -4218,7 +4218,7 @@
       "id": "0000-b2-mercado_inmobiliario-003",
       "level": "B2",
       "topic": "mercado_inmobiliario",
-      "target": "O arrendamento consome uma grande parte do salário."
+      "target": "A renda consome uma grande parte do salário."
     },
     {
       "id": "0000-b2-mercado_inmobiliario-004",
@@ -4230,7 +4230,7 @@
       "id": "0000-b2-mercado_inmobiliario-005",
       "level": "B2",
       "topic": "mercado_inmobiliario",
-      "target": "Os investidores estrangeiros aumentaram a procura por imóveis."
+      "target": "Os investidores estrangeiros aumentaram a procura de imóveis."
     },
     {
       "id": "0000-b2-mercado_inmobiliario-006",
@@ -4278,7 +4278,7 @@
       "id": "0000-b2-desigualdad_social-003",
       "level": "B2",
       "topic": "desigualdad_social",
-      "target": "O acesso à educação de qualidade não é igual para todos."
+      "target": "O fosso entre os bairros ricos e os pobres não para de aumentar."
     },
     {
       "id": "0000-b2-desigualdad_social-004",
@@ -4332,7 +4332,7 @@
       "id": "0000-b2-globalizacion-002",
       "level": "B2",
       "topic": "globalizacion",
-      "target": "Muitas empresas deslocaram a produção para reduzir custos."
+      "target": "Muitas empresas deslocalizaram a produção para reduzir custos."
     },
     {
       "id": "0000-b2-globalizacion-003",
@@ -4542,7 +4542,7 @@
       "id": "0000-b2-crisis_economica-007",
       "level": "B2",
       "topic": "crisis_economica",
-      "target": "A crise financeira espalhou-se rapidamente a outros mercados."
+      "target": "A crise financeira alastrou rapidamente a outros mercados."
     },
     {
       "id": "0000-b2-crisis_economica-008",
@@ -4860,7 +4860,7 @@
       "id": "0000-b2-migraciones-010",
       "level": "B2",
       "topic": "migraciones",
-      "target": "Muitos migrantes qualificados não conseguem reconhecer os seus diplomas."
+      "target": "Muitos migrantes qualificados não conseguem que lhes reconheçam os diplomas."
     },
     {
       "id": "0000-b2-justicia_social-001",
@@ -5010,7 +5010,7 @@
       "id": "0000-c1-epistemologia-005",
       "level": "C1",
       "topic": "epistemologia",
-      "target": "Convém separar os limites metodológicos dos limites conceituais de uma teoria."
+      "target": "Convém separar os limites metodológicos dos limites conceptuais de uma teoria."
     },
     {
       "id": "0000-c1-epistemologia-006",
@@ -5136,7 +5136,7 @@
       "id": "0000-c1-bioetica-006",
       "level": "C1",
       "topic": "bioetica",
-      "target": "O debate sobre eutanásia confronta autonomia individual e proteção da vida."
+      "target": "O debate sobre a eutanásia confronta a autonomia individual e a proteção da vida."
     },
     {
       "id": "0000-c1-bioetica-007",
@@ -5268,7 +5268,7 @@
       "id": "0000-c1-teoria_economica-008",
       "level": "C1",
       "topic": "teoria_economica",
-      "target": "Os custos de transação explicam por que certas trocas nunca se realizam."
+      "target": "Os custos de transação explicam porque é que certas trocas nunca se realizam."
     },
     {
       "id": "0000-c1-teoria_economica-009",
@@ -5574,13 +5574,13 @@
       "id": "0000-c1-historiografia-009",
       "level": "C1",
       "topic": "historiografia",
-      "target": "A microistória permite observar dinâmicas invisíveis nas narrativas gerais."
+      "target": "A micro-história permite observar dinâmicas invisíveis nas narrativas gerais."
     },
     {
       "id": "0000-c1-historiografia-010",
       "level": "C1",
       "topic": "historiografia",
-      "target": "Reescrever a história a partir de nova evidência é parte do método científico."
+      "target": "Reescrever a história a partir de novos dados faz parte do método científico."
     },
     {
       "id": "0000-c1-neurociencia-001",
@@ -5802,7 +5802,7 @@
       "id": "0000-c1-logica-007",
       "level": "C1",
       "topic": "logica",
-      "target": "Um contraexemplo único basta para refutar uma afirmação universal."
+      "target": "Um único contraexemplo basta para refutar uma afirmação universal."
     },
     {
       "id": "0000-c1-logica-008",
@@ -5886,61 +5886,61 @@
       "id": "0000-c1-retorica-001",
       "level": "C1",
       "topic": "retorica",
-      "target": "A persuasão eficaz combina argumentos racionais com apelos emocionais."
+      "target": "Se queres convencer o público, os dados não te vão bastar: também vais ter de lhe tocar no coração."
     },
     {
       "id": "0000-c1-retorica-002",
       "level": "C1",
       "topic": "retorica",
-      "target": "O ethos do orador influencia a credibilidade atribuída ao seu discurso."
+      "target": "Por muito bom que seja o teu discurso, se o público não confiar em ti, não vão acreditar em ti."
     },
     {
       "id": "0000-c1-retorica-003",
       "level": "C1",
       "topic": "retorica",
-      "target": "Um argumento retoricamente eficaz nem sempre é logicamente sólido."
+      "target": "Reconheço que o argumento dele convence, mas, se o analisares com calma, não se aguenta."
     },
     {
       "id": "0000-c1-retorica-004",
       "level": "C1",
       "topic": "retorica",
-      "target": "A repetição estratégica reforça a memorização de uma mensagem política."
+      "target": "Já reparaste que repete o mesmo lema em cada comício? Fá-lo para que nos fique gravado."
     },
     {
       "id": "0000-c1-retorica-005",
       "level": "C1",
       "topic": "retorica",
-      "target": "O silêncio pode ser tão retoricamente eficaz quanto a palavra explícita."
+      "target": "Quando lhe perguntaram pelo escândalo, o seu silêncio disse mais do que qualquer resposta."
     },
     {
       "id": "0000-c1-retorica-006",
       "level": "C1",
       "topic": "retorica",
-      "target": "A escolha do público condiciona inevitavelmente a construção do discurso."
+      "target": "Antes de escreveres o discurso, devias saber a quem se dirige, porque isso muda tudo."
     },
     {
       "id": "0000-c1-retorica-007",
       "level": "C1",
       "topic": "retorica",
-      "target": "Certas falácias retóricas convencem apesar de assentarem em premissas frágeis."
+      "target": "O que mais me irrita é que as pessoas engulam falácias tão frágeis sem pestanejar."
     },
     {
       "id": "0000-c1-retorica-008",
       "level": "C1",
       "topic": "retorica",
-      "target": "A ironia exige que o público partilhe um contexto interpretativo comum."
+      "target": "Eu não usaria a ironia com esse público: se não perceberem a referência, vão levá-la à letra."
     },
     {
       "id": "0000-c1-retorica-009",
       "level": "C1",
       "topic": "retorica",
-      "target": "A oratória clássica distinguia claramente entre género deliberativo e judicial."
+      "target": "No exame de amanhã, de certeza que nos vão pedir que distingamos entre o género deliberativo e o judicial."
     },
     {
       "id": "0000-c1-retorica-010",
       "level": "C1",
       "topic": "retorica",
-      "target": "Um discurso bem construído antecipa e neutraliza as objeções mais previsíveis."
+      "target": "Antecipa-te às objeções mais óbvias e desmonta-as antes que tas coloquem."
     },
     {
       "id": "0000-c1-hermeneutica-001",

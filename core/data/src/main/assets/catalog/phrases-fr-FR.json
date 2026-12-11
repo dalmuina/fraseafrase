@@ -54,7 +54,7 @@
       "id": "0000-a1-comida-005",
       "level": "A1",
       "topic": "comida",
-      "target": "La soupe est chaude."
+      "target": "Attention, la soupe est très chaude !"
     },
     {
       "id": "0000-a1-familia-001",
@@ -150,7 +150,7 @@
       "id": "0000-a1-casa-004",
       "level": "A1",
       "topic": "casa",
-      "target": "Où est la salle de bain ?"
+      "target": "Où sont les toilettes ?"
     },
     {
       "id": "0000-a1-colores-001",
@@ -168,7 +168,7 @@
       "id": "0000-a1-colores-003",
       "level": "A1",
       "topic": "colores",
-      "target": "La chemise est blanche."
+      "target": "Tu as une chemise blanche ?"
     },
     {
       "id": "0000-a1-animales-001",
@@ -264,7 +264,7 @@
       "id": "0000-a2-salud-002",
       "level": "A2",
       "topic": "salud",
-      "target": "J'ai un mal de tête."
+      "target": "J'ai mal à la tête."
     },
     {
       "id": "0000-a2-salud-003",
@@ -300,7 +300,7 @@
       "id": "0000-a2-rutina-004",
       "level": "A2",
       "topic": "rutina",
-      "target": "Le week-end, je dors jusqu'à tard."
+      "target": "Le week-end, je fais la grasse matinée."
     },
     {
       "id": "0000-a2-ocio-001",
@@ -348,7 +348,7 @@
       "id": "0000-a2-tecnologia-001",
       "level": "A2",
       "topic": "tecnologia",
-      "target": "Mon téléphone n'a plus de batterie."
+      "target": "Tu me prêtes ton chargeur ? Mon portable n'a plus de batterie."
     },
     {
       "id": "0000-a2-tecnologia-002",
@@ -456,7 +456,7 @@
       "id": "0000-b1-medioambiente-004",
       "level": "B1",
       "topic": "medioambiente",
-      "target": "Il est important d'économiser l'énergie autant que possible."
+      "target": "Il est important d'économiser l'énergie chaque fois que c'est possible."
     },
     {
       "id": "0000-b1-cultura-001",
@@ -516,7 +516,7 @@
       "id": "0000-b1-educacion-002",
       "level": "B1",
       "topic": "educacion",
-      "target": "Les élèves doivent remettre le devoir avant vendredi."
+      "target": "Les élèves doivent remettre le devoir d'ici vendredi."
     },
     {
       "id": "0000-b1-educacion-003",
@@ -546,7 +546,7 @@
       "id": "0000-b2-politica-001",
       "level": "B2",
       "topic": "politica",
-      "target": "Le débat s'est centré sur les réformes fiscales proposées."
+      "target": "Le débat s'est concentré sur les réformes fiscales proposées."
     },
     {
       "id": "0000-b2-politica-002",
@@ -564,7 +564,7 @@
       "id": "0000-b2-politica-004",
       "level": "B2",
       "topic": "politica",
-      "target": "Le projet de loi a généré une forte opposition au parlement."
+      "target": "Le projet de loi a suscité une forte opposition au parlement."
     },
     {
       "id": "0000-b2-economia-001",
@@ -726,13 +726,13 @@
       "id": "0000-c1-filosofia-001",
       "level": "C1",
       "topic": "filosofia",
-      "target": "La thèse selon laquelle le progrès est toujours linéaire mérite d'être questionnée."
+      "target": "La thèse selon laquelle le progrès est toujours linéaire mérite d'être remise en question."
     },
     {
       "id": "0000-c1-filosofia-002",
       "level": "C1",
       "topic": "filosofia",
-      "target": "Même si l'on soutient le contraire, la liberté individuelle n'est pas absolue."
+      "target": "On a beau soutenir le contraire, la liberté individuelle n'est pas absolue."
     },
     {
       "id": "0000-c1-filosofia-003",
@@ -804,7 +804,7 @@
       "id": "0000-c1-ciencia-002",
       "level": "C1",
       "topic": "ciencia",
-      "target": "L'avancée de la génomique pose des dilemmes éthiques encore sans réponse."
+      "target": "Les avancées de la génomique nous obligent à repenser ce que nous entendons par consentement."
     },
     {
       "id": "0000-c1-ciencia-003",
@@ -990,7 +990,7 @@
       "id": "0000-a1-cuerpo-005",
       "level": "A1",
       "topic": "cuerpo",
-      "target": "J'ai mal à la tête."
+      "target": "La tête me fait mal."
     },
     {
       "id": "0000-a1-cuerpo-006",
@@ -1158,7 +1158,7 @@
       "id": "0000-a1-dias_semana-003",
       "level": "A1",
       "topic": "dias_semana",
-      "target": "Le dimanche, je me repose à la maison."
+      "target": "Dimanche, je me repose à la maison."
     },
     {
       "id": "0000-a1-dias_semana-004",
@@ -1284,7 +1284,7 @@
       "id": "0000-a1-estaciones-004",
       "level": "A1",
       "topic": "estaciones",
-      "target": "Au printemps, les fleurs naissent."
+      "target": "Au printemps, les fleurs éclosent."
     },
     {
       "id": "0000-a1-estaciones-005",
@@ -1374,7 +1374,7 @@
       "id": "0000-a1-ciudad-009",
       "level": "A1",
       "topic": "ciudad",
-      "target": "La ville a beaucoup de touristes."
+      "target": "Il y a beaucoup de touristes dans la ville."
     },
     {
       "id": "0000-a1-ciudad-010",
@@ -1488,7 +1488,7 @@
       "id": "0000-a1-deportes_basico-008",
       "level": "A1",
       "topic": "deportes_basico",
-      "target": "Je vais à la piscine le dimanche."
+      "target": "Je vais à la piscine dimanche."
     },
     {
       "id": "0000-a1-deportes_basico-009",
@@ -1614,7 +1614,7 @@
       "id": "0000-a1-mascotas-009",
       "level": "A1",
       "topic": "mascotas",
-      "target": "Nous emmenons le chien chez le vétérinaire."
+      "target": "On emmène le chien chez le vétérinaire aujourd'hui ?"
     },
     {
       "id": "0000-a1-mascotas-010",
@@ -1650,7 +1650,7 @@
       "id": "0000-a1-naturaleza-005",
       "level": "A1",
       "topic": "naturaleza",
-      "target": "Nous montons la montagne en été."
+      "target": "Nous gravissons la montagne en été."
     },
     {
       "id": "0000-a1-naturaleza-006",
@@ -1710,7 +1710,7 @@
       "id": "0000-a1-emociones-005",
       "level": "A1",
       "topic": "emociones",
-      "target": "Il s'est fâché avec son frère."
+      "target": "Il s'est fâché contre son frère."
     },
     {
       "id": "0000-a1-emociones-006",
@@ -1854,13 +1854,13 @@
       "id": "0000-a1-dinero-009",
       "level": "A1",
       "topic": "dinero",
-      "target": "J'ai demandé de l'argent à mon frère."
+      "target": "J'ai emprunté de l'argent à mon frère."
     },
     {
       "id": "0000-a1-dinero-010",
       "level": "A1",
       "topic": "dinero",
-      "target": "Ce prix est très bon marché."
+      "target": "Ce prix est très bas."
     },
     {
       "id": "0000-a1-telefono-001",
@@ -1872,19 +1872,19 @@
       "id": "0000-a1-telefono-002",
       "level": "A1",
       "topic": "telefono",
-      "target": "Puis-je utiliser ton téléphone ?"
+      "target": "Je peux utiliser ton téléphone ?"
     },
     {
       "id": "0000-a1-telefono-003",
       "level": "A1",
       "topic": "telefono",
-      "target": "J'ai oublié mon téléphone à la maison."
+      "target": "Tu me prêtes ton téléphone ? J'ai oublié le mien à la maison."
     },
     {
       "id": "0000-a1-telefono-004",
       "level": "A1",
       "topic": "telefono",
-      "target": "Appelle-moi quand tu arrives."
+      "target": "Appelle-moi quand tu arriveras."
     },
     {
       "id": "0000-a1-telefono-005",
@@ -1944,7 +1944,7 @@
       "id": "0000-a2-restaurante-004",
       "level": "A2",
       "topic": "restaurante",
-      "target": "Ce plat a beaucoup de sel."
+      "target": "Il y a beaucoup de sel dans ce plat."
     },
     {
       "id": "0000-a2-restaurante-005",
@@ -1992,7 +1992,7 @@
       "id": "0000-a2-hogar-002",
       "level": "A2",
       "topic": "hogar",
-      "target": "Le lave-linge est en panne."
+      "target": "Le lave-linge est tombé en panne."
     },
     {
       "id": "0000-a2-hogar-003",
@@ -2274,7 +2274,7 @@
       "id": "0000-a2-vecinos-009",
       "level": "A2",
       "topic": "vecinos",
-      "target": "Nous nous échangeons toujours des services avec les voisins."
+      "target": "Nous échangeons toujours des services avec les voisins."
     },
     {
       "id": "0000-a2-vecinos-010",
@@ -2412,7 +2412,7 @@
       "id": "0000-a2-supermercado-002",
       "level": "A2",
       "topic": "supermercado",
-      "target": "Le supermarché était très plein aujourd'hui."
+      "target": "Il y avait beaucoup de monde au supermarché aujourd'hui."
     },
     {
       "id": "0000-a2-supermercado-003",
@@ -2484,7 +2484,7 @@
       "id": "0000-a2-hoteles-004",
       "level": "A2",
       "topic": "hoteles",
-      "target": "La chambre était plus petite que nous ne l'espérions."
+      "target": "La chambre était plus petite que ce à quoi nous nous attendions."
     },
     {
       "id": "0000-a2-hoteles-005",
@@ -2610,7 +2610,7 @@
       "id": "0000-a2-ropa_compras-005",
       "level": "A2",
       "topic": "ropa_compras",
-      "target": "J'ai échangé le pull pour une taille plus grande."
+      "target": "J'ai échangé le pull contre une taille plus grande."
     },
     {
       "id": "0000-a2-ropa_compras-006",
@@ -2700,7 +2700,7 @@
       "id": "0000-a2-clima-010",
       "level": "A2",
       "topic": "clima",
-      "target": "L'été cette année est plus sec."
+      "target": "Cette année, l'été est plus sec."
     },
     {
       "id": "0000-a2-internet-001",
@@ -2814,7 +2814,7 @@
       "id": "0000-a2-mascotas_cuidado-009",
       "level": "A2",
       "topic": "mascotas_cuidado",
-      "target": "J'ai amené le chat à castrer la semaine dernière."
+      "target": "J'ai emmené le chat se faire castrer la semaine dernière."
     },
     {
       "id": "0000-a2-mascotas_cuidado-010",
@@ -2838,7 +2838,7 @@
       "id": "0000-a2-vida_social-003",
       "level": "A2",
       "topic": "vida_social",
-      "target": "J'ai perdu contact avec certains camarades d'école."
+      "target": "J'ai perdu le contact avec certains camarades d'école."
     },
     {
       "id": "0000-a2-vida_social-004",
@@ -2880,7 +2880,7 @@
       "id": "0000-a2-vida_social-010",
       "level": "A2",
       "topic": "vida_social",
-      "target": "J'aime passer du temps avec des gens nouveaux."
+      "target": "J'aime passer du temps avec de nouvelles personnes."
     },
     {
       "id": "0000-a2-planes_futuro-001",
@@ -2898,7 +2898,7 @@
       "id": "0000-a2-planes_futuro-003",
       "level": "A2",
       "topic": "planes_futuro",
-      "target": "Nous pensons voyager en Europe cet été."
+      "target": "Nous pensons voyager à travers l'Europe en été."
     },
     {
       "id": "0000-a2-planes_futuro-004",
@@ -3252,7 +3252,7 @@
       "id": "0000-b1-emprendimiento-002",
       "level": "B1",
       "topic": "emprendimiento",
-      "target": "L'investissement initial a été plus élevé que nous ne l'espérions."
+      "target": "L'investissement initial a été plus élevé que nous ne le pensions."
     },
     {
       "id": "0000-b1-emprendimiento-003",
@@ -3336,7 +3336,7 @@
       "id": "0000-b1-ocio_cultural-006",
       "level": "B1",
       "topic": "ocio_cultural",
-      "target": "Le musée a une collection impressionnante de peinture."
+      "target": "Le musée a une collection impressionnante de peintures."
     },
     {
       "id": "0000-b1-ocio_cultural-007",
@@ -3642,7 +3642,7 @@
       "id": "0000-b1-igualdad-007",
       "level": "B1",
       "topic": "igualdad",
-      "target": "Il manque une représentation féminine dans les postes de direction."
+      "target": "Il y a un manque de représentation féminine dans les postes de direction."
     },
     {
       "id": "0000-b1-igualdad-008",
@@ -3780,7 +3780,7 @@
       "id": "0000-b1-redes_sociales-010",
       "level": "B1",
       "topic": "redes_sociales",
-      "target": "J'ai fait une pause des réseaux sociaux pendant un mois."
+      "target": "J'ai fait une pause avec les réseaux sociaux pendant un mois."
     },
     {
       "id": "0000-b1-mercado_laboral-001",
@@ -3840,7 +3840,7 @@
       "id": "0000-b1-mercado_laboral-010",
       "level": "B1",
       "topic": "mercado_laboral",
-      "target": "L'automatisation a supprimé certains postes de travail."
+      "target": "L'automatisation a supprimé certains emplois."
     },
     {
       "id": "0000-b1-turismo_sostenible-001",
@@ -3876,7 +3876,7 @@
       "id": "0000-b1-turismo_sostenible-006",
       "level": "B1",
       "topic": "turismo_sostenible",
-      "target": "Nous avons soutenu des commerces locaux plutôt que des chaînes internationales."
+      "target": "Nous soutenons des commerces locaux plutôt que des chaînes internationales."
     },
     {
       "id": "0000-b1-turismo_sostenible-007",
@@ -4278,7 +4278,7 @@
       "id": "0000-b2-desigualdad_social-003",
       "level": "B2",
       "topic": "desigualdad_social",
-      "target": "L'accès à une éducation de qualité n'est pas le même pour tous."
+      "target": "L'écart entre les quartiers riches et les quartiers pauvres ne cesse de se creuser."
     },
     {
       "id": "0000-b2-desigualdad_social-004",
@@ -4728,7 +4728,7 @@
       "id": "0000-b2-etica_empresarial-008",
       "level": "B2",
       "topic": "etica_empresarial",
-      "target": "L'entreprise a publié un rapport de durabilité cette année."
+      "target": "L'entreprise a publié un rapport de développement durable cette année."
     },
     {
       "id": "0000-b2-etica_empresarial-009",
@@ -4962,7 +4962,7 @@
       "id": "0000-b2-sostenibilidad-007",
       "level": "B2",
       "topic": "sostenibilidad",
-      "target": "La mode rapide génère une quantité énorme de déchets textiles."
+      "target": "La fast fashion génère une quantité énorme de déchets textiles."
     },
     {
       "id": "0000-b2-sostenibilidad-008",
@@ -4998,13 +4998,13 @@
       "id": "0000-c1-epistemologia-003",
       "level": "C1",
       "topic": "epistemologia",
-      "target": "Le scepticisme radical questionne la possibilité même de connaître quoi que ce soit."
+      "target": "Le scepticisme radical remet en question la possibilité même de connaître quoi que ce soit."
     },
     {
       "id": "0000-c1-epistemologia-004",
       "level": "C1",
       "topic": "epistemologia",
-      "target": "La fiabilité d'une source dépend du contexte dans lequel elle se produit."
+      "target": "La fiabilité d'une source dépend du contexte dans lequel elle est produite."
     },
     {
       "id": "0000-c1-epistemologia-005",
@@ -5094,7 +5094,7 @@
       "id": "0000-c1-geopolitica-009",
       "level": "C1",
       "topic": "geopolitica",
-      "target": "L'équilibre des pouvoirs régional dépend de facteurs économiques et militaires."
+      "target": "L'équilibre régional des forces dépend de facteurs économiques et militaires."
     },
     {
       "id": "0000-c1-geopolitica-010",
@@ -5118,7 +5118,7 @@
       "id": "0000-c1-bioetica-003",
       "level": "C1",
       "topic": "bioetica",
-      "target": "Le consentement informé reste central dans tout essai clinique."
+      "target": "Le consentement éclairé reste central dans tout essai clinique."
     },
     {
       "id": "0000-c1-bioetica-004",
@@ -5250,7 +5250,7 @@
       "id": "0000-c1-teoria_economica-005",
       "level": "C1",
       "topic": "teoria_economica",
-      "target": "La croissance économique durable dépend de gains de productivité réels."
+      "target": "La croissance économique soutenue dépend de gains de productivité réels."
     },
     {
       "id": "0000-c1-teoria_economica-006",
@@ -5634,7 +5634,7 @@
       "id": "0000-c1-neurociencia-009",
       "level": "C1",
       "topic": "neurociencia",
-      "target": "La neuroscience affective étudie comment les émotions s'organisent dans le cerveau."
+      "target": "Les neurosciences affectives étudient comment les émotions s'organisent dans le cerveau."
     },
     {
       "id": "0000-c1-neurociencia-010",
@@ -5826,7 +5826,7 @@
       "id": "0000-c1-metafisica-001",
       "level": "C1",
       "topic": "metafisica",
-      "target": "La question de ce qui existe dépasse ce que la science peut, à elle seule, répondre."
+      "target": "La question de ce qui existe dépasse ce à quoi la science peut, à elle seule, répondre."
     },
     {
       "id": "0000-c1-metafisica-002",
@@ -5868,7 +5868,7 @@
       "id": "0000-c1-metafisica-008",
       "level": "C1",
       "topic": "metafisica",
-      "target": "La causalité pourrait être davantage une construction de l'esprit qu'une propriété du monde."
+      "target": "La causalité peut être davantage une construction de l'esprit qu'une propriété du monde."
     },
     {
       "id": "0000-c1-metafisica-009",
@@ -5886,61 +5886,61 @@
       "id": "0000-c1-retorica-001",
       "level": "C1",
       "topic": "retorica",
-      "target": "La persuasion efficace combine des arguments rationnels avec des appels émotionnels."
+      "target": "Si tu veux convaincre le public, les chiffres ne te suffiront pas : il faudra aussi que tu touches la corde sensible."
     },
     {
       "id": "0000-c1-retorica-002",
       "level": "C1",
       "topic": "retorica",
-      "target": "L'ethos de l'orateur influence la crédibilité attribuée à son discours."
+      "target": "Aussi bon que soit ton discours, si le public ne te fait pas confiance, on ne te croira pas."
     },
     {
       "id": "0000-c1-retorica-003",
       "level": "C1",
       "topic": "retorica",
-      "target": "Un argument rhétoriquement efficace n'est pas toujours logiquement solide."
+      "target": "Je reconnais que son argument est convaincant, mais, si tu l'analyses à tête reposée, il ne tient pas."
     },
     {
       "id": "0000-c1-retorica-004",
       "level": "C1",
       "topic": "retorica",
-      "target": "La répétition stratégique renforce la mémorisation d'un message politique."
+      "target": "Tu as remarqué qu'il répète le même slogan à chaque meeting ? Il le fait pour qu'on le retienne."
     },
     {
       "id": "0000-c1-retorica-005",
       "level": "C1",
       "topic": "retorica",
-      "target": "Le silence peut être aussi rhétoriquement efficace que la parole explicite."
+      "target": "Quand on l'a interrogé sur le scandale, son silence en a dit plus long que n'importe quelle réponse."
     },
     {
       "id": "0000-c1-retorica-006",
       "level": "C1",
       "topic": "retorica",
-      "target": "Le choix du public conditionne inévitablement la construction du discours."
+      "target": "Avant d'écrire le discours, il faudrait que tu saches à qui il s'adresse, parce que ça change tout."
     },
     {
       "id": "0000-c1-retorica-007",
       "level": "C1",
       "topic": "retorica",
-      "target": "Certains sophismes rhétoriques convaincent malgré des prémisses fragiles."
+      "target": "Ce qui m'agace le plus, c'est que les gens gobent des sophismes aussi fragiles sans sourciller."
     },
     {
       "id": "0000-c1-retorica-008",
       "level": "C1",
       "topic": "retorica",
-      "target": "L'ironie exige que le public partage un contexte interprétatif commun."
+      "target": "Moi, je n'utiliserais pas l'ironie avec ce public : s'ils ne saisissent pas la référence, ils la prendront au pied de la lettre."
     },
     {
       "id": "0000-c1-retorica-009",
       "level": "C1",
       "topic": "retorica",
-      "target": "L'art oratoire classique distinguait clairement entre le genre délibératif et le genre judiciaire."
+      "target": "À l'examen de demain, on va sûrement nous demander de distinguer le genre délibératif du genre judiciaire."
     },
     {
       "id": "0000-c1-retorica-010",
       "level": "C1",
       "topic": "retorica",
-      "target": "Un discours bien construit anticipe et neutralise les objections les plus prévisibles."
+      "target": "Devance les objections les plus évidentes et démonte-les avant qu'on te les oppose."
     },
     {
       "id": "0000-c1-hermeneutica-001",

@@ -54,7 +54,7 @@
       "id": "0000-a1-comida-005",
       "level": "A1",
       "topic": "comida",
-      "target": "The soup is hot."
+      "target": "Careful, the soup is very hot!"
     },
     {
       "id": "0000-a1-familia-001",
@@ -168,7 +168,7 @@
       "id": "0000-a1-colores-003",
       "level": "A1",
       "topic": "colores",
-      "target": "The shirt is white."
+      "target": "Do you have a white shirt?"
     },
     {
       "id": "0000-a1-animales-001",
@@ -348,7 +348,7 @@
       "id": "0000-a2-tecnologia-001",
       "level": "A2",
       "topic": "tecnologia",
-      "target": "My mobile ran out of battery."
+      "target": "Can I borrow your charger? My mobile has run out of battery."
     },
     {
       "id": "0000-a2-tecnologia-002",
@@ -396,7 +396,7 @@
       "id": "0000-b1-viajes-002",
       "level": "B1",
       "topic": "viajes",
-      "target": "We hired a car to visit the interior."
+      "target": "We hired a car to visit the interior of the country."
     },
     {
       "id": "0000-b1-viajes-003",
@@ -432,7 +432,7 @@
       "id": "0000-b1-relaciones-004",
       "level": "B1",
       "topic": "relaciones",
-      "target": "I trust her opinion a lot."
+      "target": "I trust her opinion quite a lot."
     },
     {
       "id": "0000-b1-medioambiente-001",
@@ -486,7 +486,7 @@
       "id": "0000-b1-deportes-001",
       "level": "B1",
       "topic": "deportes",
-      "target": "The player was injured in the second half."
+      "target": "The player went off injured in the second half."
     },
     {
       "id": "0000-b1-deportes-002",
@@ -540,7 +540,7 @@
       "id": "0000-b1-tecnologia-003",
       "level": "B1",
       "topic": "tecnologia",
-      "target": "I saved the files in the cloud for safety."
+      "target": "I saved the files to the cloud to be safe."
     },
     {
       "id": "0000-b2-politica-001",
@@ -564,7 +564,7 @@
       "id": "0000-b2-politica-004",
       "level": "B2",
       "topic": "politica",
-      "target": "The bill generated strong opposition in parliament."
+      "target": "The bill provoked strong opposition in parliament."
     },
     {
       "id": "0000-b2-economia-001",
@@ -636,7 +636,7 @@
       "id": "0000-b2-educacion-004",
       "level": "B2",
       "topic": "educacion",
-      "target": "School dropout rates fell over the last five years."
+      "target": "School dropout rates have fallen over the last five years."
     },
     {
       "id": "0000-b2-cultura-001",
@@ -780,7 +780,7 @@
       "id": "0000-c1-politica-002",
       "level": "C1",
       "topic": "politica",
-      "target": "The compromise reached will hardly satisfy all the parties involved."
+      "target": "The compromise reached is unlikely to satisfy all the parties involved."
     },
     {
       "id": "0000-c1-politica-003",
@@ -804,7 +804,7 @@
       "id": "0000-c1-ciencia-002",
       "level": "C1",
       "topic": "ciencia",
-      "target": "Advances in genomics raise ethical dilemmas that remain unanswered."
+      "target": "Advances in genomics force us to rethink what we mean by consent."
     },
     {
       "id": "0000-c1-ciencia-003",
@@ -828,7 +828,7 @@
       "id": "0000-c1-literatura-002",
       "level": "C1",
       "topic": "literatura",
-      "target": "The work engages with tradition while subverting it at the same time."
+      "target": "The work engages with tradition while at the same time subverting it."
     },
     {
       "id": "0000-c1-literatura-003",
@@ -840,7 +840,7 @@
       "id": "0000-c1-literatura-004",
       "level": "C1",
       "topic": "literatura",
-      "target": "Critical reception changed radically since the first publication."
+      "target": "Critical reception has changed radically since the first publication."
     },
     {
       "id": "0000-c1-sociedad-001",
@@ -924,7 +924,7 @@
       "id": "0000-a1-ropa-004",
       "level": "A1",
       "topic": "ropa",
-      "target": "These trousers are too big."
+      "target": "These trousers are very big."
     },
     {
       "id": "0000-a1-ropa-005",
@@ -1158,7 +1158,7 @@
       "id": "0000-a1-dias_semana-003",
       "level": "A1",
       "topic": "dias_semana",
-      "target": "On Sundays, I rest at home."
+      "target": "On Sunday, I rest at home."
     },
     {
       "id": "0000-a1-dias_semana-004",
@@ -1182,7 +1182,7 @@
       "id": "0000-a1-dias_semana-007",
       "level": "A1",
       "topic": "dias_semana",
-      "target": "The shop is closed on Sundays."
+      "target": "The shop closes on Sunday."
     },
     {
       "id": "0000-a1-dias_semana-008",
@@ -1398,7 +1398,7 @@
       "id": "0000-a1-direcciones-003",
       "level": "A1",
       "topic": "direcciones",
-      "target": "Go straight on until the traffic lights."
+      "target": "Go straight on as far as the traffic lights."
     },
     {
       "id": "0000-a1-direcciones-004",
@@ -1488,7 +1488,7 @@
       "id": "0000-a1-deportes_basico-008",
       "level": "A1",
       "topic": "deportes_basico",
-      "target": "I go to the swimming pool on Sundays."
+      "target": "I'm going to the swimming pool on Sunday."
     },
     {
       "id": "0000-a1-deportes_basico-009",
@@ -1614,7 +1614,7 @@
       "id": "0000-a1-mascotas-009",
       "level": "A1",
       "topic": "mascotas",
-      "target": "We take the dog to the vet."
+      "target": "Shall we take the dog to the vet today?"
     },
     {
       "id": "0000-a1-mascotas-010",
@@ -1860,7 +1860,7 @@
       "id": "0000-a1-dinero-010",
       "level": "A1",
       "topic": "dinero",
-      "target": "This price is very cheap."
+      "target": "This price is very low."
     },
     {
       "id": "0000-a1-telefono-001",
@@ -1878,7 +1878,7 @@
       "id": "0000-a1-telefono-003",
       "level": "A1",
       "topic": "telefono",
-      "target": "I left my phone at home."
+      "target": "Can I borrow your phone? I left mine at home."
     },
     {
       "id": "0000-a1-telefono-004",
@@ -2052,7 +2052,7 @@
       "id": "0000-a2-citas_medicas-002",
       "level": "A2",
       "topic": "citas_medicas",
-      "target": "The doctor asked for a blood test."
+      "target": "The doctor asked me to get blood tests."
     },
     {
       "id": "0000-a2-citas_medicas-003",
@@ -2280,7 +2280,7 @@
       "id": "0000-a2-vecinos-010",
       "level": "A2",
       "topic": "vecinos",
-      "target": "New neighbours moved into the third floor."
+      "target": "New neighbours have moved in on the third floor."
     },
     {
       "id": "0000-a2-fiestas-001",
@@ -2340,7 +2340,7 @@
       "id": "0000-a2-fiestas-010",
       "level": "A2",
       "topic": "fiestas",
-      "target": "The wedding party was lovely."
+      "target": "The wedding reception was really lovely."
     },
     {
       "id": "0000-a2-cine-001",
@@ -2472,7 +2472,7 @@
       "id": "0000-a2-hoteles-002",
       "level": "A2",
       "topic": "hoteles",
-      "target": "The hotel offers breakfast included."
+      "target": "Breakfast is included at the hotel."
     },
     {
       "id": "0000-a2-hoteles-003",
@@ -2748,7 +2748,7 @@
       "id": "0000-a2-internet-008",
       "level": "A2",
       "topic": "internet",
-      "target": "The video call cut off several times."
+      "target": "The video call cut out several times."
     },
     {
       "id": "0000-a2-internet-009",
@@ -2892,7 +2892,7 @@
       "id": "0000-a2-planes_futuro-002",
       "level": "A2",
       "topic": "planes_futuro",
-      "target": "We want to buy a house within two years."
+      "target": "We want to buy a house in two years' time."
     },
     {
       "id": "0000-a2-planes_futuro-003",
@@ -3102,7 +3102,7 @@
       "id": "0000-b1-inmigracion-007",
       "level": "B1",
       "topic": "inmigracion",
-      "target": "Homesickness for family is common among immigrants."
+      "target": "Missing your family is common among immigrants."
     },
     {
       "id": "0000-b1-inmigracion-008",
@@ -3240,7 +3240,7 @@
       "id": "0000-b1-nuevas_tecnologias-010",
       "level": "B1",
       "topic": "nuevas_tecnologias",
-      "target": "Virtual assistants can now understand several languages."
+      "target": "Virtual assistants already understand several languages."
     },
     {
       "id": "0000-b1-emprendimiento-001",
@@ -3558,7 +3558,7 @@
       "id": "0000-b1-transporte_publico-003",
       "level": "B1",
       "topic": "transporte_publico",
-      "target": "The underground line was disrupted by roadworks."
+      "target": "The underground line was closed for engineering works."
     },
     {
       "id": "0000-b1-transporte_publico-004",
@@ -3762,7 +3762,7 @@
       "id": "0000-b1-redes_sociales-007",
       "level": "B1",
       "topic": "redes_sociales",
-      "target": "I decided to turn off notifications during work."
+      "target": "I decided to turn off notifications while working."
     },
     {
       "id": "0000-b1-redes_sociales-008",
@@ -3882,7 +3882,7 @@
       "id": "0000-b1-turismo_sostenible-007",
       "level": "B1",
       "topic": "turismo_sostenible",
-      "target": "The excess of tourists affects residents' lives."
+      "target": "Having too many tourists affects residents' lives."
     },
     {
       "id": "0000-b1-turismo_sostenible-008",
@@ -3978,7 +3978,7 @@
       "id": "0000-b2-sanidad_publica-003",
       "level": "B2",
       "topic": "sanidad_publica",
-      "target": "The shortage of doctors affects rural areas the most."
+      "target": "The shortage of doctors particularly affects rural areas."
     },
     {
       "id": "0000-b2-sanidad_publica-004",
@@ -4134,7 +4134,7 @@
       "id": "0000-b2-cambio_climatico-009",
       "level": "B2",
       "topic": "cambio_climatico",
-      "target": "Extreme weather events increased over the last decade."
+      "target": "Extreme weather events have increased over the last decade."
     },
     {
       "id": "0000-b2-cambio_climatico-010",
@@ -4218,7 +4218,7 @@
       "id": "0000-b2-mercado_inmobiliario-003",
       "level": "B2",
       "topic": "mercado_inmobiliario",
-      "target": "Rent takes up a large part of the salary."
+      "target": "Rent takes up a large part of people's salaries."
     },
     {
       "id": "0000-b2-mercado_inmobiliario-004",
@@ -4278,7 +4278,7 @@
       "id": "0000-b2-desigualdad_social-003",
       "level": "B2",
       "topic": "desigualdad_social",
-      "target": "Access to quality education isn't equal for everyone."
+      "target": "The gap between rich and poor neighbourhoods keeps on growing."
     },
     {
       "id": "0000-b2-desigualdad_social-004",
@@ -4290,7 +4290,7 @@
       "id": "0000-b2-desigualdad_social-005",
       "level": "B2",
       "topic": "desigualdad_social",
-      "target": "The concentration of wealth increased in recent decades."
+      "target": "The concentration of wealth has increased over recent decades."
     },
     {
       "id": "0000-b2-desigualdad_social-006",
@@ -4416,7 +4416,7 @@
       "id": "0000-b2-energias_renovables-006",
       "level": "B2",
       "topic": "energias_renovables",
-      "target": "Several countries closed coal-fired power plants in recent years."
+      "target": "Several countries have closed coal-fired power plants in recent years."
     },
     {
       "id": "0000-b2-energias_renovables-007",
@@ -4578,7 +4578,7 @@
       "id": "0000-b2-demografia-003",
       "level": "B2",
       "topic": "demografia",
-      "target": "Many rural areas lost population over recent decades."
+      "target": "Many rural areas have lost population over recent decades."
     },
     {
       "id": "0000-b2-demografia-004",
@@ -4644,7 +4644,7 @@
       "id": "0000-b2-innovacion-004",
       "level": "B2",
       "topic": "innovacion",
-      "target": "This patent represents an important breakthrough in the sector."
+      "target": "This patent represents an important advance in the sector."
     },
     {
       "id": "0000-b2-innovacion-005",
@@ -4656,7 +4656,7 @@
       "id": "0000-b2-innovacion-006",
       "level": "B2",
       "topic": "innovacion",
-      "target": "The laboratory developed a more resistant and lighter material."
+      "target": "The laboratory developed a stronger and lighter material."
     },
     {
       "id": "0000-b2-innovacion-007",
@@ -4686,7 +4686,7 @@
       "id": "0000-b2-etica_empresarial-001",
       "level": "B2",
       "topic": "etica_empresarial",
-      "target": "The company was criticised for its lack of transparent practices."
+      "target": "The company was criticised for practices that lacked transparency."
     },
     {
       "id": "0000-b2-etica_empresarial-002",
@@ -4860,7 +4860,7 @@
       "id": "0000-b2-migraciones-010",
       "level": "B2",
       "topic": "migraciones",
-      "target": "Many qualified migrants struggle to get their qualifications recognised."
+      "target": "Many qualified migrants can't get their qualifications recognised."
     },
     {
       "id": "0000-b2-justicia_social-001",
@@ -5682,7 +5682,7 @@
       "id": "0000-c1-teoria_politica-007",
       "level": "C1",
       "topic": "teoria_politica",
-      "target": "Pluralism assumes that conflict of interest is legitimate and inevitable."
+      "target": "Pluralism presupposes that the conflict of interests is legitimate and inevitable."
     },
     {
       "id": "0000-c1-teoria_politica-008",
@@ -5820,7 +5820,7 @@
       "id": "0000-c1-logica-010",
       "level": "C1",
       "topic": "logica",
-      "target": "Begging the question covertly assumes what it should actually prove."
+      "target": "Begging the question covertly assumes what it should prove."
     },
     {
       "id": "0000-c1-metafisica-001",
@@ -5886,61 +5886,61 @@
       "id": "0000-c1-retorica-001",
       "level": "C1",
       "topic": "retorica",
-      "target": "Effective persuasion combines rational arguments with emotional appeals."
+      "target": "If you want to convince the audience, facts won't be enough: you'll also have to tug at their heartstrings."
     },
     {
       "id": "0000-c1-retorica-002",
       "level": "C1",
       "topic": "retorica",
-      "target": "The speaker's ethos influences the credibility attributed to their speech."
+      "target": "However good your speech is, if the audience doesn't trust you, they won't believe you."
     },
     {
       "id": "0000-c1-retorica-003",
       "level": "C1",
       "topic": "retorica",
-      "target": "A rhetorically effective argument is not always logically sound."
+      "target": "I admit their argument is convincing, but if you look at it calmly, it doesn't hold up."
     },
     {
       "id": "0000-c1-retorica-004",
       "level": "C1",
       "topic": "retorica",
-      "target": "Strategic repetition reinforces the memorisation of a political message."
+      "target": "Have you noticed they repeat the same slogan at every rally? They do it so that it sticks in our minds."
     },
     {
       "id": "0000-c1-retorica-005",
       "level": "C1",
       "topic": "retorica",
-      "target": "Silence can be as rhetorically effective as explicit words."
+      "target": "When they were asked about the scandal, their silence said more than any answer."
     },
     {
       "id": "0000-c1-retorica-006",
       "level": "C1",
       "topic": "retorica",
-      "target": "The choice of audience inevitably shapes the construction of the speech."
+      "target": "Before writing the speech, you ought to know who it's aimed at, because that changes everything."
     },
     {
       "id": "0000-c1-retorica-007",
       "level": "C1",
       "topic": "retorica",
-      "target": "Certain rhetorical fallacies are persuasive despite resting on flimsy premises."
+      "target": "What annoys me most is that people swallow such flimsy fallacies without batting an eyelid."
     },
     {
       "id": "0000-c1-retorica-008",
       "level": "C1",
       "topic": "retorica",
-      "target": "Irony requires that the audience share a common interpretive context."
+      "target": "I wouldn't use irony with that audience: if they don't get the reference, they'll take it literally."
     },
     {
       "id": "0000-c1-retorica-009",
       "level": "C1",
       "topic": "retorica",
-      "target": "Classical oratory clearly distinguished between the deliberative and judicial genres."
+      "target": "In tomorrow's exam they're bound to ask us to distinguish between the deliberative and judicial genres."
     },
     {
       "id": "0000-c1-retorica-010",
       "level": "C1",
       "topic": "retorica",
-      "target": "A well-constructed speech anticipates and neutralises the most predictable objections."
+      "target": "Get ahead of the most obvious objections and take them apart before anyone raises them."
     },
     {
       "id": "0000-c1-hermeneutica-001",

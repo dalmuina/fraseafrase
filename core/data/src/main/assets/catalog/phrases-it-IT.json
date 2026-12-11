@@ -54,7 +54,7 @@
       "id": "0000-a1-comida-005",
       "level": "A1",
       "topic": "comida",
-      "target": "La zuppa è calda."
+      "target": "Attenzione, la zuppa è molto calda!"
     },
     {
       "id": "0000-a1-familia-001",
@@ -168,7 +168,7 @@
       "id": "0000-a1-colores-003",
       "level": "A1",
       "topic": "colores",
-      "target": "La camicia è bianca."
+      "target": "Hai una camicia bianca?"
     },
     {
       "id": "0000-a1-animales-001",
@@ -186,7 +186,7 @@
       "id": "0000-a2-viajes-001",
       "level": "A2",
       "topic": "viajes",
-      "target": "Vorrei prenotare una camera d'albergo."
+      "target": "Voglio prenotare una camera d'albergo."
     },
     {
       "id": "0000-a2-viajes-002",
@@ -282,7 +282,7 @@
       "id": "0000-a2-rutina-001",
       "level": "A2",
       "topic": "rutina",
-      "target": "Mi sveglio sempre alle sette."
+      "target": "Mi alzo sempre alle sette."
     },
     {
       "id": "0000-a2-rutina-002",
@@ -348,7 +348,7 @@
       "id": "0000-a2-tecnologia-001",
       "level": "A2",
       "topic": "tecnologia",
-      "target": "Il mio cellulare è rimasto senza batteria."
+      "target": "Mi presti il tuo caricabatterie? Il mio cellulare è rimasto senza batteria."
     },
     {
       "id": "0000-a2-tecnologia-002",
@@ -438,7 +438,7 @@
       "id": "0000-b1-medioambiente-001",
       "level": "B1",
       "topic": "medioambiente",
-      "target": "Dovremmo riciclare più a casa."
+      "target": "Dovremmo riciclare di più a casa."
     },
     {
       "id": "0000-b1-medioambiente-002",
@@ -570,7 +570,7 @@
       "id": "0000-b2-economia-001",
       "level": "B2",
       "topic": "economia",
-      "target": "L'inflazione ha colpito soprattutto le famiglie con meno reddito."
+      "target": "L'inflazione ha colpito soprattutto le famiglie con redditi più bassi."
     },
     {
       "id": "0000-b2-economia-002",
@@ -804,7 +804,7 @@
       "id": "0000-c1-ciencia-002",
       "level": "C1",
       "topic": "ciencia",
-      "target": "Il progresso della genomica pone dilemmi etici ancora senza risposta."
+      "target": "I progressi della genomica ci obbligano a ripensare che cosa intendiamo per consenso."
     },
     {
       "id": "0000-c1-ciencia-003",
@@ -816,7 +816,7 @@
       "id": "0000-c1-ciencia-004",
       "level": "C1",
       "topic": "ciencia",
-      "target": "Non tutta la correlazione statistica implica una relazione causale."
+      "target": "Non ogni correlazione statistica implica una relazione causale."
     },
     {
       "id": "0000-c1-literatura-001",
@@ -846,7 +846,7 @@
       "id": "0000-c1-sociedad-001",
       "level": "C1",
       "topic": "sociedad",
-      "target": "La coesione sociale si debilita quando la disuguaglianza si accentua."
+      "target": "La coesione sociale si indebolisce quando la disuguaglianza si accentua."
     },
     {
       "id": "0000-c1-sociedad-002",
@@ -966,7 +966,7 @@
       "id": "0000-a1-cuerpo-001",
       "level": "A1",
       "topic": "cuerpo",
-      "target": "Ho dolore alle gambe."
+      "target": "Ho male alle gambe."
     },
     {
       "id": "0000-a1-cuerpo-002",
@@ -1158,7 +1158,7 @@
       "id": "0000-a1-dias_semana-003",
       "level": "A1",
       "topic": "dias_semana",
-      "target": "La domenica riposo a casa."
+      "target": "Domenica riposo a casa."
     },
     {
       "id": "0000-a1-dias_semana-004",
@@ -1236,7 +1236,7 @@
       "id": "0000-a1-meses-006",
       "level": "A1",
       "topic": "meses",
-      "target": "Ci sposiamo a maggio."
+      "target": "Ci siamo sposati a maggio."
     },
     {
       "id": "0000-a1-meses-007",
@@ -1344,7 +1344,7 @@
       "id": "0000-a1-ciudad-004",
       "level": "A1",
       "topic": "ciudad",
-      "target": "La piazza è vicino a qui."
+      "target": "La piazza è qui vicino."
     },
     {
       "id": "0000-a1-ciudad-005",
@@ -1434,7 +1434,7 @@
       "id": "0000-a1-direcciones-009",
       "level": "A1",
       "topic": "direcciones",
-      "target": "Siamo persi, dove siamo?"
+      "target": "Ci siamo persi, dov'è questo posto?"
     },
     {
       "id": "0000-a1-direcciones-010",
@@ -1488,7 +1488,7 @@
       "id": "0000-a1-deportes_basico-008",
       "level": "A1",
       "topic": "deportes_basico",
-      "target": "Vado in piscina la domenica."
+      "target": "Vado in piscina domenica."
     },
     {
       "id": "0000-a1-deportes_basico-009",
@@ -1614,7 +1614,7 @@
       "id": "0000-a1-mascotas-009",
       "level": "A1",
       "topic": "mascotas",
-      "target": "Portiamo il cane dal veterinario."
+      "target": "Portiamo il cane dal veterinario oggi?"
     },
     {
       "id": "0000-a1-mascotas-010",
@@ -1800,7 +1800,7 @@
       "id": "0000-a1-horario-010",
       "level": "A1",
       "topic": "horario",
-      "target": "Arriviamo troppo presto."
+      "target": "Siamo arrivati troppo presto."
     },
     {
       "id": "0000-a1-dinero-001",
@@ -1860,7 +1860,7 @@
       "id": "0000-a1-dinero-010",
       "level": "A1",
       "topic": "dinero",
-      "target": "Questo prezzo è molto economico."
+      "target": "Questo prezzo è molto basso."
     },
     {
       "id": "0000-a1-telefono-001",
@@ -1878,7 +1878,7 @@
       "id": "0000-a1-telefono-003",
       "level": "A1",
       "topic": "telefono",
-      "target": "Ho dimenticato il telefono a casa."
+      "target": "Mi presti il tuo telefono? Ho dimenticato il mio a casa."
     },
     {
       "id": "0000-a1-telefono-004",
@@ -2232,7 +2232,7 @@
       "id": "0000-a2-vecinos-002",
       "level": "A2",
       "topic": "vecinos",
-      "target": "Il vicino di casa fa molto rumore."
+      "target": "Il vicino della porta accanto fa molto rumore."
     },
     {
       "id": "0000-a2-vecinos-003",
@@ -2322,7 +2322,7 @@
       "id": "0000-a2-fiestas-007",
       "level": "A2",
       "topic": "fiestas",
-      "target": "Festeggiamo il Capodanno con la famiglia."
+      "target": "Abbiamo festeggiato il Capodanno con la famiglia."
     },
     {
       "id": "0000-a2-fiestas-008",
@@ -2412,7 +2412,7 @@
       "id": "0000-a2-supermercado-002",
       "level": "A2",
       "topic": "supermercado",
-      "target": "Il supermercato era molto pieno oggi."
+      "target": "Oggi il supermercato era pienissimo."
     },
     {
       "id": "0000-a2-supermercado-003",
@@ -2478,7 +2478,7 @@
       "id": "0000-a2-hoteles-003",
       "level": "A2",
       "topic": "hoteles",
-      "target": "La reception dell'hotel è aperta 24 ore."
+      "target": "La reception dell'hotel è aperta 24 ore su 24."
     },
     {
       "id": "0000-a2-hoteles-004",
@@ -2556,7 +2556,7 @@
       "id": "0000-a2-aeropuerto-006",
       "level": "A2",
       "topic": "aeropuerto",
-      "target": "I controlli di sicurezza dell'aeroporto hanno richiesto molto tempo."
+      "target": "I controlli di sicurezza dell'aeroporto hanno richiesto parecchio tempo."
     },
     {
       "id": "0000-a2-aeropuerto-007",
@@ -2778,7 +2778,7 @@
       "id": "0000-a2-mascotas_cuidado-003",
       "level": "A2",
       "topic": "mascotas_cuidado",
-      "target": "Ho comprato nuovo mangime per il cane."
+      "target": "Ho comprato del cibo nuovo per il cane."
     },
     {
       "id": "0000-a2-mascotas_cuidado-004",
@@ -2814,7 +2814,7 @@
       "id": "0000-a2-mascotas_cuidado-009",
       "level": "A2",
       "topic": "mascotas_cuidado",
-      "target": "Ho portato il gatto a castrare la settimana scorsa."
+      "target": "Ho portato il gatto a far castrare la settimana scorsa."
     },
     {
       "id": "0000-a2-mascotas_cuidado-010",
@@ -2892,7 +2892,7 @@
       "id": "0000-a2-planes_futuro-002",
       "level": "A2",
       "topic": "planes_futuro",
-      "target": "Vogliamo comprare una casa entro due anni."
+      "target": "Vogliamo comprare una casa tra due anni."
     },
     {
       "id": "0000-a2-planes_futuro-003",
@@ -2958,7 +2958,7 @@
       "id": "0000-b1-politica_local-003",
       "level": "B1",
       "topic": "politica_local",
-      "target": "Il presidente del consiglio ha promesso di rinnovare il parco."
+      "target": "Il presidente del consiglio di quartiere ha promesso di rinnovare il parco."
     },
     {
       "id": "0000-b1-politica_local-004",
@@ -2970,7 +2970,7 @@
       "id": "0000-b1-politica_local-005",
       "level": "B1",
       "topic": "politica_local",
-      "target": "I vicini hanno protestato per la mancanza di illuminazione."
+      "target": "I residenti hanno protestato per la mancanza di illuminazione."
     },
     {
       "id": "0000-b1-politica_local-006",
@@ -3270,7 +3270,7 @@
       "id": "0000-b1-emprendimiento-005",
       "level": "B1",
       "topic": "emprendimiento",
-      "target": "Abbiamo fallito con il primo progetto, ma abbiamo imparato molto."
+      "target": "Abbiamo fallito con la prima attività, ma abbiamo imparato molto."
     },
     {
       "id": "0000-b1-emprendimiento-006",
@@ -3294,7 +3294,7 @@
       "id": "0000-b1-emprendimiento-009",
       "level": "B1",
       "topic": "emprendimiento",
-      "target": "La nostra azienda è crescita più rapidamente del previsto."
+      "target": "La nostra azienda è cresciuta più rapidamente del previsto."
     },
     {
       "id": "0000-b1-emprendimiento-010",
@@ -3390,7 +3390,7 @@
       "id": "0000-b1-alimentacion_saludable-005",
       "level": "B1",
       "topic": "alimentacion_saludable",
-      "target": "Abbiamo iniziato a cucinare più a casa."
+      "target": "Abbiamo iniziato a cucinare di più a casa."
     },
     {
       "id": "0000-b1-alimentacion_saludable-006",
@@ -3474,7 +3474,7 @@
       "id": "0000-b1-psicologia-009",
       "level": "B1",
       "topic": "psicologia",
-      "target": "Imparare a dire no l'ha aiutato a ridurre lo stress."
+      "target": "Imparare a dire no l'ha aiutata a ridurre lo stress."
     },
     {
       "id": "0000-b1-psicologia-010",
@@ -3516,7 +3516,7 @@
       "id": "0000-b1-urbanismo-006",
       "level": "B1",
       "topic": "urbanismo",
-      "target": "Il progetto ha rinnovato completamente l'antica zona industriale."
+      "target": "Il progetto ha rinnovato completamente la vecchia zona industriale."
     },
     {
       "id": "0000-b1-urbanismo-007",
@@ -3546,7 +3546,7 @@
       "id": "0000-b1-transporte_publico-001",
       "level": "B1",
       "topic": "transporte_publico",
-      "target": "La metropolitana era molto piena questa mattina."
+      "target": "La metropolitana era molto affollata questa mattina."
     },
     {
       "id": "0000-b1-transporte_publico-002",
@@ -3624,7 +3624,7 @@
       "id": "0000-b1-igualdad-004",
       "level": "B1",
       "topic": "igualdad",
-      "target": "Promuoviamo la parità di opportunità a scuola."
+      "target": "Promuoviamo le pari opportunità a scuola."
     },
     {
       "id": "0000-b1-igualdad-005",
@@ -3768,7 +3768,7 @@
       "id": "0000-b1-redes_sociales-008",
       "level": "B1",
       "topic": "redes_sociales",
-      "target": "Confrontarmi con gli altri sui social mi influisce negativamente."
+      "target": "Confrontarmi con gli altri sui social influisce negativamente su di me."
     },
     {
       "id": "0000-b1-redes_sociales-009",
@@ -4056,7 +4056,7 @@
       "id": "0000-b2-union_europea-006",
       "level": "B2",
       "topic": "union_europea",
-      "target": "Il parlamento europeo ha votato a favore della nuova direttiva."
+      "target": "Il Parlamento europeo ha votato a favore della nuova direttiva."
     },
     {
       "id": "0000-b2-union_europea-007",
@@ -4092,7 +4092,7 @@
       "id": "0000-b2-cambio_climatico-002",
       "level": "B2",
       "topic": "cambio_climatico",
-      "target": "Gli scienziati avvertono sullo scioglimento accelerato dei ghiacciai."
+      "target": "Gli scienziati mettono in guardia sullo scioglimento accelerato dei ghiacciai."
     },
     {
       "id": "0000-b2-cambio_climatico-003",
@@ -4188,7 +4188,7 @@
       "id": "0000-b2-inteligencia_artificial-008",
       "level": "B2",
       "topic": "inteligencia_artificial",
-      "target": "I ricercatori avvertono sui rischi etici dell'IA avanzata."
+      "target": "I ricercatori mettono in guardia dai rischi etici dell'IA avanzata."
     },
     {
       "id": "0000-b2-inteligencia_artificial-009",
@@ -4206,7 +4206,7 @@
       "id": "0000-b2-mercado_inmobiliario-001",
       "level": "B2",
       "topic": "mercado_inmobiliario",
-      "target": "I prezzi degli immobili sono schizzati negli ultimi cinque anni."
+      "target": "I prezzi degli immobili sono schizzati alle stelle negli ultimi cinque anni."
     },
     {
       "id": "0000-b2-mercado_inmobiliario-002",
@@ -4236,7 +4236,7 @@
       "id": "0000-b2-mercado_inmobiliario-006",
       "level": "B2",
       "topic": "mercado_inmobiliario",
-      "target": "La costruzione di nuove abitazioni non segue il ritmo della domanda."
+      "target": "La costruzione di nuove abitazioni non tiene il passo con la domanda."
     },
     {
       "id": "0000-b2-mercado_inmobiliario-007",
@@ -4278,7 +4278,7 @@
       "id": "0000-b2-desigualdad_social-003",
       "level": "B2",
       "topic": "desigualdad_social",
-      "target": "L'accesso a un'istruzione di qualità non è uguale per tutti."
+      "target": "Il divario tra i quartieri ricchi e quelli poveri continua ad aumentare."
     },
     {
       "id": "0000-b2-desigualdad_social-004",
@@ -4554,7 +4554,7 @@
       "id": "0000-b2-crisis_economica-009",
       "level": "B2",
       "topic": "crisis_economica",
-      "target": "Diversi settori non si sono ancora recuperati completamente dalla crisi."
+      "target": "Diversi settori non si sono ancora ripresi completamente dalla crisi."
     },
     {
       "id": "0000-b2-crisis_economica-010",
@@ -4830,7 +4830,7 @@
       "id": "0000-b2-migraciones-005",
       "level": "B2",
       "topic": "migraciones",
-      "target": "Diversi paesi discutono riforme al sistema di asilo."
+      "target": "Diversi paesi discutono riforme del sistema di asilo."
     },
     {
       "id": "0000-b2-migraciones-006",
@@ -4842,13 +4842,13 @@
       "id": "0000-b2-migraciones-007",
       "level": "B2",
       "topic": "migraciones",
-      "target": "La crisi migratoria ha esposto divisioni tra i governi europei."
+      "target": "La crisi migratoria ha messo in luce le divisioni tra i governi europei."
     },
     {
       "id": "0000-b2-migraciones-008",
       "level": "B2",
       "topic": "migraciones",
-      "target": "Le organizzazioni umanitarie supportano i migranti nelle rotte più difficili."
+      "target": "Le organizzazioni umanitarie sostengono i migranti lungo le rotte più difficili."
     },
     {
       "id": "0000-b2-migraciones-009",
@@ -4962,7 +4962,7 @@
       "id": "0000-b2-sostenibilidad-007",
       "level": "B2",
       "topic": "sostenibilidad",
-      "target": "La moda rapida genera una quantità enorme di rifiuti tessili."
+      "target": "La fast fashion genera una quantità enorme di rifiuti tessili."
     },
     {
       "id": "0000-b2-sostenibilidad-008",
@@ -4974,7 +4974,7 @@
       "id": "0000-b2-sostenibilidad-009",
       "level": "B2",
       "topic": "sostenibilidad",
-      "target": "Il riciclaggio di elettronica continua a essere insufficiente."
+      "target": "Il riciclo dei dispositivi elettronici continua a essere insufficiente."
     },
     {
       "id": "0000-b2-sostenibilidad-010",
@@ -5112,7 +5112,7 @@
       "id": "0000-c1-bioetica-002",
       "level": "C1",
       "topic": "bioetica",
-      "target": "Non ogni progresso scientifico è eticamente desiderabile senza restrizioni."
+      "target": "Non tutto il progresso scientifico è eticamente desiderabile senza restrizioni."
     },
     {
       "id": "0000-c1-bioetica-003",
@@ -5196,13 +5196,13 @@
       "id": "0000-c1-filosofia_moral-006",
       "level": "C1",
       "topic": "filosofia_moral",
-      "target": "Non ogni obbligo morale deriva da un contratto sociale esplicito."
+      "target": "Non tutti gli obblighi morali derivano da un contratto sociale esplicito."
     },
     {
       "id": "0000-c1-filosofia_moral-007",
       "level": "C1",
       "topic": "filosofia_moral",
-      "target": "L'utilitarismo affronta critiche quando sacrifica le minoranze per il benessere generale."
+      "target": "L'utilitarismo è oggetto di critiche quando sacrifica le minoranze per il benessere generale."
     },
     {
       "id": "0000-c1-filosofia_moral-008",
@@ -5244,7 +5244,7 @@
       "id": "0000-c1-teoria_economica-004",
       "level": "C1",
       "topic": "teoria_economica",
-      "target": "Non ogni fallimento di mercato giustifica un intervento statale diretto."
+      "target": "Non tutti i fallimenti di mercato giustificano un intervento statale diretto."
     },
     {
       "id": "0000-c1-teoria_economica-005",
@@ -5406,7 +5406,7 @@
       "id": "0000-c1-antropologia-001",
       "level": "C1",
       "topic": "antropologia",
-      "target": "Nessuna pratica culturale dovrebbe essere valutata fuori dal suo contesto di origine."
+      "target": "Nessuna pratica culturale deve essere valutata fuori dal suo contesto di origine."
     },
     {
       "id": "0000-c1-antropologia-002",
@@ -5814,7 +5814,7 @@
       "id": "0000-c1-logica-009",
       "level": "C1",
       "topic": "logica",
-      "target": "Non ogni inferenza valida parte da premesse vere."
+      "target": "Non tutte le inferenze valide partono da premesse vere."
     },
     {
       "id": "0000-c1-logica-010",
@@ -5826,7 +5826,7 @@
       "id": "0000-c1-metafisica-001",
       "level": "C1",
       "topic": "metafisica",
-      "target": "La domanda su cosa esista supera ciò che la scienza può, da sola, rispondere."
+      "target": "La domanda su cosa esista supera ciò a cui la scienza può, da sola, rispondere."
     },
     {
       "id": "0000-c1-metafisica-002",
@@ -5886,61 +5886,61 @@
       "id": "0000-c1-retorica-001",
       "level": "C1",
       "topic": "retorica",
-      "target": "La persuasione efficace combina argomenti razionali con appelli emotivi."
+      "target": "Se vuoi convincere il pubblico, i dati non ti basteranno: dovrai anche toccare le corde giuste."
     },
     {
       "id": "0000-c1-retorica-002",
       "level": "C1",
       "topic": "retorica",
-      "target": "L'ethos dell'oratore influisce sulla credibilità attribuita al suo discorso."
+      "target": "Per quanto buono sia il tuo discorso, se il pubblico non si fida di te, non ti crederanno."
     },
     {
       "id": "0000-c1-retorica-003",
       "level": "C1",
       "topic": "retorica",
-      "target": "Un argomento retoricamente efficace non è sempre logicamente solido."
+      "target": "Riconosco che il suo argomento convince, ma, se lo analizzi con calma, non regge."
     },
     {
       "id": "0000-c1-retorica-004",
       "level": "C1",
       "topic": "retorica",
-      "target": "La ripetizione strategica rafforza la memorizzazione di un messaggio politico."
+      "target": "Hai notato che ripete lo stesso slogan a ogni comizio? Lo fa perché ci rimanga impresso."
     },
     {
       "id": "0000-c1-retorica-005",
       "level": "C1",
       "topic": "retorica",
-      "target": "Il silenzio può essere tanto retoricamente efficace quanto la parola esplicita."
+      "target": "Quando gli hanno chiesto dello scandalo, il suo silenzio ha detto più di qualsiasi risposta."
     },
     {
       "id": "0000-c1-retorica-006",
       "level": "C1",
       "topic": "retorica",
-      "target": "La scelta del pubblico condiziona inevitabilmente la costruzione del discorso."
+      "target": "Prima di scrivere il discorso, dovresti sapere a chi è rivolto, perché questo cambia tutto."
     },
     {
       "id": "0000-c1-retorica-007",
       "level": "C1",
       "topic": "retorica",
-      "target": "Alcune fallacie retoriche convincono nonostante si basino su premesse fragili."
+      "target": "La cosa che mi irrita di più è che la gente si beva fallacie così deboli senza batter ciglio."
     },
     {
       "id": "0000-c1-retorica-008",
       "level": "C1",
       "topic": "retorica",
-      "target": "L'ironia richiede che il pubblico condivida un contesto interpretativo comune."
+      "target": "Io non userei l'ironia con quel pubblico: se non colgono il riferimento, la prenderanno alla lettera."
     },
     {
       "id": "0000-c1-retorica-009",
       "level": "C1",
       "topic": "retorica",
-      "target": "L'oratoria classica distingueva chiaramente tra genere deliberativo e giudiziario."
+      "target": "All'esame di domani di sicuro ci chiederanno di distinguere tra il genere deliberativo e quello giudiziario."
     },
     {
       "id": "0000-c1-retorica-010",
       "level": "C1",
       "topic": "retorica",
-      "target": "Un discorso ben costruito anticipa e neutralizza le obiezioni più prevedibili."
+      "target": "Anticipa le obiezioni più ovvie e smontale prima che te le facciano."
     },
     {
       "id": "0000-c1-hermeneutica-001",
