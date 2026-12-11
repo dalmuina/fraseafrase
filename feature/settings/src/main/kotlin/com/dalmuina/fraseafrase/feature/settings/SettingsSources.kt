@@ -67,7 +67,6 @@ private fun SourceRow(
         is PhraseSource.Pack -> source.id.value
     }
     ListItem(
-        headlineContent = { Text(text = option.packName ?: stringResource(R.string.settings_sources_base)) },
         supportingContent = if (enabled) {
             null
         } else {
@@ -93,7 +92,9 @@ private fun SourceRow(
                 role = Role.Switch,
                 onValueChange = { onToggleSource(option.source, it) },
             ),
-    )
+    ) {
+        Text(text = option.packName ?: stringResource(R.string.settings_sources_base))
+    }
 }
 
 /**
