@@ -62,8 +62,8 @@ el contrato de `:core:data` obliga a commitear juntos los documentos y el regist
 
 ## 6. Verificación final (sesión principal)
 
-- [ ] 6.1 `./gradlew check -PwarningsAsErrors=true`, `./gradlew koverVerify` y
+- [x] 6.1 `./gradlew check -PwarningsAsErrors=true`, `./gradlew koverVerify` y
   `python -m unittest discover -s scripts/content/tests`
-- [ ] 6.2 En el emulador, con instalación limpia: la tienda muestra los 5 paquetes con nombre, descripción y muestras, y
+- [x] 6.2 En el emulador, con instalación limpia: la tienda muestra los 5 paquetes con nombre, descripción y muestras, y
   se mide el primer arranque. Informar al usuario del tiempo
-- [ ] 6.3 `docs/plan-mvp.md`: marcar los 4 paquetes como hechos en "MVP2"
+- [x] 6.3 `docs/plan-mvp.md`: marcar los 4 paquetes como hechos en "MVP2"
