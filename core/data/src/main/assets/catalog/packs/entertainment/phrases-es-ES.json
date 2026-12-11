@@ -1,0 +1,3006 @@
+{
+  "schemaVersion": 1,
+  "targetLocale": "es-ES",
+  "phrases": [
+    {
+      "id": "4000-a1-cine-001",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Quiero ver una película."
+    },
+    {
+      "id": "4000-a1-cine-002",
+      "level": "A1",
+      "topic": "cine",
+      "target": "¿A qué hora empieza la película?"
+    },
+    {
+      "id": "4000-a1-cine-003",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Dos entradas, por favor."
+    },
+    {
+      "id": "4000-a1-cine-004",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Esta película es muy divertida."
+    },
+    {
+      "id": "4000-a1-cine-005",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Me gustan las películas de miedo."
+    },
+    {
+      "id": "4000-a1-cine-006",
+      "level": "A1",
+      "topic": "cine",
+      "target": "¿Dónde está la sala tres?"
+    },
+    {
+      "id": "4000-a1-cine-007",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Mi actor favorito es muy famoso."
+    },
+    {
+      "id": "4000-a1-cine-008",
+      "level": "A1",
+      "topic": "cine",
+      "target": "La película es muy triste."
+    },
+    {
+      "id": "4000-a1-cine-009",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Los niños ven una película de dibujos."
+    },
+    {
+      "id": "4000-a1-cine-010",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Ceno después del cine."
+    },
+    {
+      "id": "4000-a1-cine-011",
+      "level": "A1",
+      "topic": "cine",
+      "target": "¿Te gusta esta película?"
+    },
+    {
+      "id": "4000-a1-cine-012",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Mi asiento está en la fila cinco."
+    },
+    {
+      "id": "4000-a1-cine-013",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Ella es una actriz muy buena."
+    },
+    {
+      "id": "4000-a1-cine-014",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Veo una comedia en casa."
+    },
+    {
+      "id": "4000-a1-cine-015",
+      "level": "A1",
+      "topic": "cine",
+      "target": "El cine está cerca de mi casa."
+    },
+    {
+      "id": "4000-a1-cine-016",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Me gustan las palomitas en el cine."
+    },
+    {
+      "id": "4000-a1-cine-017",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Quiero un refresco grande."
+    },
+    {
+      "id": "4000-a1-cine-018",
+      "level": "A1",
+      "topic": "cine",
+      "target": "La película empieza ahora."
+    },
+    {
+      "id": "4000-a1-cine-019",
+      "level": "A1",
+      "topic": "cine",
+      "target": "No me gusta esta película."
+    },
+    {
+      "id": "4000-a1-cine-020",
+      "level": "A1",
+      "topic": "cine",
+      "target": "¡Qué película tan buena!"
+    },
+    {
+      "id": "4000-a1-musica-001",
+      "level": "A1",
+      "topic": "musica",
+      "target": "¿Qué música te gusta?"
+    },
+    {
+      "id": "4000-a1-musica-002",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Mi hermana canta en un coro."
+    },
+    {
+      "id": "4000-a1-musica-003",
+      "level": "A1",
+      "topic": "musica",
+      "target": "¿Puedes subir el volumen, por favor?"
+    },
+    {
+      "id": "4000-a1-musica-004",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Mi padre toca la batería."
+    },
+    {
+      "id": "4000-a1-musica-005",
+      "level": "A1",
+      "topic": "musica",
+      "target": "No me gusta esta canción."
+    },
+    {
+      "id": "4000-a1-musica-006",
+      "level": "A1",
+      "topic": "musica",
+      "target": "¿Quieres escuchar mi lista de canciones?"
+    },
+    {
+      "id": "4000-a1-musica-007",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Escucho la radio por la mañana."
+    },
+    {
+      "id": "4000-a1-musica-008",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Quiero aprender a tocar el violín."
+    },
+    {
+      "id": "4000-a1-musica-009",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Esta música es muy triste."
+    },
+    {
+      "id": "4000-a1-musica-010",
+      "level": "A1",
+      "topic": "musica",
+      "target": "¿Bailas conmigo?"
+    },
+    {
+      "id": "4000-a1-musica-011",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Mi cantante favorito viene a Madrid."
+    },
+    {
+      "id": "4000-a1-musica-012",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Tengo entradas para el concierto."
+    },
+    {
+      "id": "4000-a1-musica-013",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Cantamos en la ducha."
+    },
+    {
+      "id": "4000-a1-musica-014",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Necesito unos auriculares nuevos."
+    },
+    {
+      "id": "4000-a1-musica-015",
+      "level": "A1",
+      "topic": "musica",
+      "target": "¿Cómo se llama esta canción?"
+    },
+    {
+      "id": "4000-a1-musica-016",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Me encanta el rock."
+    },
+    {
+      "id": "4000-a1-musica-017",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Mi abuelo escucha música antigua."
+    },
+    {
+      "id": "4000-a1-musica-018",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Esta noche hay música en directo."
+    },
+    {
+      "id": "4000-a1-musica-019",
+      "level": "A1",
+      "topic": "musica",
+      "target": "¿Tocas algún instrumento?"
+    },
+    {
+      "id": "4000-a1-musica-020",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Esta canción me hace feliz."
+    },
+    {
+      "id": "4000-a1-deportes-001",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "¿Quién gana el partido?"
+    },
+    {
+      "id": "4000-a1-deportes-002",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Quiero una pelota nueva."
+    },
+    {
+      "id": "4000-a1-deportes-003",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "¡Qué gol tan bonito!"
+    },
+    {
+      "id": "4000-a1-deportes-004",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "¿Dónde está el estadio?"
+    },
+    {
+      "id": "4000-a1-deportes-005",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Mi equipo pierde hoy."
+    },
+    {
+      "id": "4000-a1-deportes-006",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Mi padre ve el partido en la tele."
+    },
+    {
+      "id": "4000-a1-deportes-007",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "¿Juegas al voleibol con nosotros?"
+    },
+    {
+      "id": "4000-a1-deportes-008",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Hoy hace calor para correr."
+    },
+    {
+      "id": "4000-a1-deportes-009",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Mi hermana es muy rápida."
+    },
+    {
+      "id": "4000-a1-deportes-010",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Necesito zapatillas deportivas."
+    },
+    {
+      "id": "4000-a1-deportes-011",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "El árbitro pita el final."
+    },
+    {
+      "id": "4000-a1-deportes-012",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "¿Te gusta el ciclismo?"
+    },
+    {
+      "id": "4000-a1-deportes-013",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Mi deporte favorito es el tenis."
+    },
+    {
+      "id": "4000-a1-deportes-014",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Los niños corren detrás del balón."
+    },
+    {
+      "id": "4000-a1-deportes-015",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Tengo sed después del partido."
+    },
+    {
+      "id": "4000-a1-deportes-016",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "¿A qué hora empieza el partido?"
+    },
+    {
+      "id": "4000-a1-deportes-017",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "El portero es muy alto."
+    },
+    {
+      "id": "4000-a1-deportes-018",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Mi abuelo camina cada día."
+    },
+    {
+      "id": "4000-a1-deportes-019",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "¿Puedo jugar con vosotros?"
+    },
+    {
+      "id": "4000-a1-deportes-020",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "El agua de la piscina está fría."
+    },
+    {
+      "id": "4000-a1-aficiones-001",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Me gusta pintar."
+    },
+    {
+      "id": "4000-a1-aficiones-002",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "¿Te gusta cocinar?"
+    },
+    {
+      "id": "4000-a1-aficiones-003",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Mi hobby es la fotografía."
+    },
+    {
+      "id": "4000-a1-aficiones-004",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Mi madre cultiva flores en el jardín."
+    },
+    {
+      "id": "4000-a1-aficiones-005",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Dibujo en mi tiempo libre."
+    },
+    {
+      "id": "4000-a1-aficiones-006",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Mi padre pesca los domingos."
+    },
+    {
+      "id": "4000-a1-aficiones-007",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "¿Qué haces en tu tiempo libre?"
+    },
+    {
+      "id": "4000-a1-aficiones-008",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Me gusta nadar en el mar."
+    },
+    {
+      "id": "4000-a1-aficiones-009",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Mi hermana colecciona sellos."
+    },
+    {
+      "id": "4000-a1-aficiones-010",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Juego a las cartas con mis abuelos."
+    },
+    {
+      "id": "4000-a1-aficiones-011",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Hago fotos de la naturaleza."
+    },
+    {
+      "id": "4000-a1-aficiones-012",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "¿Jugamos a un juego de mesa?"
+    },
+    {
+      "id": "4000-a1-aficiones-013",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Mi amigo hace senderismo en la montaña."
+    },
+    {
+      "id": "4000-a1-aficiones-014",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Me gusta tejer en casa."
+    },
+    {
+      "id": "4000-a1-aficiones-015",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Veo series con mi hermano."
+    },
+    {
+      "id": "4000-a1-aficiones-016",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "¿Te gustan los videojuegos?"
+    },
+    {
+      "id": "4000-a1-aficiones-017",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Escribo un diario cada día."
+    },
+    {
+      "id": "4000-a1-aficiones-018",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Mis vecinos hacen un pícnic en el parque."
+    },
+    {
+      "id": "4000-a1-aficiones-019",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Me gusta hacer puzles."
+    },
+    {
+      "id": "4000-a1-aficiones-020",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Mi abuelo juega al ajedrez."
+    },
+    {
+      "id": "4000-a1-planes-001",
+      "level": "A1",
+      "topic": "planes",
+      "target": "¿Qué haces este fin de semana?"
+    },
+    {
+      "id": "4000-a1-planes-002",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Mañana vamos al teatro."
+    },
+    {
+      "id": "4000-a1-planes-003",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Esta noche me quedo en casa."
+    },
+    {
+      "id": "4000-a1-planes-004",
+      "level": "A1",
+      "topic": "planes",
+      "target": "¿Quieres venir al museo conmigo?"
+    },
+    {
+      "id": "4000-a1-planes-005",
+      "level": "A1",
+      "topic": "planes",
+      "target": "El viernes cenamos en un restaurante."
+    },
+    {
+      "id": "4000-a1-planes-006",
+      "level": "A1",
+      "topic": "planes",
+      "target": "No tengo planes para hoy."
+    },
+    {
+      "id": "4000-a1-planes-007",
+      "level": "A1",
+      "topic": "planes",
+      "target": "¿A qué hora quedamos?"
+    },
+    {
+      "id": "4000-a1-planes-008",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Quedamos a las siete en la plaza."
+    },
+    {
+      "id": "4000-a1-planes-009",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Este verano quiero ir a la playa."
+    },
+    {
+      "id": "4000-a1-planes-010",
+      "level": "A1",
+      "topic": "planes",
+      "target": "¿Qué quieres hacer hoy?"
+    },
+    {
+      "id": "4000-a1-planes-011",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Vamos a hacer un picnic el domingo."
+    },
+    {
+      "id": "4000-a1-planes-012",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Lo siento, hoy no puedo."
+    },
+    {
+      "id": "4000-a1-planes-013",
+      "level": "A1",
+      "topic": "planes",
+      "target": "¡Buena idea! Vamos."
+    },
+    {
+      "id": "4000-a1-planes-014",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Mañana tengo una cita con mi amiga."
+    },
+    {
+      "id": "4000-a1-planes-015",
+      "level": "A1",
+      "topic": "planes",
+      "target": "¿Cenamos juntos esta noche?"
+    },
+    {
+      "id": "4000-a1-planes-016",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Este sábado visitamos a mis abuelos."
+    },
+    {
+      "id": "4000-a1-planes-017",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Hoy voy al parque con mis amigos."
+    },
+    {
+      "id": "4000-a1-planes-018",
+      "level": "A1",
+      "topic": "planes",
+      "target": "En agosto viajamos a Italia."
+    },
+    {
+      "id": "4000-a1-planes-019",
+      "level": "A1",
+      "topic": "planes",
+      "target": "¿Tienes tiempo el lunes?"
+    },
+    {
+      "id": "4000-a1-planes-020",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Mañana descansamos y no hacemos nada."
+    },
+    {
+      "id": "4000-a2-cine-001",
+      "level": "A2",
+      "topic": "cine",
+      "target": "¿Quieres ver una comedia esta noche?"
+    },
+    {
+      "id": "4000-a2-cine-002",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Dos entradas para la sala cinco, por favor."
+    },
+    {
+      "id": "4000-a2-cine-003",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Esta película de miedo me da mucho miedo."
+    },
+    {
+      "id": "4000-a2-cine-004",
+      "level": "A2",
+      "topic": "cine",
+      "target": "¿Compramos las entradas por internet?"
+    },
+    {
+      "id": "4000-a2-cine-005",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Mi actriz favorita sale en esta película."
+    },
+    {
+      "id": "4000-a2-cine-006",
+      "level": "A2",
+      "topic": "cine",
+      "target": "No me gustan las películas tristes."
+    },
+    {
+      "id": "4000-a2-cine-007",
+      "level": "A2",
+      "topic": "cine",
+      "target": "¿Dónde nos sentamos? Aquí hay mucha gente."
+    },
+    {
+      "id": "4000-a2-cine-008",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Mañana quiero ver una película de animación con mis hijos."
+    },
+    {
+      "id": "4000-a2-cine-009",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Ayer vimos una película de acción muy divertida."
+    },
+    {
+      "id": "4000-a2-cine-010",
+      "level": "A2",
+      "topic": "cine",
+      "target": "El actor principal es muy simpático."
+    },
+    {
+      "id": "4000-a2-cine-011",
+      "level": "A2",
+      "topic": "cine",
+      "target": "¿Puedes apagar el móvil durante la película?"
+    },
+    {
+      "id": "4000-a2-cine-012",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Esta película es aburrida. ¿Nos vamos?"
+    },
+    {
+      "id": "4000-a2-cine-013",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Me encanta la banda sonora de esta película."
+    },
+    {
+      "id": "4000-a2-cine-014",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Llegamos tarde y la sala está oscura."
+    },
+    {
+      "id": "4000-a2-cine-015",
+      "level": "A2",
+      "topic": "cine",
+      "target": "¿Has visto esa serie? Es muy buena."
+    },
+    {
+      "id": "4000-a2-cine-016",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Los niños ven dibujos animados los domingos."
+    },
+    {
+      "id": "4000-a2-cine-017",
+      "level": "A2",
+      "topic": "cine",
+      "target": "La entrada cuesta ocho euros."
+    },
+    {
+      "id": "4000-a2-cine-018",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Lloré mucho al final de la película."
+    },
+    {
+      "id": "4000-a2-cine-019",
+      "level": "A2",
+      "topic": "cine",
+      "target": "¿Me recomiendas una buena película romántica?"
+    },
+    {
+      "id": "4000-a2-cine-020",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Esta noche nos quedamos en casa y vemos una película."
+    },
+    {
+      "id": "4000-a2-series-001",
+      "level": "A2",
+      "topic": "series",
+      "target": "Estoy viendo una serie nueva."
+    },
+    {
+      "id": "4000-a2-series-002",
+      "level": "A2",
+      "topic": "series",
+      "target": "¿Qué serie me recomiendas?"
+    },
+    {
+      "id": "4000-a2-series-003",
+      "level": "A2",
+      "topic": "series",
+      "target": "Esta serie tiene tres temporadas."
+    },
+    {
+      "id": "4000-a2-series-004",
+      "level": "A2",
+      "topic": "series",
+      "target": "Vimos cuatro capítulos seguidos anoche."
+    },
+    {
+      "id": "4000-a2-series-005",
+      "level": "A2",
+      "topic": "series",
+      "target": "No me cuentes el final, por favor."
+    },
+    {
+      "id": "4000-a2-series-006",
+      "level": "A2",
+      "topic": "series",
+      "target": "Mi personaje favorito es el abuelo."
+    },
+    {
+      "id": "4000-a2-series-007",
+      "level": "A2",
+      "topic": "series",
+      "target": "¿Ya has visto el último capítulo?"
+    },
+    {
+      "id": "4000-a2-series-008",
+      "level": "A2",
+      "topic": "series",
+      "target": "Esta serie me da mucho miedo."
+    },
+    {
+      "id": "4000-a2-series-009",
+      "level": "A2",
+      "topic": "series",
+      "target": "La serie es muy divertida."
+    },
+    {
+      "id": "4000-a2-series-010",
+      "level": "A2",
+      "topic": "series",
+      "target": "Quiero ver la serie con subtítulos."
+    },
+    {
+      "id": "4000-a2-series-011",
+      "level": "A2",
+      "topic": "series",
+      "target": "Mañana sale la nueva temporada."
+    },
+    {
+      "id": "4000-a2-series-012",
+      "level": "A2",
+      "topic": "series",
+      "target": "Esta serie es demasiado larga para mí."
+    },
+    {
+      "id": "4000-a2-series-013",
+      "level": "A2",
+      "topic": "series",
+      "target": "Mi hermana y yo vemos series juntas."
+    },
+    {
+      "id": "4000-a2-series-014",
+      "level": "A2",
+      "topic": "series",
+      "target": "¿Te gustó el primer capítulo?"
+    },
+    {
+      "id": "4000-a2-series-015",
+      "level": "A2",
+      "topic": "series",
+      "target": "Los actores de esta serie son muy buenos."
+    },
+    {
+      "id": "4000-a2-series-016",
+      "level": "A2",
+      "topic": "series",
+      "target": "Esta noche no puedo, tengo que ver mi serie."
+    },
+    {
+      "id": "4000-a2-series-017",
+      "level": "A2",
+      "topic": "series",
+      "target": "Esta serie es aburrida, voy a verla otro día."
+    },
+    {
+      "id": "4000-a2-series-018",
+      "level": "A2",
+      "topic": "series",
+      "target": "Mis padres ven series policíacas por la tarde."
+    },
+    {
+      "id": "4000-a2-series-019",
+      "level": "A2",
+      "topic": "series",
+      "target": "¡Qué final tan increíble tuvo la serie!"
+    },
+    {
+      "id": "4000-a2-series-020",
+      "level": "A2",
+      "topic": "series",
+      "target": "Empiezo una serie nueva cada mes."
+    },
+    {
+      "id": "4000-a2-musica-001",
+      "level": "A2",
+      "topic": "musica",
+      "target": "¿Qué música te gusta escuchar?"
+    },
+    {
+      "id": "4000-a2-musica-002",
+      "level": "A2",
+      "topic": "musica",
+      "target": "¿Cuánto cuesta la entrada para el festival?"
+    },
+    {
+      "id": "4000-a2-musica-003",
+      "level": "A2",
+      "topic": "musica",
+      "target": "¿Puedes poner otra canción, por favor?"
+    },
+    {
+      "id": "4000-a2-musica-004",
+      "level": "A2",
+      "topic": "musica",
+      "target": "No me gusta el ruido de la batería."
+    },
+    {
+      "id": "4000-a2-musica-005",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Mañana compraré las entradas para el concierto."
+    },
+    {
+      "id": "4000-a2-musica-006",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Este cantante tiene una voz preciosa."
+    },
+    {
+      "id": "4000-a2-musica-007",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Mi primo toca la trompeta en una banda."
+    },
+    {
+      "id": "4000-a2-musica-008",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Anoche escuché mi disco favorito."
+    },
+    {
+      "id": "4000-a2-musica-009",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Mi hermano compone canciones en su habitación."
+    },
+    {
+      "id": "4000-a2-musica-010",
+      "level": "A2",
+      "topic": "musica",
+      "target": "¿Quién canta esta canción?"
+    },
+    {
+      "id": "4000-a2-musica-011",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Esta música me ayuda a relajarme."
+    },
+    {
+      "id": "4000-a2-musica-012",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Quiero aprender a tocar la batería."
+    },
+    {
+      "id": "4000-a2-musica-013",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Mi padre escucha la radio por la mañana."
+    },
+    {
+      "id": "4000-a2-musica-014",
+      "level": "A2",
+      "topic": "musica",
+      "target": "¿Cantamos juntos esta canción?"
+    },
+    {
+      "id": "4000-a2-musica-015",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Esa canción es demasiado triste para mí."
+    },
+    {
+      "id": "4000-a2-musica-016",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Mi profesor de música es muy paciente."
+    },
+    {
+      "id": "4000-a2-musica-017",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Siempre canto en la ducha."
+    },
+    {
+      "id": "4000-a2-musica-018",
+      "level": "A2",
+      "topic": "musica",
+      "target": "¿Puedes bajar la música? Estoy estudiando."
+    },
+    {
+      "id": "4000-a2-musica-019",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Esta noche hay música en vivo en el bar."
+    },
+    {
+      "id": "4000-a2-musica-020",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Mi abuelo toca el acordeón desde joven."
+    },
+    {
+      "id": "4000-a2-deportes-001",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "¿Quién ganó el partido de ayer?"
+    },
+    {
+      "id": "4000-a2-deportes-002",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Mañana tengo un partido de tenis."
+    },
+    {
+      "id": "4000-a2-deportes-003",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "¿Quieres jugar al pádel conmigo?"
+    },
+    {
+      "id": "4000-a2-deportes-004",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Mi equipo perdió el domingo."
+    },
+    {
+      "id": "4000-a2-deportes-005",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Mi primo juega al béisbol los sábados."
+    },
+    {
+      "id": "4000-a2-deportes-006",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Quiero comprar unas zapatillas para correr."
+    },
+    {
+      "id": "4000-a2-deportes-007",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Mi padre ve el fútbol en la televisión."
+    },
+    {
+      "id": "4000-a2-deportes-008",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "¿Cuántos jugadores hay en un equipo de baloncesto?"
+    },
+    {
+      "id": "4000-a2-deportes-009",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Hoy no puedo entrenar porque me duele la rodilla."
+    },
+    {
+      "id": "4000-a2-deportes-010",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Tú eres más rápido que yo."
+    },
+    {
+      "id": "4000-a2-deportes-011",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Mi hermana juega al voleibol en un club."
+    },
+    {
+      "id": "4000-a2-deportes-012",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "¿Dónde puedo alquilar una bicicleta?"
+    },
+    {
+      "id": "4000-a2-deportes-013",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Nuestro entrenador siempre llega antes que nosotros."
+    },
+    {
+      "id": "4000-a2-deportes-014",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Mañana vamos a esquiar en la montaña."
+    },
+    {
+      "id": "4000-a2-deportes-015",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "No sé nadar muy bien."
+    },
+    {
+      "id": "4000-a2-deportes-016",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "¡Vamos, tú puedes!"
+    },
+    {
+      "id": "4000-a2-deportes-017",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Mi equipo favorito juega esta noche."
+    },
+    {
+      "id": "4000-a2-deportes-018",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Después del entrenamiento tengo mucha sed."
+    },
+    {
+      "id": "4000-a2-deportes-019",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "¿Cuánto cuesta una entrada para el estadio?"
+    },
+    {
+      "id": "4000-a2-deportes-020",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "El domingo corremos una carrera de cinco kilómetros."
+    },
+    {
+      "id": "4000-a2-fiestas-001",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "¿Qué ropa me pongo para la fiesta de esta noche?"
+    },
+    {
+      "id": "4000-a2-fiestas-002",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "¿Quieres venir a mi fiesta el viernes?"
+    },
+    {
+      "id": "4000-a2-fiestas-003",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Necesito comprar globos para la fiesta."
+    },
+    {
+      "id": "4000-a2-fiestas-004",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "¡Feliz cumpleaños! Esto es para ti."
+    },
+    {
+      "id": "4000-a2-fiestas-005",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "¿Quién trae las bebidas?"
+    },
+    {
+      "id": "4000-a2-fiestas-006",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Mañana tenemos una cena con los vecinos."
+    },
+    {
+      "id": "4000-a2-fiestas-007",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "No puedo ir a la fiesta, estoy enfermo."
+    },
+    {
+      "id": "4000-a2-fiestas-008",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Apagamos las velas y pedimos un deseo."
+    },
+    {
+      "id": "4000-a2-fiestas-009",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "En Nochebuena cenamos todos en casa de mis abuelos."
+    },
+    {
+      "id": "4000-a2-fiestas-010",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "¡Qué fiesta tan divertida!"
+    },
+    {
+      "id": "4000-a2-fiestas-011",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "¿Puedo llevar a un amigo a la fiesta?"
+    },
+    {
+      "id": "4000-a2-fiestas-012",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Los niños rompieron la piñata y recogieron los caramelos."
+    },
+    {
+      "id": "4000-a2-fiestas-013",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Mis amigos me regalaron un libro por mi cumpleaños."
+    },
+    {
+      "id": "4000-a2-fiestas-014",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Esta noche hay una fiesta en la playa."
+    },
+    {
+      "id": "4000-a2-fiestas-015",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "¿Puedes bajar un poco la música, por favor?"
+    },
+    {
+      "id": "4000-a2-fiestas-016",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Mañana es la fiesta del pueblo."
+    },
+    {
+      "id": "4000-a2-fiestas-017",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Nos vemos en la fiesta de Ana a las nueve."
+    },
+    {
+      "id": "4000-a2-fiestas-018",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Hay muchísima gente y hace mucho calor aquí."
+    },
+    {
+      "id": "4000-a2-fiestas-019",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Mi madre prepara una cena especial para mi cumpleaños."
+    },
+    {
+      "id": "4000-a2-fiestas-020",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Nos vamos a casa, mañana trabajamos temprano."
+    },
+    {
+      "id": "4000-b1-series-001",
+      "level": "B1",
+      "topic": "series",
+      "target": "Estoy viendo una serie nueva que me encanta."
+    },
+    {
+      "id": "4000-b1-series-002",
+      "level": "B1",
+      "topic": "series",
+      "target": "¿Has visto el último capítulo de la serie?"
+    },
+    {
+      "id": "4000-b1-series-003",
+      "level": "B1",
+      "topic": "series",
+      "target": "No me cuentes nada, todavía no lo he visto."
+    },
+    {
+      "id": "4000-b1-series-004",
+      "level": "B1",
+      "topic": "series",
+      "target": "Me quedé despierto hasta las tres viendo capítulos seguidos."
+    },
+    {
+      "id": "4000-b1-series-005",
+      "level": "B1",
+      "topic": "series",
+      "target": "La segunda temporada es mejor que la primera."
+    },
+    {
+      "id": "4000-b1-series-006",
+      "level": "B1",
+      "topic": "series",
+      "target": "¿Me recomiendas alguna serie para este fin de semana?"
+    },
+    {
+      "id": "4000-b1-series-007",
+      "level": "B1",
+      "topic": "series",
+      "target": "Los personajes son tan reales que parece que los conozco."
+    },
+    {
+      "id": "4000-b1-series-008",
+      "level": "B1",
+      "topic": "series",
+      "target": "Cancelaron mi serie favorita y estoy muy enfadado."
+    },
+    {
+      "id": "4000-b1-series-009",
+      "level": "B1",
+      "topic": "series",
+      "target": "Esta serie tiene demasiados capítulos de relleno."
+    },
+    {
+      "id": "4000-b1-series-010",
+      "level": "B1",
+      "topic": "series",
+      "target": "Si tuviera más tiempo, vería esa serie entera."
+    },
+    {
+      "id": "4000-b1-series-011",
+      "level": "B1",
+      "topic": "series",
+      "target": "Vamos a ver un capítulo después de cenar."
+    },
+    {
+      "id": "4000-b1-series-012",
+      "level": "B1",
+      "topic": "series",
+      "target": "El final de la temporada me dejó sin palabras."
+    },
+    {
+      "id": "4000-b1-series-013",
+      "level": "B1",
+      "topic": "series",
+      "target": "Prefiero ver series en versión original con subtítulos."
+    },
+    {
+      "id": "4000-b1-series-014",
+      "level": "B1",
+      "topic": "series",
+      "target": "¿Quién crees que es el asesino de la serie?"
+    },
+    {
+      "id": "4000-b1-series-015",
+      "level": "B1",
+      "topic": "series",
+      "target": "Mis amigos y yo comentamos cada capítulo por mensaje."
+    },
+    {
+      "id": "4000-b1-series-016",
+      "level": "B1",
+      "topic": "series",
+      "target": "Me da pena que la serie se haya terminado."
+    },
+    {
+      "id": "4000-b1-series-017",
+      "level": "B1",
+      "topic": "series",
+      "target": "El primer capítulo es lento, pero luego mejora mucho."
+    },
+    {
+      "id": "4000-b1-series-018",
+      "level": "B1",
+      "topic": "series",
+      "target": "¿Puedes bajar el volumen? Quiero oír el diálogo."
+    },
+    {
+      "id": "4000-b1-series-019",
+      "level": "B1",
+      "topic": "series",
+      "target": "Ese actor es lo mejor de toda la serie."
+    },
+    {
+      "id": "4000-b1-series-020",
+      "level": "B1",
+      "topic": "series",
+      "target": "Estrenan la nueva temporada el mes que viene."
+    },
+    {
+      "id": "4000-b1-videojuegos-001",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Llevo toda la tarde intentando pasarme este nivel."
+    },
+    {
+      "id": "4000-b1-videojuegos-002",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "¿Quieres jugar conmigo en línea esta noche?"
+    },
+    {
+      "id": "4000-b1-videojuegos-003",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Mi consola se ha quedado sin espacio para más juegos."
+    },
+    {
+      "id": "4000-b1-videojuegos-004",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Este juego es demasiado difícil, siempre pierdo en el mismo sitio."
+    },
+    {
+      "id": "4000-b1-videojuegos-005",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Si me ayudas con el jefe final, te invito a una pizza."
+    },
+    {
+      "id": "4000-b1-videojuegos-006",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Los gráficos de este juego son increíbles."
+    },
+    {
+      "id": "4000-b1-videojuegos-007",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "No puedo jugar más, mis padres dicen que ya es tarde."
+    },
+    {
+      "id": "4000-b1-videojuegos-008",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "¿Puedes bajar el volumen? Estoy intentando dormir."
+    },
+    {
+      "id": "4000-b1-videojuegos-009",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Me regalaron un videojuego de aventuras por mi cumpleaños."
+    },
+    {
+      "id": "4000-b1-videojuegos-010",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Mi mando se ha quedado sin batería en plena partida."
+    },
+    {
+      "id": "4000-b1-videojuegos-011",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "¿Qué juego me recomiendas para jugar con mis amigos?"
+    },
+    {
+      "id": "4000-b1-videojuegos-012",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Prefiero los juegos de estrategia porque me gusta pensar."
+    },
+    {
+      "id": "4000-b1-videojuegos-013",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Mi hermano pasa horas jugando y no me deja la tele."
+    },
+    {
+      "id": "4000-b1-videojuegos-014",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Acabo de guardar la partida, así que puedo hacer una pausa."
+    },
+    {
+      "id": "4000-b1-videojuegos-015",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "¿Cuánto cuesta este juego? Me parece muy caro."
+    },
+    {
+      "id": "4000-b1-videojuegos-016",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Mañana sale el nuevo juego y quiero comprarlo el primer día."
+    },
+    {
+      "id": "4000-b1-videojuegos-017",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Nos turnamos para jugar porque solo hay un mando."
+    },
+    {
+      "id": "4000-b1-videojuegos-018",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Me encanta la historia de este juego, parece una película."
+    },
+    {
+      "id": "4000-b1-videojuegos-019",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Ayer me fui a dormir a las tres por culpa de este juego."
+    },
+    {
+      "id": "4000-b1-videojuegos-020",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Si tuviera más tiempo libre, jugaría todos los días."
+    },
+    {
+      "id": "4000-b1-conciertos-001",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "¿A qué hora empieza el concierto?"
+    },
+    {
+      "id": "4000-b1-conciertos-002",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Tengo dos entradas para el concierto de mañana."
+    },
+    {
+      "id": "4000-b1-conciertos-003",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Las entradas se agotaron en pocas horas."
+    },
+    {
+      "id": "4000-b1-conciertos-004",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "¿Dónde podemos comprar las entradas?"
+    },
+    {
+      "id": "4000-b1-conciertos-005",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Estábamos muy cerca del escenario."
+    },
+    {
+      "id": "4000-b1-conciertos-006",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "El cantante saludó al público con una sonrisa."
+    },
+    {
+      "id": "4000-b1-conciertos-007",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Todo el mundo cantaba sus canciones favoritas."
+    },
+    {
+      "id": "4000-b1-conciertos-008",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "No oía nada porque había demasiada gente gritando."
+    },
+    {
+      "id": "4000-b1-conciertos-009",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Si llueve, el concierto será en el pabellón."
+    },
+    {
+      "id": "4000-b1-conciertos-010",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "¿Quieres venir conmigo al concierto de esta noche?"
+    },
+    {
+      "id": "4000-b1-conciertos-011",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "El grupo tocó todas sus canciones antiguas."
+    },
+    {
+      "id": "4000-b1-conciertos-012",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Después del concierto, esperamos al cantante a la salida."
+    },
+    {
+      "id": "4000-b1-conciertos-013",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "El sonido era malísimo y no se entendía la letra."
+    },
+    {
+      "id": "4000-b1-conciertos-014",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Llegamos tarde y nos perdimos la primera canción."
+    },
+    {
+      "id": "4000-b1-conciertos-015",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Me gustaría ver a esa orquesta en directo algún día."
+    },
+    {
+      "id": "4000-b1-conciertos-016",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "¿Puedes guardarme un sitio cerca de la entrada?"
+    },
+    {
+      "id": "4000-b1-conciertos-017",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Creo que el concierto merecía más público."
+    },
+    {
+      "id": "4000-b1-conciertos-018",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "¡Qué concierto tan increíble!"
+    },
+    {
+      "id": "4000-b1-conciertos-019",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Mañana toca mi grupo favorito y no tengo entrada."
+    },
+    {
+      "id": "4000-b1-conciertos-020",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Aunque las entradas eran caras, el concierto mereció la pena."
+    },
+    {
+      "id": "4000-b1-fiestas-001",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "¿Quién se encarga de traer las bebidas para la fiesta?"
+    },
+    {
+      "id": "4000-b1-fiestas-002",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Si quieres, te ayudo a preparar la comida."
+    },
+    {
+      "id": "4000-b1-fiestas-003",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "No puedo ir a la fiesta porque tengo que trabajar."
+    },
+    {
+      "id": "4000-b1-fiestas-004",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "¿A qué hora empieza la fiesta de esta noche?"
+    },
+    {
+      "id": "4000-b1-fiestas-005",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Mis vecinos hacen una fiesta cada fin de semana y no me dejan dormir."
+    },
+    {
+      "id": "4000-b1-fiestas-006",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "¿Te apetece venir a mi casa a cenar con unos amigos?"
+    },
+    {
+      "id": "4000-b1-fiestas-007",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Cuando llegué, ya se habían ido casi todos."
+    },
+    {
+      "id": "4000-b1-fiestas-008",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Qué pena que no hayas podido venir a la fiesta."
+    },
+    {
+      "id": "4000-b1-fiestas-009",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Mañana celebramos el cumpleaños de mi madre en un restaurante."
+    },
+    {
+      "id": "4000-b1-fiestas-010",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Si llegas pronto, ayúdame a colgar las luces antes de que venga la gente."
+    },
+    {
+      "id": "4000-b1-fiestas-011",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Me lo pasé genial en la fiesta de ayer."
+    },
+    {
+      "id": "4000-b1-fiestas-012",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Hagamos una fiesta sorpresa para nuestro compañero."
+    },
+    {
+      "id": "4000-b1-fiestas-013",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "En mi ciudad, las fiestas del pueblo duran una semana entera."
+    },
+    {
+      "id": "4000-b1-fiestas-014",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "No conozco a nadie en esta fiesta."
+    },
+    {
+      "id": "4000-b1-fiestas-015",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "¡Feliz cumpleaños! Espero que cumplas muchos más."
+    },
+    {
+      "id": "4000-b1-fiestas-016",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "¿Hay que llevar algo de regalo o basta con ir?"
+    },
+    {
+      "id": "4000-b1-fiestas-017",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Fue una cena tranquila, pero nos reímos muchísimo."
+    },
+    {
+      "id": "4000-b1-fiestas-018",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Si hubiera sabido lo de la fiesta, habría venido antes."
+    },
+    {
+      "id": "4000-b1-fiestas-019",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Mañana hay fuegos artificiales en la plaza a medianoche."
+    },
+    {
+      "id": "4000-b1-fiestas-020",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Me da vergüenza bailar delante de tanta gente."
+    },
+    {
+      "id": "4000-b1-planes-001",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Este fin de semana voy a ver una serie con mis amigos."
+    },
+    {
+      "id": "4000-b1-planes-002",
+      "level": "B1",
+      "topic": "planes",
+      "target": "¿Qué planes tienes para esta noche?"
+    },
+    {
+      "id": "4000-b1-planes-003",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Si mañana hace buen tiempo, iremos a la playa."
+    },
+    {
+      "id": "4000-b1-planes-004",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Quiero ir a un parque de atracciones en las vacaciones."
+    },
+    {
+      "id": "4000-b1-planes-005",
+      "level": "B1",
+      "topic": "planes",
+      "target": "¿Te apetece que quedemos para tomar algo después del trabajo?"
+    },
+    {
+      "id": "4000-b1-planes-006",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Estamos pensando en hacer una escapada a la montaña."
+    },
+    {
+      "id": "4000-b1-planes-007",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Ya he comprado las entradas para el espectáculo del viernes."
+    },
+    {
+      "id": "4000-b1-planes-008",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Mañana podríamos jugar a un juego de mesa en casa."
+    },
+    {
+      "id": "4000-b1-planes-009",
+      "level": "B1",
+      "topic": "planes",
+      "target": "No sé qué hacer el domingo, ¿tienes alguna idea?"
+    },
+    {
+      "id": "4000-b1-planes-010",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Este verano quiero aprender a hacer surf."
+    },
+    {
+      "id": "4000-b1-planes-011",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Mis amigos y yo vamos a alquilar una casa rural para el puente."
+    },
+    {
+      "id": "4000-b1-planes-012",
+      "level": "B1",
+      "topic": "planes",
+      "target": "¿Y si en lugar de cenar fuera vemos una película en casa?"
+    },
+    {
+      "id": "4000-b1-planes-013",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Me gustaría ir a un concierto de rock el mes que viene."
+    },
+    {
+      "id": "4000-b1-planes-014",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Esta tarde no puedo salir porque tengo que estudiar."
+    },
+    {
+      "id": "4000-b1-planes-015",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Vamos a hacer una barbacoa en el jardín si no llueve."
+    },
+    {
+      "id": "4000-b1-planes-016",
+      "level": "B1",
+      "topic": "planes",
+      "target": "¿Os apetece ir de excursión el próximo fin de semana?"
+    },
+    {
+      "id": "4000-b1-planes-017",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Todavía no hemos decidido adónde vamos a ir de vacaciones."
+    },
+    {
+      "id": "4000-b1-planes-018",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Prefiero quedarme en casa leyendo que salir con tanta gente."
+    },
+    {
+      "id": "4000-b1-planes-019",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Mañana quedamos a las seis delante del teatro, ¿vale?"
+    },
+    {
+      "id": "4000-b1-planes-020",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Cuando termine los exámenes, me iré de viaje con mis primos."
+    },
+    {
+      "id": "4000-b2-cine-001",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Si hubiera sabido que el guion era tan flojo, no habría pagado la entrada."
+    },
+    {
+      "id": "4000-b2-cine-002",
+      "level": "B2",
+      "topic": "cine",
+      "target": "La banda sonora es tan buena que la escucho aunque no vea la película."
+    },
+    {
+      "id": "4000-b2-cine-003",
+      "level": "B2",
+      "topic": "cine",
+      "target": "¿No te parece que el montaje de esta película es demasiado confuso?"
+    },
+    {
+      "id": "4000-b2-cine-004",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Aunque la trama es predecible, la fotografía merece la pena por sí sola."
+    },
+    {
+      "id": "4000-b2-cine-005",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Me gustaría que rodaran una secuela, pero temo que arruine la original."
+    },
+    {
+      "id": "4000-b2-cine-006",
+      "level": "B2",
+      "topic": "cine",
+      "target": "La actriz borda el papel de una madre que lucha por salir adelante."
+    },
+    {
+      "id": "4000-b2-cine-007",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Tardé en entender el final, pero después de verla otra vez todo cobró sentido."
+    },
+    {
+      "id": "4000-b2-cine-008",
+      "level": "B2",
+      "topic": "cine",
+      "target": "El director consigue crear tensión sin recurrir a los típicos sustos fáciles."
+    },
+    {
+      "id": "4000-b2-cine-009",
+      "level": "B2",
+      "topic": "cine",
+      "target": "¿Podrías quitar los subtítulos? Me distraen y prefiero concentrarme en las imágenes."
+    },
+    {
+      "id": "4000-b2-cine-010",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Esa película se rodó con un presupuesto mínimo y acabó siendo un éxito de taquilla."
+    },
+    {
+      "id": "4000-b2-cine-011",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Lo que más me gusta de los clásicos en blanco y negro es su atmósfera."
+    },
+    {
+      "id": "4000-b2-cine-012",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Nos quedamos a ver los créditos porque había una escena extra al final."
+    },
+    {
+      "id": "4000-b2-cine-013",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Dicen que el libro es mejor, pero la adaptación me ha parecido muy fiel."
+    },
+    {
+      "id": "4000-b2-cine-014",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Esta noche toca elegir a ti; la última vez escogí yo y fue un desastre."
+    },
+    {
+      "id": "4000-b2-cine-015",
+      "level": "B2",
+      "topic": "cine",
+      "target": "El protagonista está tan bien caracterizado que parece una persona de carne y hueso."
+    },
+    {
+      "id": "4000-b2-cine-016",
+      "level": "B2",
+      "topic": "cine",
+      "target": "No soporto que la gente use el móvil durante la proyección."
+    },
+    {
+      "id": "4000-b2-cine-017",
+      "level": "B2",
+      "topic": "cine",
+      "target": "El festival de cine premió a una directora novel por su ópera prima."
+    },
+    {
+      "id": "4000-b2-cine-018",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Los efectos especiales son impresionantes, pero la historia no está a la altura."
+    },
+    {
+      "id": "4000-b2-cine-019",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Ojalá estrenen pronto esa película en versión original en algún cine de mi barrio."
+    },
+    {
+      "id": "4000-b2-cine-020",
+      "level": "B2",
+      "topic": "cine",
+      "target": "No entiendo por qué tanta gente alaba esa película; a mí me pareció lenta y sin ningún interés."
+    },
+    {
+      "id": "4000-b2-videojuegos-001",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Si hubiera sabido que el jefe final era tan difícil, habría subido de nivel antes."
+    },
+    {
+      "id": "4000-b2-videojuegos-002",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "¿Puedes bajar el volumen? Los vecinos se quejan cuando juegas de noche."
+    },
+    {
+      "id": "4000-b2-videojuegos-003",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Este juego tiene una historia tan absorbente que se me pasan las horas sin darme cuenta."
+    },
+    {
+      "id": "4000-b2-videojuegos-004",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Me parece abusivo que cobren tanto por contenido que antes venía incluido."
+    },
+    {
+      "id": "4000-b2-videojuegos-005",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "¿Te apetece que juguemos en cooperativo este fin de semana?"
+    },
+    {
+      "id": "4000-b2-videojuegos-006",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Se me ha colgado el juego justo antes de guardar la partida. ¡Qué rabia!"
+    },
+    {
+      "id": "4000-b2-videojuegos-007",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Los gráficos no son gran cosa, pero la jugabilidad es tan buena que no importa."
+    },
+    {
+      "id": "4000-b2-videojuegos-008",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Llevo una semana intentando superar esta fase y no consigo pasarla."
+    },
+    {
+      "id": "4000-b2-videojuegos-009",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Mis padres no entienden que jugar en línea con mis amigos también es una forma de socializar."
+    },
+    {
+      "id": "4000-b2-videojuegos-010",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Aunque prefiero las consolas, reconozco que un ordenador potente ofrece mucha más libertad."
+    },
+    {
+      "id": "4000-b2-videojuegos-011",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Necesito que me eches una mano con este puzle; llevo una hora atascado."
+    },
+    {
+      "id": "4000-b2-videojuegos-012",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Cuando salga la secuela, me la compraré el primer día aunque me cueste una fortuna."
+    },
+    {
+      "id": "4000-b2-videojuegos-013",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Deberías practicar más con el mando antes de apuntarte al torneo."
+    },
+    {
+      "id": "4000-b2-videojuegos-014",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Este juego me ha decepcionado: prometían un mundo abierto y es todo muy lineal."
+    },
+    {
+      "id": "4000-b2-videojuegos-015",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Si no te importa, me turno contigo: yo juego una partida y luego te paso el mando."
+    },
+    {
+      "id": "4000-b2-videojuegos-016",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Lo mejor de este juego es que cada decisión que tomas cambia el desenlace de la historia."
+    },
+    {
+      "id": "4000-b2-videojuegos-017",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Me he gastado todos mis ahorros en una tarjeta gráfica y ahora no tengo ni para salir."
+    },
+    {
+      "id": "4000-b2-videojuegos-018",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Dicen que los videojuegos fomentan la violencia, pero no hay pruebas concluyentes que lo demuestren."
+    },
+    {
+      "id": "4000-b2-videojuegos-019",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "¿Has probado ya el modo difícil? Dicen que es casi imposible sin un buen equipo."
+    },
+    {
+      "id": "4000-b2-videojuegos-020",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "No me gusta que el juego te obligue a pagar si quieres avanzar más rápido."
+    },
+    {
+      "id": "4000-b2-deportes-001",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Si el árbitro no hubiera pitado ese penalti, habríamos perdido el partido."
+    },
+    {
+      "id": "4000-b2-deportes-002",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "¿Crees que el entrenador debería cambiar la alineación antes del próximo partido?"
+    },
+    {
+      "id": "4000-b2-deportes-003",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Aunque íbamos perdiendo, el equipo no dejó de presionar hasta el final."
+    },
+    {
+      "id": "4000-b2-deportes-004",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Me parece injusto que los deportistas cobren tanto mientras los médicos ganan tan poco."
+    },
+    {
+      "id": "4000-b2-deportes-005",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Propongo que quedemos para ver la final en casa de Luis, así nos ahorramos el bar."
+    },
+    {
+      "id": "4000-b2-deportes-006",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "¡No me puedo creer que hayan marcado en el último minuto!"
+    },
+    {
+      "id": "4000-b2-deportes-007",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Llevo una semana sin entrenar por culpa de una lesión en la rodilla."
+    },
+    {
+      "id": "4000-b2-deportes-008",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Si quieres mejorar tu resistencia, tendrás que correr más despacio pero durante más tiempo."
+    },
+    {
+      "id": "4000-b2-deportes-009",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "El estadio estaba tan lleno que no encontramos sitio ni de pie."
+    },
+    {
+      "id": "4000-b2-deportes-010",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "¿Podrías explicarme cómo funciona la regla del fuera de juego?"
+    },
+    {
+      "id": "4000-b2-deportes-011",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Se quejó de que el campo estaba en mal estado y de que el árbitro llegó tarde."
+    },
+    {
+      "id": "4000-b2-deportes-012",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Ojalá pudiéramos permitirnos un abono para ver a nuestro equipo todas las jornadas."
+    },
+    {
+      "id": "4000-b2-deportes-013",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "La ciclista se escapó en la subida final y nadie consiguió alcanzarla."
+    },
+    {
+      "id": "4000-b2-deportes-014",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Depende de cómo se recupere el portero, pero creo que jugará el domingo."
+    },
+    {
+      "id": "4000-b2-deportes-015",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Nunca he entendido por qué tanta gente se emociona con un deporte que no practica."
+    },
+    {
+      "id": "4000-b2-deportes-016",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Este año el club ha fichado a dos defensas y ha vendido a su máximo goleador."
+    },
+    {
+      "id": "4000-b2-deportes-017",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Me inscribí en la maratón sin imaginar lo duro que sería prepararla."
+    },
+    {
+      "id": "4000-b2-deportes-018",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Tras el pitido final, los aficionados invadieron el campo para celebrar el ascenso."
+    },
+    {
+      "id": "4000-b2-deportes-019",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Prefiero un deporte de equipo porque me motiva más no fallarles a los demás."
+    },
+    {
+      "id": "4000-b2-deportes-020",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Aunque no soy muy aficionado al boxeo, el combate de anoche me tuvo pegado a la pantalla hasta el último asalto."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-001",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Si hubiera sabido que estaba agotada la función, habría comprado las entradas con antelación."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-002",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "¿Podría decirme dónde está el guardarropa? Querría dejar el abrigo antes de que empiece la función."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-003",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "El telón se levantó y el público contuvo la respiración."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-004",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Los actores improvisaron durante diez minutos porque se había averiado el sistema de sonido."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-005",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Me parece que la puesta en escena es demasiado recargada para una obra tan íntima."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-006",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Tengo que ensayar mi papel otra vez; todavía se me olvidan algunas frases del segundo acto."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-007",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "¡Qué lástima que el estreno se haya aplazado hasta el mes que viene!"
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-008",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Nos sentaron tan lejos del escenario que apenas distinguíamos las caras de los actores."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-009",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "¿Y si nos animamos y nos apuntamos a un curso de teatro este otoño?"
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-010",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "El monólogo final me pareció conmovedor, aunque un poco largo."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-011",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Se ruega a los espectadores que apaguen los teléfonos móviles antes de que comience el espectáculo."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-012",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "La compañía lleva años de gira, y nunca ha actuado en un teatro tan antiguo."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-013",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Aunque el vestuario era espectacular, la trama me dejó bastante frío."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-014",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "¿Sabes si hay descuento para estudiantes en las entradas de la ópera?"
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-015",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "El mago pidió un voluntario del público y nadie se atrevió a subir al escenario."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-016",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Cuando terminó la función, el público se puso en pie y aplaudió durante varios minutos."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-017",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Me encantaría que programaran más teatro experimental en el centro de la ciudad."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-018",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "La actriz principal se lesionó el tobillo, así que la suplente tuvo que asumir el papel de un día para otro."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-019",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "No me digas que te has dormido en medio de la obra; el protagonista no paraba de gritar."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-020",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Ojalá consigamos entradas para el musical, porque dicen que se agotan en cuestión de horas."
+    },
+    {
+      "id": "4000-b2-festivales-001",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Si hubiera sabido que el cartel era tan bueno, habría comprado el abono completo."
+    },
+    {
+      "id": "4000-b2-festivales-002",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "¿Sabes a qué hora toca el grupo principal en el escenario grande?"
+    },
+    {
+      "id": "4000-b2-festivales-003",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Aunque llovía a cántaros, nadie se movió de delante del escenario."
+    },
+    {
+      "id": "4000-b2-festivales-004",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Las colas para entrar al recinto eran interminables, así que llegamos tarde al primer concierto."
+    },
+    {
+      "id": "4000-b2-festivales-005",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Me parece excesivo que cobren tanto por una botella de agua en el festival."
+    },
+    {
+      "id": "4000-b2-festivales-006",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Nos quedaremos en un camping cerca del recinto para no gastar tanto en alojamiento."
+    },
+    {
+      "id": "4000-b2-festivales-007",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "¿Podrías guardarme un sitio cerca del escenario mientras voy a por algo de beber?"
+    },
+    {
+      "id": "4000-b2-festivales-008",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Lo mejor del festival fue descubrir grupos que no conocía de nada."
+    },
+    {
+      "id": "4000-b2-festivales-009",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Se canceló la actuación de esta noche por motivos de seguridad."
+    },
+    {
+      "id": "4000-b2-festivales-010",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Tendríamos que haber traído tapones para los oídos, porque el volumen era ensordecedor."
+    },
+    {
+      "id": "4000-b2-festivales-011",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Cada año el festival de cine trae a directores noveles que merecen mucha más atención."
+    },
+    {
+      "id": "4000-b2-festivales-012",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Si quieres ver a tu cantante favorito de cerca, tendrás que llegar muy temprano."
+    },
+    {
+      "id": "4000-b2-festivales-013",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Los voluntarios se encargan de que todo funcione sin problemas durante los tres días."
+    },
+    {
+      "id": "4000-b2-festivales-014",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Nunca había visto a tanta gente cantando a la vez la misma canción."
+    },
+    {
+      "id": "4000-b2-festivales-015",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "¿Os apetece que alquilemos una furgoneta y vayamos todos juntos al festival?"
+    },
+    {
+      "id": "4000-b2-festivales-016",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "El desfile de apertura fue espectacular, con carrozas enormes y disfraces muy elaborados."
+    },
+    {
+      "id": "4000-b2-festivales-017",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Me da pena que se acabe el festival; ya estoy pensando en el del año que viene."
+    },
+    {
+      "id": "4000-b2-festivales-018",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "No me quejo del precio de la entrada, pero la organización fue un desastre."
+    },
+    {
+      "id": "4000-b2-festivales-019",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Aprovechemos que hay menos gente por la tarde para recorrer los puestos de artesanía."
+    },
+    {
+      "id": "4000-b2-festivales-020",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Aunque no soy aficionado al teatro, el festival de teatro callejero me conquistó por completo."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-001",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "El guion se pierde en el segundo acto, pero la fotografía compensa con creces ese desliz."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-002",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Esperaba mucho más de una película con un reparto tan sólido."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-003",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "El ritmo es tan lento que, a mitad de metraje, uno ya ha perdido el interés."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-004",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "La banda sonora subraya cada emoción hasta resultar casi empalagosa."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-005",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Es una ópera prima ambiciosa que, pese a sus tropiezos, merece ser vista."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-006",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "La actriz carga con la película a hombros, aunque el guion no le da mucho con lo que trabajar."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-007",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "¿No te parece que el final es demasiado ambiguo para ser realmente satisfactorio?"
+    },
+    {
+      "id": "4000-c1-critica_de_cine-008",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Lo mejor de la película es su atmósfera opresiva, que te envuelve desde la primera escena."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-009",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Por mucho que lo defiendan, la secuela no aporta nada nuevo a la historia original."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-010",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "La dirección es impecable, pero le falta alma; parece un ejercicio de estilo."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-011",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Salí de la sala sin saber si me había encantado o si la odiaba."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-012",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "El montaje paralelo de las dos tramas genera una tensión que el desenlace no logra resolver."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-013",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Si no fuera por el villano, tan carismático, la película habría pasado totalmente desapercibida."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-014",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Más que una película de terror, es un drama familiar disfrazado de género."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-015",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Los diálogos suenan tan artificiales que cuesta creerse a los personajes."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-016",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Te recomiendo que la veas en versión original, porque el doblaje le resta mucha fuerza."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-017",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Es de esas películas que ganan con el tiempo y que solo entiendes en un segundo visionado."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-018",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "El director juega con el espectador, pero termina cayendo en los mismos clichés que pretendía criticar."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-019",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Me parece una obra maestra del cine contemplativo, aunque entiendo que a muchos les resulte soporífera."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-020",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Lo que más me chirría es que el guion pretenda ser profundo cuando, en realidad, no tiene nada que decir."
+    },
+    {
+      "id": "4000-c1-musica-001",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Aunque no soy aficionado al jazz, esa improvisación de saxofón me puso la piel de gallina."
+    },
+    {
+      "id": "4000-c1-musica-002",
+      "level": "C1",
+      "topic": "musica",
+      "target": "¿Podrías bajar un poco el volumen? Apenas puedo concentrarme con ese bajo retumbando en la pared."
+    },
+    {
+      "id": "4000-c1-musica-003",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Si hubiera sabido que tocaban esta noche, habría comprado las entradas con antelación."
+    },
+    {
+      "id": "4000-c1-musica-004",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Su último disco es más experimental, pero a mí me parece que pierde fuerza en la segunda mitad."
+    },
+    {
+      "id": "4000-c1-musica-005",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Esa orquesta interpreta la sinfonía con una precisión que raya en lo obsesivo."
+    },
+    {
+      "id": "4000-c1-musica-006",
+      "level": "C1",
+      "topic": "musica",
+      "target": "¿Te acuerdas de aquella canción que sonaba en todas partes el verano pasado? Ahora no la soporto."
+    },
+    {
+      "id": "4000-c1-musica-007",
+      "level": "C1",
+      "topic": "musica",
+      "target": "El cantante se dejó la voz en el último tema y el público acabó puesto en pie."
+    },
+    {
+      "id": "4000-c1-musica-008",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Me da igual el género; lo que busco es una letra que diga algo de verdad."
+    },
+    {
+      "id": "4000-c1-musica-009",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Llevo semanas intentando sacar de oído ese solo de guitarra, pero se me resiste."
+    },
+    {
+      "id": "4000-c1-musica-010",
+      "level": "C1",
+      "topic": "musica",
+      "target": "No me parece justo que los artistas cobren tan poco cuando su música suena en todas las plataformas."
+    },
+    {
+      "id": "4000-c1-musica-011",
+      "level": "C1",
+      "topic": "musica",
+      "target": "El director de orquesta marcó el compás con una energía contagiosa."
+    },
+    {
+      "id": "4000-c1-musica-012",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Cuando oigo ese tango, me transporto de golpe a casa de mis abuelos."
+    },
+    {
+      "id": "4000-c1-musica-013",
+      "level": "C1",
+      "topic": "musica",
+      "target": "¿Y si montamos un grupo? Yo pondría la batería, aunque llevo años sin tocar."
+    },
+    {
+      "id": "4000-c1-musica-014",
+      "level": "C1",
+      "topic": "musica",
+      "target": "La acústica de esta sala es tan buena que se oye hasta el más leve susurro del violonchelo."
+    },
+    {
+      "id": "4000-c1-musica-015",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Lo que más me gusta de su música es que nunca sigue la fórmula de moda."
+    },
+    {
+      "id": "4000-c1-musica-016",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Perdona, ¿sabes si venden vinilos de segunda mano en esta tienda?"
+    },
+    {
+      "id": "4000-c1-musica-017",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Me quedé sin palabras cuando el coro entró en el último movimiento."
+    },
+    {
+      "id": "4000-c1-musica-018",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Por mucho que lo escuche, no logro entender por qué ese grupo tiene tanto éxito."
+    },
+    {
+      "id": "4000-c1-musica-019",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Esta noche el cuarteto tocará una pieza inédita que compuso expresamente para la ocasión."
+    },
+    {
+      "id": "4000-c1-musica-020",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Cada vez que lo pongo en la lista de reproducción, alguien me pide que lo quite."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-001",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "El estreno se aplazó porque el protagonista cayó enfermo a última hora."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-002",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "¿Sabes si quedan entradas para la función del viernes por la noche?"
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-003",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Cuando se apagaron las luces, el público contuvo la respiración."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-004",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Me parece que la puesta en escena eclipsa un texto bastante flojo."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-005",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Si hubiera sabido que era un monólogo de dos horas, no habría comprado la entrada."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-006",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "La actriz estuvo sublime, y eso que sustituía a la titular sin apenas ensayar."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-007",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Nos tocó una butaca con visibilidad reducida y nos perdimos media escena."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-008",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "El director optó por un decorado minimalista para que todo recayera en los actores."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-009",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "¡Qué lástima que no se pueda aplaudir a mitad de una pieza!"
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-010",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Los cómicos improvisaron durante veinte minutos y el teatro entero se vino abajo de la risa."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-011",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "¿Podría indicarme dónde está el guardarropa, por favor?"
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-012",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "El apuntador tuvo que intervenir porque el actor se quedó en blanco."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-013",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Tras el último acto, el público se puso en pie y la ovación no cesaba."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-014",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Esta compañía lleva años apostando por textos de autores noveles, y se nota."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-015",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "No me gustó el musical; las canciones eran pegadizas, pero el argumento no se sostenía."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-016",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Habría preferido que el telón no bajara tan pronto, porque la escena final merecía más tiempo."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-017",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Aquí tiene mi entrada; ¿me puede decir por dónde se accede al patio de butacas?"
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-018",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "El circo ha vuelto a la ciudad con un espectáculo que mezcla acrobacia y teatro."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-019",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Ojalá la versión de esta noche mantenga la intensidad del ensayo general."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-020",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Se quejaron de que los actores murmuraban y desde el gallinero no se entendía nada."
+    },
+    {
+      "id": "4000-c1-industria_cultural-001",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Las plataformas de streaming han alterado por completo el modo en que se financian las series."
+    },
+    {
+      "id": "4000-c1-industria_cultural-002",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "¿Crees que las subvenciones públicas garantizan la diversidad cultural o la limitan?"
+    },
+    {
+      "id": "4000-c1-industria_cultural-003",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Los pequeños sellos discográficos sobreviven a duras penas frente a los grandes conglomerados."
+    },
+    {
+      "id": "4000-c1-industria_cultural-004",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Los guionistas llevan meses en huelga reclamando una remuneración más justa."
+    },
+    {
+      "id": "4000-c1-industria_cultural-005",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Esa productora apuesta siempre por proyectos arriesgados, aunque no sean rentables."
+    },
+    {
+      "id": "4000-c1-industria_cultural-006",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "La piratería sigue mermando los ingresos de los autores, por mucho que se endurezcan las leyes."
+    },
+    {
+      "id": "4000-c1-industria_cultural-007",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Me temo que el estreno se aplazará, dado que aún no han cerrado la distribución."
+    },
+    {
+      "id": "4000-c1-industria_cultural-008",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Esa editorial rechazó mi manuscrito, pero me animó a presentarle el siguiente."
+    },
+    {
+      "id": "4000-c1-industria_cultural-009",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Si los museos dependieran solo de las entradas, no podrían conservar sus fondos."
+    },
+    {
+      "id": "4000-c1-industria_cultural-010",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "El mercado del arte se ha vuelto cada vez más especulativo en la última década."
+    },
+    {
+      "id": "4000-c1-industria_cultural-011",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Ojalá los festivales apostaran más por artistas emergentes en lugar de repetir los mismos nombres."
+    },
+    {
+      "id": "4000-c1-industria_cultural-012",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "El rodaje se prolongó más de lo previsto y el presupuesto se disparó."
+    },
+    {
+      "id": "4000-c1-industria_cultural-013",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Los algoritmos de recomendación tienden a encerrarnos en los mismos gustos."
+    },
+    {
+      "id": "4000-c1-industria_cultural-014",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "¿Podría explicarme cómo se reparten los derechos de autor en una coproducción?"
+    },
+    {
+      "id": "4000-c1-industria_cultural-015",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Esa librería independiente resiste gracias a una clientela fiel y a los eventos que organiza."
+    },
+    {
+      "id": "4000-c1-industria_cultural-016",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "No me parece justo que los actores secundarios apenas cobren por las reposiciones."
+    },
+    {
+      "id": "4000-c1-industria_cultural-017",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Aquel sello independiente lanzó a media docena de grupos antes de que las multinacionales se fijaran en ellos."
+    },
+    {
+      "id": "4000-c1-industria_cultural-018",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Cuando se estrenó, la crítica la despreció, pero con el tiempo se convirtió en una película de culto."
+    },
+    {
+      "id": "4000-c1-industria_cultural-019",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Las adaptaciones de novelas se han convertido en una fórmula segura para llenar las salas."
+    },
+    {
+      "id": "4000-c1-industria_cultural-020",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Más que una crisis de creatividad, lo que veo es un sector que, por aversión al riesgo, apuesta una y otra vez por secuelas."
+    },
+    {
+      "id": "4000-c1-deportes-001",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Por más que el árbitro revisó la jugada en el vídeo, la polémica sobre si fue falta no se apagó en toda la semana."
+    },
+    {
+      "id": "4000-c1-deportes-002",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Aunque iban perdiendo, remontaron en el último cuarto y se llevaron el partido."
+    },
+    {
+      "id": "4000-c1-deportes-003",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "¿Crees que el entrenador debería haber cambiado la estrategia en el descanso?"
+    },
+    {
+      "id": "4000-c1-deportes-004",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Llevo meses preparando la maratón y todavía no me siento en forma."
+    },
+    {
+      "id": "4000-c1-deportes-005",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Esa tenista tiene una resistencia mental que le permite ganar los partidos más igualados."
+    },
+    {
+      "id": "4000-c1-deportes-006",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "No me parece justo que los clubes más ricos se queden siempre con los mejores jóvenes."
+    },
+    {
+      "id": "4000-c1-deportes-007",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Se rompió el ligamento cruzado y tendrá que pasar casi un año de rehabilitación."
+    },
+    {
+      "id": "4000-c1-deportes-008",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "El estadio estaba tan lleno que apenas se podía respirar en la grada."
+    },
+    {
+      "id": "4000-c1-deportes-009",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Si hubiera sabido que el partido se alargaría tanto, habría traído una bufanda más gruesa."
+    },
+    {
+      "id": "4000-c1-deportes-010",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "¿No te parece que el calendario es demasiado exigente y que los jugadores acaban agotados antes de que termine la temporada?"
+    },
+    {
+      "id": "4000-c1-deportes-011",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Ese portero salvó el partido con una parada espectacular en el último minuto."
+    },
+    {
+      "id": "4000-c1-deportes-012",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Lamento decirte que la federación ha sancionado al club por incumplir el reglamento."
+    },
+    {
+      "id": "4000-c1-deportes-013",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Cuando era joven soñaba con competir en unos Juegos Olímpicos, pero una lesión truncó mi carrera."
+    },
+    {
+      "id": "4000-c1-deportes-014",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "¡Qué remontada! No me lo puedo creer, estaban perdidos y han acabado levantando la copa."
+    },
+    {
+      "id": "4000-c1-deportes-015",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Me da igual que no sea el favorito; en una final cualquier cosa puede pasar y yo apuesto por él."
+    },
+    {
+      "id": "4000-c1-deportes-016",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Me parece una vergüenza que cobren tanto por las entradas y que el espectáculo sea tan mediocre."
+    },
+    {
+      "id": "4000-c1-deportes-017",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "El ciclista tiró del pelotón durante kilómetros y se quedó sin fuerzas en la subida final."
+    },
+    {
+      "id": "4000-c1-deportes-018",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Lo que más admiro de ella es que nunca se rinde, por muy adversas que sean las circunstancias."
+    },
+    {
+      "id": "4000-c1-deportes-019",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Por mucho que lo intentaron, los visitantes no lograron romper la defensa y acabaron cediendo en los minutos finales."
+    },
+    {
+      "id": "4000-c1-deportes-020",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Dudo que el club renueve al entrenador si el equipo no se clasifica para las competiciones europeas."
+    }
+  ]
+}

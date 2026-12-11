@@ -2,4 +2,12 @@
 <resources>
     <string name="pack_travel_name">Voyages</string>
     <string name="pack_travel_description">Des phrases pour chaque étape du voyage : transports, hébergement, visites, imprévus et réclamations.</string>
+    <string name="pack_business_name">Affaires</string>
+    <string name="pack_business_description">Des phrases pour le travail : bureau, réunions, entretiens, clients et négociations.</string>
+    <string name="pack_communication_name">Communication</string>
+    <string name="pack_communication_description">Des phrases pour échanger avec les autres : salutations, messages, invitations, opinions et malentendus.</string>
+    <string name="pack_entertainment_name">Divertissement</string>
+    <string name="pack_entertainment_description">Des phrases pour votre temps libre : cinéma, musique, sport, jeux vidéo et fêtes.</string>
+    <string name="pack_food_name">Gastronomie</string>
+    <string name="pack_food_description">Phrases pour manger et cuisiner : restaurants, bars, marchés, recettes et allergies.</string>
 </resources>

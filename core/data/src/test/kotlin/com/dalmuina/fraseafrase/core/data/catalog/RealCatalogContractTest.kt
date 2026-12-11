@@ -266,10 +266,17 @@ internal class RealCatalogContractTest {
     }
 
     // Scenario: El registro de publicación contiene el paquete Viajes (spec: phrase-catalog)
+    // Scenario: El registro de publicación contiene los cinco paquetes en orden (spec: phrase-catalog)
     @Test
-    fun `given the release registry when reading it then it only has the travel pack`() {
+    fun `given the release registry when reading it then it has the published packs in order`() {
         tree.packs.map { Triple(it.id, it.blocks, it.productId) } shouldBe
-            listOf(Triple("travel", listOf("1000"), "pack_travel"))
+            listOf(
+                Triple("travel", listOf("1000"), "pack_travel"),
+                Triple("business", listOf("2000"), "pack_business"),
+                Triple("communication", listOf("3000"), "pack_communication"),
+                Triple("entertainment", listOf("4000"), "pack_entertainment"),
+                Triple("food", listOf("5000"), "pack_food"),
+            )
     }
 
     // Scenario: El registro empaquetado cumple el contrato (spec: phrase-catalog)

@@ -1,0 +1,3006 @@
+{
+  "schemaVersion": 1,
+  "targetLocale": "en-GB",
+  "phrases": [
+    {
+      "id": "3000-a1-saludos-001",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Hello!"
+    },
+    {
+      "id": "3000-a1-saludos-002",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Good afternoon, Mrs López."
+    },
+    {
+      "id": "3000-a1-saludos-003",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "How are you?"
+    },
+    {
+      "id": "3000-a1-saludos-004",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Good night."
+    },
+    {
+      "id": "3000-a1-saludos-005",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Good morning, everyone."
+    },
+    {
+      "id": "3000-a1-saludos-006",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "See you on Monday!"
+    },
+    {
+      "id": "3000-a1-saludos-007",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "How is your mother?"
+    },
+    {
+      "id": "3000-a1-saludos-008",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "See you tomorrow!"
+    },
+    {
+      "id": "3000-a1-saludos-009",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "My name is Ana."
+    },
+    {
+      "id": "3000-a1-saludos-010",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "And you, how are you?"
+    },
+    {
+      "id": "3000-a1-saludos-011",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "I'm Pedro, and you?"
+    },
+    {
+      "id": "3000-a1-saludos-012",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Good morning, sir."
+    },
+    {
+      "id": "3000-a1-saludos-013",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Welcome to my home."
+    },
+    {
+      "id": "3000-a1-saludos-014",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Have a good weekend!"
+    },
+    {
+      "id": "3000-a1-saludos-015",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Thank you, same to you."
+    },
+    {
+      "id": "3000-a1-saludos-016",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Say hello to your family."
+    },
+    {
+      "id": "3000-a1-saludos-017",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "I'm glad to see you."
+    },
+    {
+      "id": "3000-a1-saludos-018",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Have a nice day!"
+    },
+    {
+      "id": "3000-a1-saludos-019",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "I haven't seen you for ages!"
+    },
+    {
+      "id": "3000-a1-saludos-020",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "See you soon."
+    },
+    {
+      "id": "3000-a1-presentaciones-001",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "My surname is García."
+    },
+    {
+      "id": "3000-a1-presentaciones-002",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "These are my parents."
+    },
+    {
+      "id": "3000-a1-presentaciones-003",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "I am from Spain."
+    },
+    {
+      "id": "3000-a1-presentaciones-004",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Where are you from?"
+    },
+    {
+      "id": "3000-a1-presentaciones-005",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "This is my house."
+    },
+    {
+      "id": "3000-a1-presentaciones-006",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "How old are you?"
+    },
+    {
+      "id": "3000-a1-presentaciones-007",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "I live in Madrid."
+    },
+    {
+      "id": "3000-a1-presentaciones-008",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Where do you live?"
+    },
+    {
+      "id": "3000-a1-presentaciones-009",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "This is my friend Pablo."
+    },
+    {
+      "id": "3000-a1-presentaciones-010",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "She is my sister."
+    },
+    {
+      "id": "3000-a1-presentaciones-011",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "I am a teacher."
+    },
+    {
+      "id": "3000-a1-presentaciones-012",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "What do you do?"
+    },
+    {
+      "id": "3000-a1-presentaciones-013",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "I speak a little English."
+    },
+    {
+      "id": "3000-a1-presentaciones-014",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Pleased to meet you, Mrs López."
+    },
+    {
+      "id": "3000-a1-presentaciones-015",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "What is your name, please?"
+    },
+    {
+      "id": "3000-a1-presentaciones-016",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "I have a little daughter."
+    },
+    {
+      "id": "3000-a1-presentaciones-017",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "My family is small."
+    },
+    {
+      "id": "3000-a1-presentaciones-018",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "I study Spanish."
+    },
+    {
+      "id": "3000-a1-presentaciones-019",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "And you?"
+    },
+    {
+      "id": "3000-a1-presentaciones-020",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "See you later, it's been a pleasure."
+    },
+    {
+      "id": "3000-a1-telefono-001",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Do you have my number?"
+    },
+    {
+      "id": "3000-a1-telefono-002",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Who is speaking?"
+    },
+    {
+      "id": "3000-a1-telefono-003",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "It's Ana."
+    },
+    {
+      "id": "3000-a1-telefono-004",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Can I speak to Pedro?"
+    },
+    {
+      "id": "3000-a1-telefono-005",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Is your brother at home?"
+    },
+    {
+      "id": "3000-a1-telefono-006",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "My phone is new."
+    },
+    {
+      "id": "3000-a1-telefono-007",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Can you speak louder?"
+    },
+    {
+      "id": "3000-a1-telefono-008",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Wait, don't hang up."
+    },
+    {
+      "id": "3000-a1-telefono-009",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Where is my phone?"
+    },
+    {
+      "id": "3000-a1-telefono-010",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Nobody is answering."
+    },
+    {
+      "id": "3000-a1-telefono-011",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "My mobile has no signal."
+    },
+    {
+      "id": "3000-a1-telefono-012",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Call your mum, please."
+    },
+    {
+      "id": "3000-a1-telefono-013",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "I can't hear anything."
+    },
+    {
+      "id": "3000-a1-telefono-014",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "I have to charge my mobile."
+    },
+    {
+      "id": "3000-a1-telefono-015",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "It's a call from my dad."
+    },
+    {
+      "id": "3000-a1-telefono-016",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "My number is six, two, four."
+    },
+    {
+      "id": "3000-a1-telefono-017",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "My mum calls me every day."
+    },
+    {
+      "id": "3000-a1-telefono-018",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "I'm leaving a voicemail."
+    },
+    {
+      "id": "3000-a1-telefono-019",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Goodbye, see you later."
+    },
+    {
+      "id": "3000-a1-telefono-020",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "My new phone is very nice."
+    },
+    {
+      "id": "3000-a1-mensajes-001",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "I'll message you later."
+    },
+    {
+      "id": "3000-a1-mensajes-002",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Did you get my message?"
+    },
+    {
+      "id": "3000-a1-mensajes-003",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Send me your address."
+    },
+    {
+      "id": "3000-a1-mensajes-004",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "I have a new message."
+    },
+    {
+      "id": "3000-a1-mensajes-005",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Can you read this message?"
+    },
+    {
+      "id": "3000-a1-mensajes-006",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Thanks for your message."
+    },
+    {
+      "id": "3000-a1-mensajes-007",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "I don't understand this message."
+    },
+    {
+      "id": "3000-a1-mensajes-008",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Write your name for me, please."
+    },
+    {
+      "id": "3000-a1-mensajes-009",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "She writes to me every day."
+    },
+    {
+      "id": "3000-a1-mensajes-010",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Where is my message?"
+    },
+    {
+      "id": "3000-a1-mensajes-011",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "I want to send a photo."
+    },
+    {
+      "id": "3000-a1-mensajes-012",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Please reply."
+    },
+    {
+      "id": "3000-a1-mensajes-013",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "My mum writes to me a lot."
+    },
+    {
+      "id": "3000-a1-mensajes-014",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "What a lovely message!"
+    },
+    {
+      "id": "3000-a1-mensajes-015",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "I'm writing a short message."
+    },
+    {
+      "id": "3000-a1-mensajes-016",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Do you have my email?"
+    },
+    {
+      "id": "3000-a1-mensajes-017",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "My brother isn't replying."
+    },
+    {
+      "id": "3000-a1-mensajes-018",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "I'm reading your message now."
+    },
+    {
+      "id": "3000-a1-mensajes-019",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Send me a message tomorrow."
+    },
+    {
+      "id": "3000-a1-mensajes-020",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Who is writing to me?"
+    },
+    {
+      "id": "3000-a1-cortesia-001",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Please."
+    },
+    {
+      "id": "3000-a1-cortesia-002",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Thank you."
+    },
+    {
+      "id": "3000-a1-cortesia-003",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "You're welcome."
+    },
+    {
+      "id": "3000-a1-cortesia-004",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Sorry."
+    },
+    {
+      "id": "3000-a1-cortesia-005",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "That's very kind of you."
+    },
+    {
+      "id": "3000-a1-cortesia-006",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Hello! How are you?"
+    },
+    {
+      "id": "3000-a1-cortesia-007",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "I'm fine, thank you."
+    },
+    {
+      "id": "3000-a1-cortesia-008",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Goodbye!"
+    },
+    {
+      "id": "3000-a1-cortesia-009",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "See you later!"
+    },
+    {
+      "id": "3000-a1-cortesia-010",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Excuse me."
+    },
+    {
+      "id": "3000-a1-cortesia-011",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "I'm very sorry."
+    },
+    {
+      "id": "3000-a1-cortesia-012",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Shall I open the door for you?"
+    },
+    {
+      "id": "3000-a1-cortesia-013",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Thank you very much for your help."
+    },
+    {
+      "id": "3000-a1-cortesia-014",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "May I come in?"
+    },
+    {
+      "id": "3000-a1-cortesia-015",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Please take a seat."
+    },
+    {
+      "id": "3000-a1-cortesia-016",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Happy birthday!"
+    },
+    {
+      "id": "3000-a1-cortesia-017",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Have a good trip!"
+    },
+    {
+      "id": "3000-a1-cortesia-018",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Enjoy your meal!"
+    },
+    {
+      "id": "3000-a1-cortesia-019",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "After you."
+    },
+    {
+      "id": "3000-a1-cortesia-020",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Excuse me, where is the toilet?"
+    },
+    {
+      "id": "3000-a2-telefono-001",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Hello? Who is this?"
+    },
+    {
+      "id": "3000-a2-telefono-002",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "I can't talk now, I'll call you later."
+    },
+    {
+      "id": "3000-a2-telefono-003",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Can you repeat that, please? I can't hear you well."
+    },
+    {
+      "id": "3000-a2-telefono-004",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "There's poor signal here."
+    },
+    {
+      "id": "3000-a2-telefono-005",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Could I speak to Mrs López, please?"
+    },
+    {
+      "id": "3000-a2-telefono-006",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Can you hear me? The line is terrible."
+    },
+    {
+      "id": "3000-a2-telefono-007",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "The line is engaged. I'll call back later."
+    },
+    {
+      "id": "3000-a2-telefono-008",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Can you give me your phone number?"
+    },
+    {
+      "id": "3000-a2-telefono-009",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "My mobile has no battery."
+    },
+    {
+      "id": "3000-a2-telefono-010",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Tomorrow I'll send you a voice message."
+    },
+    {
+      "id": "3000-a2-telefono-011",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Do you want me to call you tonight?"
+    },
+    {
+      "id": "3000-a2-telefono-012",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "You have dialled the wrong number."
+    },
+    {
+      "id": "3000-a2-telefono-013",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Leave me a message after the tone."
+    },
+    {
+      "id": "3000-a2-telefono-014",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "My sister calls me every Sunday."
+    },
+    {
+      "id": "3000-a2-telefono-015",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "I'll call you at eight tomorrow."
+    },
+    {
+      "id": "3000-a2-telefono-016",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "They aren't answering the phone."
+    },
+    {
+      "id": "3000-a2-telefono-017",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Can you call me a little later?"
+    },
+    {
+      "id": "3000-a2-telefono-018",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "I'm calling you from work."
+    },
+    {
+      "id": "3000-a2-telefono-019",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Switch off your mobile during the film, please."
+    },
+    {
+      "id": "3000-a2-telefono-020",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "My grandfather doesn't know how to send messages."
+    },
+    {
+      "id": "3000-a2-mensajes-001",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Have you seen my message?"
+    },
+    {
+      "id": "3000-a2-mensajes-002",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "I'm going to reply to your message tonight."
+    },
+    {
+      "id": "3000-a2-mensajes-003",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Send me the address, please."
+    },
+    {
+      "id": "3000-a2-mensajes-004",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Did you write to me? I haven't seen anything."
+    },
+    {
+      "id": "3000-a2-mensajes-005",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Do you want me to send you a photo?"
+    },
+    {
+      "id": "3000-a2-mensajes-006",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "I'll reply tomorrow, I'm busy now."
+    },
+    {
+      "id": "3000-a2-mensajes-007",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "My message didn't arrive."
+    },
+    {
+      "id": "3000-a2-mensajes-008",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Can you send me the link?"
+    },
+    {
+      "id": "3000-a2-mensajes-009",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "I'll send you a voice message, it's easier."
+    },
+    {
+      "id": "3000-a2-mensajes-010",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "I have a new message from my mum."
+    },
+    {
+      "id": "3000-a2-mensajes-011",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Text me when you get home."
+    },
+    {
+      "id": "3000-a2-mensajes-012",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Sorry, I got the wrong chat."
+    },
+    {
+      "id": "3000-a2-mensajes-013",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Who's written to you?"
+    },
+    {
+      "id": "3000-a2-mensajes-014",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "I received your email this morning."
+    },
+    {
+      "id": "3000-a2-mensajes-015",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Write your name in the message."
+    },
+    {
+      "id": "3000-a2-mensajes-016",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Thank you for your lovely message."
+    },
+    {
+      "id": "3000-a2-mensajes-017",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Can you repeat the message, please?"
+    },
+    {
+      "id": "3000-a2-mensajes-018",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "I'll send you the message again, it didn't go through."
+    },
+    {
+      "id": "3000-a2-mensajes-019",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "I have no new messages today."
+    },
+    {
+      "id": "3000-a2-mensajes-020",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "I'll write the message in Spanish."
+    },
+    {
+      "id": "3000-a2-redes_sociales-001",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Are you following me on Instagram?"
+    },
+    {
+      "id": "3000-a2-redes_sociales-002",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "I like your photo."
+    },
+    {
+      "id": "3000-a2-redes_sociales-003",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Do you want to be my friend on this app?"
+    },
+    {
+      "id": "3000-a2-redes_sociales-004",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "My sister has a lot of followers."
+    },
+    {
+      "id": "3000-a2-redes_sociales-005",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "I don't want to upload my photo."
+    },
+    {
+      "id": "3000-a2-redes_sociales-006",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Do you want to see my new profile?"
+    },
+    {
+      "id": "3000-a2-redes_sociales-007",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Tomorrow I'm going to post a video."
+    },
+    {
+      "id": "3000-a2-redes_sociales-008",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "She shares photos of her holiday."
+    },
+    {
+      "id": "3000-a2-redes_sociales-009",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "My account is private."
+    },
+    {
+      "id": "3000-a2-redes_sociales-010",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Yesterday I got lots of comments on my photo."
+    },
+    {
+      "id": "3000-a2-redes_sociales-011",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Can you tag me in the photo?"
+    },
+    {
+      "id": "3000-a2-redes_sociales-012",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "I don't like that comment."
+    },
+    {
+      "id": "3000-a2-redes_sociales-013",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "I want to change my profile picture."
+    },
+    {
+      "id": "3000-a2-redes_sociales-014",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "See you in the group chat."
+    },
+    {
+      "id": "3000-a2-redes_sociales-015",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "My friend blocked me yesterday."
+    },
+    {
+      "id": "3000-a2-redes_sociales-016",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Have you seen Marta's story?"
+    },
+    {
+      "id": "3000-a2-redes_sociales-017",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "This photo has lots of likes."
+    },
+    {
+      "id": "3000-a2-redes_sociales-018",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "I prefer writing messages to talking on the phone."
+    },
+    {
+      "id": "3000-a2-redes_sociales-019",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "My parents don't use social media."
+    },
+    {
+      "id": "3000-a2-redes_sociales-020",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "My brother writes messages every day."
+    },
+    {
+      "id": "3000-a2-invitaciones-001",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Would you like to come to my party on Saturday?"
+    },
+    {
+      "id": "3000-a2-invitaciones-002",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Do you fancy a coffee this afternoon?"
+    },
+    {
+      "id": "3000-a2-invitaciones-003",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "I'd like to invite you to dinner at my place."
+    },
+    {
+      "id": "3000-a2-invitaciones-004",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Thank you for the invitation, but I can't."
+    },
+    {
+      "id": "3000-a2-invitaciones-005",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Of course! I'd love to come."
+    },
+    {
+      "id": "3000-a2-invitaciones-006",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Would you like to come to the cinema with us?"
+    },
+    {
+      "id": "3000-a2-invitaciones-007",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "I'm celebrating my birthday tomorrow. You're invited!"
+    },
+    {
+      "id": "3000-a2-invitaciones-008",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "What time does the party start?"
+    },
+    {
+      "id": "3000-a2-invitaciones-009",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Can I bring a friend?"
+    },
+    {
+      "id": "3000-a2-invitaciones-010",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "I'm sorry, I already have other plans."
+    },
+    {
+      "id": "3000-a2-invitaciones-011",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Shall we go to the beach on Sunday?"
+    },
+    {
+      "id": "3000-a2-invitaciones-012",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "We'd like to invite you all to our wedding in June."
+    },
+    {
+      "id": "3000-a2-invitaciones-013",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Tonight it's my treat, don't worry."
+    },
+    {
+      "id": "3000-a2-invitaciones-014",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Would you like to have lunch with us tomorrow?"
+    },
+    {
+      "id": "3000-a2-invitaciones-015",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "I would like to invite you to a concert, madam."
+    },
+    {
+      "id": "3000-a2-invitaciones-016",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Pop round to my place whenever you like."
+    },
+    {
+      "id": "3000-a2-invitaciones-017",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "We're getting together at my flat on Friday. Are you coming?"
+    },
+    {
+      "id": "3000-a2-invitaciones-018",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Thanks, but I'm very tired today."
+    },
+    {
+      "id": "3000-a2-invitaciones-019",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Shall we meet tomorrow for a walk in the park?"
+    },
+    {
+      "id": "3000-a2-invitaciones-020",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "You're all invited to my place on Saturday."
+    },
+    {
+      "id": "3000-a2-disculpas-001",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Sorry for being late."
+    },
+    {
+      "id": "3000-a2-disculpas-002",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Sorry, I'm late because I missed the bus."
+    },
+    {
+      "id": "3000-a2-disculpas-003",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Excuse me, could you repeat that, please?"
+    },
+    {
+      "id": "3000-a2-disculpas-004",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "I didn't mean to."
+    },
+    {
+      "id": "3000-a2-disculpas-005",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Sorry, I got the wrong number."
+    },
+    {
+      "id": "3000-a2-disculpas-006",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Sorry, I didn't hear you."
+    },
+    {
+      "id": "3000-a2-disculpas-007",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "I'm sorry I didn't reply sooner."
+    },
+    {
+      "id": "3000-a2-disculpas-008",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Will you forgive me, please?"
+    },
+    {
+      "id": "3000-a2-disculpas-009",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "It's all right, don't worry."
+    },
+    {
+      "id": "3000-a2-disculpas-010",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Sorry for the inconvenience."
+    },
+    {
+      "id": "3000-a2-disculpas-011",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "I'm sorry I forgot your birthday."
+    },
+    {
+      "id": "3000-a2-disculpas-012",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Excuse me, is this seat taken?"
+    },
+    {
+      "id": "3000-a2-disculpas-013",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Sorry, I broke your glass by accident."
+    },
+    {
+      "id": "3000-a2-disculpas-014",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "You're right, it was my fault."
+    },
+    {
+      "id": "3000-a2-disculpas-015",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "I'm sorry, I can't come to the party."
+    },
+    {
+      "id": "3000-a2-disculpas-016",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Sorry, I didn't want to bother you."
+    },
+    {
+      "id": "3000-a2-disculpas-017",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "I apologise for the mistake."
+    },
+    {
+      "id": "3000-a2-disculpas-018",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "I'm sorry, I don't have time tomorrow."
+    },
+    {
+      "id": "3000-a2-disculpas-019",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Sorry about the noise last night."
+    },
+    {
+      "id": "3000-a2-disculpas-020",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Are you angry with me? I'm sorry."
+    },
+    {
+      "id": "3000-b1-correos-001",
+      "level": "B1",
+      "topic": "correos",
+      "target": "I'm writing to confirm tomorrow's meeting."
+    },
+    {
+      "id": "3000-b1-correos-002",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Did you get the email I sent you yesterday?"
+    },
+    {
+      "id": "3000-b1-correos-003",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Sorry, I couldn't open the file you sent me."
+    },
+    {
+      "id": "3000-b1-correos-004",
+      "level": "B1",
+      "topic": "correos",
+      "target": "I would be very grateful if you could reply as soon as possible."
+    },
+    {
+      "id": "3000-b1-correos-005",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Your email ended up in my spam folder."
+    },
+    {
+      "id": "3000-b1-correos-006",
+      "level": "B1",
+      "topic": "correos",
+      "target": "I'm going to forward you the boss's message."
+    },
+    {
+      "id": "3000-b1-correos-007",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Can you copy Marta in, please?"
+    },
+    {
+      "id": "3000-b1-correos-008",
+      "level": "B1",
+      "topic": "correos",
+      "target": "I will be out of the office until Monday and will reply when I get back."
+    },
+    {
+      "id": "3000-b1-correos-009",
+      "level": "B1",
+      "topic": "correos",
+      "target": "I haven't replied to your email yet."
+    },
+    {
+      "id": "3000-b1-correos-010",
+      "level": "B1",
+      "topic": "correos",
+      "target": "My inbox is full of unread emails."
+    },
+    {
+      "id": "3000-b1-correos-011",
+      "level": "B1",
+      "topic": "correos",
+      "target": "If you have any questions, just write to me."
+    },
+    {
+      "id": "3000-b1-correos-012",
+      "level": "B1",
+      "topic": "correos",
+      "target": "How should I start an email to a client?"
+    },
+    {
+      "id": "3000-b1-correos-013",
+      "level": "B1",
+      "topic": "correos",
+      "target": "I attach the quote you asked me for."
+    },
+    {
+      "id": "3000-b1-correos-014",
+      "level": "B1",
+      "topic": "correos",
+      "target": "It annoys me that you send so many unnecessary emails."
+    },
+    {
+      "id": "3000-b1-correos-015",
+      "level": "B1",
+      "topic": "correos",
+      "target": "I sent it to the wrong person, sorry."
+    },
+    {
+      "id": "3000-b1-correos-016",
+      "level": "B1",
+      "topic": "correos",
+      "target": "I suggest we discuss it by email before the meeting."
+    },
+    {
+      "id": "3000-b1-correos-017",
+      "level": "B1",
+      "topic": "correos",
+      "target": "I've received a strange email from my bank."
+    },
+    {
+      "id": "3000-b1-correos-018",
+      "level": "B1",
+      "topic": "correos",
+      "target": "When you get my email, let me know, please."
+    },
+    {
+      "id": "3000-b1-correos-019",
+      "level": "B1",
+      "topic": "correos",
+      "target": "My boss signs off all his emails with kind regards."
+    },
+    {
+      "id": "3000-b1-correos-020",
+      "level": "B1",
+      "topic": "correos",
+      "target": "I am writing to make a complaint about my order."
+    },
+    {
+      "id": "3000-b1-redes_sociales-001",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Why don't you reply to my private messages?"
+    },
+    {
+      "id": "3000-b1-redes_sociales-002",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "If you post that, a lot of people will see it."
+    },
+    {
+      "id": "3000-b1-redes_sociales-003",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "I have to change my password because someone got into my account."
+    },
+    {
+      "id": "3000-b1-redes_sociales-004",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "I think you post too many photos of your food."
+    },
+    {
+      "id": "3000-b1-redes_sociales-005",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Have you seen the message they wrote in the group?"
+    },
+    {
+      "id": "3000-b1-redes_sociales-006",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "I'm embarrassed for people to see my old photos."
+    },
+    {
+      "id": "3000-b1-redes_sociales-007",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "I'll send you a screenshot so you can see it."
+    },
+    {
+      "id": "3000-b1-redes_sociales-008",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Can you remove my name from that post, please?"
+    },
+    {
+      "id": "3000-b1-redes_sociales-009",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "When I was young, social media didn't exist."
+    },
+    {
+      "id": "3000-b1-redes_sociales-010",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "This video has a thousand views, it's incredible!"
+    },
+    {
+      "id": "3000-b1-redes_sociales-011",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "I'm going to create a group to organise the party."
+    },
+    {
+      "id": "3000-b1-redes_sociales-012",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "I don't like my friends posting photos of me without asking."
+    },
+    {
+      "id": "3000-b1-redes_sociales-013",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Do you know any good accounts for learning languages?"
+    },
+    {
+      "id": "3000-b1-redes_sociales-014",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "I always look at my phone before bed and sleep badly."
+    },
+    {
+      "id": "3000-b1-redes_sociales-015",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Yesterday a stranger messaged me and I don't know who she is."
+    },
+    {
+      "id": "3000-b1-redes_sociales-016",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "If you have time, watch the video I sent you."
+    },
+    {
+      "id": "3000-b1-redes_sociales-017",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "My cousin started a channel to teach people how to cook."
+    },
+    {
+      "id": "3000-b1-redes_sociales-018",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Don't believe everything you see on social media."
+    },
+    {
+      "id": "3000-b1-redes_sociales-019",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "He sent me a friend request, but I haven't accepted it."
+    },
+    {
+      "id": "3000-b1-redes_sociales-020",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "I want to delete this post because it no longer represents me."
+    },
+    {
+      "id": "3000-b1-opiniones-001",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "I think today's meeting was a complete waste of time."
+    },
+    {
+      "id": "3000-b1-opiniones-002",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "I think you speak too fast and it's hard to understand you."
+    },
+    {
+      "id": "3000-b1-opiniones-003",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "For me, living in the centre is more comfortable than living on the outskirts."
+    },
+    {
+      "id": "3000-b1-opiniones-004",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "I don't agree with you, but I understand your point of view."
+    },
+    {
+      "id": "3000-b1-opiniones-005",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "I think it's an excellent idea."
+    },
+    {
+      "id": "3000-b1-opiniones-006",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "In my opinion, we should talk to the boss before deciding."
+    },
+    {
+      "id": "3000-b1-opiniones-007",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "What would you do in my place?"
+    },
+    {
+      "id": "3000-b1-opiniones-008",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "I think it's unfair that they charge so much for so little service."
+    },
+    {
+      "id": "3000-b1-opiniones-009",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "You're right, I hadn't thought of it that way."
+    },
+    {
+      "id": "3000-b1-opiniones-010",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Personally, I prefer working from home because I concentrate better."
+    },
+    {
+      "id": "3000-b1-opiniones-011",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "That meal seemed too expensive for what it was."
+    },
+    {
+      "id": "3000-b1-opiniones-012",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "I think studying languages is the best investment you can make."
+    },
+    {
+      "id": "3000-b1-opiniones-013",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "I'm not convinced by the plan; it seems very risky."
+    },
+    {
+      "id": "3000-b1-opiniones-014",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "I have the same opinion as you on this subject."
+    },
+    {
+      "id": "3000-b1-opiniones-015",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "I would like to know what you think of this proposal."
+    },
+    {
+      "id": "3000-b1-opiniones-016",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "I'd say it's better to phone than to write an email."
+    },
+    {
+      "id": "3000-b1-opiniones-017",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "That book disappointed me; I expected much more."
+    },
+    {
+      "id": "3000-b1-opiniones-018",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "If you want my honest opinion, you shouldn't accept that job."
+    },
+    {
+      "id": "3000-b1-opiniones-019",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Everyone has the right to think differently."
+    },
+    {
+      "id": "3000-b1-opiniones-020",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "I don't think it's right that he speaks to us like that."
+    },
+    {
+      "id": "3000-b1-acuerdos-001",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Okay, we agree."
+    },
+    {
+      "id": "3000-b1-acuerdos-002",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Is it OK with you if we meet up on Friday?"
+    },
+    {
+      "id": "3000-b1-acuerdos-003",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "If you let me know in advance, I can swap my shift to help you."
+    },
+    {
+      "id": "3000-b1-acuerdos-004",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "I'll accept if you give me more time."
+    },
+    {
+      "id": "3000-b1-acuerdos-005",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "We have reached an agreement with the seller."
+    },
+    {
+      "id": "3000-b1-acuerdos-006",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "I suggest we split the costs equally."
+    },
+    {
+      "id": "3000-b1-acuerdos-007",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Can we change the time of the meeting?"
+    },
+    {
+      "id": "3000-b1-acuerdos-008",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "If you cook, I'll do the washing-up."
+    },
+    {
+      "id": "3000-b1-acuerdos-009",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "I promise, I'll arrive on time."
+    },
+    {
+      "id": "3000-b1-acuerdos-010",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "That deal doesn't seem fair to me."
+    },
+    {
+      "id": "3000-b1-acuerdos-011",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Before I sign, I want to read the contract properly."
+    },
+    {
+      "id": "3000-b1-acuerdos-012",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "We can meet in the middle."
+    },
+    {
+      "id": "3000-b1-acuerdos-013",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "We agreed to meet at eight, didn't we?"
+    },
+    {
+      "id": "3000-b1-acuerdos-014",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "I'm sorry, but I can't accept those terms."
+    },
+    {
+      "id": "3000-b1-acuerdos-015",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "That sounds like a good idea, let's do it that way."
+    },
+    {
+      "id": "3000-b1-acuerdos-016",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "My boss hasn't confirmed the agreement yet."
+    },
+    {
+      "id": "3000-b1-acuerdos-017",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "They did what they had promised."
+    },
+    {
+      "id": "3000-b1-acuerdos-018",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Shall we seal the deal with a handshake?"
+    },
+    {
+      "id": "3000-b1-acuerdos-019",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "If you don't mind, I'd rather wait a little."
+    },
+    {
+      "id": "3000-b1-acuerdos-020",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "We have to reach an agreement before Monday."
+    },
+    {
+      "id": "3000-b1-disculpas-001",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "I'm so sorry I made you wait so long."
+    },
+    {
+      "id": "3000-b1-disculpas-002",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Excuse me, I've got the wrong door."
+    },
+    {
+      "id": "3000-b1-disculpas-003",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "If I've offended you, I apologise."
+    },
+    {
+      "id": "3000-b1-disculpas-004",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Sorry, I didn't mean to sound rude."
+    },
+    {
+      "id": "3000-b1-disculpas-005",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "I'm sorry you had to wait because of me."
+    },
+    {
+      "id": "3000-b1-disculpas-006",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Sorry, I didn't realise you were speaking."
+    },
+    {
+      "id": "3000-b1-disculpas-007",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Could you forgive me for yesterday?"
+    },
+    {
+      "id": "3000-b1-disculpas-008",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "I'd like to apologise for my behaviour."
+    },
+    {
+      "id": "3000-b1-disculpas-009",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Sorry, I overstepped the mark."
+    },
+    {
+      "id": "3000-b1-disculpas-010",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "I didn't want to hurt you, honestly."
+    },
+    {
+      "id": "3000-b1-disculpas-011",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Sorry for calling you so late."
+    },
+    {
+      "id": "3000-b1-disculpas-012",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "I'm sorry I can't help you with the move."
+    },
+    {
+      "id": "3000-b1-disculpas-013",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "You have to forgive me, I was very nervous."
+    },
+    {
+      "id": "3000-b1-disculpas-014",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Excuse me, I think I've jumped the queue."
+    },
+    {
+      "id": "3000-b1-disculpas-015",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "I regret what I said. Forgive me."
+    },
+    {
+      "id": "3000-b1-disculpas-016",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "I'm sorry about the delay with your order; we'll sort it out today."
+    },
+    {
+      "id": "3000-b1-disculpas-017",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Sorry I haven't written to you sooner, I've been busy."
+    },
+    {
+      "id": "3000-b1-disculpas-018",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Would you mind if I apologised in person?"
+    },
+    {
+      "id": "3000-b1-disculpas-019",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "It was a misunderstanding, sorry for the confusion."
+    },
+    {
+      "id": "3000-b1-disculpas-020",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "I accept your apology, but it hurt me a lot."
+    },
+    {
+      "id": "3000-b2-opiniones-001",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "I think we should listen to all sides before deciding."
+    },
+    {
+      "id": "3000-b2-opiniones-002",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "However hard you try, you won't convince me that this measure is really necessary."
+    },
+    {
+      "id": "3000-b2-opiniones-003",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "In my opinion, that film is quite overrated."
+    },
+    {
+      "id": "3000-b2-opiniones-004",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "What do you think of the boss's new proposal?"
+    },
+    {
+      "id": "3000-b2-opiniones-005",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "What bothers me most is that nobody takes responsibility for what happened."
+    },
+    {
+      "id": "3000-b2-opiniones-006",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "To be honest with you, that plan doesn't convince me at all."
+    },
+    {
+      "id": "3000-b2-opiniones-007",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "You're partly right, but an important detail is missing."
+    },
+    {
+      "id": "3000-b2-opiniones-008",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "I believe education should be a priority for the government."
+    },
+    {
+      "id": "3000-b2-opiniones-009",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Don't you think it's unfair that we pay more for the same service?"
+    },
+    {
+      "id": "3000-b2-opiniones-010",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "I changed my mind after reading the full report."
+    },
+    {
+      "id": "3000-b2-opiniones-011",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "For me, the most important thing is that everyone feels heard."
+    },
+    {
+      "id": "3000-b2-opiniones-012",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "I don't think it's a good idea to change the rules now."
+    },
+    {
+      "id": "3000-b2-opiniones-013",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "His argument seems weak and unconvincing to me."
+    },
+    {
+      "id": "3000-b2-opiniones-014",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Even if it's unpopular, I think it's the right decision."
+    },
+    {
+      "id": "3000-b2-opiniones-015",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "We should think it over more calmly before giving an opinion."
+    },
+    {
+      "id": "3000-b2-opiniones-016",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Everyone has the right to express their opinion, even if we don't share it."
+    },
+    {
+      "id": "3000-b2-opiniones-017",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "The way I see it, the problem isn't the budget, but the lack of organisation."
+    },
+    {
+      "id": "3000-b2-opiniones-018",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Do you really think teamwork always gives better results?"
+    },
+    {
+      "id": "3000-b2-opiniones-019",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "It surprises me that so many people defend that position without knowing the facts."
+    },
+    {
+      "id": "3000-b2-opiniones-020",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "I think his criticism was harsh, but fairly justified."
+    },
+    {
+      "id": "3000-b2-acuerdos-001",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "I agree with you on the essentials, but not on the deadlines."
+    },
+    {
+      "id": "3000-b2-acuerdos-002",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "If you're happy with it, we'll close the deal this week."
+    },
+    {
+      "id": "3000-b2-acuerdos-003",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "We reached an agreement after a long negotiation."
+    },
+    {
+      "id": "3000-b2-acuerdos-004",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Could we meet halfway on the price?"
+    },
+    {
+      "id": "3000-b2-acuerdos-005",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "I'm afraid I can't accept those terms."
+    },
+    {
+      "id": "3000-b2-acuerdos-006",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "What we agreed yesterday doesn't match what the contract says."
+    },
+    {
+      "id": "3000-b2-acuerdos-007",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "If we both give a little, we can close the deal without anyone losing out."
+    },
+    {
+      "id": "3000-b2-acuerdos-008",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "I'll only sign if they include the cancellation clause."
+    },
+    {
+      "id": "3000-b2-acuerdos-009",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "We agreed to split the costs equally."
+    },
+    {
+      "id": "3000-b2-acuerdos-010",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "So are we agreed that you'll send me the draft on Monday?"
+    },
+    {
+      "id": "3000-b2-acuerdos-011",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "I'm not entirely convinced, but I'm willing to give it a try."
+    },
+    {
+      "id": "3000-b2-acuerdos-012",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "We would accept the proposal if they improved the delivery date."
+    },
+    {
+      "id": "3000-b2-acuerdos-013",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Both sides must give a little for this to work."
+    },
+    {
+      "id": "3000-b2-acuerdos-014",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "That point is non-negotiable, I'm sorry."
+    },
+    {
+      "id": "3000-b2-acuerdos-015",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "We had agreed that you would pay half, don't you remember?"
+    },
+    {
+      "id": "3000-b2-acuerdos-016",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Before deciding, I need to consult my partner."
+    },
+    {
+      "id": "3000-b2-acuerdos-017",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "I respect your position, even though I see it differently."
+    },
+    {
+      "id": "3000-b2-acuerdos-018",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "If they don't honour what was agreed, we'll terminate the contract."
+    },
+    {
+      "id": "3000-b2-acuerdos-019",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "That seems a fair solution for everyone."
+    },
+    {
+      "id": "3000-b2-acuerdos-020",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Give me one more day and I'll confirm whether we accept."
+    },
+    {
+      "id": "3000-b2-malentendidos-001",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "I think you've misunderstood me; I didn't mean that."
+    },
+    {
+      "id": "3000-b2-malentendidos-002",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Sorry, could you repeat that? I didn't quite catch what you said."
+    },
+    {
+      "id": "3000-b2-malentendidos-003",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "It was all a misunderstanding; I had no intention of offending you."
+    },
+    {
+      "id": "3000-b2-malentendidos-004",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "I thought the meeting was on Tuesday, but I got the day wrong."
+    },
+    {
+      "id": "3000-b2-malentendidos-005",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Do you mean you won't be coming, or that you don't know yet?"
+    },
+    {
+      "id": "3000-b2-malentendidos-006",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "His message was so ambiguous that everyone interpreted it in their own way."
+    },
+    {
+      "id": "3000-b2-malentendidos-007",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "If you had been clearer, we wouldn't have had this problem."
+    },
+    {
+      "id": "3000-b2-malentendidos-008",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "I took his comment the wrong way, but now I understand it was a joke."
+    },
+    {
+      "id": "3000-b2-malentendidos-009",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "What I meant is that I need more time, not that I don't want to help you."
+    },
+    {
+      "id": "3000-b2-malentendidos-010",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "It's easy for misunderstandings to happen over the phone, because you can't see the other person's gestures."
+    },
+    {
+      "id": "3000-b2-malentendidos-011",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Can we clear this up before the situation gets worse?"
+    },
+    {
+      "id": "3000-b2-malentendidos-012",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "He got angry with me over a simple misinterpretation."
+    },
+    {
+      "id": "3000-b2-malentendidos-013",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Don't get me wrong: I'm not criticising your work, I'm just suggesting another way of doing it."
+    },
+    {
+      "id": "3000-b2-malentendidos-014",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "I heard \"five\" instead of \"fifteen\", and that's why I arrived late."
+    },
+    {
+      "id": "3000-b2-malentendidos-015",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "I'm sorry I confused you with my overly long explanations."
+    },
+    {
+      "id": "3000-b2-malentendidos-016",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Sometimes jokes aren't understood properly between people from different cultures."
+    },
+    {
+      "id": "3000-b2-malentendidos-017",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Is it possible that we've been talking about different things without realising?"
+    },
+    {
+      "id": "3000-b2-malentendidos-018",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "You told me to come at eight, not nine; that's why I waited so long for you."
+    },
+    {
+      "id": "3000-b2-malentendidos-019",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "I'd rather ask now than assume something and be wrong later."
+    },
+    {
+      "id": "3000-b2-malentendidos-020",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Your email sounded very curt, and I thought you were annoyed with me."
+    },
+    {
+      "id": "3000-b2-videollamadas-001",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Can you hear me properly, or is my microphone muted?"
+    },
+    {
+      "id": "3000-b2-videollamadas-002",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Could you share your screen so that we can see the presentation?"
+    },
+    {
+      "id": "3000-b2-videollamadas-003",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Your picture has frozen; I think you've lost your connection."
+    },
+    {
+      "id": "3000-b2-videollamadas-004",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Sorry, you were on mute and we couldn't hear you."
+    },
+    {
+      "id": "3000-b2-videollamadas-005",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Do you mind if we turn our cameras on? It makes talking easier."
+    },
+    {
+      "id": "3000-b2-videollamadas-006",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "I have to leave for another meeting, but I can log back on later."
+    },
+    {
+      "id": "3000-b2-videollamadas-007",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "If you don't mind, I'll record the meeting for those who couldn't make it."
+    },
+    {
+      "id": "3000-b2-videollamadas-008",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "There's a lot of echo; could you use headphones, please?"
+    },
+    {
+      "id": "3000-b2-videollamadas-009",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "I'm sending you the meeting link by email now."
+    },
+    {
+      "id": "3000-b2-videollamadas-010",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "I can't get into the room; it's asking me for a password."
+    },
+    {
+      "id": "3000-b2-videollamadas-011",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Can you repeat that last bit? The audio cut out."
+    },
+    {
+      "id": "3000-b2-videollamadas-012",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "It would be best if you turned off the virtual background, because it cuts off your hair."
+    },
+    {
+      "id": "3000-b2-videollamadas-013",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "I'd rather we talk on a video call; it's easy to misunderstand each other in writing."
+    },
+    {
+      "id": "3000-b2-videollamadas-014",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "We've had three video calls today and I'm exhausted."
+    },
+    {
+      "id": "3000-b2-videollamadas-015",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "If I'd known it was a video call, I would have combed my hair."
+    },
+    {
+      "id": "3000-b2-videollamadas-016",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "My connection is unstable; if I drop out, I'll rejoin straight away."
+    },
+    {
+      "id": "3000-b2-videollamadas-017",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Raise your hand if you want to speak, so we don't all talk at once."
+    },
+    {
+      "id": "3000-b2-videollamadas-018",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "I can't see anything; I think the camera is covered."
+    },
+    {
+      "id": "3000-b2-videollamadas-019",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "I apologise for being late; I had trouble connecting."
+    },
+    {
+      "id": "3000-b2-videollamadas-020",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "I'll put the chat on screen so that you can leave your questions."
+    },
+    {
+      "id": "3000-b2-noticias-001",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "If the headlines don't convince me, I don't open the article."
+    },
+    {
+      "id": "3000-b2-noticias-002",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Have you seen this morning's news?"
+    },
+    {
+      "id": "3000-b2-noticias-003",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "The president will resign tomorrow, according to sources close to the party."
+    },
+    {
+      "id": "3000-b2-noticias-004",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "I don't trust such sensationalist headlines."
+    },
+    {
+      "id": "3000-b2-noticias-005",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Could you explain to me why that piece of news is so important?"
+    },
+    {
+      "id": "3000-b2-noticias-006",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "When I read the news in the morning, I feel overwhelmed."
+    },
+    {
+      "id": "3000-b2-noticias-007",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "The newspaper had to correct the information it published yesterday."
+    },
+    {
+      "id": "3000-b2-noticias-008",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "It seems incredible to me that nobody talked about this issue before."
+    },
+    {
+      "id": "3000-b2-noticias-009",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "I wish they would show more positive stories on the news."
+    },
+    {
+      "id": "3000-b2-noticias-010",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "The news caused a great stir among the neighbours."
+    },
+    {
+      "id": "3000-b2-noticias-011",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "I prefer to wait for them to confirm the news before giving my opinion."
+    },
+    {
+      "id": "3000-b2-noticias-012",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "A press release was published with the latest details of the accident."
+    },
+    {
+      "id": "3000-b2-noticias-013",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Why does that channel never report on what happens abroad?"
+    },
+    {
+      "id": "3000-b2-noticias-014",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "You have to cross-check the information before taking it as true."
+    },
+    {
+      "id": "3000-b2-noticias-015",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "I subscribed to the newsletter to receive the top stories."
+    },
+    {
+      "id": "3000-b2-noticias-016",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "If I had read the whole article, I wouldn't have given that opinion."
+    },
+    {
+      "id": "3000-b2-noticias-017",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "The presenter delivered the news in a very serious tone."
+    },
+    {
+      "id": "3000-b2-noticias-018",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "That agency denied the rumour shortly after it came out."
+    },
+    {
+      "id": "3000-b2-noticias-019",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Even though the story seems true, it's worth checking who wrote it."
+    },
+    {
+      "id": "3000-b2-noticias-020",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "The media didn't give the protests any importance, and that angers me."
+    },
+    {
+      "id": "3000-c1-debate-001",
+      "level": "C1",
+      "topic": "debate",
+      "target": "With all due respect, I think you're confusing cause and effect."
+    },
+    {
+      "id": "3000-c1-debate-002",
+      "level": "C1",
+      "topic": "debate",
+      "target": "I disagree, but I admit that your argument has some merit."
+    },
+    {
+      "id": "3000-c1-debate-003",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Could you provide data to back up what you've just claimed?"
+    },
+    {
+      "id": "3000-c1-debate-004",
+      "level": "C1",
+      "topic": "debate",
+      "target": "That's blowing things out of proportion; nobody said it would be banned."
+    },
+    {
+      "id": "3000-c1-debate-005",
+      "level": "C1",
+      "topic": "debate",
+      "target": "If you let me finish, I'll give you the floor in a moment."
+    },
+    {
+      "id": "3000-c1-debate-006",
+      "level": "C1",
+      "topic": "debate",
+      "target": "That argument doesn't hold water, because it contradicts your earlier position."
+    },
+    {
+      "id": "3000-c1-debate-007",
+      "level": "C1",
+      "topic": "debate",
+      "target": "What you're proposing is logical in theory, but unworkable in practice."
+    },
+    {
+      "id": "3000-c1-debate-008",
+      "level": "C1",
+      "topic": "debate",
+      "target": "I very much doubt you'll convince anyone with those arguments."
+    },
+    {
+      "id": "3000-c1-debate-009",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Let's stick to the subject; we're going off on a tangent."
+    },
+    {
+      "id": "3000-c1-debate-010",
+      "level": "C1",
+      "topic": "debate",
+      "target": "I understand your point of view, although I see it very differently."
+    },
+    {
+      "id": "3000-c1-debate-011",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Though it may not look it, defending that position takes a lot more courage."
+    },
+    {
+      "id": "3000-c1-debate-012",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Questioning the figures is not the same as denying the problem."
+    },
+    {
+      "id": "3000-c1-debate-013",
+      "level": "C1",
+      "topic": "debate",
+      "target": "I think it's a fallacy to present only two options when there are many more."
+    },
+    {
+      "id": "3000-c1-debate-014",
+      "level": "C1",
+      "topic": "debate",
+      "target": "If you were right, the results would have been very different."
+    },
+    {
+      "id": "3000-c1-debate-015",
+      "level": "C1",
+      "topic": "debate",
+      "target": "I'd rather we debate the ideas than attack each other personally."
+    },
+    {
+      "id": "3000-c1-debate-016",
+      "level": "C1",
+      "topic": "debate",
+      "target": "That point is debatable, but it doesn't change the heart of the matter."
+    },
+    {
+      "id": "3000-c1-debate-017",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Don't you realise that your proposal would harm the very people you want to protect?"
+    },
+    {
+      "id": "3000-c1-debate-018",
+      "level": "C1",
+      "topic": "debate",
+      "target": "I concede this point, but I stand by my position on everything else."
+    },
+    {
+      "id": "3000-c1-debate-019",
+      "level": "C1",
+      "topic": "debate",
+      "target": "What you're saying sounds good, but it doesn't answer my question."
+    },
+    {
+      "id": "3000-c1-debate-020",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Ultimately, the debate showed that both sides had a point."
+    },
+    {
+      "id": "3000-c1-persuasion-001",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "If you let me explain it calmly, you'll see that my proposal suits you."
+    },
+    {
+      "id": "3000-c1-persuasion-002",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "I'm not asking you to change your mind, just to listen to my arguments."
+    },
+    {
+      "id": "3000-c1-persuasion-003",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Do you really think it's worth risking so much for so little?"
+    },
+    {
+      "id": "3000-c1-persuasion-004",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Think about it carefully: if we don't act now, it will be too late."
+    },
+    {
+      "id": "3000-c1-persuasion-005",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "I understand your reservations, but let me show you the data."
+    },
+    {
+      "id": "3000-c1-persuasion-006",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "With all due respect, I think you are underestimating the benefits of this plan."
+    },
+    {
+      "id": "3000-c1-persuasion-007",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "What if we try my idea for a week and then decide together?"
+    },
+    {
+      "id": "3000-c1-persuasion-008",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "You've convinced me, although at first I wasn't keen on it at all."
+    },
+    {
+      "id": "3000-c1-persuasion-009",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Don't try to pressure me: I'd rather make the decision at my own pace."
+    },
+    {
+      "id": "3000-c1-persuasion-010",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "If you think about it, this offer is an opportunity that won't come around again."
+    },
+    {
+      "id": "3000-c1-persuasion-011",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "I appreciate your persistence, but my answer is still the same."
+    },
+    {
+      "id": "3000-c1-persuasion-012",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "A good argument doesn't need shouting to be convincing."
+    },
+    {
+      "id": "3000-c1-persuasion-013",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "If you signed today, we would give you a discount you couldn't refuse."
+    },
+    {
+      "id": "3000-c1-persuasion-014",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "What worries me is not the cost, but that nobody takes responsibility."
+    },
+    {
+      "id": "3000-c1-persuasion-015",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Before you turn it down, put yourself in my shoes for a moment."
+    },
+    {
+      "id": "3000-c1-persuasion-016",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Nobody is forcing you, but it would be a shame to waste this opportunity."
+    },
+    {
+      "id": "3000-c1-persuasion-017",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "The more I think about it, the clearer it is that we should accept their proposal."
+    },
+    {
+      "id": "3000-c1-persuasion-018",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "I'm telling you as a friend: don't let this opportunity pass by out of pride."
+    },
+    {
+      "id": "3000-c1-persuasion-019",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "You may have your doubts, but don't you think it would be worth hearing me out before you close yourself off to a solution that benefits us both?"
+    },
+    {
+      "id": "3000-c1-persuasion-020",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "If we manage to convince them, the rest of the team will follow without hesitation."
+    },
+    {
+      "id": "3000-c1-malentendidos-001",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "I think you've misunderstood me: I didn't say I didn't want to go."
+    },
+    {
+      "id": "3000-c1-malentendidos-002",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Sorry, that was a misunderstanding on my part; I didn't mean to offend you."
+    },
+    {
+      "id": "3000-c1-malentendidos-003",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Could you clarify what exactly you meant by that?"
+    },
+    {
+      "id": "3000-c1-malentendidos-004",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "I said it as a joke, but I can see it really upset you."
+    },
+    {
+      "id": "3000-c1-malentendidos-005",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "I must have missed that detail; I thought the meeting was on Thursday."
+    },
+    {
+      "id": "3000-c1-malentendidos-006",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "It's not what it looks like; let me explain before you jump to conclusions."
+    },
+    {
+      "id": "3000-c1-malentendidos-007",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "I must have given the impression that I was blaming you, but I was really just trying to understand what had gone wrong."
+    },
+    {
+      "id": "3000-c1-malentendidos-008",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "You misread my silence: I wasn't angry, I was just thinking."
+    },
+    {
+      "id": "3000-c1-malentendidos-009",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "I'm sorry, I think I expressed myself badly; allow me to rephrase that."
+    },
+    {
+      "id": "3000-c1-malentendidos-010",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "I wish you had asked me before assuming I'd done it on purpose."
+    },
+    {
+      "id": "3000-c1-malentendidos-011",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "With email, it's easy for the tone to be misinterpreted."
+    },
+    {
+      "id": "3000-c1-malentendidos-012",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "It turns out we each understood the opposite of what the other meant."
+    },
+    {
+      "id": "3000-c1-malentendidos-013",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Are you sure it isn't a communication breakdown between the two departments?"
+    },
+    {
+      "id": "3000-c1-malentendidos-014",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Don't take it the wrong way, but I think you've blown this out of proportion."
+    },
+    {
+      "id": "3000-c1-malentendidos-015",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "I would like to make it clear that my words were taken out of context."
+    },
+    {
+      "id": "3000-c1-malentendidos-016",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Apparently, nobody had bothered to confirm who was going to notify the client."
+    },
+    {
+      "id": "3000-c1-malentendidos-017",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "If I had known, I would have told you; it was all a misunderstanding."
+    },
+    {
+      "id": "3000-c1-malentendidos-018",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "When I said it was \"interesting\", I didn't mean that I had liked it."
+    },
+    {
+      "id": "3000-c1-malentendidos-019",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "To avoid any confusion, can we go over in writing what we've just agreed?"
+    },
+    {
+      "id": "3000-c1-malentendidos-020",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "What happened is that I took it for granted that you already knew, and now I realise I never even mentioned it to you."
+    },
+    {
+      "id": "3000-c1-diplomacia-001",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "We thank you for the candour with which you have set out your position."
+    },
+    {
+      "id": "3000-c1-diplomacia-002",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "My government wishes to reaffirm its commitment to a negotiated solution."
+    },
+    {
+      "id": "3000-c1-diplomacia-003",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "It would be premature to make any statements before the talks conclude."
+    },
+    {
+      "id": "3000-c1-diplomacia-004",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "We deeply regret that the negotiations have reached a deadlock."
+    },
+    {
+      "id": "3000-c1-diplomacia-005",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Would you be willing to consider a compromise proposal?"
+    },
+    {
+      "id": "3000-c1-diplomacia-006",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "We hope that both parties will show goodwill."
+    },
+    {
+      "id": "3000-c1-diplomacia-007",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "We cannot accept that condition without first consulting our government."
+    },
+    {
+      "id": "3000-c1-diplomacia-008",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "They summoned the ambassador to convey the country's formal protest."
+    },
+    {
+      "id": "3000-c1-diplomacia-009",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "I hope the dialogue will help to ease the tension between the two countries."
+    },
+    {
+      "id": "3000-c1-diplomacia-010",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "That remark was undiplomatic and has damaged the trust between the delegations."
+    },
+    {
+      "id": "3000-c1-diplomacia-011",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "I propose that we resume the session tomorrow in a more constructive spirit."
+    },
+    {
+      "id": "3000-c1-diplomacia-012",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Our position has not changed, although we are open to qualifying some points."
+    },
+    {
+      "id": "3000-c1-diplomacia-013",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "The sanctions will only aggravate the conflict rather than resolve it."
+    },
+    {
+      "id": "3000-c1-diplomacia-014",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "The agreement was signed after months of painstaking negotiations behind closed doors."
+    },
+    {
+      "id": "3000-c1-diplomacia-015",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Allow me to express our sincerest gratitude for your hospitality."
+    },
+    {
+      "id": "3000-c1-diplomacia-016",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Could we deal with this matter discreetly, away from the media?"
+    },
+    {
+      "id": "3000-c1-diplomacia-017",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "We respect your sovereignty, but we demand guarantees for our citizens."
+    },
+    {
+      "id": "3000-c1-diplomacia-018",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "The summit ended with a thoroughly ambiguous joint statement."
+    },
+    {
+      "id": "3000-c1-diplomacia-019",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "We trust that the mediation will manage to bring together seemingly irreconcilable positions."
+    },
+    {
+      "id": "3000-c1-diplomacia-020",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "We would be grateful if you could let us have your reply before the weekend."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-001",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "That newspaper has well and truly earned its reputation for sensationalism."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-002",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Don't you think the news bulletins dramatise the news too much?"
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-003",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "If he had checked the figure, he wouldn't have published such a serious error."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-004",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "I find it deplorable that the press has turned the incident into a spectacle."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-005",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "I wish there were more programmes that encouraged critical thinking."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-006",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Could you grant me an interview for our radio programme?"
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-007",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "The official statement clarifies nothing; if anything, it leaves more questions than answers."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-008",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "It is getting harder and harder to tell rigorous reporting from covert propaganda."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-009",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "I subscribed to the newsletter, but the emails always end up in my spam folder."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-010",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "The presenter had to retract his words live on air after the avalanche of criticism."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-011",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "I used to get my news from the radio, but now I hardly ever switch it on."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-012",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "It's a hoax, so don't believe it until a reliable source confirms it."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-013",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "The channel has laid off half its staff to cut costs."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-014",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Whenever I see a sensationalist headline, I distrust the whole article."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-015",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "The media should report more rigorously instead of chasing clicks."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-016",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "I don't know whether to trust that account; it has thousands of followers, but it never cites its sources."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-017",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "The controversy flared up when the paper leaked the recordings."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-018",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Although the video looked authentic, it turned out to have been doctored."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-019",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Would you mind if we recorded the conversation for tomorrow's broadcast?"
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-020",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "If the media hadn't picked up on the complaint, the scandal would have gone completely unnoticed."
+    }
+  ]
+}

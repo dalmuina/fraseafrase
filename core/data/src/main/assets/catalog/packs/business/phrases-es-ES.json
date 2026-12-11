@@ -1,0 +1,3006 @@
+{
+  "schemaVersion": 1,
+  "targetLocale": "es-ES",
+  "phrases": [
+    {
+      "id": "2000-a1-oficina-001",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Mi mesa está aquí."
+    },
+    {
+      "id": "2000-a1-oficina-002",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "¿Dónde está la impresora?"
+    },
+    {
+      "id": "2000-a1-oficina-003",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "El ordenador no funciona."
+    },
+    {
+      "id": "2000-a1-oficina-004",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Necesito una grapadora."
+    },
+    {
+      "id": "2000-a1-oficina-005",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Necesito papel para la impresora."
+    },
+    {
+      "id": "2000-a1-oficina-006",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "¿Tienes un bolígrafo?"
+    },
+    {
+      "id": "2000-a1-oficina-007",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Mi compañera está en la sala."
+    },
+    {
+      "id": "2000-a1-oficina-008",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Abro el correo por la mañana."
+    },
+    {
+      "id": "2000-a1-oficina-009",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "¿Puedes abrir la ventana?"
+    },
+    {
+      "id": "2000-a1-oficina-010",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "La puerta de la oficina está abierta."
+    },
+    {
+      "id": "2000-a1-oficina-011",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Tengo una llamada ahora."
+    },
+    {
+      "id": "2000-a1-oficina-012",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "El café de la oficina es malo."
+    },
+    {
+      "id": "2000-a1-oficina-013",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Mi jefa está en su despacho."
+    },
+    {
+      "id": "2000-a1-oficina-014",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "¿Dónde está la sala de reuniones?"
+    },
+    {
+      "id": "2000-a1-oficina-015",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Necesito una carpeta nueva."
+    },
+    {
+      "id": "2000-a1-oficina-016",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Salgo de la oficina a las seis."
+    },
+    {
+      "id": "2000-a1-oficina-017",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "¿Cuál es tu número de teléfono?"
+    },
+    {
+      "id": "2000-a1-oficina-018",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Hoy no hay mucho trabajo."
+    },
+    {
+      "id": "2000-a1-oficina-019",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "La oficina es grande y luminosa."
+    },
+    {
+      "id": "2000-a1-oficina-020",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Almuerzo con mis compañeros."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-001",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Soy secretaria en una oficina."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-002",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Mi puesto es nuevo."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-003",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Mi mesa está junto a la ventana."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-004",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "¿Cuál es tu puesto?"
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-005",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Mi silla es cómoda."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-006",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Mi compañera es muy simpática."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-007",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Mi ordenador está en mi mesa."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-008",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "¿Dónde está tu oficina?"
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-009",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Necesito un ordenador nuevo."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-010",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Hoy tengo mucho trabajo."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-011",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Mi jornada termina a las cinco."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-012",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "¿Tienes un trabajo nuevo?"
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-013",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Somos un equipo pequeño."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-014",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "El director está en su despacho."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-015",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Me gusta mi trabajo."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-016",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Busco un puesto de recepcionista."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-017",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Mi turno empieza por la tarde."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-018",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "No trabajo los domingos."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-019",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "¿Puedo hablar con el jefe?"
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-020",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Mi nuevo jefe es amable."
+    },
+    {
+      "id": "2000-a1-horario_laboral-001",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Empiezo a trabajar a las ocho."
+    },
+    {
+      "id": "2000-a1-horario_laboral-002",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Termino a las cinco."
+    },
+    {
+      "id": "2000-a1-horario_laboral-003",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "¿A qué hora abre la oficina?"
+    },
+    {
+      "id": "2000-a1-horario_laboral-004",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "¿A qué hora cierran?"
+    },
+    {
+      "id": "2000-a1-horario_laboral-005",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "¿Trabajas los lunes?"
+    },
+    {
+      "id": "2000-a1-horario_laboral-006",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Los sábados no trabajo."
+    },
+    {
+      "id": "2000-a1-horario_laboral-007",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Comemos a la una."
+    },
+    {
+      "id": "2000-a1-horario_laboral-008",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Tengo una hora para comer."
+    },
+    {
+      "id": "2000-a1-horario_laboral-009",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Hoy llego tarde."
+    },
+    {
+      "id": "2000-a1-horario_laboral-010",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "¿Trabajas mañana?"
+    },
+    {
+      "id": "2000-a1-horario_laboral-011",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Mi horario es de nueve a seis."
+    },
+    {
+      "id": "2000-a1-horario_laboral-012",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Hoy salgo temprano."
+    },
+    {
+      "id": "2000-a1-horario_laboral-013",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Trabajamos por la mañana."
+    },
+    {
+      "id": "2000-a1-horario_laboral-014",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Mañana es fiesta."
+    },
+    {
+      "id": "2000-a1-horario_laboral-015",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "El domingo descanso."
+    },
+    {
+      "id": "2000-a1-horario_laboral-016",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "¿Cuántas horas trabajas al día?"
+    },
+    {
+      "id": "2000-a1-horario_laboral-017",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Trabajo ocho horas al día."
+    },
+    {
+      "id": "2000-a1-horario_laboral-018",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Esta noche trabajo hasta las diez."
+    },
+    {
+      "id": "2000-a1-horario_laboral-019",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Tenemos un descanso a las once."
+    },
+    {
+      "id": "2000-a1-horario_laboral-020",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "¿Puedo salir a las cuatro?"
+    },
+    {
+      "id": "2000-a1-companeros-001",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Ella es mi compañera."
+    },
+    {
+      "id": "2000-a1-companeros-002",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Mi compañero se llama Pablo."
+    },
+    {
+      "id": "2000-a1-companeros-003",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "¿Dónde está mi compañero?"
+    },
+    {
+      "id": "2000-a1-companeros-004",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Mis compañeros son simpáticos."
+    },
+    {
+      "id": "2000-a1-companeros-005",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Comemos juntos todos los días."
+    },
+    {
+      "id": "2000-a1-companeros-006",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "¿Quieres un café, compañero?"
+    },
+    {
+      "id": "2000-a1-companeros-007",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Mi compañera habla inglés."
+    },
+    {
+      "id": "2000-a1-companeros-008",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Somos un buen equipo."
+    },
+    {
+      "id": "2000-a1-companeros-009",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Mi compañero llega tarde."
+    },
+    {
+      "id": "2000-a1-companeros-010",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "¿Me ayudas, por favor?"
+    },
+    {
+      "id": "2000-a1-companeros-011",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Mis compañeros trabajan mucho."
+    },
+    {
+      "id": "2000-a1-companeros-012",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Hoy mi compañero no viene."
+    },
+    {
+      "id": "2000-a1-companeros-013",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Ella se sienta a mi lado."
+    },
+    {
+      "id": "2000-a1-companeros-014",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Mi compañero es muy amable."
+    },
+    {
+      "id": "2000-a1-companeros-015",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "¿Cómo se llama tu compañera?"
+    },
+    {
+      "id": "2000-a1-companeros-016",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Hablo con mi compañero."
+    },
+    {
+      "id": "2000-a1-companeros-017",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Mis compañeros están en la oficina."
+    },
+    {
+      "id": "2000-a1-companeros-018",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Gracias por tu ayuda, compañera."
+    },
+    {
+      "id": "2000-a1-companeros-019",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Nuestro equipo tiene cinco personas."
+    },
+    {
+      "id": "2000-a1-companeros-020",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Mi compañero me llama por teléfono."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-001",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Hola, ¿puedo hablar con Ana?"
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-002",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Un momento, por favor."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-003",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Ahora no puedo hablar."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-004",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Te llamo más tarde."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-005",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "¿Quién llama, por favor?"
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-006",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "No oigo bien."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-007",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "¿Puede repetir, por favor?"
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-008",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Habla más despacio, por favor."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-009",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "El señor García no está."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-010",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "¿Quiere dejar un mensaje?"
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-011",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Mi número es el seis, uno, dos."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-012",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Estoy en una reunión."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-013",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Llamo por el pedido."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-014",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Gracias por su llamada."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-015",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "¿Cuál es tu correo electrónico?"
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-016",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Le paso con el jefe."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-017",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "La línea está ocupada."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-018",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Mañana te llamo otra vez."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-019",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "¿Me puede llamar mañana?"
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-020",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Mi teléfono no funciona."
+    },
+    {
+      "id": "2000-a2-reuniones-001",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "¿Puedes apagar el micrófono, por favor?"
+    },
+    {
+      "id": "2000-a2-reuniones-002",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "¿Dónde es la reunión de mañana?"
+    },
+    {
+      "id": "2000-a2-reuniones-003",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Llego tarde a la reunión."
+    },
+    {
+      "id": "2000-a2-reuniones-004",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "¿Podemos cambiar la reunión al jueves?"
+    },
+    {
+      "id": "2000-a2-reuniones-005",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Hoy no tengo reuniones por la tarde."
+    },
+    {
+      "id": "2000-a2-reuniones-006",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Necesito una sala para doce personas."
+    },
+    {
+      "id": "2000-a2-reuniones-007",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "¿Quién va a tomar notas?"
+    },
+    {
+      "id": "2000-a2-reuniones-008",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "El proyector no funciona."
+    },
+    {
+      "id": "2000-a2-reuniones-009",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Te envío la agenda por correo."
+    },
+    {
+      "id": "2000-a2-reuniones-010",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Perdone, no he entendido su nombre."
+    },
+    {
+      "id": "2000-a2-reuniones-011",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Estoy de acuerdo con tu idea."
+    },
+    {
+      "id": "2000-a2-reuniones-012",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "No estoy de acuerdo con ese precio."
+    },
+    {
+      "id": "2000-a2-reuniones-013",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "¿Hacemos una pausa de diez minutos?"
+    },
+    {
+      "id": "2000-a2-reuniones-014",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Mañana te doy la respuesta."
+    },
+    {
+      "id": "2000-a2-reuniones-015",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "¿Quién falta todavía?"
+    },
+    {
+      "id": "2000-a2-reuniones-016",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "La reunión de hoy fue muy larga."
+    },
+    {
+      "id": "2000-a2-reuniones-017",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Empezamos con el primer punto de la agenda."
+    },
+    {
+      "id": "2000-a2-reuniones-018",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "¿Puedes hablar más despacio, por favor?"
+    },
+    {
+      "id": "2000-a2-reuniones-019",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Mi compañero presenta el informe ahora."
+    },
+    {
+      "id": "2000-a2-reuniones-020",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Nos vemos en la sala de reuniones."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-001",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Buenos días, le escribo para pedir información."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-002",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Te envío el documento adjunto."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-003",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Gracias por tu respuesta rápida."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-004",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "¿Puede enviarme el informe mañana?"
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-005",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Perdone, olvidé adjuntar el archivo."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-006",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Estaré fuera de la oficina hasta el lunes."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-007",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Saludos cordiales y hasta pronto."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-008",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "¿Has recibido mi correo de ayer?"
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-009",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Adjunto la factura de este mes."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-010",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "No puedo ir a la reunión del jueves."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-011",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Por favor, confirme su asistencia."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-012",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Te copio a todo el equipo."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-013",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Lo siento, no entiendo bien su pregunta."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-014",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Le responderé lo antes posible."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-015",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "¿Podemos cambiar la cita al martes?"
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-016",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Mi dirección de correo ha cambiado."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-017",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Gracias por su ayuda con el pedido."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-018",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Todavía no he recibido el pago."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-019",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Le envío mi currículum para el puesto."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-020",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "¿Me puedes mandar la dirección de la oficina?"
+    },
+    {
+      "id": "2000-a2-entrevistas-001",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Tengo una entrevista de trabajo mañana."
+    },
+    {
+      "id": "2000-a2-entrevistas-002",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "¿A qué hora es la entrevista?"
+    },
+    {
+      "id": "2000-a2-entrevistas-003",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Buenos días, soy la candidata para el puesto."
+    },
+    {
+      "id": "2000-a2-entrevistas-004",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Le mando mi currículum por correo, ¿de acuerdo?"
+    },
+    {
+      "id": "2000-a2-entrevistas-005",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Hablo inglés y un poco de francés."
+    },
+    {
+      "id": "2000-a2-entrevistas-006",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Tengo dos años de experiencia en ventas."
+    },
+    {
+      "id": "2000-a2-entrevistas-007",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "¿Puedo hacerle una pregunta sobre el puesto?"
+    },
+    {
+      "id": "2000-a2-entrevistas-008",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Me gusta trabajar en equipo."
+    },
+    {
+      "id": "2000-a2-entrevistas-009",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "¿Cuál es el horario de trabajo?"
+    },
+    {
+      "id": "2000-a2-entrevistas-010",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "¿Cuánto es el sueldo?"
+    },
+    {
+      "id": "2000-a2-entrevistas-011",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Puedo empezar el próximo lunes."
+    },
+    {
+      "id": "2000-a2-entrevistas-012",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Estoy un poco nervioso por la entrevista."
+    },
+    {
+      "id": "2000-a2-entrevistas-013",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Perdone, ¿puede repetir la pregunta, por favor?"
+    },
+    {
+      "id": "2000-a2-entrevistas-014",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Mi mayor virtud es que soy puntual."
+    },
+    {
+      "id": "2000-a2-entrevistas-015",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Gracias por la entrevista. ¡Hasta pronto!"
+    },
+    {
+      "id": "2000-a2-entrevistas-016",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "¿Cuándo me dará una respuesta?"
+    },
+    {
+      "id": "2000-a2-entrevistas-017",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Voy a llegar a la oficina a las nueve."
+    },
+    {
+      "id": "2000-a2-entrevistas-018",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Mañana tienes la entrevista. ¡Mucha suerte!"
+    },
+    {
+      "id": "2000-a2-entrevistas-019",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Trabajé tres años en un hotel."
+    },
+    {
+      "id": "2000-a2-entrevistas-020",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "¿Qué tareas tendré en este puesto?"
+    },
+    {
+      "id": "2000-a2-clientes-001",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "¿En qué puedo ayudarle?"
+    },
+    {
+      "id": "2000-a2-clientes-002",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "El cliente llegará a las cuatro."
+    },
+    {
+      "id": "2000-a2-clientes-003",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Lo siento, el producto no está disponible."
+    },
+    {
+      "id": "2000-a2-clientes-004",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Quiero hacer una reclamación."
+    },
+    {
+      "id": "2000-a2-clientes-005",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "¿Puede esperar un momento, por favor?"
+    },
+    {
+      "id": "2000-a2-clientes-006",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Les enviaremos el presupuesto mañana."
+    },
+    {
+      "id": "2000-a2-clientes-007",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Esta clienta siempre compra mucho."
+    },
+    {
+      "id": "2000-a2-clientes-008",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "¿Quiere pagar con tarjeta?"
+    },
+    {
+      "id": "2000-a2-clientes-009",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Tenemos muchos clientes nuevos este mes."
+    },
+    {
+      "id": "2000-a2-clientes-010",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "El cliente no está contento con el servicio."
+    },
+    {
+      "id": "2000-a2-clientes-011",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Le llamaré esta tarde."
+    },
+    {
+      "id": "2000-a2-clientes-012",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "¿Tiene usted una cita con nosotros?"
+    },
+    {
+      "id": "2000-a2-clientes-013",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Quiero devolver este producto."
+    },
+    {
+      "id": "2000-a2-clientes-014",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Gracias por su paciencia."
+    },
+    {
+      "id": "2000-a2-clientes-015",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "¿Cuándo puedo recoger mi pedido?"
+    },
+    {
+      "id": "2000-a2-clientes-016",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Nuestros clientes prefieren pedir por internet."
+    },
+    {
+      "id": "2000-a2-clientes-017",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Tengo una reunión con un cliente importante."
+    },
+    {
+      "id": "2000-a2-clientes-018",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "¿Me da su número de teléfono, por favor?"
+    },
+    {
+      "id": "2000-a2-clientes-019",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "La factura del cliente tiene un error."
+    },
+    {
+      "id": "2000-a2-clientes-020",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Queremos que nuestros clientes estén contentos."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-001",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "¿Me puede enviar la factura por correo?"
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-002",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Ya pagué la factura de la luz."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-003",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "¿Aceptan pagos con tarjeta?"
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-004",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Esta factura tiene un error."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-005",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Necesito un recibo, por favor."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-006",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "¿Cuándo vence esta factura?"
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-007",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Pagaremos la factura mañana."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-008",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "No recibí la factura de este mes."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-009",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "¿El IVA está incluido en el precio?"
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-010",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Prefiero pagar en dos plazos."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-011",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "El pago se hizo ayer, pero no aparece."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-012",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Les enviaré el pago el viernes."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-013",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Necesito una factura a nombre de mi empresa."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-014",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "El cliente todavía no ha pagado."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-015",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Le envío un recordatorio de pago."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-016",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "¿Cuál es el total de la factura?"
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-017",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Pagamos el alquiler el primer día del mes."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-018",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Quiero pagar la cuenta, por favor."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-019",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Me cobraron dos veces el mismo servicio."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-020",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "¿Puedo pagar la factura en la oficina?"
+    },
+    {
+      "id": "2000-b1-reuniones-001",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "¿Puedes enviarme la agenda de la reunión?"
+    },
+    {
+      "id": "2000-b1-reuniones-002",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Lo siento, llego diez minutos tarde."
+    },
+    {
+      "id": "2000-b1-reuniones-003",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "¿Podemos cambiar la reunión para mañana?"
+    },
+    {
+      "id": "2000-b1-reuniones-004",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Vamos a empezar con el primer punto."
+    },
+    {
+      "id": "2000-b1-reuniones-005",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "No estoy de acuerdo con esa propuesta."
+    },
+    {
+      "id": "2000-b1-reuniones-006",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "¿Me escucháis bien desde ahí?"
+    },
+    {
+      "id": "2000-b1-reuniones-007",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Tengo una pregunta sobre el presupuesto."
+    },
+    {
+      "id": "2000-b1-reuniones-008",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Propongo que hagamos una pausa de cinco minutos."
+    },
+    {
+      "id": "2000-b1-reuniones-009",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "¿Quién va a redactar el acta de hoy?"
+    },
+    {
+      "id": "2000-b1-reuniones-010",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Esta reunión podría haber sido un correo."
+    },
+    {
+      "id": "2000-b1-reuniones-011",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "¿Puedes compartir tu pantalla, por favor?"
+    },
+    {
+      "id": "2000-b1-reuniones-012",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Si no hay más preguntas, terminamos aquí."
+    },
+    {
+      "id": "2000-b1-reuniones-013",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Perdona, ¿puedes repetir lo último que has dicho?"
+    },
+    {
+      "id": "2000-b1-reuniones-014",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Me parece que necesitamos más tiempo para decidir."
+    },
+    {
+      "id": "2000-b1-reuniones-015",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Os mando un resumen después de la reunión."
+    },
+    {
+      "id": "2000-b1-reuniones-016",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Reservé la sala de reuniones para las tres."
+    },
+    {
+      "id": "2000-b1-reuniones-017",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Deberíamos fijar la próxima reunión antes de irnos."
+    },
+    {
+      "id": "2000-b1-reuniones-018",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Estoy de acuerdo, pero tengo una duda."
+    },
+    {
+      "id": "2000-b1-reuniones-019",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "¿Quién se encarga de contactar con el cliente?"
+    },
+    {
+      "id": "2000-b1-reuniones-020",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Hoy la reunión se hace por videollamada."
+    },
+    {
+      "id": "2000-b1-entrevistas-001",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "¿Puede hablarme un poco de su experiencia profesional?"
+    },
+    {
+      "id": "2000-b1-entrevistas-002",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Estoy nervioso porque mañana tengo una entrevista importante."
+    },
+    {
+      "id": "2000-b1-entrevistas-003",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "¿Por qué quiere trabajar en nuestra empresa?"
+    },
+    {
+      "id": "2000-b1-entrevistas-004",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Mi mayor fortaleza es que trabajo bien en equipo."
+    },
+    {
+      "id": "2000-b1-entrevistas-005",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "¿Cuándo podría empezar si me eligen?"
+    },
+    {
+      "id": "2000-b1-entrevistas-006",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Si me preguntan por mi sueldo, diré que quiero algo razonable."
+    },
+    {
+      "id": "2000-b1-entrevistas-007",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Prefiero trabajar con objetivos claros y plazos realistas."
+    },
+    {
+      "id": "2000-b1-entrevistas-008",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "¿Cuántas personas hay en el equipo que voy a dirigir?"
+    },
+    {
+      "id": "2000-b1-entrevistas-009",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Llegué diez minutos antes para no llegar tarde a la entrevista."
+    },
+    {
+      "id": "2000-b1-entrevistas-010",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Me gustaría saber cuáles serían mis responsabilidades principales."
+    },
+    {
+      "id": "2000-b1-entrevistas-011",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Gracias por recibirme, ha sido un placer conocerles."
+    },
+    {
+      "id": "2000-b1-entrevistas-012",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "¿Qué salario esperas para este puesto?"
+    },
+    {
+      "id": "2000-b1-entrevistas-013",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "No tengo mucha experiencia, pero aprendo muy rápido."
+    },
+    {
+      "id": "2000-b1-entrevistas-014",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Si me contratan, me gustaría crecer dentro de la empresa."
+    },
+    {
+      "id": "2000-b1-entrevistas-015",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "¿Cuándo nos darán una respuesta sobre el proceso de selección?"
+    },
+    {
+      "id": "2000-b1-entrevistas-016",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Ya he preparado algunas preguntas para el entrevistador."
+    },
+    {
+      "id": "2000-b1-entrevistas-017",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Cuando trabajaba en mi anterior empresa, gestionaba los pedidos."
+    },
+    {
+      "id": "2000-b1-entrevistas-018",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "¿Qué haría usted si tuviera un conflicto con un compañero?"
+    },
+    {
+      "id": "2000-b1-entrevistas-019",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Les envío mi currículum adjunto a este mensaje."
+    },
+    {
+      "id": "2000-b1-entrevistas-020",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Me parece una gran oportunidad y estoy muy interesado."
+    },
+    {
+      "id": "2000-b1-clientes-001",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "¿Puede decirme cuándo llegará mi pedido?"
+    },
+    {
+      "id": "2000-b1-clientes-002",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Un cliente se quejó del servicio ayer."
+    },
+    {
+      "id": "2000-b1-clientes-003",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Si necesita ayuda con el pedido, llámenos cuando quiera."
+    },
+    {
+      "id": "2000-b1-clientes-004",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "¿Quiere pagar con tarjeta o en efectivo?"
+    },
+    {
+      "id": "2000-b1-clientes-005",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Lamentamos las molestias, vamos a solucionarlo enseguida."
+    },
+    {
+      "id": "2000-b1-clientes-006",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Tengo una cita con un cliente a las cuatro."
+    },
+    {
+      "id": "2000-b1-clientes-007",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "¿Le ha gustado nuestro servicio?"
+    },
+    {
+      "id": "2000-b1-clientes-008",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Si no está satisfecho, le devolvemos el dinero."
+    },
+    {
+      "id": "2000-b1-clientes-009",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Necesitamos más clientes para crecer este año."
+    },
+    {
+      "id": "2000-b1-clientes-010",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Esta cliente siempre llega puntual a las reuniones."
+    },
+    {
+      "id": "2000-b1-clientes-011",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Perdone, ¿tiene usted una reserva a su nombre?"
+    },
+    {
+      "id": "2000-b1-clientes-012",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Quiero que nuestros clientes se sientan bien atendidos."
+    },
+    {
+      "id": "2000-b1-clientes-013",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Os recomiendo llamar al cliente antes de enviar la factura."
+    },
+    {
+      "id": "2000-b1-clientes-014",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "¿Puedes atender tú a esta clienta, por favor?"
+    },
+    {
+      "id": "2000-b1-clientes-015",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Perdimos un cliente importante por un error en la factura."
+    },
+    {
+      "id": "2000-b1-clientes-016",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Antes de comprar, el cliente quiere probar el producto."
+    },
+    {
+      "id": "2000-b1-clientes-017",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "No puedo darle un descuento, lo siento mucho."
+    },
+    {
+      "id": "2000-b1-clientes-018",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Nuestros clientes suelen preguntar por el plazo de entrega."
+    },
+    {
+      "id": "2000-b1-clientes-019",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Creo que deberíamos llamar a los clientes más antiguos."
+    },
+    {
+      "id": "2000-b1-clientes-020",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Gracias por su paciencia, ya tengo su informe."
+    },
+    {
+      "id": "2000-b1-proyectos-001",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "¿Cuándo empezamos con el nuevo proyecto?"
+    },
+    {
+      "id": "2000-b1-proyectos-002",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Necesitamos más tiempo para terminar el proyecto."
+    },
+    {
+      "id": "2000-b1-proyectos-003",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "¿Quién es el responsable de este proyecto?"
+    },
+    {
+      "id": "2000-b1-proyectos-004",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Si tenemos suficiente presupuesto, podremos contratar a otra persona."
+    },
+    {
+      "id": "2000-b1-proyectos-005",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Te envío el calendario del proyecto esta tarde."
+    },
+    {
+      "id": "2000-b1-proyectos-006",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "El proyecto va con retraso por un problema técnico."
+    },
+    {
+      "id": "2000-b1-proyectos-007",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "¿Puedes explicarme cuál es mi papel en el equipo?"
+    },
+    {
+      "id": "2000-b1-proyectos-008",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Creo que deberíamos dividir el trabajo en tres fases."
+    },
+    {
+      "id": "2000-b1-proyectos-009",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Hoy hemos terminado la primera fase del proyecto."
+    },
+    {
+      "id": "2000-b1-proyectos-010",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Me gustaría presentar mi propuesta al cliente la semana próxima."
+    },
+    {
+      "id": "2000-b1-proyectos-011",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "El cliente quiere cambiar algunos detalles del proyecto."
+    },
+    {
+      "id": "2000-b1-proyectos-012",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "¿Podemos revisar juntos los objetivos del proyecto?"
+    },
+    {
+      "id": "2000-b1-proyectos-013",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Estoy muy contento con los resultados del proyecto."
+    },
+    {
+      "id": "2000-b1-proyectos-014",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Nadie nos avisó del cambio de planes."
+    },
+    {
+      "id": "2000-b1-proyectos-015",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Trabajamos en este proyecto con un equipo de cinco personas."
+    },
+    {
+      "id": "2000-b1-proyectos-016",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Prefiero hacer una prueba pequeña antes de empezar el proyecto."
+    },
+    {
+      "id": "2000-b1-proyectos-017",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "¿Has leído el informe final del proyecto?"
+    },
+    {
+      "id": "2000-b1-proyectos-018",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Nos reunimos cada lunes para revisar el avance del proyecto."
+    },
+    {
+      "id": "2000-b1-proyectos-019",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Esta idea es buena, pero necesitamos más información."
+    },
+    {
+      "id": "2000-b1-proyectos-020",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Gracias por tu ayuda con el proyecto."
+    },
+    {
+      "id": "2000-b1-finanzas-001",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "¿Puedo pagar la factura en dos plazos?"
+    },
+    {
+      "id": "2000-b1-finanzas-002",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Si subimos los precios, perderemos clientes."
+    },
+    {
+      "id": "2000-b1-finanzas-003",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Tengo que presentar la declaración de la renta antes de junio."
+    },
+    {
+      "id": "2000-b1-finanzas-004",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "¿Podrías enviarme el presupuesto por correo electrónico?"
+    },
+    {
+      "id": "2000-b1-finanzas-005",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Los gastos de este mes han sido más altos de lo normal."
+    },
+    {
+      "id": "2000-b1-finanzas-006",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Prefiero invertir poco a poco que arriesgar todo mi dinero."
+    },
+    {
+      "id": "2000-b1-finanzas-007",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "La factura tiene un error en el importe total."
+    },
+    {
+      "id": "2000-b1-finanzas-008",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Nuestros ingresos subieron un diez por ciento este año."
+    },
+    {
+      "id": "2000-b1-finanzas-009",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "¿Hay algún descuento si compramos cincuenta unidades?"
+    },
+    {
+      "id": "2000-b1-finanzas-010",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Me parece que deberíamos reducir los costes antes de contratar a alguien."
+    },
+    {
+      "id": "2000-b1-finanzas-011",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "El cliente todavía no ha pagado la factura de marzo."
+    },
+    {
+      "id": "2000-b1-finanzas-012",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Si ahorráramos más, podríamos comprar un piso."
+    },
+    {
+      "id": "2000-b1-finanzas-013",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "¿Qué tipo de interés tiene esta hipoteca?"
+    },
+    {
+      "id": "2000-b1-finanzas-014",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Los impuestos me parecen demasiado altos para los autónomos."
+    },
+    {
+      "id": "2000-b1-finanzas-015",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Pidamos un reembolso, porque el servicio no fue el que prometieron."
+    },
+    {
+      "id": "2000-b1-finanzas-016",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Cada mes reviso mis gastos para no gastar de más."
+    },
+    {
+      "id": "2000-b1-finanzas-017",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "La empresa tuvo pérdidas el año pasado, pero este año espera beneficios."
+    },
+    {
+      "id": "2000-b1-finanzas-018",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "¿Me puede explicar qué incluye este seguro, por favor?"
+    },
+    {
+      "id": "2000-b1-finanzas-019",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Voy a pedir un aumento de sueldo en la próxima evaluación."
+    },
+    {
+      "id": "2000-b1-finanzas-020",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "No podemos permitirnos esa compra sin pedir un crédito."
+    },
+    {
+      "id": "2000-b2-negociacion-001",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Si ustedes suben el precio, tendremos que replantearnos el contrato."
+    },
+    {
+      "id": "2000-b2-negociacion-002",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "¿Estarían dispuestos a ofrecernos un descuento por volumen?"
+    },
+    {
+      "id": "2000-b2-negociacion-003",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Esa propuesta no nos convence, pero podemos buscar un punto intermedio."
+    },
+    {
+      "id": "2000-b2-negociacion-004",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "No podemos aceptar esos plazos de pago."
+    },
+    {
+      "id": "2000-b2-negociacion-005",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Si cerramos hoy el trato, les haremos una oferta mejor."
+    },
+    {
+      "id": "2000-b2-negociacion-006",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Necesitamos un poco más de tiempo para estudiar su contraoferta."
+    },
+    {
+      "id": "2000-b2-negociacion-007",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Estoy dispuesto a ceder en el plazo, pero no en el precio."
+    },
+    {
+      "id": "2000-b2-negociacion-008",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "¿Qué os parece si repartimos los costes a partes iguales?"
+    },
+    {
+      "id": "2000-b2-negociacion-009",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Nuestra oferta es la mejor que podemos hacer en estas circunstancias."
+    },
+    {
+      "id": "2000-b2-negociacion-010",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Antes de seguir, quiero asegurarme de que estamos de acuerdo en lo básico."
+    },
+    {
+      "id": "2000-b2-negociacion-011",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Nos han pedido una rebaja que es imposible de asumir."
+    },
+    {
+      "id": "2000-b2-negociacion-012",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Prefiero que lo dejemos por escrito para evitar malentendidos."
+    },
+    {
+      "id": "2000-b2-negociacion-013",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Si no mejoran las condiciones, nos veremos obligados a retirarnos de la negociación."
+    },
+    {
+      "id": "2000-b2-negociacion-014",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "¿Podría explicarme por qué ha cambiado de postura desde ayer?"
+    },
+    {
+      "id": "2000-b2-negociacion-015",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Les propongo un contrato de dos años con una cláusula de revisión."
+    },
+    {
+      "id": "2000-b2-negociacion-016",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Hemos llegado a un acuerdo que beneficia a ambas partes."
+    },
+    {
+      "id": "2000-b2-negociacion-017",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "No es solo una cuestión de precio, también importa la calidad del servicio."
+    },
+    {
+      "id": "2000-b2-negociacion-018",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Podríamos aceptar su propuesta si incluyen el mantenimiento sin coste adicional."
+    },
+    {
+      "id": "2000-b2-negociacion-019",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Siento interrumpirle, pero esa cifra no coincide con lo que acordamos."
+    },
+    {
+      "id": "2000-b2-negociacion-020",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Tenemos margen para negociar, pero no para renunciar a la exclusividad."
+    },
+    {
+      "id": "2000-b2-ventas-001",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Si nos hace un pedido mayor, podemos ofrecerle un descuento del diez por ciento."
+    },
+    {
+      "id": "2000-b2-ventas-002",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Este mes no hemos alcanzado el objetivo de ventas."
+    },
+    {
+      "id": "2000-b2-ventas-003",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "¿Podría enviarme una propuesta detallada antes del viernes?"
+    },
+    {
+      "id": "2000-b2-ventas-004",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Nuestro producto se diferencia de la competencia por su durabilidad."
+    },
+    {
+      "id": "2000-b2-ventas-005",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Me temo que ese precio está por encima de nuestro presupuesto."
+    },
+    {
+      "id": "2000-b2-ventas-006",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "¿Qué le impide cerrar el trato hoy mismo?"
+    },
+    {
+      "id": "2000-b2-ventas-007",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Los clientes se quejan de que el servicio posventa es lento."
+    },
+    {
+      "id": "2000-b2-ventas-008",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Si no baja el precio, tendremos que buscar otro proveedor."
+    },
+    {
+      "id": "2000-b2-ventas-009",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Las ventas en línea han superado a las de las tiendas físicas."
+    },
+    {
+      "id": "2000-b2-ventas-010",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Antes de ofrecer nada, conviene averiguar qué necesita realmente el cliente."
+    },
+    {
+      "id": "2000-b2-ventas-011",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Podemos ampliar la garantía a tres años sin coste adicional."
+    },
+    {
+      "id": "2000-b2-ventas-012",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Mi comisión depende de cuántos contratos firme este trimestre."
+    },
+    {
+      "id": "2000-b2-ventas-013",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Les haremos llegar una muestra gratuita para que puedan probarlo."
+    },
+    {
+      "id": "2000-b2-ventas-014",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "La competencia lanzó una oferta que nos ha quitado muchos clientes."
+    },
+    {
+      "id": "2000-b2-ventas-015",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "¿Les interesaría una demostración del producto la próxima semana?"
+    },
+    {
+      "id": "2000-b2-ventas-016",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Cerramos el trimestre con un aumento de ventas del doce por ciento."
+    },
+    {
+      "id": "2000-b2-ventas-017",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "No quiero presionarle, pero la oferta caduca a final de mes."
+    },
+    {
+      "id": "2000-b2-ventas-018",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Perdimos la venta porque tardamos demasiado en responder al cliente."
+    },
+    {
+      "id": "2000-b2-ventas-019",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Dudo que acepten esas condiciones de pago sin negociar."
+    },
+    {
+      "id": "2000-b2-ventas-020",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Fidelizar a un cliente cuesta mucho menos que conseguir uno nuevo."
+    },
+    {
+      "id": "2000-b2-finanzas-001",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Si los tipos de interés siguen subiendo, tendremos que renegociar la hipoteca."
+    },
+    {
+      "id": "2000-b2-finanzas-002",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "¿Podría enviarme el desglose de los gastos del último trimestre?"
+    },
+    {
+      "id": "2000-b2-finanzas-003",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Nuestros ingresos cayeron un diez por ciento, pero logramos reducir la deuda."
+    },
+    {
+      "id": "2000-b2-finanzas-004",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "No me parece prudente invertir todos nuestros ahorros en un solo activo."
+    },
+    {
+      "id": "2000-b2-finanzas-005",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "¿Qué margen de beneficio esperáis obtener con este producto?"
+    },
+    {
+      "id": "2000-b2-finanzas-006",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "La auditoría detectó irregularidades en las cuentas del departamento."
+    },
+    {
+      "id": "2000-b2-finanzas-007",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Si pagáramos la factura antes, nos harían un descuento."
+    },
+    {
+      "id": "2000-b2-finanzas-008",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Tenemos un problema de liquidez y no podemos pagar a los proveedores a tiempo."
+    },
+    {
+      "id": "2000-b2-finanzas-009",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Prefiero que desgloses los costes antes de aprobar el presupuesto."
+    },
+    {
+      "id": "2000-b2-finanzas-010",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "La bolsa se desplomó ayer tras conocerse los datos del paro."
+    },
+    {
+      "id": "2000-b2-finanzas-011",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Quisiera consolidar mis deudas en un único préstamo con una cuota más baja."
+    },
+    {
+      "id": "2000-b2-finanzas-012",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Los accionistas exigen que se repartan dividendos pese a las pérdidas."
+    },
+    {
+      "id": "2000-b2-finanzas-013",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "¿Has comprobado si el gasto está incluido en la declaración de la renta?"
+    },
+    {
+      "id": "2000-b2-finanzas-014",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Nos conviene cubrirnos frente a la subida del tipo de cambio."
+    },
+    {
+      "id": "2000-b2-finanzas-015",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Aunque el fondo ofrece una rentabilidad alta, el riesgo me parece excesivo."
+    },
+    {
+      "id": "2000-b2-finanzas-016",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Deberíamos haber provisionado fondos para imprevistos desde el principio."
+    },
+    {
+      "id": "2000-b2-finanzas-017",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "El banco rechazó la solicitud porque nuestro nivel de endeudamiento era demasiado alto."
+    },
+    {
+      "id": "2000-b2-finanzas-018",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Es imprescindible que la contabilidad refleje fielmente la situación de la empresa."
+    },
+    {
+      "id": "2000-b2-finanzas-019",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "¿Cree que merece la pena refinanciar la deuda ahora que los tipos han bajado?"
+    },
+    {
+      "id": "2000-b2-finanzas-020",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Nos retrasaremos con el pago si el cliente no confirma la transferencia hoy."
+    },
+    {
+      "id": "2000-b2-liderazgo-001",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Un buen líder escucha antes de tomar una decisión importante."
+    },
+    {
+      "id": "2000-b2-liderazgo-002",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "¿Cómo piensas motivar al equipo después de unos resultados tan malos?"
+    },
+    {
+      "id": "2000-b2-liderazgo-003",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Si quieres que confíen en ti, debes dar ejemplo."
+    },
+    {
+      "id": "2000-b2-liderazgo-004",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Prefiero delegar las tareas y centrarme en la estrategia."
+    },
+    {
+      "id": "2000-b2-liderazgo-005",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Asumo toda la responsabilidad por el error del equipo."
+    },
+    {
+      "id": "2000-b2-liderazgo-006",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Nos faltó una visión clara desde la dirección."
+    },
+    {
+      "id": "2000-b2-liderazgo-007",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "¿Podrías darme tu opinión sincera sobre mi forma de dirigir?"
+    },
+    {
+      "id": "2000-b2-liderazgo-008",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Un jefe que no reconoce los logros del equipo pierde su respeto."
+    },
+    {
+      "id": "2000-b2-liderazgo-009",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Propongo que cada uno asuma un proyecto y rinda cuentas cada semana."
+    },
+    {
+      "id": "2000-b2-liderazgo-010",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Me molesta que el director nunca tenga tiempo para escucharnos."
+    },
+    {
+      "id": "2000-b2-liderazgo-011",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Dirigir a personas más experimentadas que tú exige mucha humildad."
+    },
+    {
+      "id": "2000-b2-liderazgo-012",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Cuando surgió el conflicto, intervine antes de que se agravara."
+    },
+    {
+      "id": "2000-b2-liderazgo-013",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Si hubiéramos comunicado mejor los objetivos, el equipo habría rendido más."
+    },
+    {
+      "id": "2000-b2-liderazgo-014",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "No basta con dar órdenes; hay que inspirar a la gente."
+    },
+    {
+      "id": "2000-b2-liderazgo-015",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Antes de criticarla en público, habla con ella en privado."
+    },
+    {
+      "id": "2000-b2-liderazgo-016",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Nuestra directora fomenta que cuestionemos sus decisiones."
+    },
+    {
+      "id": "2000-b2-liderazgo-017",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "¿Qué haría usted si el equipo se negara a seguir su plan?"
+    },
+    {
+      "id": "2000-b2-liderazgo-018",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Lo que más valoro de un líder es que sea coherente."
+    },
+    {
+      "id": "2000-b2-liderazgo-019",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Me gustaría que me dieras más autonomía para tomar decisiones."
+    },
+    {
+      "id": "2000-b2-liderazgo-020",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Cuando todo se complica, la calma del jefe tranquiliza a todos."
+    },
+    {
+      "id": "2000-b2-proyectos-001",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Si no ampliamos el plazo, el proyecto no saldrá con la calidad que prometimos."
+    },
+    {
+      "id": "2000-b2-proyectos-002",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "¿Podrías enviarme el cronograma actualizado antes de la reunión con el cliente?"
+    },
+    {
+      "id": "2000-b2-proyectos-003",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Propongo dividir el proyecto en tres fases para poder controlar mejor los riesgos."
+    },
+    {
+      "id": "2000-b2-proyectos-004",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "El alcance del proyecto cambió tantas veces que perdimos el control del presupuesto."
+    },
+    {
+      "id": "2000-b2-proyectos-005",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Necesitamos un responsable que coordine a todos los equipos implicados."
+    },
+    {
+      "id": "2000-b2-proyectos-006",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Me temo que el proyecto va con retraso por la falta de recursos."
+    },
+    {
+      "id": "2000-b2-proyectos-007",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "¿Quién se encarga de hacer el seguimiento de las tareas pendientes?"
+    },
+    {
+      "id": "2000-b2-proyectos-008",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Habría sido mejor definir los objetivos con claridad desde el principio."
+    },
+    {
+      "id": "2000-b2-proyectos-009",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Presentaremos los resultados preliminares al comité de dirección la próxima semana."
+    },
+    {
+      "id": "2000-b2-proyectos-010",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "No estoy de acuerdo con ese enfoque; creo que es demasiado arriesgado."
+    },
+    {
+      "id": "2000-b2-proyectos-011",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Gracias a la colaboración de todos, entregamos el proyecto una semana antes de lo previsto."
+    },
+    {
+      "id": "2000-b2-proyectos-012",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Tenemos que reasignar tareas, porque dos compañeros están de baja."
+    },
+    {
+      "id": "2000-b2-proyectos-013",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "¿Habéis hecho una estimación realista de los costes antes de aprobar el proyecto?"
+    },
+    {
+      "id": "2000-b2-proyectos-014",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Si el cliente aprueba la propuesta, empezaremos a trabajar el mes que viene."
+    },
+    {
+      "id": "2000-b2-proyectos-015",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Usted debería revisar el informe final antes de que se lo enviemos al cliente."
+    },
+    {
+      "id": "2000-b2-proyectos-016",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "El principal obstáculo fue la falta de comunicación entre los departamentos."
+    },
+    {
+      "id": "2000-b2-proyectos-017",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Antes de seguir adelante, deberíamos hacer una prueba piloto con un grupo reducido."
+    },
+    {
+      "id": "2000-b2-proyectos-018",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Lo que más me preocupa es que nadie asuma la responsabilidad final del proyecto."
+    },
+    {
+      "id": "2000-b2-proyectos-019",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Aprendimos mucho de este proyecto y no repetiremos los mismos errores."
+    },
+    {
+      "id": "2000-b2-proyectos-020",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "¿Podemos aplazar el lanzamiento hasta que terminemos las pruebas?"
+    },
+    {
+      "id": "2000-c1-negociacion-001",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Si ustedes aceptan un plazo de pago más largo, estaríamos dispuestos a rebajar el precio."
+    },
+    {
+      "id": "2000-c1-negociacion-002",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Esa cláusula es una línea roja para nosotros; no podemos ceder en este punto."
+    },
+    {
+      "id": "2000-c1-negociacion-003",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "¿Estarían abiertos a replantear los términos del contrato si ajustamos el volumen de pedidos?"
+    },
+    {
+      "id": "2000-c1-negociacion-004",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Nos parece que su propuesta no refleja el valor real de lo que ofrecemos."
+    },
+    {
+      "id": "2000-c1-negociacion-005",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Propongo que nos encontremos a medio camino: ustedes bajan un cinco por ciento y nosotros ampliamos el pedido."
+    },
+    {
+      "id": "2000-c1-negociacion-006",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Antes de seguir, necesitaría consultarlo con mi dirección; no puedo comprometerme ahora mismo."
+    },
+    {
+      "id": "2000-c1-negociacion-007",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Tenemos otras ofertas sobre la mesa, así que necesitamos una respuesta antes del viernes."
+    },
+    {
+      "id": "2000-c1-negociacion-008",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "No es solo una cuestión de precio; también valoramos la fiabilidad y el servicio posventa."
+    },
+    {
+      "id": "2000-c1-negociacion-009",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Si no llegamos a un acuerdo hoy, tendremos que replantearnos toda la colaboración."
+    },
+    {
+      "id": "2000-c1-negociacion-010",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Estamos dispuestos a flexibilizar los plazos de entrega a cambio de un compromiso de compra a largo plazo."
+    },
+    {
+      "id": "2000-c1-negociacion-011",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Dejemos este punto para el final y avancemos con los aspectos en los que ya coincidimos."
+    },
+    {
+      "id": "2000-c1-negociacion-012",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Entiendo su postura, pero me temo que no podemos asumir ese riesgo sin garantías adicionales."
+    },
+    {
+      "id": "2000-c1-negociacion-013",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "¿Qué margen de maniobra tienen en cuanto a las condiciones de pago?"
+    },
+    {
+      "id": "2000-c1-negociacion-014",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Les agradecemos la oferta, pero tendremos que rechazarla porque excede con creces nuestro presupuesto."
+    },
+    {
+      "id": "2000-c1-negociacion-015",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Para cerrar el trato, solo faltaría que acordemos quién asume los costes de transporte."
+    },
+    {
+      "id": "2000-c1-negociacion-016",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Les ruego que nos envíen por escrito lo que hemos hablado para evitar malentendidos."
+    },
+    {
+      "id": "2000-c1-negociacion-017",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Nos han puesto contra las cuerdas, pero aun así preferimos no firmar algo que no podamos cumplir."
+    },
+    {
+      "id": "2000-c1-negociacion-018",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Si lográramos un descuento por volumen, podríamos cerrar el acuerdo esta misma semana."
+    },
+    {
+      "id": "2000-c1-negociacion-019",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "No queremos ganar a costa de ustedes; buscamos un acuerdo en el que ambas partes salgan beneficiadas."
+    },
+    {
+      "id": "2000-c1-negociacion-020",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Antes de dar nada por sentado, sería prudente que revisáramos juntos las penalizaciones por incumplimiento."
+    },
+    {
+      "id": "2000-c1-estrategia-001",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Deberíamos replantear nuestra estrategia de expansión antes de comprometer más recursos."
+    },
+    {
+      "id": "2000-c1-estrategia-002",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "¿Cuál es nuestra ventaja competitiva frente a los nuevos actores del mercado?"
+    },
+    {
+      "id": "2000-c1-estrategia-003",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Si queremos diferenciarnos, tendremos que apostar por un nicho que nadie esté atendiendo."
+    },
+    {
+      "id": "2000-c1-estrategia-004",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "No tiene sentido competir en precio cuando nuestros márgenes ya son tan ajustados."
+    },
+    {
+      "id": "2000-c1-estrategia-005",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Propongo que diversifiquemos la cartera de clientes para no depender de uno solo."
+    },
+    {
+      "id": "2000-c1-estrategia-006",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Esta fusión nos permitiría ganar escala, pero a costa de perder flexibilidad."
+    },
+    {
+      "id": "2000-c1-estrategia-007",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Lo importante no es llegar primeros, sino llegar con una propuesta sólida."
+    },
+    {
+      "id": "2000-c1-estrategia-008",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Antes de lanzarnos, convendría hacer un análisis de riesgos más exhaustivo."
+    },
+    {
+      "id": "2000-c1-estrategia-009",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "La dirección ha decidido priorizar la rentabilidad a largo plazo sobre los beneficios inmediatos."
+    },
+    {
+      "id": "2000-c1-estrategia-010",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "¿Habéis valorado qué pasaría si nuestro principal proveedor subiera los precios?"
+    },
+    {
+      "id": "2000-c1-estrategia-011",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Nuestra estrategia digital se quedó corta y ahora vamos a remolque de la competencia."
+    },
+    {
+      "id": "2000-c1-estrategia-012",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Hay que alinear los objetivos de cada departamento con la visión global de la empresa."
+    },
+    {
+      "id": "2000-c1-estrategia-013",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Si hubiéramos anticipado el cambio de tendencia, ahora lideraríamos el sector."
+    },
+    {
+      "id": "2000-c1-estrategia-014",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "No pongamos todos los huevos en la misma cesta: necesitamos un plan alternativo."
+    },
+    {
+      "id": "2000-c1-estrategia-015",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "El verdadero reto no es definir la estrategia, sino lograr que toda la organización la ejecute."
+    },
+    {
+      "id": "2000-c1-estrategia-016",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Nos conviene entrar en ese mercado mediante una alianza local, no por nuestra cuenta."
+    },
+    {
+      "id": "2000-c1-estrategia-017",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Mientras no definamos las prioridades, cualquier esfuerzo se diluirá en demasiados frentes."
+    },
+    {
+      "id": "2000-c1-estrategia-018",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Cuestiono que esta línea de negocio siga siendo estratégica para nosotros."
+    },
+    {
+      "id": "2000-c1-estrategia-019",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Antes de la próxima junta, necesito que me presentéis un escenario optimista y otro pesimista."
+    },
+    {
+      "id": "2000-c1-estrategia-020",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Salir de ese mercado fue una decisión dolorosa, pero nos permitió concentrar nuestras fuerzas."
+    },
+    {
+      "id": "2000-c1-finanzas-001",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Deberíamos diversificar la cartera antes de que los tipos de interés vuelvan a subir."
+    },
+    {
+      "id": "2000-c1-finanzas-002",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "¿Podría explicarme qué comisiones se aplican a la gestión de este fondo?"
+    },
+    {
+      "id": "2000-c1-finanzas-003",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Si el déficit sigue creciendo, tendremos que recortar el gasto público."
+    },
+    {
+      "id": "2000-c1-finanzas-004",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "El balance del trimestre refleja una caída notable de la liquidez."
+    },
+    {
+      "id": "2000-c1-finanzas-005",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "No me convence esa proyección de ingresos; parece demasiado optimista."
+    },
+    {
+      "id": "2000-c1-finanzas-006",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Refinanciar la deuda nos permitiría aliviar la presión sobre la tesorería."
+    },
+    {
+      "id": "2000-c1-finanzas-007",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "La volatilidad de la bolsa me quita el sueño desde que invertí mis ahorros."
+    },
+    {
+      "id": "2000-c1-finanzas-008",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "¿Qué rentabilidad cabe esperar de este bono a largo plazo?"
+    },
+    {
+      "id": "2000-c1-finanzas-009",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Antes de cerrar el ejercicio, hay que conciliar todas las cuentas pendientes."
+    },
+    {
+      "id": "2000-c1-finanzas-010",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Nos han denegado la hipoteca porque nuestros ingresos no son lo bastante estables."
+    },
+    {
+      "id": "2000-c1-finanzas-011",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Los costes fijos se están comiendo el margen de beneficio."
+    },
+    {
+      "id": "2000-c1-finanzas-012",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Si hubiéramos cubierto el riesgo de cambio, no habríamos perdido tanto."
+    },
+    {
+      "id": "2000-c1-finanzas-013",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Le agradecería que me enviara la factura antes del cierre de mes."
+    },
+    {
+      "id": "2000-c1-finanzas-014",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "El banco central subió los tipos para frenar la escalada de precios."
+    },
+    {
+      "id": "2000-c1-finanzas-015",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Prefiero amortizar la deuda cuanto antes que arriesgarme en el mercado."
+    },
+    {
+      "id": "2000-c1-finanzas-016",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "La auditoría detectó irregularidades en la contabilidad del último ejercicio."
+    },
+    {
+      "id": "2000-c1-finanzas-017",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "¿Cree usted que merece la pena pagar una prima más alta por una cobertura mayor?"
+    },
+    {
+      "id": "2000-c1-finanzas-018",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Nuestros accionistas esperan que repartamos dividendos pese a los malos resultados."
+    },
+    {
+      "id": "2000-c1-finanzas-019",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Tras la fusión, conseguimos reducir los gastos generales casi un veinte por ciento."
+    },
+    {
+      "id": "2000-c1-finanzas-020",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Ojalá hubiera empezado a ahorrar para la jubilación hace veinte años."
+    },
+    {
+      "id": "2000-c1-liderazgo-001",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Más que imponer mi criterio, intento crear un ambiente donde nadie tenga miedo de plantear dudas."
+    },
+    {
+      "id": "2000-c1-liderazgo-002",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "¿Crees que deberíamos ceder ante la presión del equipo o mantener la decisión aunque resulte impopular?"
+    },
+    {
+      "id": "2000-c1-liderazgo-003",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Delegar no significa desentenderse; sigo siendo responsable del resultado final."
+    },
+    {
+      "id": "2000-c1-liderazgo-004",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Un buen directivo sabe rodearse de gente más capaz que él y no siente que eso le reste autoridad."
+    },
+    {
+      "id": "2000-c1-liderazgo-005",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Le agradecería que nos explicara qué criterios ha seguido para elegir al nuevo director."
+    },
+    {
+      "id": "2000-c1-liderazgo-006",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Prefiero que me traigan soluciones y no solo problemas."
+    },
+    {
+      "id": "2000-c1-liderazgo-007",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Los conflictos dentro del equipo hay que atajarlos pronto, antes de que se agraven."
+    },
+    {
+      "id": "2000-c1-liderazgo-008",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Nuestra directora tiene la capacidad de inspirar a la gente incluso en los momentos más difíciles."
+    },
+    {
+      "id": "2000-c1-liderazgo-009",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "No puedo tomar esa decisión yo solo; antes tengo que consultarlo con el comité."
+    },
+    {
+      "id": "2000-c1-liderazgo-010",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "¡Enhorabuena a todos! Sin vuestro esfuerzo no habríamos logrado estos resultados."
+    },
+    {
+      "id": "2000-c1-liderazgo-011",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Un líder debe admitir sus errores sin buscar excusas."
+    },
+    {
+      "id": "2000-c1-liderazgo-012",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "¿Por qué no dejas que ellos mismos propongan cómo organizar el proyecto?"
+    },
+    {
+      "id": "2000-c1-liderazgo-013",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Me parece que tu estilo de dirección es demasiado autoritario para un equipo tan joven."
+    },
+    {
+      "id": "2000-c1-liderazgo-014",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Cuando asumí el cargo, lo primero que hice fue hablar con cada miembro del equipo."
+    },
+    {
+      "id": "2000-c1-liderazgo-015",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "La clave está en fijar objetivos ambiciosos pero realistas, y en reconocer los logros a tiempo."
+    },
+    {
+      "id": "2000-c1-liderazgo-016",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Si hubiera sabido lo desmotivado que estaba el equipo, habría intervenido antes."
+    },
+    {
+      "id": "2000-c1-liderazgo-017",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Tu tarea es cuidar de que cada persona del equipo pueda desarrollar su potencial."
+    },
+    {
+      "id": "2000-c1-liderazgo-018",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "En tiempos de crisis, la comunicación clara y honesta es lo que más tranquiliza a la plantilla."
+    },
+    {
+      "id": "2000-c1-liderazgo-019",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "No basta con dar órdenes; hay que lograr que la gente quiera seguirte."
+    },
+    {
+      "id": "2000-c1-liderazgo-020",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Prefiero un equipo que me contradiga con argumentos a uno que me dé la razón por miedo."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-001",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Si descubrieras que un colega falsea las cifras, ¿lo denunciarías?"
+    },
+    {
+      "id": "2000-c1-etica_empresarial-002",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "No puedo aceptar este regalo porque podría interpretarse como un soborno."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-003",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Debemos declarar cualquier conflicto de intereses antes de participar en la decisión."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-004",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Me parece inaceptable que se oculten los riesgos del producto a los clientes."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-005",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "¿Existe un canal confidencial para informar de irregularidades sin temer represalias?"
+    },
+    {
+      "id": "2000-c1-etica_empresarial-006",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Prefiero perder el contrato antes que cerrarlo con prácticas dudosas."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-007",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "La dirección sabía lo que ocurría y miró hacia otro lado."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-008",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Nos prometieron una auditoría independiente, pero nunca se llevó a cabo."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-009",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Ganar dinero no justifica cualquier medio, y eso lo tenemos que tener claro."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-010",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Se filtró información confidencial de clientes, y nadie asumió la responsabilidad."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-011",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Una empresa que trata bien a sus proveedores gana confianza a largo plazo."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-012",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "¿No te parece que esa publicidad engaña deliberadamente al consumidor?"
+    },
+    {
+      "id": "2000-c1-etica_empresarial-013",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Les pedimos que respeten la normativa de protección de datos sin excepciones."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-014",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Mi jefa me presionó para que modificara el informe, y me negué."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-015",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "La ley se cumple, pero eso no significa que lo que hacemos sea ético."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-016",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Ojalá hubiéramos revisado las cuentas antes de que estallara el escándalo."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-017",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Se despidió a varios empleados sin explicación, lo cual es una falta de respeto."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-018",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Aceptar comisiones ocultas de proveedores va contra nuestros principios básicos."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-019",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Si queremos que nos respeten, tenemos que dar ejemplo desde la dirección."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-020",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Nadie debería sufrir represalias por haber dicho la verdad en esta empresa."
+    }
+  ]
+}

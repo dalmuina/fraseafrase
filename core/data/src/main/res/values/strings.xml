@@ -2,4 +2,12 @@
 <resources>
     <string name="pack_travel_name">Travel</string>
     <string name="pack_travel_description">Phrases for every stage of a trip: transport, accommodation, sightseeing, mishaps and complaints.</string>
+    <string name="pack_business_name">Business</string>
+    <string name="pack_business_description">Phrases for work: the office, meetings, interviews, clients and negotiations.</string>
+    <string name="pack_communication_name">Communication</string>
+    <string name="pack_communication_description">Phrases for connecting with people: greetings, messages, invitations, opinions and misunderstandings.</string>
+    <string name="pack_entertainment_name">Entertainment</string>
+    <string name="pack_entertainment_description">Phrases for your free time: films, music, sport, video games and parties.</string>
+    <string name="pack_food_name">Food</string>
+    <string name="pack_food_description">Phrases for eating and cooking: restaurants, bars, markets, recipes and allergies.</string>
 </resources>

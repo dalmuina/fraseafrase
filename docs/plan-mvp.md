@@ -5,7 +5,7 @@ convierte en un cambio con su rama, creada por el usuario desde `develop`.
 
 **Replanificación (2026-11-29).** La primera versión publicada (1.0.0) ya incluye los paquetes de pago y su compra.
 Orden: el trabajo pendiente de la MVP1 que no depende de los paquetes, después la MVP2 (B1–B7 y los 4 paquetes
-restantes) y, para cerrar el contenido, A11 (congelar ids de la base y de los 5 paquetes). Publicidad fuera de la
+restantes, hechos) y, para cerrar el contenido, A11 (congelar ids de la base y de los 5 paquetes). Publicidad fuera de la
 1.0.0 (D12).
 
 **La release no es un paso de este plan (2026-12-03).** El usuario indica cuándo se prepara y se publica; hasta
@@ -90,6 +90,9 @@ El bloque del id dice de qué paquete viene una frase; la categoría, de qué tr
 La 1.0.0 sale con **5 paquetes** (decidido el 2026-12-11; antes 10). El primero es **Viajes**; los otros 4 son
 `business` (bloque `2000`), `communication` (`3000`), `entertainment` (`4000`) y `food` (`5000`). Cada uno tiene
 500 frases × 7 idiomas, 100 por nivel A1–C1, y pasa por C1 y C3 antes de A11.
+
+**Hecho (2026-12-11, `add-theme-packs`):** los 4 paquetes (`business`, `communication`, `entertainment`, `food`)
+están en el catálogo, con sus 500 frases × 7 idiomas, y la tienda muestra los 5. Falta A11.
 
 ### Decisiones de la MVP2
 

@@ -19,5 +19,89 @@
       "1000-c1-viajes-001",
       "1000-c1-cultura-001"
     ]
+  },
+  {
+    "id": "business",
+    "blocks": [
+      "2000"
+    ],
+    "productId": "pack_business",
+    "nameKey": "pack_business_name",
+    "descriptionKey": "pack_business_description",
+    "sampleIds": [
+      "2000-a1-oficina-001",
+      "2000-a1-puesto_de_trabajo-001",
+      "2000-a2-reuniones-001",
+      "2000-a2-correos_de_trabajo-001",
+      "2000-b1-reuniones-001",
+      "2000-b1-entrevistas-001",
+      "2000-b2-negociacion-001",
+      "2000-b2-ventas-001",
+      "2000-c1-negociacion-001",
+      "2000-c1-estrategia-001"
+    ]
+  },
+  {
+    "id": "communication",
+    "blocks": [
+      "3000"
+    ],
+    "productId": "pack_communication",
+    "nameKey": "pack_communication_name",
+    "descriptionKey": "pack_communication_description",
+    "sampleIds": [
+      "3000-a1-saludos-001",
+      "3000-a1-presentaciones-001",
+      "3000-a2-telefono-001",
+      "3000-a2-mensajes-001",
+      "3000-b1-correos-001",
+      "3000-b1-redes_sociales-001",
+      "3000-b2-opiniones-001",
+      "3000-b2-acuerdos-001",
+      "3000-c1-debate-001",
+      "3000-c1-persuasion-001"
+    ]
+  },
+  {
+    "id": "entertainment",
+    "blocks": [
+      "4000"
+    ],
+    "productId": "pack_entertainment",
+    "nameKey": "pack_entertainment_name",
+    "descriptionKey": "pack_entertainment_description",
+    "sampleIds": [
+      "4000-a1-cine-001",
+      "4000-a1-musica-001",
+      "4000-a2-cine-001",
+      "4000-a2-series-001",
+      "4000-b1-series-001",
+      "4000-b1-videojuegos-001",
+      "4000-b2-cine-001",
+      "4000-b2-videojuegos-001",
+      "4000-c1-critica_de_cine-001",
+      "4000-c1-musica-001"
+    ]
+  },
+  {
+    "id": "food",
+    "blocks": [
+      "5000"
+    ],
+    "productId": "pack_food",
+    "nameKey": "pack_food_name",
+    "descriptionKey": "pack_food_description",
+    "sampleIds": [
+      "5000-a1-comida-001",
+      "5000-a1-bebidas-001",
+      "5000-a2-restaurante-001",
+      "5000-a2-bar-001",
+      "5000-b1-cocina-001",
+      "5000-b1-recetas-001",
+      "5000-b2-recetas-001",
+      "5000-b2-gastronomia-001",
+      "5000-c1-gastronomia-001",
+      "5000-c1-nutricion-001"
+    ]
   }
 ]

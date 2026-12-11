@@ -2,4 +2,12 @@
 <resources>
     <string name="pack_travel_name">Путешествия</string>
     <string name="pack_travel_description">Фразы для любого этапа поездки: транспорт, жильё, экскурсии, непредвиденные ситуации и жалобы.</string>
+    <string name="pack_business_name">Бизнес</string>
+    <string name="pack_business_description">Фразы для работы: офис, совещания, собеседования, клиенты и переговоры.</string>
+    <string name="pack_communication_name">Общение</string>
+    <string name="pack_communication_description">Фразы для общения: приветствия, сообщения, приглашения, мнения и недоразумения.</string>
+    <string name="pack_entertainment_name">Развлечения</string>
+    <string name="pack_entertainment_description">Фразы для свободного времени: кино, музыка, спорт, видеоигры и вечеринки.</string>
+    <string name="pack_food_name">Еда</string>
+    <string name="pack_food_description">Фразы для еды и готовки: рестораны, бары, рынки, рецепты и аллергии.</string>
 </resources>

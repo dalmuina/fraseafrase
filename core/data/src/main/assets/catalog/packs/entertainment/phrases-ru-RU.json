@@ -1,0 +1,3506 @@
+{
+  "schemaVersion": 1,
+  "targetLocale": "ru-RU",
+  "phrases": [
+    {
+      "id": "4000-a1-cine-001",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Я хочу посмотреть фильм.",
+      "romanization": "Ya khochu posmotret' fil'm."
+    },
+    {
+      "id": "4000-a1-cine-002",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Во сколько начинается фильм?",
+      "romanization": "Vo skol'ko nachinayetsya fil'm?"
+    },
+    {
+      "id": "4000-a1-cine-003",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Два билета, пожалуйста.",
+      "romanization": "Dva bileta, pozhaluysta."
+    },
+    {
+      "id": "4000-a1-cine-004",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Этот фильм очень смешной.",
+      "romanization": "Etot fil'm ochen' smeshnoy."
+    },
+    {
+      "id": "4000-a1-cine-005",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Мне нравятся фильмы ужасов.",
+      "romanization": "Mne nravyatsya fil'my uzhasov."
+    },
+    {
+      "id": "4000-a1-cine-006",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Где зал номер три?",
+      "romanization": "Gde zal nomer tri?"
+    },
+    {
+      "id": "4000-a1-cine-007",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Мой любимый актёр очень известный.",
+      "romanization": "Moy lyubimyy aktyor ochen' izvestnyy."
+    },
+    {
+      "id": "4000-a1-cine-008",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Фильм очень грустный.",
+      "romanization": "Fil'm ochen' grustnyy."
+    },
+    {
+      "id": "4000-a1-cine-009",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Дети смотрят мультфильм.",
+      "romanization": "Deti smotryat mul'tfil'm."
+    },
+    {
+      "id": "4000-a1-cine-010",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Я ужинаю после кино.",
+      "romanization": "Ya uzhinayu posle kino."
+    },
+    {
+      "id": "4000-a1-cine-011",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Тебе нравится этот фильм?",
+      "romanization": "Tebe nravitsya etot fil'm?"
+    },
+    {
+      "id": "4000-a1-cine-012",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Моё место в пятом ряду.",
+      "romanization": "Moyo mesto v pyatom ryadu."
+    },
+    {
+      "id": "4000-a1-cine-013",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Она очень хорошая актриса.",
+      "romanization": "Ona ochen' khoroshaya aktrisa."
+    },
+    {
+      "id": "4000-a1-cine-014",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Я смотрю комедию дома.",
+      "romanization": "Ya smotryu komediyu doma."
+    },
+    {
+      "id": "4000-a1-cine-015",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Кинотеатр рядом с моим домом.",
+      "romanization": "Kinoteatr ryadom s moim domom."
+    },
+    {
+      "id": "4000-a1-cine-016",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Я люблю попкорн в кино.",
+      "romanization": "Ya lyublyu popkorn v kino."
+    },
+    {
+      "id": "4000-a1-cine-017",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Я хочу большую газировку.",
+      "romanization": "Ya khochu bol'shuyu gazirovku."
+    },
+    {
+      "id": "4000-a1-cine-018",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Фильм начинается сейчас.",
+      "romanization": "Fil'm nachinayetsya seychas."
+    },
+    {
+      "id": "4000-a1-cine-019",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Мне не нравится этот фильм.",
+      "romanization": "Mne ne nravitsya etot fil'm."
+    },
+    {
+      "id": "4000-a1-cine-020",
+      "level": "A1",
+      "topic": "cine",
+      "target": "Какой хороший фильм!",
+      "romanization": "Kakoy khoroshiy fil'm!"
+    },
+    {
+      "id": "4000-a1-musica-001",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Какую музыку ты любишь?",
+      "romanization": "Kakuyu muzyku ty lyubish'?"
+    },
+    {
+      "id": "4000-a1-musica-002",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Моя сестра поёт в хоре.",
+      "romanization": "Moya sestra poyot v khore."
+    },
+    {
+      "id": "4000-a1-musica-003",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Можешь сделать громче, пожалуйста?",
+      "romanization": "Mozhesh' sdelat' gromche, pozhaluysta?"
+    },
+    {
+      "id": "4000-a1-musica-004",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Мой папа играет на барабанах.",
+      "romanization": "Moy papa igrayet na barabanakh."
+    },
+    {
+      "id": "4000-a1-musica-005",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Мне не нравится эта песня.",
+      "romanization": "Mne ne nravitsya eta pesnya."
+    },
+    {
+      "id": "4000-a1-musica-006",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Хочешь послушать мой плейлист?",
+      "romanization": "Khochesh' poslushat' moy pleylist?"
+    },
+    {
+      "id": "4000-a1-musica-007",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Я слушаю радио по утрам.",
+      "romanization": "Ya slushayu radio po utram."
+    },
+    {
+      "id": "4000-a1-musica-008",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Я хочу научиться играть на скрипке.",
+      "romanization": "Ya khochu nauchit'sya igrat' na skripke."
+    },
+    {
+      "id": "4000-a1-musica-009",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Эта музыка очень грустная.",
+      "romanization": "Eta muzyka ochen' grustnaya."
+    },
+    {
+      "id": "4000-a1-musica-010",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Потанцуешь со мной?",
+      "romanization": "Potantsuyesh' so mnoy?"
+    },
+    {
+      "id": "4000-a1-musica-011",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Мой любимый певец приезжает в Мадрид.",
+      "romanization": "Moy lyubimyy pevets priyezzhayet v Madrid."
+    },
+    {
+      "id": "4000-a1-musica-012",
+      "level": "A1",
+      "topic": "musica",
+      "target": "У меня есть билеты на концерт.",
+      "romanization": "U menya yest' bilety na kontsert."
+    },
+    {
+      "id": "4000-a1-musica-013",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Мы поём в душе.",
+      "romanization": "My poyom v dushe."
+    },
+    {
+      "id": "4000-a1-musica-014",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Мне нужны новые наушники.",
+      "romanization": "Mne nuzhny novyye naushniki."
+    },
+    {
+      "id": "4000-a1-musica-015",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Как называется эта песня?",
+      "romanization": "Kak nazyvayetsya eta pesnya?"
+    },
+    {
+      "id": "4000-a1-musica-016",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Я обожаю рок.",
+      "romanization": "Ya obozhayu rok."
+    },
+    {
+      "id": "4000-a1-musica-017",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Мой дедушка слушает старую музыку.",
+      "romanization": "Moy dedushka slushayet staruyu muzyku."
+    },
+    {
+      "id": "4000-a1-musica-018",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Сегодня вечером живая музыка.",
+      "romanization": "Segodnya vecherom zhivaya muzyka."
+    },
+    {
+      "id": "4000-a1-musica-019",
+      "level": "A1",
+      "topic": "musica",
+      "target": "Ты играешь на каком-нибудь инструменте?",
+      "romanization": "Ty igrayesh' na kakom-nibud' instrumente?"
+    },
+    {
+      "id": "4000-a1-musica-020",
+      "level": "A1",
+      "topic": "musica",
+      "target": "От этой песни мне становится радостно.",
+      "romanization": "Ot etoy pesni mne stanovitsya radostno."
+    },
+    {
+      "id": "4000-a1-deportes-001",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Кто выигрывает матч?",
+      "romanization": "Kto vyigryvayet match?"
+    },
+    {
+      "id": "4000-a1-deportes-002",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Я хочу новый мяч.",
+      "romanization": "Ya khochu novyy myach."
+    },
+    {
+      "id": "4000-a1-deportes-003",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Какой красивый гол!",
+      "romanization": "Kakoy krasivyy gol!"
+    },
+    {
+      "id": "4000-a1-deportes-004",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Где стадион?",
+      "romanization": "Gde stadion?"
+    },
+    {
+      "id": "4000-a1-deportes-005",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Моя команда сегодня проигрывает.",
+      "romanization": "Moya komanda segodnya proigryvayet."
+    },
+    {
+      "id": "4000-a1-deportes-006",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Мой папа смотрит матч по телевизору.",
+      "romanization": "Moy papa smotrit match po televizoru."
+    },
+    {
+      "id": "4000-a1-deportes-007",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Ты играешь с нами в волейбол?",
+      "romanization": "Ty igrayesh' s nami v voleybol?"
+    },
+    {
+      "id": "4000-a1-deportes-008",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Сегодня жарко для бега.",
+      "romanization": "Segodnya zharko dlya bega."
+    },
+    {
+      "id": "4000-a1-deportes-009",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Моя сестра очень быстрая.",
+      "romanization": "Moya sestra ochen' bystraya."
+    },
+    {
+      "id": "4000-a1-deportes-010",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Мне нужны кроссовки.",
+      "romanization": "Mne nuzhny krossovki."
+    },
+    {
+      "id": "4000-a1-deportes-011",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Судья даёт финальный свисток.",
+      "romanization": "Sud'ya dayot final'nyy svistok."
+    },
+    {
+      "id": "4000-a1-deportes-012",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Тебе нравится велоспорт?",
+      "romanization": "Tebe nravitsya velosport?"
+    },
+    {
+      "id": "4000-a1-deportes-013",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Мой любимый спорт — теннис.",
+      "romanization": "Moy lyubimyy sport — tennis."
+    },
+    {
+      "id": "4000-a1-deportes-014",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Дети бегут за мячом.",
+      "romanization": "Deti begut za myachom."
+    },
+    {
+      "id": "4000-a1-deportes-015",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Я хочу пить после матча.",
+      "romanization": "Ya khochu pit' posle matcha."
+    },
+    {
+      "id": "4000-a1-deportes-016",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Во сколько начинается матч?",
+      "romanization": "Vo skol'ko nachinayetsya match?"
+    },
+    {
+      "id": "4000-a1-deportes-017",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Вратарь очень высокий.",
+      "romanization": "Vratar' ochen' vysokiy."
+    },
+    {
+      "id": "4000-a1-deportes-018",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Мой дедушка гуляет каждый день.",
+      "romanization": "Moy dedushka gulyayet kazhdyy den'."
+    },
+    {
+      "id": "4000-a1-deportes-019",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Можно мне поиграть с вами?",
+      "romanization": "Mozhno mne poigrat' s vami?"
+    },
+    {
+      "id": "4000-a1-deportes-020",
+      "level": "A1",
+      "topic": "deportes",
+      "target": "Вода в бассейне холодная.",
+      "romanization": "Voda v basseyne kholodnaya."
+    },
+    {
+      "id": "4000-a1-aficiones-001",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Я люблю рисовать.",
+      "romanization": "Ya lyublyu risovat'."
+    },
+    {
+      "id": "4000-a1-aficiones-002",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Ты любишь готовить?",
+      "romanization": "Ty lyubish' gotovit'?"
+    },
+    {
+      "id": "4000-a1-aficiones-003",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Моё хобби — фотография.",
+      "romanization": "Moyo khobbi — fotografiya."
+    },
+    {
+      "id": "4000-a1-aficiones-004",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Моя мама выращивает цветы в саду.",
+      "romanization": "Moya mama vyrashchivayet tsvety v sadu."
+    },
+    {
+      "id": "4000-a1-aficiones-005",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Я рисую в свободное время.",
+      "romanization": "Ya risuyu v svobodnoye vremya."
+    },
+    {
+      "id": "4000-a1-aficiones-006",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Мой папа ловит рыбу по воскресеньям.",
+      "romanization": "Moy papa lovit rybu po voskresen'yam."
+    },
+    {
+      "id": "4000-a1-aficiones-007",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Что ты делаешь в свободное время?",
+      "romanization": "Chto ty delayesh' v svobodnoye vremya?"
+    },
+    {
+      "id": "4000-a1-aficiones-008",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Я люблю плавать в море.",
+      "romanization": "Ya lyublyu plavat' v more."
+    },
+    {
+      "id": "4000-a1-aficiones-009",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Моя сестра собирает марки.",
+      "romanization": "Moya sestra sobirayet marki."
+    },
+    {
+      "id": "4000-a1-aficiones-010",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Я играю в карты с бабушкой и дедушкой.",
+      "romanization": "Ya igrayu v karty s babushkoy i dedushkoy."
+    },
+    {
+      "id": "4000-a1-aficiones-011",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Я фотографирую природу.",
+      "romanization": "Ya fotografiruyu prirodu."
+    },
+    {
+      "id": "4000-a1-aficiones-012",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Сыграем в настольную игру?",
+      "romanization": "Sygrayem v nastol'nuyu igru?"
+    },
+    {
+      "id": "4000-a1-aficiones-013",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Мой друг ходит в горы.",
+      "romanization": "Moy drug khodit v gory."
+    },
+    {
+      "id": "4000-a1-aficiones-014",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Я люблю вязать дома.",
+      "romanization": "Ya lyublyu vyazat' doma."
+    },
+    {
+      "id": "4000-a1-aficiones-015",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Я смотрю сериалы с братом.",
+      "romanization": "Ya smotryu serialy s bratom."
+    },
+    {
+      "id": "4000-a1-aficiones-016",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Ты любишь видеоигры?",
+      "romanization": "Ty lyubish' videoigry?"
+    },
+    {
+      "id": "4000-a1-aficiones-017",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Я каждый день пишу дневник.",
+      "romanization": "Ya kazhdyy den' pishu dnevnik."
+    },
+    {
+      "id": "4000-a1-aficiones-018",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Мои соседи устраивают пикник в парке.",
+      "romanization": "Moi sosedi ustraivayut piknik v parke."
+    },
+    {
+      "id": "4000-a1-aficiones-019",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Я люблю собирать пазлы.",
+      "romanization": "Ya lyublyu sobirat' pazly."
+    },
+    {
+      "id": "4000-a1-aficiones-020",
+      "level": "A1",
+      "topic": "aficiones",
+      "target": "Мой дедушка играет в шахматы.",
+      "romanization": "Moy dedushka igrayet v shakhmaty."
+    },
+    {
+      "id": "4000-a1-planes-001",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Что ты делаешь в эти выходные?",
+      "romanization": "Chto ty delayesh' v eti vykhodnyye?"
+    },
+    {
+      "id": "4000-a1-planes-002",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Завтра мы идём в театр.",
+      "romanization": "Zavtra my idyom v teatr."
+    },
+    {
+      "id": "4000-a1-planes-003",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Сегодня вечером я остаюсь дома.",
+      "romanization": "Segodnya vecherom ya ostayus' doma."
+    },
+    {
+      "id": "4000-a1-planes-004",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Хочешь пойти со мной в музей?",
+      "romanization": "Khochesh' poyti so mnoy v muzey?"
+    },
+    {
+      "id": "4000-a1-planes-005",
+      "level": "A1",
+      "topic": "planes",
+      "target": "В пятницу мы ужинаем в ресторане.",
+      "romanization": "V pyatnitsu my uzhinayem v restorane."
+    },
+    {
+      "id": "4000-a1-planes-006",
+      "level": "A1",
+      "topic": "planes",
+      "target": "У меня нет планов на сегодня.",
+      "romanization": "U menya net planov na segodnya."
+    },
+    {
+      "id": "4000-a1-planes-007",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Во сколько встречаемся?",
+      "romanization": "Vo skol'ko vstrechayemsya?"
+    },
+    {
+      "id": "4000-a1-planes-008",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Встречаемся в семь часов на площади.",
+      "romanization": "Vstrechayemsya v sem' chasov na ploshchadi."
+    },
+    {
+      "id": "4000-a1-planes-009",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Этим летом я хочу поехать на пляж.",
+      "romanization": "Etim letom ya khochu poyekhat' na plyazh."
+    },
+    {
+      "id": "4000-a1-planes-010",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Что ты хочешь делать сегодня?",
+      "romanization": "Chto ty khochesh' delat' segodnya?"
+    },
+    {
+      "id": "4000-a1-planes-011",
+      "level": "A1",
+      "topic": "planes",
+      "target": "В воскресенье мы устраиваем пикник.",
+      "romanization": "V voskresen'ye my ustraivayem piknik."
+    },
+    {
+      "id": "4000-a1-planes-012",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Извини, сегодня я не могу.",
+      "romanization": "Izvini, segodnya ya ne mogu."
+    },
+    {
+      "id": "4000-a1-planes-013",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Хорошая идея! Пойдём.",
+      "romanization": "Khoroshaya ideya! Poydyom."
+    },
+    {
+      "id": "4000-a1-planes-014",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Завтра у меня встреча с моей подругой.",
+      "romanization": "Zavtra u menya vstrecha s moyey podrugoy."
+    },
+    {
+      "id": "4000-a1-planes-015",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Поужинаем вместе сегодня вечером?",
+      "romanization": "Pouzhinayem vmeste segodnya vecherom?"
+    },
+    {
+      "id": "4000-a1-planes-016",
+      "level": "A1",
+      "topic": "planes",
+      "target": "В эту субботу мы навещаем бабушку и дедушку.",
+      "romanization": "V etu subbotu my naveshchayem babushku i dedushku."
+    },
+    {
+      "id": "4000-a1-planes-017",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Сегодня я иду в парк с друзьями.",
+      "romanization": "Segodnya ya idu v park s druz'yami."
+    },
+    {
+      "id": "4000-a1-planes-018",
+      "level": "A1",
+      "topic": "planes",
+      "target": "В августе мы едем в Италию.",
+      "romanization": "V avguste my yedem v Italiyu."
+    },
+    {
+      "id": "4000-a1-planes-019",
+      "level": "A1",
+      "topic": "planes",
+      "target": "У тебя есть время в понедельник?",
+      "romanization": "U tebya yest' vremya v ponedel'nik?"
+    },
+    {
+      "id": "4000-a1-planes-020",
+      "level": "A1",
+      "topic": "planes",
+      "target": "Завтра мы отдыхаем и ничего не делаем.",
+      "romanization": "Zavtra my otdykhayem i nichego ne delayem."
+    },
+    {
+      "id": "4000-a2-cine-001",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Хочешь посмотреть комедию сегодня вечером?",
+      "romanization": "Khochesh' posmotret' komediyu segodnya vecherom?"
+    },
+    {
+      "id": "4000-a2-cine-002",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Два билета в пятый зал, пожалуйста.",
+      "romanization": "Dva bileta v pyatyy zal, pozhaluysta."
+    },
+    {
+      "id": "4000-a2-cine-003",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Этот фильм ужасов меня очень пугает.",
+      "romanization": "Etot fil'm uzhasov menya ochen' pugayet."
+    },
+    {
+      "id": "4000-a2-cine-004",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Купим билеты в интернете?",
+      "romanization": "Kupim bilety v internete?"
+    },
+    {
+      "id": "4000-a2-cine-005",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Моя любимая актриса снимается в этом фильме.",
+      "romanization": "Moya lyubimaya aktrisa snimayetsya v etom fil'me."
+    },
+    {
+      "id": "4000-a2-cine-006",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Мне не нравятся грустные фильмы.",
+      "romanization": "Mne ne nravyatsya grustnyye fil'my."
+    },
+    {
+      "id": "4000-a2-cine-007",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Где нам сесть? Здесь много людей.",
+      "romanization": "Gde nam sest'? Zdes' mnogo lyudey."
+    },
+    {
+      "id": "4000-a2-cine-008",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Завтра я хочу посмотреть мультфильм с детьми.",
+      "romanization": "Zavtra ya khochu posmotret' mul'tfil'm s det'mi."
+    },
+    {
+      "id": "4000-a2-cine-009",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Вчера мы посмотрели очень весёлый боевик.",
+      "romanization": "Vchera my posmotreli ochen' vesyolyy boyevik."
+    },
+    {
+      "id": "4000-a2-cine-010",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Главный актёр очень приятный.",
+      "romanization": "Glavnyy aktyor ochen' priyatnyy."
+    },
+    {
+      "id": "4000-a2-cine-011",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Можешь выключить телефон во время фильма?",
+      "romanization": "Mozhesh' vyklyuchit' telefon vo vremya fil'ma?"
+    },
+    {
+      "id": "4000-a2-cine-012",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Этот фильм скучный. Пойдём?",
+      "romanization": "Etot fil'm skuchnyy. Poydyom?"
+    },
+    {
+      "id": "4000-a2-cine-013",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Мне очень нравится саундтрек к этому фильму.",
+      "romanization": "Mne ochen' nravitsya saundtrek k etomu fil'mu."
+    },
+    {
+      "id": "4000-a2-cine-014",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Мы опоздали, и в зале темно.",
+      "romanization": "My opozdali, i v zale temno."
+    },
+    {
+      "id": "4000-a2-cine-015",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Ты смотрел этот сериал? Он очень хороший.",
+      "romanization": "Ty smotrel etot serial? On ochen' khoroshiy."
+    },
+    {
+      "id": "4000-a2-cine-016",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Дети смотрят мультфильмы по воскресеньям.",
+      "romanization": "Deti smotryat mul'tfil'my po voskresen'yam."
+    },
+    {
+      "id": "4000-a2-cine-017",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Билет стоит восемь евро.",
+      "romanization": "Bilet stoit vosem' yevro."
+    },
+    {
+      "id": "4000-a2-cine-018",
+      "level": "A2",
+      "topic": "cine",
+      "target": "В конце фильма слёзы у меня лились рекой.",
+      "romanization": "V kontse fil'ma slyozy u menya lilis' rekoy."
+    },
+    {
+      "id": "4000-a2-cine-019",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Посоветуешь мне хороший романтический фильм?",
+      "romanization": "Posovetuyesh' mne khoroshiy romanticheskiy fil'm?"
+    },
+    {
+      "id": "4000-a2-cine-020",
+      "level": "A2",
+      "topic": "cine",
+      "target": "Сегодня вечером мы остаёмся дома и смотрим фильм.",
+      "romanization": "Segodnya vecherom my ostayomsya doma i smotrim fil'm."
+    },
+    {
+      "id": "4000-a2-series-001",
+      "level": "A2",
+      "topic": "series",
+      "target": "Я смотрю новый сериал.",
+      "romanization": "Ya smotryu novyy serial."
+    },
+    {
+      "id": "4000-a2-series-002",
+      "level": "A2",
+      "topic": "series",
+      "target": "Какой сериал ты мне посоветуешь?",
+      "romanization": "Kakoy serial ty mne posovetuyesh'?"
+    },
+    {
+      "id": "4000-a2-series-003",
+      "level": "A2",
+      "topic": "series",
+      "target": "В этом сериале три сезона.",
+      "romanization": "V etom seriale tri sezona."
+    },
+    {
+      "id": "4000-a2-series-004",
+      "level": "A2",
+      "topic": "series",
+      "target": "Вчера вечером мы посмотрели четыре серии подряд.",
+      "romanization": "Vchera vecherom my posmotreli chetyre serii podryad."
+    },
+    {
+      "id": "4000-a2-series-005",
+      "level": "A2",
+      "topic": "series",
+      "target": "Не рассказывай мне конец, пожалуйста.",
+      "romanization": "Ne rasskazyvay mne konets, pozhaluysta."
+    },
+    {
+      "id": "4000-a2-series-006",
+      "level": "A2",
+      "topic": "series",
+      "target": "Мой любимый персонаж — дедушка.",
+      "romanization": "Moy lyubimyy personazh — dedushka."
+    },
+    {
+      "id": "4000-a2-series-007",
+      "level": "A2",
+      "topic": "series",
+      "target": "Ты уже посмотрел последнюю серию?",
+      "romanization": "Ty uzhe posmotrel poslednyuyu seriyu?"
+    },
+    {
+      "id": "4000-a2-series-008",
+      "level": "A2",
+      "topic": "series",
+      "target": "Этот сериал меня очень пугает.",
+      "romanization": "Etot serial menya ochen' pugayet."
+    },
+    {
+      "id": "4000-a2-series-009",
+      "level": "A2",
+      "topic": "series",
+      "target": "Сериал очень смешной.",
+      "romanization": "Serial ochen' smeshnoy."
+    },
+    {
+      "id": "4000-a2-series-010",
+      "level": "A2",
+      "topic": "series",
+      "target": "Я хочу смотреть сериал с субтитрами.",
+      "romanization": "Ya khochu smotret' serial s subtitrami."
+    },
+    {
+      "id": "4000-a2-series-011",
+      "level": "A2",
+      "topic": "series",
+      "target": "Завтра выходит новый сезон.",
+      "romanization": "Zavtra vykhodit novyy sezon."
+    },
+    {
+      "id": "4000-a2-series-012",
+      "level": "A2",
+      "topic": "series",
+      "target": "Этот сериал слишком длинный для меня.",
+      "romanization": "Etot serial slishkom dlinnyy dlya menya."
+    },
+    {
+      "id": "4000-a2-series-013",
+      "level": "A2",
+      "topic": "series",
+      "target": "Мы с сестрой смотрим сериалы вместе.",
+      "romanization": "My s sestroy smotrim serialy vmeste."
+    },
+    {
+      "id": "4000-a2-series-014",
+      "level": "A2",
+      "topic": "series",
+      "target": "Тебе понравилась первая серия?",
+      "romanization": "Tebe ponravilas' pervaya seriya?"
+    },
+    {
+      "id": "4000-a2-series-015",
+      "level": "A2",
+      "topic": "series",
+      "target": "Актёры в этом сериале очень хорошие.",
+      "romanization": "Aktyory v etom seriale ochen' khoroshiye."
+    },
+    {
+      "id": "4000-a2-series-016",
+      "level": "A2",
+      "topic": "series",
+      "target": "Сегодня вечером не могу, мне нужно посмотреть свой сериал.",
+      "romanization": "Segodnya vecherom ne mogu, mne nuzhno posmotret' svoy serial."
+    },
+    {
+      "id": "4000-a2-series-017",
+      "level": "A2",
+      "topic": "series",
+      "target": "Этот сериал скучный, я посмотрю его в другой день.",
+      "romanization": "Etot serial skuchnyy, ya posmotryu yego v drugoy den'."
+    },
+    {
+      "id": "4000-a2-series-018",
+      "level": "A2",
+      "topic": "series",
+      "target": "Мои родители смотрят детективные сериалы днём.",
+      "romanization": "Moi roditeli smotryat detektivnyye serialy dnyom."
+    },
+    {
+      "id": "4000-a2-series-019",
+      "level": "A2",
+      "topic": "series",
+      "target": "Какой невероятный финал был у сериала!",
+      "romanization": "Kakoy neveroyatnyy final byl u seriala!"
+    },
+    {
+      "id": "4000-a2-series-020",
+      "level": "A2",
+      "topic": "series",
+      "target": "Каждый месяц я начинаю новый сериал.",
+      "romanization": "Kazhdyy mesyats ya nachinayu novyy serial."
+    },
+    {
+      "id": "4000-a2-musica-001",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Какую музыку ты любишь слушать?",
+      "romanization": "Kakuyu muzyku ty lyubish' slushat'?"
+    },
+    {
+      "id": "4000-a2-musica-002",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Сколько стоит билет на фестиваль?",
+      "romanization": "Skol'ko stoit bilet na festival'?"
+    },
+    {
+      "id": "4000-a2-musica-003",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Можешь поставить другую песню, пожалуйста?",
+      "romanization": "Mozhesh' postavit' druguyu pesnyu, pozhaluysta?"
+    },
+    {
+      "id": "4000-a2-musica-004",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Мне не нравится шум барабанов.",
+      "romanization": "Mne ne nravitsya shum barabanov."
+    },
+    {
+      "id": "4000-a2-musica-005",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Завтра я куплю билеты на концерт.",
+      "romanization": "Zavtra ya kuplyu bilety na kontsert."
+    },
+    {
+      "id": "4000-a2-musica-006",
+      "level": "A2",
+      "topic": "musica",
+      "target": "У этого певца прекрасный голос.",
+      "romanization": "U etogo pevtsa prekrasnyy golos."
+    },
+    {
+      "id": "4000-a2-musica-007",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Мой двоюродный брат играет на трубе в оркестре.",
+      "romanization": "Moy dvoyurodnyy brat igrayet na trube v orkestre."
+    },
+    {
+      "id": "4000-a2-musica-008",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Вчера вечером у меня звучал мой любимый альбом.",
+      "romanization": "Vchera vecherom u menya zvuchal moy lyubimyy al'bom."
+    },
+    {
+      "id": "4000-a2-musica-009",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Мой брат сочиняет песни в своей комнате.",
+      "romanization": "Moy brat sochinyayet pesni v svoyey komnate."
+    },
+    {
+      "id": "4000-a2-musica-010",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Кто поёт эту песню?",
+      "romanization": "Kto poyot etu pesnyu?"
+    },
+    {
+      "id": "4000-a2-musica-011",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Эта музыка помогает мне расслабиться.",
+      "romanization": "Eta muzyka pomogayet mne rasslabit'sya."
+    },
+    {
+      "id": "4000-a2-musica-012",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Я хочу научиться играть на барабанах.",
+      "romanization": "Ya khochu nauchit'sya igrat' na barabanakh."
+    },
+    {
+      "id": "4000-a2-musica-013",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Мой отец слушает радио по утрам.",
+      "romanization": "Moy otets slushayet radio po utram."
+    },
+    {
+      "id": "4000-a2-musica-014",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Споём эту песню вместе?",
+      "romanization": "Spoyom etu pesnyu vmeste?"
+    },
+    {
+      "id": "4000-a2-musica-015",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Эта песня слишком грустная для меня.",
+      "romanization": "Eta pesnya slishkom grustnaya dlya menya."
+    },
+    {
+      "id": "4000-a2-musica-016",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Мой учитель музыки очень терпеливый.",
+      "romanization": "Moy uchitel' muzyki ochen' terpelivyy."
+    },
+    {
+      "id": "4000-a2-musica-017",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Я всегда пою в душе.",
+      "romanization": "Ya vsegda poyu v dushe."
+    },
+    {
+      "id": "4000-a2-musica-018",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Можешь сделать музыку тише? Я учусь.",
+      "romanization": "Mozhesh' sdelat' muzyku tishe? Ya uchus'."
+    },
+    {
+      "id": "4000-a2-musica-019",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Сегодня вечером в баре живая музыка.",
+      "romanization": "Segodnya vecherom v bare zhivaya muzyka."
+    },
+    {
+      "id": "4000-a2-musica-020",
+      "level": "A2",
+      "topic": "musica",
+      "target": "Мой дедушка играет на аккордеоне с молодости.",
+      "romanization": "Moy dedushka igrayet na akkordeone s molodosti."
+    },
+    {
+      "id": "4000-a2-deportes-001",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Кто выиграл вчерашний матч?",
+      "romanization": "Kto vyigral vcherashniy match?"
+    },
+    {
+      "id": "4000-a2-deportes-002",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Завтра у меня теннисный матч.",
+      "romanization": "Zavtra u menya tennisnyy match."
+    },
+    {
+      "id": "4000-a2-deportes-003",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Хочешь поиграть со мной в падел?",
+      "romanization": "Khochesh' poigrat' so mnoy v padel?"
+    },
+    {
+      "id": "4000-a2-deportes-004",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Моя команда проиграла в воскресенье.",
+      "romanization": "Moya komanda proigrala v voskresen'ye."
+    },
+    {
+      "id": "4000-a2-deportes-005",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Мой двоюродный брат играет в бейсбол по субботам.",
+      "romanization": "Moy dvoyurodnyy brat igrayet v beysbol po subbotam."
+    },
+    {
+      "id": "4000-a2-deportes-006",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Я хочу купить кроссовки для бега.",
+      "romanization": "Ya khochu kupit' krossovki dlya bega."
+    },
+    {
+      "id": "4000-a2-deportes-007",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Мой отец смотрит футбол по телевизору.",
+      "romanization": "Moy otets smotrit futbol po televizoru."
+    },
+    {
+      "id": "4000-a2-deportes-008",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Сколько игроков в баскетбольной команде?",
+      "romanization": "Skol'ko igrokov v basketbol'noy komande?"
+    },
+    {
+      "id": "4000-a2-deportes-009",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Сегодня я не могу тренироваться, потому что у меня болит колено.",
+      "romanization": "Segodnya ya ne mogu trenirovat'sya, potomu chto u menya bolit koleno."
+    },
+    {
+      "id": "4000-a2-deportes-010",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Ты быстрее меня.",
+      "romanization": "Ty bystreye menya."
+    },
+    {
+      "id": "4000-a2-deportes-011",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Моя сестра играет в волейбол в клубе.",
+      "romanization": "Moya sestra igrayet v voleybol v klube."
+    },
+    {
+      "id": "4000-a2-deportes-012",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Где я могу взять напрокат велосипед?",
+      "romanization": "Gde ya mogu vzyat' naprokat velosiped?"
+    },
+    {
+      "id": "4000-a2-deportes-013",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Наш тренер всегда приходит раньше нас.",
+      "romanization": "Nash trener vsegda prikhodit ran'she nas."
+    },
+    {
+      "id": "4000-a2-deportes-014",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Завтра мы едем кататься на лыжах в горы.",
+      "romanization": "Zavtra my yedem katat'sya na lyzhakh v gory."
+    },
+    {
+      "id": "4000-a2-deportes-015",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Я не очень хорошо умею плавать.",
+      "romanization": "Ya ne ochen' khorosho umeyu plavat'."
+    },
+    {
+      "id": "4000-a2-deportes-016",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Давай, ты сможешь!",
+      "romanization": "Davay, ty smozhesh'!"
+    },
+    {
+      "id": "4000-a2-deportes-017",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Моя любимая команда играет сегодня вечером.",
+      "romanization": "Moya lyubimaya komanda igrayet segodnya vecherom."
+    },
+    {
+      "id": "4000-a2-deportes-018",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "После тренировки я очень хочу пить.",
+      "romanization": "Posle trenirovki ya ochen' khochu pit'."
+    },
+    {
+      "id": "4000-a2-deportes-019",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "Сколько стоит билет на стадион?",
+      "romanization": "Skol'ko stoit bilet na stadion?"
+    },
+    {
+      "id": "4000-a2-deportes-020",
+      "level": "A2",
+      "topic": "deportes",
+      "target": "В воскресенье мы бежим забег на пять километров.",
+      "romanization": "V voskresen'ye my bezhim zabeg na pyat' kilometrov."
+    },
+    {
+      "id": "4000-a2-fiestas-001",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Что мне надеть на вечеринку сегодня вечером?",
+      "romanization": "Chto mne nadet' na vecherinku segodnya vecherom?"
+    },
+    {
+      "id": "4000-a2-fiestas-002",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Хочешь прийти на мою вечеринку в пятницу?",
+      "romanization": "Khochesh' priyti na moyu vecherinku v pyatnitsu?"
+    },
+    {
+      "id": "4000-a2-fiestas-003",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Мне нужно купить воздушные шарики для вечеринки.",
+      "romanization": "Mne nuzhno kupit' vozdushnyye shariki dlya vecherinki."
+    },
+    {
+      "id": "4000-a2-fiestas-004",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "С днём рождения! Это тебе.",
+      "romanization": "S dnyom rozhdeniya! Eto tebe."
+    },
+    {
+      "id": "4000-a2-fiestas-005",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Кто принесёт напитки?",
+      "romanization": "Kto prinesyot napitki?"
+    },
+    {
+      "id": "4000-a2-fiestas-006",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Завтра у нас ужин с соседями.",
+      "romanization": "Zavtra u nas uzhin s sosedyami."
+    },
+    {
+      "id": "4000-a2-fiestas-007",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Я не могу пойти на вечеринку, я болен.",
+      "romanization": "Ya ne mogu poyti na vecherinku, ya bolen."
+    },
+    {
+      "id": "4000-a2-fiestas-008",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Мы задули свечи и загадали желание.",
+      "romanization": "My zaduli svechi i zagadali zhelaniye."
+    },
+    {
+      "id": "4000-a2-fiestas-009",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "В канун Рождества мы все ужинаем у моих бабушки и дедушки.",
+      "romanization": "V kanun Rozhdestva my vse uzhinayem u moikh babushki i dedushki."
+    },
+    {
+      "id": "4000-a2-fiestas-010",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Какая весёлая вечеринка!",
+      "romanization": "Kakaya vesyolaya vecherinka!"
+    },
+    {
+      "id": "4000-a2-fiestas-011",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Можно привести друга на вечеринку?",
+      "romanization": "Mozhno privesti druga na vecherinku?"
+    },
+    {
+      "id": "4000-a2-fiestas-012",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Дети разбили пиньяту и собрали конфеты.",
+      "romanization": "Deti razbili pin'yatu i sobrali konfety."
+    },
+    {
+      "id": "4000-a2-fiestas-013",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Друзья подарили мне книгу на день рождения.",
+      "romanization": "Druz'ya podarili mne knigu na den' rozhdeniya."
+    },
+    {
+      "id": "4000-a2-fiestas-014",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Сегодня вечером на пляже вечеринка.",
+      "romanization": "Segodnya vecherom na plyazhe vecherinka."
+    },
+    {
+      "id": "4000-a2-fiestas-015",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Можешь, пожалуйста, сделать музыку немного тише?",
+      "romanization": "Mozhesh', pozhaluysta, sdelat' muzyku nemnogo tishe?"
+    },
+    {
+      "id": "4000-a2-fiestas-016",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Завтра праздник в деревне.",
+      "romanization": "Zavtra prazdnik v derevne."
+    },
+    {
+      "id": "4000-a2-fiestas-017",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Увидимся на вечеринке у Аны в девять.",
+      "romanization": "Uvidimsya na vecherinke u Any v devyat'."
+    },
+    {
+      "id": "4000-a2-fiestas-018",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Здесь очень много людей, и очень жарко.",
+      "romanization": "Zdes' ochen' mnogo lyudey, i ochen' zharko."
+    },
+    {
+      "id": "4000-a2-fiestas-019",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Моя мама готовит особенный ужин на мой день рождения.",
+      "romanization": "Moya mama gotovit osobennyy uzhin na moy den' rozhdeniya."
+    },
+    {
+      "id": "4000-a2-fiestas-020",
+      "level": "A2",
+      "topic": "fiestas",
+      "target": "Мы идём домой, завтра нам рано на работу.",
+      "romanization": "My idyom domoy, zavtra nam rano na rabotu."
+    },
+    {
+      "id": "4000-b1-series-001",
+      "level": "B1",
+      "topic": "series",
+      "target": "Я смотрю новый сериал, который мне очень нравится.",
+      "romanization": "Ya smotryu novyy serial, kotoryy mne ochen' nravitsya."
+    },
+    {
+      "id": "4000-b1-series-002",
+      "level": "B1",
+      "topic": "series",
+      "target": "Ты смотрел последнюю серию сериала?",
+      "romanization": "Ty smotrel poslednyuyu seriyu seriala?"
+    },
+    {
+      "id": "4000-b1-series-003",
+      "level": "B1",
+      "topic": "series",
+      "target": "Ничего мне не рассказывай, мне ещё предстоит это посмотреть.",
+      "romanization": "Nichego mne ne rasskazyvay, mne yeshchyo predstoit eto posmotret'."
+    },
+    {
+      "id": "4000-b1-series-004",
+      "level": "B1",
+      "topic": "series",
+      "target": "Я не спал до трёх часов, смотрел серии одну за другой.",
+      "romanization": "Ya ne spal do tryokh chasov, smotrel serii odnu za drugoy."
+    },
+    {
+      "id": "4000-b1-series-005",
+      "level": "B1",
+      "topic": "series",
+      "target": "Второй сезон лучше первого.",
+      "romanization": "Vtoroy sezon luchshe pervogo."
+    },
+    {
+      "id": "4000-b1-series-006",
+      "level": "B1",
+      "topic": "series",
+      "target": "Посоветуешь мне сериал на эти выходные?",
+      "romanization": "Posovetuyesh' mne serial na eti vykhodnyye?"
+    },
+    {
+      "id": "4000-b1-series-007",
+      "level": "B1",
+      "topic": "series",
+      "target": "Персонажи такие настоящие, что кажется, будто я их знаю.",
+      "romanization": "Personazhi takiye nastoyashchiye, chto kazhetsya, budto ya ikh znayu."
+    },
+    {
+      "id": "4000-b1-series-008",
+      "level": "B1",
+      "topic": "series",
+      "target": "Отменили мой любимый сериал, и я очень зол.",
+      "romanization": "Otmenili moy lyubimyy serial, i ya ochen' zol."
+    },
+    {
+      "id": "4000-b1-series-009",
+      "level": "B1",
+      "topic": "series",
+      "target": "В этом сериале слишком много проходных серий.",
+      "romanization": "V etom seriale slishkom mnogo prokhodnykh seriy."
+    },
+    {
+      "id": "4000-b1-series-010",
+      "level": "B1",
+      "topic": "series",
+      "target": "Если бы у меня было больше времени, я посмотрел бы весь этот сериал.",
+      "romanization": "Yesli by u menya bylo bol'she vremeni, ya posmotrel by ves' etot serial."
+    },
+    {
+      "id": "4000-b1-series-011",
+      "level": "B1",
+      "topic": "series",
+      "target": "Давай посмотрим серию после ужина.",
+      "romanization": "Davay posmotrim seriyu posle uzhina."
+    },
+    {
+      "id": "4000-b1-series-012",
+      "level": "B1",
+      "topic": "series",
+      "target": "Финал сезона оставил меня без слов.",
+      "romanization": "Final sezona ostavil menya bez slov."
+    },
+    {
+      "id": "4000-b1-series-013",
+      "level": "B1",
+      "topic": "series",
+      "target": "Я предпочитаю смотреть сериалы в оригинале с субтитрами.",
+      "romanization": "Ya predpochitayu smotret' serialy v originale s subtitrami."
+    },
+    {
+      "id": "4000-b1-series-014",
+      "level": "B1",
+      "topic": "series",
+      "target": "Как думаешь, кто убийца в этом сериале?",
+      "romanization": "Kak dumayesh', kto ubiytsa v etom seriale?"
+    },
+    {
+      "id": "4000-b1-series-015",
+      "level": "B1",
+      "topic": "series",
+      "target": "Мы с друзьями обсуждаем каждую серию в сообщениях.",
+      "romanization": "My s druz'yami obsuzhdayem kazhduyu seriyu v soobshcheniyakh."
+    },
+    {
+      "id": "4000-b1-series-016",
+      "level": "B1",
+      "topic": "series",
+      "target": "Мне грустно, что сериал закончился.",
+      "romanization": "Mne grustno, chto serial zakonchilsya."
+    },
+    {
+      "id": "4000-b1-series-017",
+      "level": "B1",
+      "topic": "series",
+      "target": "Первая серия медленная, но потом сериал становится намного лучше.",
+      "romanization": "Pervaya seriya medlennaya, no potom serial stanovitsya namnogo luchshe."
+    },
+    {
+      "id": "4000-b1-series-018",
+      "level": "B1",
+      "topic": "series",
+      "target": "Можешь сделать потише? Я хочу слышать диалог.",
+      "romanization": "Mozhesh' sdelat' potishe? Ya khochu slyshat' dialog."
+    },
+    {
+      "id": "4000-b1-series-019",
+      "level": "B1",
+      "topic": "series",
+      "target": "Этот актёр — лучшее во всём сериале.",
+      "romanization": "Etot aktyor — luchsheye vo vsyom seriale."
+    },
+    {
+      "id": "4000-b1-series-020",
+      "level": "B1",
+      "topic": "series",
+      "target": "Новый сезон выйдет в следующем месяце.",
+      "romanization": "Novyy sezon vyydet v sleduyushchem mesyatse."
+    },
+    {
+      "id": "4000-b1-videojuegos-001",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Я с обеда пытаюсь пройти этот уровень.",
+      "romanization": "Ya s obeda pytayus' proyti etot uroven'."
+    },
+    {
+      "id": "4000-b1-videojuegos-002",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Хочешь поиграть со мной онлайн сегодня вечером?",
+      "romanization": "Khochesh' poigrat' so mnoy onlayn segodnya vecherom?"
+    },
+    {
+      "id": "4000-b1-videojuegos-003",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "На моей консоли закончилось место для новых игр.",
+      "romanization": "Na moyey konsoli zakonchilos' mesto dlya novykh igr."
+    },
+    {
+      "id": "4000-b1-videojuegos-004",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Эта игра слишком сложная, я всегда проигрываю в одном и том же месте.",
+      "romanization": "Eta igra slishkom slozhnaya, ya vsegda proigryvayu v odnom i tom zhe meste."
+    },
+    {
+      "id": "4000-b1-videojuegos-005",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Если ты поможешь мне с последним боссом, я угощу тебя пиццей.",
+      "romanization": "Yesli ty pomozhesh' mne s poslednim bossom, ya ugoshchu tebya pitstsey."
+    },
+    {
+      "id": "4000-b1-videojuegos-006",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Графика в этой игре потрясающая.",
+      "romanization": "Grafika v etoy igre potryasayushchaya."
+    },
+    {
+      "id": "4000-b1-videojuegos-007",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Я больше не могу играть, родители говорят, что уже поздно.",
+      "romanization": "Ya bol'she ne mogu igrat', roditeli govoryat, chto uzhe pozdno."
+    },
+    {
+      "id": "4000-b1-videojuegos-008",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Можешь сделать потише? Я пытаюсь уснуть.",
+      "romanization": "Mozhesh' sdelat' potishe? Ya pytayus' usnut'."
+    },
+    {
+      "id": "4000-b1-videojuegos-009",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Мне подарили приключенческую видеоигру на день рождения.",
+      "romanization": "Mne podarili priklyuchencheskuyu videoigru na den' rozhdeniya."
+    },
+    {
+      "id": "4000-b1-videojuegos-010",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Мой геймпад разрядился прямо посреди игры.",
+      "romanization": "Moy geympad razryadilsya pryamo posredi igry."
+    },
+    {
+      "id": "4000-b1-videojuegos-011",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Какую игру ты мне посоветуешь для игры с друзьями?",
+      "romanization": "Kakuyu igru ty mne posovetuyesh' dlya igry s druz'yami?"
+    },
+    {
+      "id": "4000-b1-videojuegos-012",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Я предпочитаю стратегические игры, потому что люблю думать.",
+      "romanization": "Ya predpochitayu strategicheskiye igry, potomu chto lyublyu dumat'."
+    },
+    {
+      "id": "4000-b1-videojuegos-013",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Мой брат часами играет и не отдаёт мне телевизор.",
+      "romanization": "Moy brat chasami igrayet i ne otdayot mne televizor."
+    },
+    {
+      "id": "4000-b1-videojuegos-014",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Игра только что сохранилась, так что я могу сделать перерыв.",
+      "romanization": "Igra tol'ko chto sokhranilas', tak chto ya mogu sdelat' pereryv."
+    },
+    {
+      "id": "4000-b1-videojuegos-015",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Сколько стоит эта игра? Мне кажется, она очень дорогая.",
+      "romanization": "Skol'ko stoit eta igra? Mne kazhetsya, ona ochen' dorogaya."
+    },
+    {
+      "id": "4000-b1-videojuegos-016",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Завтра выходит новая игра, и я хочу купить её в первый же день.",
+      "romanization": "Zavtra vykhodit novaya igra, i ya khochu kupit' yeyo v pervyy zhe den'."
+    },
+    {
+      "id": "4000-b1-videojuegos-017",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Мы играем по очереди, потому что геймпад только один.",
+      "romanization": "My igrayem po ocheredi, potomu chto geympad tol'ko odin."
+    },
+    {
+      "id": "4000-b1-videojuegos-018",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Мне очень нравится сюжет этой игры, она как кино.",
+      "romanization": "Mne ochen' nravitsya syuzhet etoy igry, ona kak kino."
+    },
+    {
+      "id": "4000-b1-videojuegos-019",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Вчера из-за этой игры отбой у меня был только в три часа.",
+      "romanization": "Vchera iz-za etoy igry otboy u menya byl tol'ko v tri chasa."
+    },
+    {
+      "id": "4000-b1-videojuegos-020",
+      "level": "B1",
+      "topic": "videojuegos",
+      "target": "Если бы у меня было больше свободного времени, играть можно было бы каждый день.",
+      "romanization": "Yesli by u menya bylo bol'she svobodnogo vremeni, igrat' mozhno bylo by kazhdyy den'."
+    },
+    {
+      "id": "4000-b1-conciertos-001",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Во сколько начинается концерт?",
+      "romanization": "Vo skol'ko nachinayetsya kontsert?"
+    },
+    {
+      "id": "4000-b1-conciertos-002",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "У меня есть два билета на завтрашний концерт.",
+      "romanization": "U menya yest' dva bileta na zavtrashniy kontsert."
+    },
+    {
+      "id": "4000-b1-conciertos-003",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Билеты разошлись за несколько часов.",
+      "romanization": "Bilety razoshlis' za neskol'ko chasov."
+    },
+    {
+      "id": "4000-b1-conciertos-004",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Где мы можем купить билеты?",
+      "romanization": "Gde my mozhem kupit' bilety?"
+    },
+    {
+      "id": "4000-b1-conciertos-005",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Мы были совсем близко к сцене.",
+      "romanization": "My byli sovsem blizko k stsene."
+    },
+    {
+      "id": "4000-b1-conciertos-006",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Певец поприветствовал публику с улыбкой.",
+      "romanization": "Pevets poprivetstvoval publiku s ulybkoy."
+    },
+    {
+      "id": "4000-b1-conciertos-007",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Все пели свои любимые песни.",
+      "romanization": "Vse peli svoi lyubimyye pesni."
+    },
+    {
+      "id": "4000-b1-conciertos-008",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Мне ничего не было слышно, потому что слишком много людей кричало.",
+      "romanization": "Mne nichego ne bylo slyshno, potomu chto slishkom mnogo lyudey krichalo."
+    },
+    {
+      "id": "4000-b1-conciertos-009",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Если пойдёт дождь, концерт будет в спортивном зале.",
+      "romanization": "Yesli poydyot dozhd', kontsert budet v sportivnom zale."
+    },
+    {
+      "id": "4000-b1-conciertos-010",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Хочешь пойти со мной на сегодняшний концерт?",
+      "romanization": "Khochesh' poyti so mnoy na segodnyashniy kontsert?"
+    },
+    {
+      "id": "4000-b1-conciertos-011",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Группа сыграла все свои старые песни.",
+      "romanization": "Gruppa sygrala vse svoi staryye pesni."
+    },
+    {
+      "id": "4000-b1-conciertos-012",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "После концерта мы ждали певца у выхода.",
+      "romanization": "Posle kontserta my zhdali pevtsa u vykhoda."
+    },
+    {
+      "id": "4000-b1-conciertos-013",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Звук был ужасный, и слов нельзя было разобрать.",
+      "romanization": "Zvuk byl uzhasnyy, i slov nel'zya bylo razobrat'."
+    },
+    {
+      "id": "4000-b1-conciertos-014",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Мы опоздали и пропустили первую песню.",
+      "romanization": "My opozdali i propustili pervuyu pesnyu."
+    },
+    {
+      "id": "4000-b1-conciertos-015",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Мне хотелось бы когда-нибудь увидеть этот оркестр вживую.",
+      "romanization": "Mne khotelos' by kogda-nibud' uvidet' etot orkestr vzhivuyu."
+    },
+    {
+      "id": "4000-b1-conciertos-016",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Можешь занять мне место возле входа?",
+      "romanization": "Mozhesh' zanyat' mne mesto vozle vkhoda?"
+    },
+    {
+      "id": "4000-b1-conciertos-017",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Мне кажется, концерт заслуживал больше зрителей.",
+      "romanization": "Mne kazhetsya, kontsert zasluzhival bol'she zriteley."
+    },
+    {
+      "id": "4000-b1-conciertos-018",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Какой невероятный концерт!",
+      "romanization": "Kakoy neveroyatnyy kontsert!"
+    },
+    {
+      "id": "4000-b1-conciertos-019",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Завтра играет моя любимая группа, а у меня нет билета.",
+      "romanization": "Zavtra igrayet moya lyubimaya gruppa, a u menya net bileta."
+    },
+    {
+      "id": "4000-b1-conciertos-020",
+      "level": "B1",
+      "topic": "conciertos",
+      "target": "Хотя билеты были дорогими, концерт того стоил.",
+      "romanization": "Khotya bilety byli dorogimi, kontsert togo stoil."
+    },
+    {
+      "id": "4000-b1-fiestas-001",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Кто отвечает за то, чтобы принести напитки на вечеринку?",
+      "romanization": "Kto otvechayet za to, chtoby prinesti napitki na vecherinku?"
+    },
+    {
+      "id": "4000-b1-fiestas-002",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Если хочешь, я помогу тебе приготовить еду.",
+      "romanization": "Yesli khochesh', ya pomogu tebe prigotovit' yedu."
+    },
+    {
+      "id": "4000-b1-fiestas-003",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Я не могу пойти на вечеринку, потому что мне нужно работать.",
+      "romanization": "Ya ne mogu poyti na vecherinku, potomu chto mne nuzhno rabotat'."
+    },
+    {
+      "id": "4000-b1-fiestas-004",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Во сколько начинается сегодняшняя вечеринка?",
+      "romanization": "Vo skol'ko nachinayetsya segodnyashnyaya vecherinka?"
+    },
+    {
+      "id": "4000-b1-fiestas-005",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Мои соседи устраивают вечеринку каждые выходные и не дают мне спать.",
+      "romanization": "Moi sosedi ustraivayut vecherinku kazhdyye vykhodnyye i ne dayut mne spat'."
+    },
+    {
+      "id": "4000-b1-fiestas-006",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Хочешь прийти ко мне на ужин с друзьями?",
+      "romanization": "Khochesh' priyti ko mne na uzhin s druz'yami?"
+    },
+    {
+      "id": "4000-b1-fiestas-007",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "К моему приходу почти все уже ушли.",
+      "romanization": "K moyemu prikhodu pochti vse uzhe ushli."
+    },
+    {
+      "id": "4000-b1-fiestas-008",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Жаль, что у тебя не получилось прийти на вечеринку.",
+      "romanization": "Zhal', chto u tebya ne poluchilos' priyti na vecherinku."
+    },
+    {
+      "id": "4000-b1-fiestas-009",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Завтра мы отмечаем день рождения моей мамы в ресторане.",
+      "romanization": "Zavtra my otmechayem den' rozhdeniya moyey mamy v restorane."
+    },
+    {
+      "id": "4000-b1-fiestas-010",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Если придёшь рано, помоги мне повесить гирлянды, пока не пришли гости.",
+      "romanization": "Yesli pridyosh' rano, pomogi mne povesit' girlyandy, poka ne prishli gosti."
+    },
+    {
+      "id": "4000-b1-fiestas-011",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Мне было очень весело на вчерашней вечеринке.",
+      "romanization": "Mne bylo ochen' veselo na vcherashney vecherinke."
+    },
+    {
+      "id": "4000-b1-fiestas-012",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Давайте устроим вечеринку-сюрприз для нашего коллеги.",
+      "romanization": "Davayte ustroim vecherinku-syurpriz dlya nashego kollegi."
+    },
+    {
+      "id": "4000-b1-fiestas-013",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "В моём городе городской праздник длится целую неделю.",
+      "romanization": "V moyom gorode gorodskoy prazdnik dlitsya tseluyu nedelyu."
+    },
+    {
+      "id": "4000-b1-fiestas-014",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Я никого не знаю на этой вечеринке.",
+      "romanization": "Ya nikogo ne znayu na etoy vecherinke."
+    },
+    {
+      "id": "4000-b1-fiestas-015",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "С днём рождения! Надеюсь, у тебя будет ещё много таких дней.",
+      "romanization": "S dnyom rozhdeniya! Nadeyus', u tebya budet yeshchyo mnogo takikh dney."
+    },
+    {
+      "id": "4000-b1-fiestas-016",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Нужно ли приносить подарок, или достаточно просто прийти?",
+      "romanization": "Nuzhno li prinosit' podarok, ili dostatochno prosto priyti?"
+    },
+    {
+      "id": "4000-b1-fiestas-017",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Это был тихий ужин, но мы очень много смеялись.",
+      "romanization": "Eto byl tikhiy uzhin, no my ochen' mnogo smeyalis'."
+    },
+    {
+      "id": "4000-b1-fiestas-018",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Если бы я знал о вечеринке, я бы пришёл раньше.",
+      "romanization": "Yesli by ya znal o vecherinke, ya by prishyol ran'she."
+    },
+    {
+      "id": "4000-b1-fiestas-019",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Завтра в полночь на площади будет фейерверк.",
+      "romanization": "Zavtra v polnoch' na ploshchadi budet feyyerverk."
+    },
+    {
+      "id": "4000-b1-fiestas-020",
+      "level": "B1",
+      "topic": "fiestas",
+      "target": "Мне неловко танцевать перед таким количеством людей.",
+      "romanization": "Mne nelovko tantsevat' pered takim kolichestvom lyudey."
+    },
+    {
+      "id": "4000-b1-planes-001",
+      "level": "B1",
+      "topic": "planes",
+      "target": "В эти выходные я буду смотреть сериал с друзьями.",
+      "romanization": "V eti vykhodnyye ya budu smotret' serial s druz'yami."
+    },
+    {
+      "id": "4000-b1-planes-002",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Какие у тебя планы на сегодняшний вечер?",
+      "romanization": "Kakiye u tebya plany na segodnyashniy vecher?"
+    },
+    {
+      "id": "4000-b1-planes-003",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Если завтра будет хорошая погода, мы пойдём на пляж.",
+      "romanization": "Yesli zavtra budet khoroshaya pogoda, my poydyom na plyazh."
+    },
+    {
+      "id": "4000-b1-planes-004",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Я хочу сходить в парк аттракционов на каникулах.",
+      "romanization": "Ya khochu skhodit' v park attraktsionov na kanikulakh."
+    },
+    {
+      "id": "4000-b1-planes-005",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Хочешь встретиться после работы и выпить чего-нибудь?",
+      "romanization": "Khochesh' vstretit'sya posle raboty i vypit' chego-nibud'?"
+    },
+    {
+      "id": "4000-b1-planes-006",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Мы думаем съездить на несколько дней в горы.",
+      "romanization": "My dumayem s\"yezdit' na neskol'ko dney v gory."
+    },
+    {
+      "id": "4000-b1-planes-007",
+      "level": "B1",
+      "topic": "planes",
+      "target": "У меня уже есть билеты на шоу в пятницу.",
+      "romanization": "U menya uzhe yest' bilety na shou v pyatnitsu."
+    },
+    {
+      "id": "4000-b1-planes-008",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Завтра мы могли бы поиграть дома в настольную игру.",
+      "romanization": "Zavtra my mogli by poigrat' doma v nastol'nuyu igru."
+    },
+    {
+      "id": "4000-b1-planes-009",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Я не знаю, что делать в воскресенье, у тебя есть идеи?",
+      "romanization": "Ya ne znayu, chto delat' v voskresen'ye, u tebya yest' idei?"
+    },
+    {
+      "id": "4000-b1-planes-010",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Этим летом я хочу научиться серфингу.",
+      "romanization": "Etim letom ya khochu nauchit'sya serfingu."
+    },
+    {
+      "id": "4000-b1-planes-011",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Мы с друзьями собираемся снять загородный дом на длинные выходные.",
+      "romanization": "My s druz'yami sobirayemsya snyat' zagorodnyy dom na dlinnyye vykhodnyye."
+    },
+    {
+      "id": "4000-b1-planes-012",
+      "level": "B1",
+      "topic": "planes",
+      "target": "А что, если вместо ужина в ресторане мы посмотрим фильм дома?",
+      "romanization": "A chto, yesli vmesto uzhina v restorane my posmotrim fil'm doma?"
+    },
+    {
+      "id": "4000-b1-planes-013",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Мне хотелось бы сходить на рок-концерт в следующем месяце.",
+      "romanization": "Mne khotelos' by skhodit' na rok-kontsert v sleduyushchem mesyatse."
+    },
+    {
+      "id": "4000-b1-planes-014",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Сегодня днём я не могу никуда пойти, потому что мне нужно заниматься.",
+      "romanization": "Segodnya dnyom ya ne mogu nikuda poyti, potomu chto mne nuzhno zanimat'sya."
+    },
+    {
+      "id": "4000-b1-planes-015",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Мы устроим барбекю в саду, если не будет дождя.",
+      "romanization": "My ustroim barbekyu v sadu, yesli ne budet dozhdya."
+    },
+    {
+      "id": "4000-b1-planes-016",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Хотите съездить куда-нибудь за город в следующие выходные?",
+      "romanization": "Khotite s\"yezdit' kuda-nibud' za gorod v sleduyushchiye vykhodnyye?"
+    },
+    {
+      "id": "4000-b1-planes-017",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Мы ещё не решили, куда поедем в отпуск.",
+      "romanization": "My yeshchyo ne reshili, kuda poyedem v otpusk."
+    },
+    {
+      "id": "4000-b1-planes-018",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Я лучше останусь дома и почитаю, чем пойду куда-то с таким количеством людей.",
+      "romanization": "Ya luchshe ostanus' doma i pochitayu, chem poydu kuda-to s takim kolichestvom lyudey."
+    },
+    {
+      "id": "4000-b1-planes-019",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Завтра встречаемся в шесть перед театром, хорошо?",
+      "romanization": "Zavtra vstrechayemsya v shest' pered teatrom, khorosho?"
+    },
+    {
+      "id": "4000-b1-planes-020",
+      "level": "B1",
+      "topic": "planes",
+      "target": "Когда закончатся экзамены, я поеду в путешествие с двоюродными братьями.",
+      "romanization": "Kogda zakonchatsya ekzameny, ya poyedu v puteshestviye s dvoyurodnymi brat'yami."
+    },
+    {
+      "id": "4000-b2-cine-001",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Если бы мне было известно, что сценарий такой слабый, мне бы и в голову не пришло платить за билет.",
+      "romanization": "Yesli by mne bylo izvestno, chto stsenariy takoy slabyy, mne by i v golovu ne prishlo platit' za bilet."
+    },
+    {
+      "id": "4000-b2-cine-002",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Саундтрек такой хороший, что я слушаю его, даже не смотря фильм.",
+      "romanization": "Saundtrek takoy khoroshiy, chto ya slushayu yego, dazhe ne smotrya fil'm."
+    },
+    {
+      "id": "4000-b2-cine-003",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Тебе не кажется, что монтаж в этом фильме слишком запутанный?",
+      "romanization": "Tebe ne kazhetsya, chto montazh v etom fil'me slishkom zaputannyy?"
+    },
+    {
+      "id": "4000-b2-cine-004",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Хотя сюжет предсказуем, одна только операторская работа стоит просмотра.",
+      "romanization": "Khotya syuzhet predskazuyem, odna tol'ko operatorskaya rabota stoit prosmotra."
+    },
+    {
+      "id": "4000-b2-cine-005",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Мне хотелось бы, чтобы сняли продолжение, но я боюсь, что оно испортит оригинал.",
+      "romanization": "Mne khotelos' by, chtoby snyali prodolzheniye, no ya boyus', chto ono isportit original."
+    },
+    {
+      "id": "4000-b2-cine-006",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Актриса великолепно играет мать, которая борется, чтобы выжить.",
+      "romanization": "Aktrisa velikolepno igrayet mat', kotoraya boretsya, chtoby vyzhit'."
+    },
+    {
+      "id": "4000-b2-cine-007",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Мне потребовалось время, чтобы понять финал, но после повторного просмотра всё встало на свои места.",
+      "romanization": "Mne potrebovalos' vremya, chtoby ponyat' final, no posle povtornogo prosmotra vsyo vstalo na svoi mesta."
+    },
+    {
+      "id": "4000-b2-cine-008",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Режиссёру удаётся создавать напряжение, не прибегая к привычным дешёвым пугалкам.",
+      "romanization": "Rezhissyoru udayotsya sozdavat' napryazheniye, ne pribegaya k privychnym deshyovym pugalkam."
+    },
+    {
+      "id": "4000-b2-cine-009",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Не мог бы ты убрать субтитры? Они отвлекают, и я лучше сосредоточусь на картинке.",
+      "romanization": "Ne mog by ty ubrat' subtitry? Oni otvlekayut, i ya luchshe sosredotochus' na kartinke."
+    },
+    {
+      "id": "4000-b2-cine-010",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Этот фильм сняли с минимальным бюджетом, и он в итоге стал кассовым хитом.",
+      "romanization": "Etot fil'm snyali s minimal'nym byudzhetom, i on v itoge stal kassovym khitom."
+    },
+    {
+      "id": "4000-b2-cine-011",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Больше всего в чёрно-белой классике мне нравится её атмосфера.",
+      "romanization": "Bol'she vsego v chyorno-beloy klassike mne nravitsya yeyo atmosfera."
+    },
+    {
+      "id": "4000-b2-cine-012",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Мы остались смотреть титры, потому что в конце была дополнительная сцена.",
+      "romanization": "My ostalis' smotret' titry, potomu chto v kontse byla dopolnitel'naya stsena."
+    },
+    {
+      "id": "4000-b2-cine-013",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Говорят, книга лучше, но экранизация показалась мне очень близкой к оригиналу.",
+      "romanization": "Govoryat, kniga luchshe, no ekranizatsiya pokazalas' mne ochen' blizkoy k originalu."
+    },
+    {
+      "id": "4000-b2-cine-014",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Сегодня вечером выбирать тебе; в прошлый раз выбор был за мной, и это был провал.",
+      "romanization": "Segodnya vecherom vybirat' tebe; v proshlyy raz vybor byl za mnoy, i eto byl proval."
+    },
+    {
+      "id": "4000-b2-cine-015",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Главный герой прописан так хорошо, что кажется живым человеком из плоти и крови.",
+      "romanization": "Glavnyy geroy propisan tak khorosho, chto kazhetsya zhivym chelovekom iz ploti i krovi."
+    },
+    {
+      "id": "4000-b2-cine-016",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Терпеть не могу, когда люди пользуются телефоном во время сеанса.",
+      "romanization": "Terpet' ne mogu, kogda lyudi pol'zuyutsya telefonom vo vremya seansa."
+    },
+    {
+      "id": "4000-b2-cine-017",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Кинофестиваль наградил начинающую женщину-режиссёра за её дебютную работу.",
+      "romanization": "Kinofestival' nagradil nachinayushchuyu zhenshchinu-rezhissyora za yeyo debyutnuyu rabotu."
+    },
+    {
+      "id": "4000-b2-cine-018",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Спецэффекты впечатляют, но сюжет им не соответствует.",
+      "romanization": "Spetseffekty vpechatlyayut, no syuzhet im ne sootvetstvuyet."
+    },
+    {
+      "id": "4000-b2-cine-019",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Надеюсь, этот фильм скоро выпустят в оригинальной версии в каком-нибудь кинотеатре моего района.",
+      "romanization": "Nadeyus', etot fil'm skoro vypustyat v original'noy versii v kakom-nibud' kinoteatre moyego rayona."
+    },
+    {
+      "id": "4000-b2-cine-020",
+      "level": "B2",
+      "topic": "cine",
+      "target": "Не понимаю, почему так много людей хвалят этот фильм; мне он показался медленным и совершенно неинтересным.",
+      "romanization": "Ne ponimayu, pochemu tak mnogo lyudey khvalyat etot fil'm; mne on pokazalsya medlennym i sovershenno neinteresnym."
+    },
+    {
+      "id": "4000-b2-videojuegos-001",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Если бы мне было известно, что финальный босс такой сложный, мой персонаж прокачался бы раньше.",
+      "romanization": "Yesli by mne bylo izvestno, chto final'nyy boss takoy slozhnyy, moy personazh prokachalsya by ran'she."
+    },
+    {
+      "id": "4000-b2-videojuegos-002",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Можешь сделать потише? Соседи жалуются, когда ты играешь ночью.",
+      "romanization": "Mozhesh' sdelat' potishe? Sosedi zhaluyutsya, kogda ty igrayesh' noch'yu."
+    },
+    {
+      "id": "4000-b2-videojuegos-003",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "В этой игре такой захватывающий сюжет, что часы летят незаметно.",
+      "romanization": "V etoy igre takoy zakhvatyvayushchiy syuzhet, chto chasy letyat nezametno."
+    },
+    {
+      "id": "4000-b2-videojuegos-004",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "По-моему, это возмутительно, что они берут столько денег за контент, который раньше был включён в игру.",
+      "romanization": "Po-moyemu, eto vozmutitel'no, chto oni berut stol'ko deneg za kontent, kotoryy ran'she byl vklyuchyon v igru."
+    },
+    {
+      "id": "4000-b2-videojuegos-005",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Хочешь поиграть в кооперативе на этих выходных?",
+      "romanization": "Khochesh' poigrat' v kooperative na etikh vykhodnykh?"
+    },
+    {
+      "id": "4000-b2-videojuegos-006",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Игра зависла прямо перед сохранением. Как обидно!",
+      "romanization": "Igra zavisla pryamo pered sokhraneniyem. Kak obidno!"
+    },
+    {
+      "id": "4000-b2-videojuegos-007",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Графика ничего особенного, но геймплей настолько хорош, что это не важно.",
+      "romanization": "Grafika nichego osobennogo, no geympley nastol'ko khorosh, chto eto ne vazhno."
+    },
+    {
+      "id": "4000-b2-videojuegos-008",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Уже неделю я пытаюсь пройти этот уровень и не могу.",
+      "romanization": "Uzhe nedelyu ya pytayus' proyti etot uroven' i ne mogu."
+    },
+    {
+      "id": "4000-b2-videojuegos-009",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Мои родители не понимают, что игра онлайн с друзьями — это тоже способ общаться.",
+      "romanization": "Moi roditeli ne ponimayut, chto igra onlayn s druz'yami — eto tozhe sposob obshchat'sya."
+    },
+    {
+      "id": "4000-b2-videojuegos-010",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Хотя я предпочитаю консоли, признаю, что мощный компьютер даёт намного больше свободы.",
+      "romanization": "Khotya ya predpochitayu konsoli, priznayu, chto moshchnyy komp'yuter dayot namnogo bol'she svobody."
+    },
+    {
+      "id": "4000-b2-videojuegos-011",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Мне нужна твоя помощь с этой головоломкой: я застрял на ней уже час.",
+      "romanization": "Mne nuzhna tvoya pomoshch' s etoy golovolomkoy: ya zastryal na ney uzhe chas."
+    },
+    {
+      "id": "4000-b2-videojuegos-012",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Когда выйдет продолжение, я куплю его в первый же день, даже если оно будет стоить целое состояние.",
+      "romanization": "Kogda vyydet prodolzheniye, ya kuplyu yego v pervyy zhe den', dazhe yesli ono budet stoit' tseloye sostoyaniye."
+    },
+    {
+      "id": "4000-b2-videojuegos-013",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Тебе стоит больше потренироваться с геймпадом, прежде чем записываться на турнир.",
+      "romanization": "Tebe stoit bol'she potrenirovat'sya s geympadom, prezhde chem zapisyvat'sya na turnir."
+    },
+    {
+      "id": "4000-b2-videojuegos-014",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Эта игра меня разочаровала: обещали открытый мир, а всё очень линейно.",
+      "romanization": "Eta igra menya razocharovala: obeshchali otkrytyy mir, a vsyo ochen' lineyno."
+    },
+    {
+      "id": "4000-b2-videojuegos-015",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Если не возражаешь, давай по очереди: я сыграю одну партию, а потом передам тебе геймпад.",
+      "romanization": "Yesli ne vozrazhayesh', davay po ocheredi: ya sygrayu odnu partiyu, a potom peredam tebe geympad."
+    },
+    {
+      "id": "4000-b2-videojuegos-016",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Лучшее в этой игре то, что каждое твоё решение меняет развязку истории.",
+      "romanization": "Luchsheye v etoy igre to, chto kazhdoye tvoyo resheniye menyayet razvyazku istorii."
+    },
+    {
+      "id": "4000-b2-videojuegos-017",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Все мои сбережения ушли на видеокарту, и теперь мне даже не на что куда-нибудь сходить.",
+      "romanization": "Vse moi sberezheniya ushli na videokartu, i teper' mne dazhe ne na chto kuda-nibud' skhodit'."
+    },
+    {
+      "id": "4000-b2-videojuegos-018",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Говорят, что видеоигры провоцируют насилие, но убедительных доказательств этому нет.",
+      "romanization": "Govoryat, chto videoigry provotsiruyut nasiliye, no ubeditel'nykh dokazatel'stv etomu net."
+    },
+    {
+      "id": "4000-b2-videojuegos-019",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Тебе уже доводилось пробовать сложный режим? Говорят, без хорошей команды его почти невозможно пройти.",
+      "romanization": "Tebe uzhe dovodilos' probovat' slozhnyy rezhim? Govoryat, bez khoroshey komandy yego pochti nevozmozhno proyti."
+    },
+    {
+      "id": "4000-b2-videojuegos-020",
+      "level": "B2",
+      "topic": "videojuegos",
+      "target": "Мне не нравится, что игра заставляет тебя платить, если хочешь продвигаться быстрее.",
+      "romanization": "Mne ne nravitsya, chto igra zastavlyayet tebya platit', yesli khochesh' prodvigat'sya bystreye."
+    },
+    {
+      "id": "4000-b2-deportes-001",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Если бы судья не назначил тот пенальти, мы бы проиграли матч.",
+      "romanization": "Yesli by sud'ya ne naznachil tot penal'ti, my by proigrali match."
+    },
+    {
+      "id": "4000-b2-deportes-002",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Как думаешь, тренеру стоит изменить состав перед следующим матчем?",
+      "romanization": "Kak dumayesh', treneru stoit izmenit' sostav pered sleduyushchim matchem?"
+    },
+    {
+      "id": "4000-b2-deportes-003",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Хотя мы проигрывали, команда не прекращала прессинг до самого конца.",
+      "romanization": "Khotya my proigryvali, komanda ne prekrashchala pressing do samogo kontsa."
+    },
+    {
+      "id": "4000-b2-deportes-004",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Мне кажется несправедливым, что спортсмены получают так много, а врачи так мало.",
+      "romanization": "Mne kazhetsya nespravedlivym, chto sportsmeny poluchayut tak mnogo, a vrachi tak malo."
+    },
+    {
+      "id": "4000-b2-deportes-005",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Предлагаю встретиться и посмотреть финал у Луиса, так мы обойдёмся без бара.",
+      "romanization": "Predlagayu vstretit'sya i posmotret' final u Luisa, tak my oboydyomsya bez bara."
+    },
+    {
+      "id": "4000-b2-deportes-006",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Не могу поверить, что они забили на последней минуте!",
+      "romanization": "Ne mogu poverit', chto oni zabili na posledney minute!"
+    },
+    {
+      "id": "4000-b2-deportes-007",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Уже неделю я не тренируюсь из-за травмы колена.",
+      "romanization": "Uzhe nedelyu ya ne treniruyus' iz-za travmy kolena."
+    },
+    {
+      "id": "4000-b2-deportes-008",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Если хочешь повысить выносливость, тебе придётся бегать медленнее, но дольше.",
+      "romanization": "Yesli khochesh' povysit' vynoslivost', tebe pridyotsya begat' medlenneye, no dol'she."
+    },
+    {
+      "id": "4000-b2-deportes-009",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Стадион был так переполнен, что мы не нашли места даже стоя.",
+      "romanization": "Stadion byl tak perepolnen, chto my ne nashli mesta dazhe stoya."
+    },
+    {
+      "id": "4000-b2-deportes-010",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Не мог бы ты объяснить мне, как работает правило офсайда?",
+      "romanization": "Ne mog by ty ob\"yasnit' mne, kak rabotayet pravilo ofsayda?"
+    },
+    {
+      "id": "4000-b2-deportes-011",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Он пожаловался, что поле в плохом состоянии и что судья опоздал.",
+      "romanization": "On pozhalovalsya, chto pole v plokhom sostoyanii i chto sud'ya opozdal."
+    },
+    {
+      "id": "4000-b2-deportes-012",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Вот бы нам позволить себе абонемент, чтобы смотреть нашу команду в каждом туре.",
+      "romanization": "Vot by nam pozvolit' sebe abonement, chtoby smotret' nashu komandu v kazhdom ture."
+    },
+    {
+      "id": "4000-b2-deportes-013",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Велосипедистка оторвалась на финальном подъёме, и никому не удалось её догнать.",
+      "romanization": "Velosipedistka otorvalas' na final'nom pod\"yome, i nikomu ne udalos' yeyo dognat'."
+    },
+    {
+      "id": "4000-b2-deportes-014",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Это зависит от того, как восстановится вратарь, но я думаю, что в воскресенье он сыграет.",
+      "romanization": "Eto zavisit ot togo, kak vosstanovitsya vratar', no ya dumayu, chto v voskresen'ye on sygrayet."
+    },
+    {
+      "id": "4000-b2-deportes-015",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Мне всегда было непонятно, почему столько людей увлекаются спортом, которым сами не занимаются.",
+      "romanization": "Mne vsegda bylo neponyatno, pochemu stol'ko lyudey uvlekayutsya sportom, kotorym sami ne zanimayutsya."
+    },
+    {
+      "id": "4000-b2-deportes-016",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "В этом году клуб купил двух защитников и продал своего лучшего бомбардира.",
+      "romanization": "V etom godu klub kupil dvukh zashchitnikov i prodal svoyego luchshego bombardira."
+    },
+    {
+      "id": "4000-b2-deportes-017",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "При записи на марафон мне и в голову не приходило, насколько тяжёлой будет подготовка.",
+      "romanization": "Pri zapisi na marafon mne i v golovu ne prikhodilo, naskol'ko tyazhyoloy budet podgotovka."
+    },
+    {
+      "id": "4000-b2-deportes-018",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "После финального свистка болельщики выбежали на поле, чтобы отпраздновать повышение в классе.",
+      "romanization": "Posle final'nogo svistka bolel'shchiki vybezhali na pole, chtoby otprazdnovat' povysheniye v klasse."
+    },
+    {
+      "id": "4000-b2-deportes-019",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Я предпочитаю командный вид спорта, потому что меня больше мотивирует не подвести других.",
+      "romanization": "Ya predpochitayu komandnyy vid sporta, potomu chto menya bol'she motiviruyet ne podvesti drugikh."
+    },
+    {
+      "id": "4000-b2-deportes-020",
+      "level": "B2",
+      "topic": "deportes",
+      "target": "Хотя я не большой любитель бокса, вчерашний поединок держал меня у экрана до самого последнего раунда.",
+      "romanization": "Khotya ya ne bol'shoy lyubitel' boksa, vcherashniy poyedinok derzhal menya u ekrana do samogo poslednego raunda."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-001",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Если бы мне было известно, что билеты на спектакль распроданы, билеты у меня были бы куплены заранее.",
+      "romanization": "Yesli by mne bylo izvestno, chto bilety na spektakl' rasprodany, bilety u menya byli by kupleny zaraneye."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-002",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Не подскажете, где гардероб? Мне хотелось бы сдать пальто до начала спектакля.",
+      "romanization": "Ne podskazhete, gde garderob? Mne khotelos' by sdat' pal'to do nachala spektaklya."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-003",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Занавес поднялся, и зрители затаили дыхание.",
+      "romanization": "Zanaves podnyalsya, i zriteli zataili dykhaniye."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-004",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Актёры импровизировали десять минут, потому что сломалась звуковая система.",
+      "romanization": "Aktyory improvizirovali desyat' minut, potomu chto slomalas' zvukovaya sistema."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-005",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Мне кажется, постановка слишком перегружена для такой камерной пьесы.",
+      "romanization": "Mne kazhetsya, postanovka slishkom peregruzhena dlya takoy kamernoy p'yesy."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-006",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Мне нужно ещё раз отрепетировать свою роль; я всё ещё забываю некоторые реплики второго акта.",
+      "romanization": "Mne nuzhno yeshchyo raz otrepetirovat' svoyu rol'; ya vsyo yeshchyo zabyvayu nekotoryye repliki vtorogo akta."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-007",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Как жаль, что премьеру отложили до следующего месяца!",
+      "romanization": "Kak zhal', chto prem'yeru otlozhili do sleduyushchego mesyatsa!"
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-008",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Нас посадили так далеко от сцены, что мы едва различали лица актёров.",
+      "romanization": "Nas posadili tak daleko ot stseny, chto my yedva razlichali litsa aktyorov."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-009",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "А что, если мы решимся и запишемся этой осенью на театральные курсы?",
+      "romanization": "A chto, yesli my reshimsya i zapishemsya etoy osen'yu na teatral'nyye kursy?"
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-010",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Заключительный монолог показался мне трогательным, хотя и немного длинным.",
+      "romanization": "Zaklyuchitel'nyy monolog pokazalsya mne trogatel'nym, khotya i nemnogo dlinnym."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-011",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Просим зрителей выключить мобильные телефоны до начала спектакля.",
+      "romanization": "Prosim zriteley vyklyuchit' mobil'nyye telefony do nachala spektaklya."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-012",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Труппа уже много лет гастролирует и никогда не выступала в таком старом театре.",
+      "romanization": "Truppa uzhe mnogo let gastroliruyet i nikogda ne vystupala v takom starom teatre."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-013",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Хотя костюмы были великолепны, сюжет оставил меня довольно равнодушным.",
+      "romanization": "Khotya kostyumy byli velikolepny, syuzhet ostavil menya dovol'no ravnodushnym."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-014",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Ты не знаешь, есть ли скидка для студентов на билеты в оперу?",
+      "romanization": "Ty ne znayesh', yest' li skidka dlya studentov na bilety v operu?"
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-015",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Фокусник попросил добровольца из зала, и никто не решился подняться на сцену.",
+      "romanization": "Fokusnik poprosil dobrovol'tsa iz zala, i nikto ne reshilsya podnyat'sya na stsenu."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-016",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Когда спектакль закончился, зрители встали и несколько минут аплодировали.",
+      "romanization": "Kogda spektakl' zakonchilsya, zriteli vstali i neskol'ko minut aplodirovali."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-017",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Мне бы очень хотелось, чтобы в центре города ставили больше экспериментального театра.",
+      "romanization": "Mne by ochen' khotelos', chtoby v tsentre goroda stavili bol'she eksperimental'nogo teatra."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-018",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Исполнительница главной роли повредила лодыжку, поэтому дублёрше пришлось взять роль буквально за один день.",
+      "romanization": "Ispolnitel'nitsa glavnoy roli povredila lodyzhku, poetomu dublyorshe prishlos' vzyat' rol' bukval'no za odin den'."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-019",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Не говори, что ты заснул посреди пьесы; главный герой не переставая кричал.",
+      "romanization": "Ne govori, chto ty zasnul posredi p'yesy; glavnyy geroy ne perestavaya krichal."
+    },
+    {
+      "id": "4000-b2-teatro_y_espectaculos-020",
+      "level": "B2",
+      "topic": "teatro_y_espectaculos",
+      "target": "Надеюсь, нам удастся достать билеты на мюзикл, ведь говорят, что их раскупают за считаные часы.",
+      "romanization": "Nadeyus', nam udastsya dostat' bilety na myuzikl, ved' govoryat, chto ikh raskupayut za schitanyye chasy."
+    },
+    {
+      "id": "4000-b2-festivales-001",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Если бы мне было известно, что программа такая отличная, абонемент на весь фестиваль уже был бы у меня.",
+      "romanization": "Yesli by mne bylo izvestno, chto programma takaya otlichnaya, abonement na ves' festival' uzhe byl by u menya."
+    },
+    {
+      "id": "4000-b2-festivales-002",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Ты знаешь, во сколько главная группа выступает на большой сцене?",
+      "romanization": "Ty znayesh', vo skol'ko glavnaya gruppa vystupayet na bol'shoy stsene?"
+    },
+    {
+      "id": "4000-b2-festivales-003",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Хотя лил проливной дождь, никто не отошёл от сцены.",
+      "romanization": "Khotya lil prolivnoy dozhd', nikto ne otoshyol ot stseny."
+    },
+    {
+      "id": "4000-b2-festivales-004",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Очереди на вход были бесконечными, поэтому мы опоздали на первый концерт.",
+      "romanization": "Ocheredi na vkhod byli beskonechnymi, poetomu my opozdali na pervyy kontsert."
+    },
+    {
+      "id": "4000-b2-festivales-005",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Мне кажется чрезмерным, что на фестивале так много берут за бутылку воды.",
+      "romanization": "Mne kazhetsya chrezmernym, chto na festivale tak mnogo berut za butylku vody."
+    },
+    {
+      "id": "4000-b2-festivales-006",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Мы остановимся в кемпинге рядом с территорией фестиваля, чтобы не тратить так много на жильё.",
+      "romanization": "My ostanovimsya v kempinge ryadom s territoriyey festivalya, chtoby ne tratit' tak mnogo na zhil'yo."
+    },
+    {
+      "id": "4000-b2-festivales-007",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Не займёшь мне место у сцены, пока я схожу за чем-нибудь попить?",
+      "romanization": "Ne zaymyosh' mne mesto u stseny, poka ya skhozhu za chem-nibud' popit'?"
+    },
+    {
+      "id": "4000-b2-festivales-008",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Лучшим на фестивале было открывать для себя группы, которые были мне совсем незнакомы.",
+      "romanization": "Luchshim na festivale bylo otkryvat' dlya sebya gruppy, kotoryye byli mne sovsem neznakomy."
+    },
+    {
+      "id": "4000-b2-festivales-009",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Сегодняшнее выступление отменили по соображениям безопасности.",
+      "romanization": "Segodnyashneye vystupleniye otmenili po soobrazheniyam bezopasnosti."
+    },
+    {
+      "id": "4000-b2-festivales-010",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Нам следовало взять беруши, потому что громкость была оглушительной.",
+      "romanization": "Nam sledovalo vzyat' berushi, potomu chto gromkost' byla oglushitel'noy."
+    },
+    {
+      "id": "4000-b2-festivales-011",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Каждый год кинофестиваль привозит молодых режиссёров, которые заслуживают гораздо больше внимания.",
+      "romanization": "Kazhdyy god kinofestival' privozit molodykh rezhissyorov, kotoryye zasluzhivayut gorazdo bol'she vnimaniya."
+    },
+    {
+      "id": "4000-b2-festivales-012",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Если хочешь увидеть своего любимого певца вблизи, тебе придётся прийти очень рано.",
+      "romanization": "Yesli khochesh' uvidet' svoyego lyubimogo pevtsa vblizi, tebe pridyotsya priyti ochen' rano."
+    },
+    {
+      "id": "4000-b2-festivales-013",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Волонтёры следят за тем, чтобы все три дня всё проходило без сбоев.",
+      "romanization": "Volontyory sledyat za tem, chtoby vse tri dnya vsyo prokhodilo bez sboyev."
+    },
+    {
+      "id": "4000-b2-festivales-014",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Мне ещё никогда не доводилось видеть, как столько людей одновременно поют одну и ту же песню.",
+      "romanization": "Mne yeshchyo nikogda ne dovodilos' videt', kak stol'ko lyudey odnovremenno poyut odnu i tu zhe pesnyu."
+    },
+    {
+      "id": "4000-b2-festivales-015",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Хотите, мы арендуем фургон и поедем все вместе на фестиваль?",
+      "romanization": "Khotite, my arenduyem furgon i poyedem vse vmeste na festival'?"
+    },
+    {
+      "id": "4000-b2-festivales-016",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Парад открытия был потрясающим: огромные платформы и очень продуманные костюмы.",
+      "romanization": "Parad otkrytiya byl potryasayushchim: ogromnyye platformy i ochen' produmannyye kostyumy."
+    },
+    {
+      "id": "4000-b2-festivales-017",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Мне грустно, что фестиваль заканчивается; я уже думаю о следующем.",
+      "romanization": "Mne grustno, chto festival' zakanchivayetsya; ya uzhe dumayu o sleduyushchem."
+    },
+    {
+      "id": "4000-b2-festivales-018",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Я не жалуюсь на цену билета, но организация была просто катастрофой.",
+      "romanization": "Ya ne zhaluyus' na tsenu bileta, no organizatsiya byla prosto katastrofoy."
+    },
+    {
+      "id": "4000-b2-festivales-019",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Давай воспользуемся тем, что днём народу меньше, и пройдёмся по ремесленным лавкам.",
+      "romanization": "Davay vospol'zuyemsya tem, chto dnyom narodu men'she, i proydyomsya po remeslennym lavkam."
+    },
+    {
+      "id": "4000-b2-festivales-020",
+      "level": "B2",
+      "topic": "festivales",
+      "target": "Хотя я не любитель театра, фестиваль уличного театра меня полностью покорил.",
+      "romanization": "Khotya ya ne lyubitel' teatra, festival' ulichnogo teatra menya polnost'yu pokoril."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-001",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Сценарий теряет нить во втором акте, но операторская работа с лихвой компенсирует эту оплошность.",
+      "romanization": "Stsenariy teryayet nit' vo vtorom akte, no operatorskaya rabota s likhvoy kompensiruyet etu oploshnost'."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-002",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Мои ожидания от фильма с таким сильным актёрским составом были гораздо выше.",
+      "romanization": "Moi ozhidaniya ot fil'ma s takim sil'nym aktyorskim sostavom byli gorazdo vyshe."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-003",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Темп настолько медленный, что к середине фильма интерес уже пропадает.",
+      "romanization": "Temp nastol'ko medlennyy, chto k seredine fil'ma interes uzhe propadayet."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-004",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Саундтрек подчёркивает каждую эмоцию до такой степени, что становится почти приторным.",
+      "romanization": "Saundtrek podchyorkivayet kazhduyu emotsiyu do takoy stepeni, chto stanovitsya pochti pritornym."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-005",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Это амбициозный дебют, который, несмотря на промахи, стоит посмотреть.",
+      "romanization": "Eto ambitsioznyy debyut, kotoryy, nesmotrya na promakhi, stoit posmotret'."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-006",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Актриса вытягивает фильм на себе, хотя сценарий почти не даёт ей материала для работы.",
+      "romanization": "Aktrisa vytyagivayet fil'm na sebe, khotya stsenariy pochti ne dayot yey materiala dlya raboty."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-007",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Тебе не кажется, что финал слишком неоднозначный, чтобы по-настоящему удовлетворять?",
+      "romanization": "Tebe ne kazhetsya, chto final slishkom neodnoznachnyy, chtoby po-nastoyashchemu udovletvoryat'?"
+    },
+    {
+      "id": "4000-c1-critica_de_cine-008",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Лучшее в фильме — его гнетущая атмосфера, которая захватывает с первой же сцены.",
+      "romanization": "Luchsheye v fil'me — yego gnetushchaya atmosfera, kotoraya zakhvatyvayet s pervoy zhe stseny."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-009",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Как бы её ни защищали, сиквел не привносит ничего нового в оригинальную историю.",
+      "romanization": "Kak by yeyo ni zashchishchali, sikvel ne privnosit nichego novogo v original'nuyu istoriyu."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-010",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Режиссура безупречна, но в ней нет души; это похоже на упражнение в стиле.",
+      "romanization": "Rezhissura bezuprechna, no v ney net dushi; eto pokhozhe na uprazhneniye v stile."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-011",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Когда сеанс закончился, мне было непонятно, привёл ли меня фильм в восторг или я его ненавижу.",
+      "romanization": "Kogda seans zakonchilsya, mne bylo neponyatno, privyol li menya fil'm v vostorg ili ya yego nenavizhu."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-012",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Параллельный монтаж двух сюжетных линий создаёт напряжение, которое развязка не в силах разрешить.",
+      "romanization": "Parallel'nyy montazh dvukh syuzhetnykh liniy sozdayot napryazheniye, kotoroye razvyazka ne v silakh razreshit'."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-013",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Если бы не такой харизматичный злодей, фильм прошёл бы совершенно незамеченным.",
+      "romanization": "Yesli by ne takoy kharizmatichnyy zlodey, fil'm proshyol by sovershenno nezamechennym."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-014",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Это скорее семейная драма, замаскированная под жанровое кино, чем фильм ужасов.",
+      "romanization": "Eto skoreye semeynaya drama, zamaskirovannaya pod zhanrovoye kino, chem fil'm uzhasov."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-015",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Диалоги звучат настолько искусственно, что персонажам трудно поверить.",
+      "romanization": "Dialogi zvuchat nastol'ko iskusstvenno, chto personazham trudno poverit'."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-016",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Советую тебе посмотреть её в оригинале, потому что дубляж лишает её большей части силы.",
+      "romanization": "Sovetuyu tebe posmotret' yeyo v originale, potomu chto dublyazh lishayet yeyo bol'shey chasti sily."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-017",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Это один из тех фильмов, которые со временем выигрывают и которые понимаешь только при повторном просмотре.",
+      "romanization": "Eto odin iz tekh fil'mov, kotoryye so vremenem vyigryvayut i kotoryye ponimayesh' tol'ko pri povtornom prosmotre."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-018",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Режиссёр играет со зрителем, но в итоге впадает в те же клише, которые собирался критиковать.",
+      "romanization": "Rezhissyor igrayet so zritelem, no v itoge vpadayet v te zhe klishe, kotoryye sobiralsya kritikovat'."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-019",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Мне кажется, это шедевр созерцательного кино, хотя я понимаю, что многим он покажется усыпляющим.",
+      "romanization": "Mne kazhetsya, eto shedevr sozertsatel'nogo kino, khotya ya ponimayu, chto mnogim on pokazhetsya usyplyayushchim."
+    },
+    {
+      "id": "4000-c1-critica_de_cine-020",
+      "level": "C1",
+      "topic": "critica_de_cine",
+      "target": "Больше всего меня раздражает, что сценарий претендует на глубину, хотя на самом деле ему нечего сказать.",
+      "romanization": "Bol'she vsego menya razdrazhayet, chto stsenariy pretenduyet na glubinu, khotya na samom dele yemu nechego skazat'."
+    },
+    {
+      "id": "4000-c1-musica-001",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Хотя я не любитель джаза, эта импровизация на саксофоне вызвала у меня мурашки.",
+      "romanization": "Khotya ya ne lyubitel' dzhaza, eta improvizatsiya na saksofone vyzvala u menya murashki."
+    },
+    {
+      "id": "4000-c1-musica-002",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Не мог бы ты немного убавить громкость? Мне трудно сосредоточиться, когда бас гудит через стену.",
+      "romanization": "Ne mog by ty nemnogo ubavit' gromkost'? Mne trudno sosredotochit'sya, kogda bas gudit cherez stenu."
+    },
+    {
+      "id": "4000-c1-musica-003",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Будь мне известно, что они играют сегодня вечером, билеты были бы куплены заранее.",
+      "romanization": "Bud' mne izvestno, chto oni igrayut segodnya vecherom, bilety byli by kupleny zaraneye."
+    },
+    {
+      "id": "4000-c1-musica-004",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Его последний альбом более экспериментальный, но мне кажется, что во второй половине он теряет силу.",
+      "romanization": "Yego posledniy al'bom boleye eksperimental'nyy, no mne kazhetsya, chto vo vtoroy polovine on teryayet silu."
+    },
+    {
+      "id": "4000-c1-musica-005",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Этот оркестр исполняет симфонию с точностью, граничащей с одержимостью.",
+      "romanization": "Etot orkestr ispolnyayet simfoniyu s tochnost'yu, granichashchey s oderzhimost'yu."
+    },
+    {
+      "id": "4000-c1-musica-006",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Помнишь ту песню, которая звучала повсюду прошлым летом? Теперь я её не выношу.",
+      "romanization": "Pomnish' tu pesnyu, kotoraya zvuchala povsyudu proshlym letom? Teper' ya yeyo ne vynoshu."
+    },
+    {
+      "id": "4000-c1-musica-007",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Певец выложился на последней песне, и публика в итоге встала.",
+      "romanization": "Pevets vylozhilsya na posledney pesne, i publika v itoge vstala."
+    },
+    {
+      "id": "4000-c1-musica-008",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Мне всё равно, какой жанр; я ищу текст, который действительно о чём-то говорит.",
+      "romanization": "Mne vsyo ravno, kakoy zhanr; ya ishchu tekst, kotoryy deystvitel'no o chyom-to govorit."
+    },
+    {
+      "id": "4000-c1-musica-009",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Уже несколько недель я пытаюсь подобрать на слух это гитарное соло, но оно мне не поддаётся.",
+      "romanization": "Uzhe neskol'ko nedel' ya pytayus' podobrat' na slukh eto gitarnoye solo, no ono mne ne poddayotsya."
+    },
+    {
+      "id": "4000-c1-musica-010",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Мне кажется несправедливым, что артисты получают так мало, когда их музыка звучит на всех платформах.",
+      "romanization": "Mne kazhetsya nespravedlivym, chto artisty poluchayut tak malo, kogda ikh muzyka zvuchit na vsekh platformakh."
+    },
+    {
+      "id": "4000-c1-musica-011",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Дирижёр задавал темп с заразительной энергией.",
+      "romanization": "Dirizhyor zadaval temp s zarazitel'noy energiyey."
+    },
+    {
+      "id": "4000-c1-musica-012",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Когда я слышу это танго, меня сразу переносит в дом моих бабушки и дедушки.",
+      "romanization": "Kogda ya slyshu eto tango, menya srazu perenosit v dom moikh babushki i dedushki."
+    },
+    {
+      "id": "4000-c1-musica-013",
+      "level": "C1",
+      "topic": "musica",
+      "target": "А что, если мы создадим группу? С меня барабаны, хотя я уже много лет не играю.",
+      "romanization": "A chto, yesli my sozdadim gruppu? S menya barabany, khotya ya uzhe mnogo let ne igrayu."
+    },
+    {
+      "id": "4000-c1-musica-014",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Акустика в этом зале так хороша, что слышен даже самый тихий шёпот виолончели.",
+      "romanization": "Akustika v etom zale tak khorosha, chto slyshen dazhe samyy tikhiy shyopot violoncheli."
+    },
+    {
+      "id": "4000-c1-musica-015",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Больше всего мне нравится в его музыке то, что она никогда не следует модной формуле.",
+      "romanization": "Bol'she vsego mne nravitsya v yego muzyke to, chto ona nikogda ne sleduyet modnoy formule."
+    },
+    {
+      "id": "4000-c1-musica-016",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Извини, ты не знаешь, продают ли в этом магазине подержанные виниловые пластинки?",
+      "romanization": "Izvini, ty ne znayesh', prodayut li v etom magazine poderzhannyye vinilovyye plastinki?"
+    },
+    {
+      "id": "4000-c1-musica-017",
+      "level": "C1",
+      "topic": "musica",
+      "target": "У меня пропал дар речи, когда хор вступил в последней части.",
+      "romanization": "U menya propal dar rechi, kogda khor vstupil v posledney chasti."
+    },
+    {
+      "id": "4000-c1-musica-018",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Сколько я его ни слушаю, не могу понять, почему эта группа так успешна.",
+      "romanization": "Skol'ko ya yego ni slushayu, ne mogu ponyat', pochemu eta gruppa tak uspeshna."
+    },
+    {
+      "id": "4000-c1-musica-019",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Сегодня вечером квартет сыграет неизданную пьесу, которую он специально сочинил для этого случая.",
+      "romanization": "Segodnya vecherom kvartet sygrayet neizdannuyu p'yesu, kotoruyu on spetsial'no sochinil dlya etogo sluchaya."
+    },
+    {
+      "id": "4000-c1-musica-020",
+      "level": "C1",
+      "topic": "musica",
+      "target": "Каждый раз, когда я добавляю этот трек в плейлист, кто-нибудь просит меня его убрать.",
+      "romanization": "Kazhdyy raz, kogda ya dobavlyayu etot trek v pleylist, kto-nibud' prosit menya yego ubrat'."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-001",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Премьеру отложили, потому что исполнитель главной роли в последнюю минуту заболел.",
+      "romanization": "Prem'yeru otlozhili, potomu chto ispolnitel' glavnoy roli v poslednyuyu minutu zabolel."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-002",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Ты не знаешь, остались ли билеты на спектакль в пятницу вечером?",
+      "romanization": "Ty ne znayesh', ostalis' li bilety na spektakl' v pyatnitsu vecherom?"
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-003",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Когда погас свет, зрители затаили дыхание.",
+      "romanization": "Kogda pogas svet, zriteli zataili dykhaniye."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-004",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Мне кажется, что постановка затмевает довольно слабый текст.",
+      "romanization": "Mne kazhetsya, chto postanovka zatmevayet dovol'no slabyy tekst."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-005",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Если бы мне было известно, что это двухчасовой монолог, билет бы мне был ни к чему.",
+      "romanization": "Yesli by mne bylo izvestno, chto eto dvukhchasovoy monolog, bilet by mne byl ni k chemu."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-006",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Актриса была великолепна, хотя заменяла основную исполнительницу почти без репетиций.",
+      "romanization": "Aktrisa byla velikolepna, khotya zamenyala osnovnuyu ispolnitel'nitsu pochti bez repetitsiy."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-007",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Нам достались места с ограниченным обзором, и мы пропустили половину сцены.",
+      "romanization": "Nam dostalis' mesta s ogranichennym obzorom, i my propustili polovinu stseny."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-008",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Режиссёр выбрал минималистичные декорации, чтобы всё держалось на актёрах.",
+      "romanization": "Rezhissyor vybral minimalistichnyye dekoratsii, chtoby vsyo derzhalos' na aktyorakh."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-009",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Жаль, что нельзя аплодировать посреди произведения!",
+      "romanization": "Zhal', chto nel'zya aplodirovat' posredi proizvedeniya!"
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-010",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Комики импровизировали двадцать минут, и весь театр покатывался со смеху.",
+      "romanization": "Komiki improvizirovali dvadtsat' minut, i ves' teatr pokatyvalsya so smekhu."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-011",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Не подскажете, где гардероб, пожалуйста?",
+      "romanization": "Ne podskazhete, gde garderob, pozhaluysta?"
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-012",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Суфлёру пришлось вмешаться, потому что актёр забыл текст.",
+      "romanization": "Suflyoru prishlos' vmeshat'sya, potomu chto aktyor zabyl tekst."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-013",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "После последнего акта зал встал, и овациям не было конца.",
+      "romanization": "Posle poslednego akta zal vstal, i ovatsiyam ne bylo kontsa."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-014",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Эта труппа уже много лет делает ставку на тексты начинающих авторов, и это заметно.",
+      "romanization": "Eta truppa uzhe mnogo let delayet stavku na teksty nachinayushchikh avtorov, i eto zametno."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-015",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Мюзикл мне не понравился: песни были запоминающиеся, но сюжет не выдерживал критики.",
+      "romanization": "Myuzikl mne ne ponravilsya: pesni byli zapominayushchiyesya, no syuzhet ne vyderzhival kritiki."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-016",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Мне бы хотелось, чтобы занавес опустился не так рано, ведь финальная сцена заслуживала больше времени.",
+      "romanization": "Mne by khotelos', chtoby zanaves opustilsya ne tak rano, ved' final'naya stsena zasluzhivala bol'she vremeni."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-017",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Вот мой билет; не подскажете, как пройти в партер?",
+      "romanization": "Vot moy bilet; ne podskazhete, kak proyti v parter?"
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-018",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Цирк вернулся в город с шоу, в котором соединяются акробатика и театр.",
+      "romanization": "Tsirk vernulsya v gorod s shou, v kotorom soyedinyayutsya akrobatika i teatr."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-019",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Надеюсь, сегодняшний спектакль сохранит напряжённость генеральной репетиции.",
+      "romanization": "Nadeyus', segodnyashniy spektakl' sokhranit napryazhyonnost' general'noy repetitsii."
+    },
+    {
+      "id": "4000-c1-teatro_y_espectaculos-020",
+      "level": "C1",
+      "topic": "teatro_y_espectaculos",
+      "target": "Они жаловались, что актёры бормотали и с галёрки ничего нельзя было разобрать.",
+      "romanization": "Oni zhalovalis', chto aktyory bormotali i s galyorki nichego nel'zya bylo razobrat'."
+    },
+    {
+      "id": "4000-c1-industria_cultural-001",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Стриминговые платформы полностью изменили то, как финансируются сериалы.",
+      "romanization": "Strimingovyye platformy polnost'yu izmenili to, kak finansiruyutsya serialy."
+    },
+    {
+      "id": "4000-c1-industria_cultural-002",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Ты думаешь, что государственные субсидии гарантируют культурное разнообразие или ограничивают его?",
+      "romanization": "Ty dumayesh', chto gosudarstvennyye subsidii garantiruyut kul'turnoye raznoobraziye ili ogranichivayut yego?"
+    },
+    {
+      "id": "4000-c1-industria_cultural-003",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Небольшие звукозаписывающие лейблы с трудом выживают на фоне крупных конгломератов.",
+      "romanization": "Nebol'shiye zvukozapisyvayushchiye leybly s trudom vyzhivayut na fone krupnykh konglomeratov."
+    },
+    {
+      "id": "4000-c1-industria_cultural-004",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Сценаристы уже несколько месяцев бастуют, требуя более справедливой оплаты.",
+      "romanization": "Stsenaristy uzhe neskol'ko mesyatsev bastuyut, trebuya boleye spravedlivoy oplaty."
+    },
+    {
+      "id": "4000-c1-industria_cultural-005",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Эта студия всегда ставит на рискованные проекты, даже если они нерентабельны.",
+      "romanization": "Eta studiya vsegda stavit na riskovannyye proyekty, dazhe yesli oni nerentabel'ny."
+    },
+    {
+      "id": "4000-c1-industria_cultural-006",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Пиратство продолжает сокращать доходы авторов, как бы ни ужесточались законы.",
+      "romanization": "Piratstvo prodolzhayet sokrashchat' dokhody avtorov, kak by ni uzhestochalis' zakony."
+    },
+    {
+      "id": "4000-c1-industria_cultural-007",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Боюсь, премьеру отложат, поскольку вопрос с прокатом ещё не решён.",
+      "romanization": "Boyus', prem'yeru otlozhat, poskol'ku vopros s prokatom yeshchyo ne reshyon."
+    },
+    {
+      "id": "4000-c1-industria_cultural-008",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Это издательство отклонило мою рукопись, но предложило прислать следующую.",
+      "romanization": "Eto izdatel'stvo otklonilo moyu rukopis', no predlozhilo prislat' sleduyushchuyu."
+    },
+    {
+      "id": "4000-c1-industria_cultural-009",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Если бы музеи зависели только от продажи билетов, они не смогли бы сохранять свои коллекции.",
+      "romanization": "Yesli by muzei zaviseli tol'ko ot prodazhi biletov, oni ne smogli by sokhranyat' svoi kollektsii."
+    },
+    {
+      "id": "4000-c1-industria_cultural-010",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "За последнее десятилетие арт-рынок стал всё более спекулятивным.",
+      "romanization": "Za posledneye desyatiletiye art-rynok stal vsyo boleye spekulyativnym."
+    },
+    {
+      "id": "4000-c1-industria_cultural-011",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Хорошо бы фестивали больше ставили на начинающих артистов, а не повторяли одни и те же имена.",
+      "romanization": "Khorosho by festivali bol'she stavili na nachinayushchikh artistov, a ne povtoryali odni i te zhe imena."
+    },
+    {
+      "id": "4000-c1-industria_cultural-012",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Съёмки продлились дольше запланированного, и бюджет резко вырос.",
+      "romanization": "S\"yomki prodlilis' dol'she zaplanirovannogo, i byudzhet rezko vyros."
+    },
+    {
+      "id": "4000-c1-industria_cultural-013",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Алгоритмы рекомендаций склонны запирать нас в рамках одних и тех же вкусов.",
+      "romanization": "Algoritmy rekomendatsiy sklonny zapirat' nas v ramkakh odnikh i tekh zhe vkusov."
+    },
+    {
+      "id": "4000-c1-industria_cultural-014",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Не могли бы вы объяснить мне, как распределяются авторские права при совместном производстве?",
+      "romanization": "Ne mogli by vy ob\"yasnit' mne, kak raspredelyayutsya avtorskiye prava pri sovmestnom proizvodstve?"
+    },
+    {
+      "id": "4000-c1-industria_cultural-015",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Этот независимый книжный магазин держится благодаря верным покупателям и мероприятиям, которые он устраивает.",
+      "romanization": "Etot nezavisimyy knizhnyy magazin derzhitsya blagodarya vernym pokupatelyam i meropriyatiyam, kotoryye on ustraivayet."
+    },
+    {
+      "id": "4000-c1-industria_cultural-016",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Мне кажется несправедливым, что актёры второго плана почти ничего не получают за повторные показы.",
+      "romanization": "Mne kazhetsya nespravedlivym, chto aktyory vtorogo plana pochti nichego ne poluchayut za povtornyye pokazy."
+    },
+    {
+      "id": "4000-c1-industria_cultural-017",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Тот независимый лейбл вывел в люди полдюжины групп, прежде чем на них обратили внимание транснациональные компании.",
+      "romanization": "Tot nezavisimyy leybl vyvel v lyudi poldyuzhiny grupp, prezhde chem na nikh obratili vnimaniye transnatsional'nyye kompanii."
+    },
+    {
+      "id": "4000-c1-industria_cultural-018",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Когда фильм вышел, критики его разгромили, но со временем он стал культовым.",
+      "romanization": "Kogda fil'm vyshel, kritiki yego razgromili, no so vremenem on stal kul'tovym."
+    },
+    {
+      "id": "4000-c1-industria_cultural-019",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Экранизации романов стали верным способом заполнить залы.",
+      "romanization": "Ekranizatsii romanov stali vernym sposobom zapolnit' zaly."
+    },
+    {
+      "id": "4000-c1-industria_cultural-020",
+      "level": "C1",
+      "topic": "industria_cultural",
+      "target": "Я вижу не столько кризис творчества, сколько отрасль, которая из-за нежелания рисковать раз за разом делает ставку на продолжения.",
+      "romanization": "Ya vizhu ne stol'ko krizis tvorchestva, skol'ko otrasl', kotoraya iz-za nezhelaniya riskovat' raz za razom delayet stavku na prodolzheniya."
+    },
+    {
+      "id": "4000-c1-deportes-001",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Сколько бы судья ни пересматривал эпизод на видео, споры о том, был ли это фол, не утихали всю неделю.",
+      "romanization": "Skol'ko by sud'ya ni peresmatrival epizod na video, spory o tom, byl li eto fol, ne utikhali vsyu nedelyu."
+    },
+    {
+      "id": "4000-c1-deportes-002",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Хотя они проигрывали, в последней четверти они отыгрались и выиграли матч.",
+      "romanization": "Khotya oni proigryvali, v posledney chetverti oni otygralis' i vyigrali match."
+    },
+    {
+      "id": "4000-c1-deportes-003",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Ты думаешь, тренеру следовало изменить тактику в перерыве?",
+      "romanization": "Ty dumayesh', treneru sledovalo izmenit' taktiku v pereryve?"
+    },
+    {
+      "id": "4000-c1-deportes-004",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Я уже несколько месяцев готовлюсь к марафону и всё ещё не чувствую себя в форме.",
+      "romanization": "Ya uzhe neskol'ko mesyatsev gotovlyus' k marafonu i vsyo yeshchyo ne chuvstvuyu sebya v forme."
+    },
+    {
+      "id": "4000-c1-deportes-005",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "У этой теннисистки такая психологическая устойчивость, что она выигрывает даже самые равные матчи.",
+      "romanization": "U etoy tennisistki takaya psikhologicheskaya ustoychivost', chto ona vyigryvayet dazhe samyye ravnyye matchi."
+    },
+    {
+      "id": "4000-c1-deportes-006",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "По-моему, несправедливо, что самые богатые клубы всегда забирают лучших молодых игроков.",
+      "romanization": "Po-moyemu, nespravedlivo, chto samyye bogatyye kluby vsegda zabirayut luchshikh molodykh igrokov."
+    },
+    {
+      "id": "4000-c1-deportes-007",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Он порвал крестообразную связку, и ему придётся почти год восстанавливаться.",
+      "romanization": "On porval krestoobraznuyu svyazku, i yemu pridyotsya pochti god vosstanavlivat'sya."
+    },
+    {
+      "id": "4000-c1-deportes-008",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Стадион был так набит, что на трибуне едва можно было дышать.",
+      "romanization": "Stadion byl tak nabit, chto na tribune yedva mozhno bylo dyshat'."
+    },
+    {
+      "id": "4000-c1-deportes-009",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Знай я, что матч так затянется, взял бы шарф потеплее.",
+      "romanization": "Znay ya, chto match tak zatyanetsya, vzyal by sharf potepleye."
+    },
+    {
+      "id": "4000-c1-deportes-010",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Тебе не кажется, что календарь слишком напряжённый и что игроки выдыхаются ещё до конца сезона?",
+      "romanization": "Tebe ne kazhetsya, chto kalendar' slishkom napryazhyonnyy i chto igroki vydykhayutsya yeshchyo do kontsa sezona?"
+    },
+    {
+      "id": "4000-c1-deportes-011",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Этот вратарь спас матч эффектным сейвом на последней минуте.",
+      "romanization": "Etot vratar' spas match effektnym seyvom na posledney minute."
+    },
+    {
+      "id": "4000-c1-deportes-012",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "К сожалению, приходится тебе сообщить, что федерация наказала клуб за нарушение регламента.",
+      "romanization": "K sozhaleniyu, prikhoditsya tebe soobshchit', chto federatsiya nakazala klub za narusheniye reglamenta."
+    },
+    {
+      "id": "4000-c1-deportes-013",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "В молодости у меня была мечта выступить на Олимпийских играх, но травма оборвала мою карьеру.",
+      "romanization": "V molodosti u menya byla mechta vystupit' na Olimpiyskikh igrakh, no travma oborvala moyu kar'yeru."
+    },
+    {
+      "id": "4000-c1-deportes-014",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Какой камбэк! Не могу поверить, они были на грани поражения, а в итоге подняли кубок.",
+      "romanization": "Kakoy kambek! Ne mogu poverit', oni byli na grani porazheniya, a v itoge podnyali kubok."
+    },
+    {
+      "id": "4000-c1-deportes-015",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Мне всё равно, что он не фаворит; в финале может случиться что угодно, и я ставлю на него.",
+      "romanization": "Mne vsyo ravno, chto on ne favorit; v finale mozhet sluchit'sya chto ugodno, i ya stavlyu na nego."
+    },
+    {
+      "id": "4000-c1-deportes-016",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "По-моему, позор, что за билеты берут так много, а зрелище такое посредственное.",
+      "romanization": "Po-moyemu, pozor, chto za bilety berut tak mnogo, a zrelishche takoye posredstvennoye."
+    },
+    {
+      "id": "4000-c1-deportes-017",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Велогонщик тянул пелотон километрами и выдохся на финальном подъёме.",
+      "romanization": "Velogonshchik tyanul peloton kilometrami i vydokhsya na final'nom pod\"yome."
+    },
+    {
+      "id": "4000-c1-deportes-018",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Больше всего в ней я восхищаюсь тем, что она никогда не сдаётся, какими бы неблагоприятными ни были обстоятельства.",
+      "romanization": "Bol'she vsego v ney ya voskhishchayus' tem, chto ona nikogda ne sdayotsya, kakimi by neblagopriyatnymi ni byli obstoyatel'stva."
+    },
+    {
+      "id": "4000-c1-deportes-019",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Как ни старались гости, они так и не смогли прорвать оборону и в итоге сдались на последних минутах.",
+      "romanization": "Kak ni staralis' gosti, oni tak i ne smogli prorvat' oboronu i v itoge sdalis' na poslednikh minutakh."
+    },
+    {
+      "id": "4000-c1-deportes-020",
+      "level": "C1",
+      "topic": "deportes",
+      "target": "Сомневаюсь, что клуб продлит контракт с тренером, если команда не выйдет в еврокубки.",
+      "romanization": "Somnevayus', chto klub prodlit kontrakt s trenerom, yesli komanda ne vyydet v yevrokubki."
+    }
+  ]
+}

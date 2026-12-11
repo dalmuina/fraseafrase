@@ -1,0 +1,3506 @@
+{
+  "schemaVersion": 1,
+  "targetLocale": "ru-RU",
+  "phrases": [
+    {
+      "id": "3000-a1-saludos-001",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Привет!",
+      "romanization": "Privet!"
+    },
+    {
+      "id": "3000-a1-saludos-002",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Добрый день, госпожа Лопес.",
+      "romanization": "Dobryy den', gospozha Lopes."
+    },
+    {
+      "id": "3000-a1-saludos-003",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Как дела?",
+      "romanization": "Kak dela?"
+    },
+    {
+      "id": "3000-a1-saludos-004",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Спокойной ночи.",
+      "romanization": "Spokoynoy nochi."
+    },
+    {
+      "id": "3000-a1-saludos-005",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Всем доброе утро.",
+      "romanization": "Vsem dobroye utro."
+    },
+    {
+      "id": "3000-a1-saludos-006",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Увидимся в понедельник!",
+      "romanization": "Uvidimsya v ponedel'nik!"
+    },
+    {
+      "id": "3000-a1-saludos-007",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Как поживает твоя мама?",
+      "romanization": "Kak pozhivayet tvoya mama?"
+    },
+    {
+      "id": "3000-a1-saludos-008",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "До завтра!",
+      "romanization": "Do zavtra!"
+    },
+    {
+      "id": "3000-a1-saludos-009",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Меня зовут Ана.",
+      "romanization": "Menya zovut Ana."
+    },
+    {
+      "id": "3000-a1-saludos-010",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "А у тебя как дела?",
+      "romanization": "A u tebya kak dela?"
+    },
+    {
+      "id": "3000-a1-saludos-011",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Я Педро, а ты?",
+      "romanization": "Ya Pedro, a ty?"
+    },
+    {
+      "id": "3000-a1-saludos-012",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Доброе утро, учитель.",
+      "romanization": "Dobroye utro, uchitel'."
+    },
+    {
+      "id": "3000-a1-saludos-013",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Добро пожаловать ко мне домой.",
+      "romanization": "Dobro pozhalovat' ko mne domoy."
+    },
+    {
+      "id": "3000-a1-saludos-014",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Хороших выходных!",
+      "romanization": "Khoroshikh vykhodnykh!"
+    },
+    {
+      "id": "3000-a1-saludos-015",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Спасибо, взаимно.",
+      "romanization": "Spasibo, vzaimno."
+    },
+    {
+      "id": "3000-a1-saludos-016",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Передай привет своей семье.",
+      "romanization": "Pereday privet svoyey sem'ye."
+    },
+    {
+      "id": "3000-a1-saludos-017",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Приятно тебя видеть.",
+      "romanization": "Priyatno tebya videt'."
+    },
+    {
+      "id": "3000-a1-saludos-018",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Хорошего тебе дня!",
+      "romanization": "Khoroshego tebe dnya!"
+    },
+    {
+      "id": "3000-a1-saludos-019",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Давно не виделись!",
+      "romanization": "Davno ne videlis'!"
+    },
+    {
+      "id": "3000-a1-saludos-020",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "До скорой встречи.",
+      "romanization": "Do skoroy vstrechi."
+    },
+    {
+      "id": "3000-a1-presentaciones-001",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Моя фамилия Гарсия.",
+      "romanization": "Moya familiya Garsiya."
+    },
+    {
+      "id": "3000-a1-presentaciones-002",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Это мои родители.",
+      "romanization": "Eto moi roditeli."
+    },
+    {
+      "id": "3000-a1-presentaciones-003",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Я из Испании.",
+      "romanization": "Ya iz Ispanii."
+    },
+    {
+      "id": "3000-a1-presentaciones-004",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Откуда ты?",
+      "romanization": "Otkuda ty?"
+    },
+    {
+      "id": "3000-a1-presentaciones-005",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Это мой дом.",
+      "romanization": "Eto moy dom."
+    },
+    {
+      "id": "3000-a1-presentaciones-006",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Сколько тебе лет?",
+      "romanization": "Skol'ko tebe let?"
+    },
+    {
+      "id": "3000-a1-presentaciones-007",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Я живу в Мадриде.",
+      "romanization": "Ya zhivu v Madride."
+    },
+    {
+      "id": "3000-a1-presentaciones-008",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Где ты живёшь?",
+      "romanization": "Gde ty zhivyosh'?"
+    },
+    {
+      "id": "3000-a1-presentaciones-009",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Это мой друг Пабло.",
+      "romanization": "Eto moy drug Pablo."
+    },
+    {
+      "id": "3000-a1-presentaciones-010",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Она моя сестра.",
+      "romanization": "Ona moya sestra."
+    },
+    {
+      "id": "3000-a1-presentaciones-011",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Я учитель.",
+      "romanization": "Ya uchitel'."
+    },
+    {
+      "id": "3000-a1-presentaciones-012",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Кем ты работаешь?",
+      "romanization": "Kem ty rabotayesh'?"
+    },
+    {
+      "id": "3000-a1-presentaciones-013",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Я немного говорю по-английски.",
+      "romanization": "Ya nemnogo govoryu po-angliyski."
+    },
+    {
+      "id": "3000-a1-presentaciones-014",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Очень приятно, госпожа Лопес.",
+      "romanization": "Ochen' priyatno, gospozha Lopes."
+    },
+    {
+      "id": "3000-a1-presentaciones-015",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Как вас зовут?",
+      "romanization": "Kak vas zovut?"
+    },
+    {
+      "id": "3000-a1-presentaciones-016",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "У меня маленькая дочь.",
+      "romanization": "U menya malen'kaya doch'."
+    },
+    {
+      "id": "3000-a1-presentaciones-017",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Моя семья маленькая.",
+      "romanization": "Moya sem'ya malen'kaya."
+    },
+    {
+      "id": "3000-a1-presentaciones-018",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Я изучаю испанский.",
+      "romanization": "Ya izuchayu ispanskiy."
+    },
+    {
+      "id": "3000-a1-presentaciones-019",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "А ты?",
+      "romanization": "A ty?"
+    },
+    {
+      "id": "3000-a1-presentaciones-020",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "До скорого, было приятно.",
+      "romanization": "Do skorogo, bylo priyatno."
+    },
+    {
+      "id": "3000-a1-telefono-001",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "У тебя есть мой номер?",
+      "romanization": "U tebya yest' moy nomer?"
+    },
+    {
+      "id": "3000-a1-telefono-002",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Кто говорит?",
+      "romanization": "Kto govorit?"
+    },
+    {
+      "id": "3000-a1-telefono-003",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Это Ана.",
+      "romanization": "Eto Ana."
+    },
+    {
+      "id": "3000-a1-telefono-004",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Можно поговорить с Педро?",
+      "romanization": "Mozhno pogovorit' s Pedro?"
+    },
+    {
+      "id": "3000-a1-telefono-005",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Твой брат дома?",
+      "romanization": "Tvoy brat doma?"
+    },
+    {
+      "id": "3000-a1-telefono-006",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Мой телефон новый.",
+      "romanization": "Moy telefon novyy."
+    },
+    {
+      "id": "3000-a1-telefono-007",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Ты можешь говорить громче?",
+      "romanization": "Ty mozhesh' govorit' gromche?"
+    },
+    {
+      "id": "3000-a1-telefono-008",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Подожди, не вешай трубку.",
+      "romanization": "Podozhdi, ne veshay trubku."
+    },
+    {
+      "id": "3000-a1-telefono-009",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Где мой телефон?",
+      "romanization": "Gde moy telefon?"
+    },
+    {
+      "id": "3000-a1-telefono-010",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Никто не отвечает.",
+      "romanization": "Nikto ne otvechayet."
+    },
+    {
+      "id": "3000-a1-telefono-011",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "На моём телефоне нет сети.",
+      "romanization": "Na moyom telefone net seti."
+    },
+    {
+      "id": "3000-a1-telefono-012",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Позвони маме, пожалуйста.",
+      "romanization": "Pozvoni mame, pozhaluysta."
+    },
+    {
+      "id": "3000-a1-telefono-013",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Я ничего не слышу.",
+      "romanization": "Ya nichego ne slyshu."
+    },
+    {
+      "id": "3000-a1-telefono-014",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Мне нужно зарядить телефон.",
+      "romanization": "Mne nuzhno zaryadit' telefon."
+    },
+    {
+      "id": "3000-a1-telefono-015",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Это звонок от моего папы.",
+      "romanization": "Eto zvonok ot moyego papy."
+    },
+    {
+      "id": "3000-a1-telefono-016",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Мой номер: шесть, два, четыре.",
+      "romanization": "Moy nomer: shest', dva, chetyre."
+    },
+    {
+      "id": "3000-a1-telefono-017",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Моя мама звонит мне каждый день.",
+      "romanization": "Moya mama zvonit mne kazhdyy den'."
+    },
+    {
+      "id": "3000-a1-telefono-018",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Я оставляю голосовое сообщение.",
+      "romanization": "Ya ostavlyayu golosovoye soobshcheniye."
+    },
+    {
+      "id": "3000-a1-telefono-019",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "До свидания, до скорого.",
+      "romanization": "Do svidaniya, do skorogo."
+    },
+    {
+      "id": "3000-a1-telefono-020",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Мой новый телефон очень красивый.",
+      "romanization": "Moy novyy telefon ochen' krasivyy."
+    },
+    {
+      "id": "3000-a1-mensajes-001",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Я напишу тебе позже.",
+      "romanization": "Ya napishu tebe pozzhe."
+    },
+    {
+      "id": "3000-a1-mensajes-002",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Тебе пришло моё сообщение?",
+      "romanization": "Tebe prishlo moyo soobshcheniye?"
+    },
+    {
+      "id": "3000-a1-mensajes-003",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Пришли мне свой адрес.",
+      "romanization": "Prishli mne svoy adres."
+    },
+    {
+      "id": "3000-a1-mensajes-004",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "У меня новое сообщение.",
+      "romanization": "U menya novoye soobshcheniye."
+    },
+    {
+      "id": "3000-a1-mensajes-005",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Ты можешь прочитать это сообщение?",
+      "romanization": "Ty mozhesh' prochitat' eto soobshcheniye?"
+    },
+    {
+      "id": "3000-a1-mensajes-006",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Спасибо за твоё сообщение.",
+      "romanization": "Spasibo za tvoyo soobshcheniye."
+    },
+    {
+      "id": "3000-a1-mensajes-007",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Я не понимаю это сообщение.",
+      "romanization": "Ya ne ponimayu eto soobshcheniye."
+    },
+    {
+      "id": "3000-a1-mensajes-008",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Напиши мне своё имя, пожалуйста.",
+      "romanization": "Napishi mne svoyo imya, pozhaluysta."
+    },
+    {
+      "id": "3000-a1-mensajes-009",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Она пишет мне каждый день.",
+      "romanization": "Ona pishet mne kazhdyy den'."
+    },
+    {
+      "id": "3000-a1-mensajes-010",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Где моё сообщение?",
+      "romanization": "Gde moyo soobshcheniye?"
+    },
+    {
+      "id": "3000-a1-mensajes-011",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Я хочу отправить фото.",
+      "romanization": "Ya khochu otpravit' foto."
+    },
+    {
+      "id": "3000-a1-mensajes-012",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Ответь, пожалуйста.",
+      "romanization": "Otvet', pozhaluysta."
+    },
+    {
+      "id": "3000-a1-mensajes-013",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Моя мама много мне пишет.",
+      "romanization": "Moya mama mnogo mne pishet."
+    },
+    {
+      "id": "3000-a1-mensajes-014",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Какое милое сообщение!",
+      "romanization": "Kakoye miloye soobshcheniye!"
+    },
+    {
+      "id": "3000-a1-mensajes-015",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Я пишу короткое сообщение.",
+      "romanization": "Ya pishu korotkoye soobshcheniye."
+    },
+    {
+      "id": "3000-a1-mensajes-016",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "У тебя есть мой адрес электронной почты?",
+      "romanization": "U tebya yest' moy adres elektronnoy pochty?"
+    },
+    {
+      "id": "3000-a1-mensajes-017",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Мой брат не отвечает.",
+      "romanization": "Moy brat ne otvechayet."
+    },
+    {
+      "id": "3000-a1-mensajes-018",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Я сейчас читаю твоё сообщение.",
+      "romanization": "Ya seychas chitayu tvoyo soobshcheniye."
+    },
+    {
+      "id": "3000-a1-mensajes-019",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Отправь мне сообщение завтра.",
+      "romanization": "Otprav' mne soobshcheniye zavtra."
+    },
+    {
+      "id": "3000-a1-mensajes-020",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Кто мне пишет?",
+      "romanization": "Kto mne pishet?"
+    },
+    {
+      "id": "3000-a1-cortesia-001",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Пожалуйста.",
+      "romanization": "Pozhaluysta."
+    },
+    {
+      "id": "3000-a1-cortesia-002",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Спасибо.",
+      "romanization": "Spasibo."
+    },
+    {
+      "id": "3000-a1-cortesia-003",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Не за что.",
+      "romanization": "Ne za chto."
+    },
+    {
+      "id": "3000-a1-cortesia-004",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Прости.",
+      "romanization": "Prosti."
+    },
+    {
+      "id": "3000-a1-cortesia-005",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Это очень любезно с вашей стороны.",
+      "romanization": "Eto ochen' lyubezno s vashey storony."
+    },
+    {
+      "id": "3000-a1-cortesia-006",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Привет! Как дела?",
+      "romanization": "Privet! Kak dela?"
+    },
+    {
+      "id": "3000-a1-cortesia-007",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Хорошо, спасибо.",
+      "romanization": "Khorosho, spasibo."
+    },
+    {
+      "id": "3000-a1-cortesia-008",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "До свидания!",
+      "romanization": "Do svidaniya!"
+    },
+    {
+      "id": "3000-a1-cortesia-009",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "До скорого!",
+      "romanization": "Do skorogo!"
+    },
+    {
+      "id": "3000-a1-cortesia-010",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Разрешите пройти.",
+      "romanization": "Razreshite proyti."
+    },
+    {
+      "id": "3000-a1-cortesia-011",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Мне очень жаль.",
+      "romanization": "Mne ochen' zhal'."
+    },
+    {
+      "id": "3000-a1-cortesia-012",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Открыть вам дверь?",
+      "romanization": "Otkryt' vam dver'?"
+    },
+    {
+      "id": "3000-a1-cortesia-013",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Большое спасибо за вашу помощь.",
+      "romanization": "Bol'shoye spasibo za vashu pomoshch'."
+    },
+    {
+      "id": "3000-a1-cortesia-014",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Можно войти?",
+      "romanization": "Mozhno voyti?"
+    },
+    {
+      "id": "3000-a1-cortesia-015",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Садитесь, пожалуйста.",
+      "romanization": "Sadites', pozhaluysta."
+    },
+    {
+      "id": "3000-a1-cortesia-016",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "С днём рождения!",
+      "romanization": "S dnyom rozhdeniya!"
+    },
+    {
+      "id": "3000-a1-cortesia-017",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Счастливого пути!",
+      "romanization": "Schastlivogo puti!"
+    },
+    {
+      "id": "3000-a1-cortesia-018",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Приятного аппетита!",
+      "romanization": "Priyatnogo appetita!"
+    },
+    {
+      "id": "3000-a1-cortesia-019",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "После вас.",
+      "romanization": "Posle vas."
+    },
+    {
+      "id": "3000-a1-cortesia-020",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Извините, где туалет?",
+      "romanization": "Izvinite, gde tualet?"
+    },
+    {
+      "id": "3000-a2-telefono-001",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Алло? Кто это?",
+      "romanization": "Allo? Kto eto?"
+    },
+    {
+      "id": "3000-a2-telefono-002",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Сейчас я не могу говорить, я позвоню тебе позже.",
+      "romanization": "Seychas ya ne mogu govorit', ya pozvonyu tebe pozzhe."
+    },
+    {
+      "id": "3000-a2-telefono-003",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Можешь повторить, пожалуйста? Я тебя плохо слышу.",
+      "romanization": "Mozhesh' povtorit', pozhaluysta? Ya tebya plokho slyshu."
+    },
+    {
+      "id": "3000-a2-telefono-004",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Здесь плохая связь.",
+      "romanization": "Zdes' plokhaya svyaz'."
+    },
+    {
+      "id": "3000-a2-telefono-005",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Можно поговорить с госпожой Лопес, пожалуйста?",
+      "romanization": "Mozhno pogovorit' s gospozhoy Lopes, pozhaluysta?"
+    },
+    {
+      "id": "3000-a2-telefono-006",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Ты меня слышишь? Связь ужасная.",
+      "romanization": "Ty menya slyshish'? Svyaz' uzhasnaya."
+    },
+    {
+      "id": "3000-a2-telefono-007",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Занято. Я перезвоню позже.",
+      "romanization": "Zanyato. Ya perezvonyu pozzhe."
+    },
+    {
+      "id": "3000-a2-telefono-008",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Можешь дать мне свой номер телефона?",
+      "romanization": "Mozhesh' dat' mne svoy nomer telefona?"
+    },
+    {
+      "id": "3000-a2-telefono-009",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "У моего телефона села батарея.",
+      "romanization": "U moyego telefona sela batareya."
+    },
+    {
+      "id": "3000-a2-telefono-010",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Завтра я пришлю тебе голосовое сообщение.",
+      "romanization": "Zavtra ya prishlyu tebe golosovoye soobshcheniye."
+    },
+    {
+      "id": "3000-a2-telefono-011",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Хочешь, я позвоню тебе сегодня вечером?",
+      "romanization": "Khochesh', ya pozvonyu tebe segodnya vecherom?"
+    },
+    {
+      "id": "3000-a2-telefono-012",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Вы ошиблись номером.",
+      "romanization": "Vy oshiblis' nomerom."
+    },
+    {
+      "id": "3000-a2-telefono-013",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Оставь мне сообщение после сигнала.",
+      "romanization": "Ostav' mne soobshcheniye posle signala."
+    },
+    {
+      "id": "3000-a2-telefono-014",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Моя сестра звонит мне каждое воскресенье.",
+      "romanization": "Moya sestra zvonit mne kazhdoye voskresen'ye."
+    },
+    {
+      "id": "3000-a2-telefono-015",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Завтра я позвоню тебе в восемь.",
+      "romanization": "Zavtra ya pozvonyu tebe v vosem'."
+    },
+    {
+      "id": "3000-a2-telefono-016",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Они не отвечают на звонок.",
+      "romanization": "Oni ne otvechayut na zvonok."
+    },
+    {
+      "id": "3000-a2-telefono-017",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Ты можешь позвонить мне чуть позже?",
+      "romanization": "Ty mozhesh' pozvonit' mne chut' pozzhe?"
+    },
+    {
+      "id": "3000-a2-telefono-018",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Я звоню тебе с работы.",
+      "romanization": "Ya zvonyu tebe s raboty."
+    },
+    {
+      "id": "3000-a2-telefono-019",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Выключи телефон во время фильма, пожалуйста.",
+      "romanization": "Vyklyuchi telefon vo vremya fil'ma, pozhaluysta."
+    },
+    {
+      "id": "3000-a2-telefono-020",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Мой дедушка не умеет отправлять сообщения.",
+      "romanization": "Moy dedushka ne umeyet otpravlyat' soobshcheniya."
+    },
+    {
+      "id": "3000-a2-mensajes-001",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Ты видел моё сообщение?",
+      "romanization": "Ty videl moyo soobshcheniye?"
+    },
+    {
+      "id": "3000-a2-mensajes-002",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Я отвечу на твоё сообщение сегодня вечером.",
+      "romanization": "Ya otvechu na tvoyo soobshcheniye segodnya vecherom."
+    },
+    {
+      "id": "3000-a2-mensajes-003",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Пришли мне адрес, пожалуйста.",
+      "romanization": "Prishli mne adres, pozhaluysta."
+    },
+    {
+      "id": "3000-a2-mensajes-004",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Ты мне писал? Мне ничего не приходило.",
+      "romanization": "Ty mne pisal? Mne nichego ne prikhodilo."
+    },
+    {
+      "id": "3000-a2-mensajes-005",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Хочешь, я пришлю тебе фото?",
+      "romanization": "Khochesh', ya prishlyu tebe foto?"
+    },
+    {
+      "id": "3000-a2-mensajes-006",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Отвечу тебе завтра, сейчас я занят.",
+      "romanization": "Otvechu tebe zavtra, seychas ya zanyat."
+    },
+    {
+      "id": "3000-a2-mensajes-007",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Моё сообщение не дошло.",
+      "romanization": "Moyo soobshcheniye ne doshlo."
+    },
+    {
+      "id": "3000-a2-mensajes-008",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Можешь отправить мне ссылку?",
+      "romanization": "Mozhesh' otpravit' mne ssylku?"
+    },
+    {
+      "id": "3000-a2-mensajes-009",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Отправлю тебе голосовое сообщение, так проще.",
+      "romanization": "Otpravlyu tebe golosovoye soobshcheniye, tak proshche."
+    },
+    {
+      "id": "3000-a2-mensajes-010",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "У меня новое сообщение от мамы.",
+      "romanization": "U menya novoye soobshcheniye ot mamy."
+    },
+    {
+      "id": "3000-a2-mensajes-011",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Напиши мне, когда придёшь домой.",
+      "romanization": "Napishi mne, kogda pridyosh' domoy."
+    },
+    {
+      "id": "3000-a2-mensajes-012",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Извини, это было не в тот чат.",
+      "romanization": "Izvini, eto bylo ne v tot chat."
+    },
+    {
+      "id": "3000-a2-mensajes-013",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Кто тебе написал?",
+      "romanization": "Kto tebe napisal?"
+    },
+    {
+      "id": "3000-a2-mensajes-014",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Сегодня утром мне пришло твоё письмо.",
+      "romanization": "Segodnya utrom mne prishlo tvoyo pis'mo."
+    },
+    {
+      "id": "3000-a2-mensajes-015",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Напиши своё имя в сообщении.",
+      "romanization": "Napishi svoyo imya v soobshchenii."
+    },
+    {
+      "id": "3000-a2-mensajes-016",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Спасибо тебе за такое доброе сообщение.",
+      "romanization": "Spasibo tebe za takoye dobroye soobshcheniye."
+    },
+    {
+      "id": "3000-a2-mensajes-017",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Можешь повторить сообщение, пожалуйста?",
+      "romanization": "Mozhesh' povtorit' soobshcheniye, pozhaluysta?"
+    },
+    {
+      "id": "3000-a2-mensajes-018",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Я отправлю тебе сообщение ещё раз, оно не отправилось.",
+      "romanization": "Ya otpravlyu tebe soobshcheniye yeshchyo raz, ono ne otpravilos'."
+    },
+    {
+      "id": "3000-a2-mensajes-019",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Сегодня у меня нет новых сообщений.",
+      "romanization": "Segodnya u menya net novykh soobshcheniy."
+    },
+    {
+      "id": "3000-a2-mensajes-020",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Я напишу сообщение по-испански.",
+      "romanization": "Ya napishu soobshcheniye po-ispanski."
+    },
+    {
+      "id": "3000-a2-redes_sociales-001",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Ты подписан на меня в Instagram?",
+      "romanization": "Ty podpisan na menya v Instagram?"
+    },
+    {
+      "id": "3000-a2-redes_sociales-002",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Мне нравится твоё фото.",
+      "romanization": "Mne nravitsya tvoyo foto."
+    },
+    {
+      "id": "3000-a2-redes_sociales-003",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Хочешь быть моим другом в этом приложении?",
+      "romanization": "Khochesh' byt' moim drugom v etom prilozhenii?"
+    },
+    {
+      "id": "3000-a2-redes_sociales-004",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "У моей сестры много подписчиков.",
+      "romanization": "U moyey sestry mnogo podpischikov."
+    },
+    {
+      "id": "3000-a2-redes_sociales-005",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Я не хочу выкладывать своё фото.",
+      "romanization": "Ya ne khochu vykladyvat' svoyo foto."
+    },
+    {
+      "id": "3000-a2-redes_sociales-006",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Хочешь посмотреть мой новый профиль?",
+      "romanization": "Khochesh' posmotret' moy novyy profil'?"
+    },
+    {
+      "id": "3000-a2-redes_sociales-007",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Завтра я выложу видео.",
+      "romanization": "Zavtra ya vylozhu video."
+    },
+    {
+      "id": "3000-a2-redes_sociales-008",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Она делится фотографиями из отпуска.",
+      "romanization": "Ona delitsya fotografiyami iz otpuska."
+    },
+    {
+      "id": "3000-a2-redes_sociales-009",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Мой аккаунт закрытый.",
+      "romanization": "Moy akkaunt zakrytyy."
+    },
+    {
+      "id": "3000-a2-redes_sociales-010",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Вчера под моим фото было много комментариев.",
+      "romanization": "Vchera pod moim foto bylo mnogo kommentariyev."
+    },
+    {
+      "id": "3000-a2-redes_sociales-011",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Ты можешь отметить меня на фото?",
+      "romanization": "Ty mozhesh' otmetit' menya na foto?"
+    },
+    {
+      "id": "3000-a2-redes_sociales-012",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Мне не нравится этот комментарий.",
+      "romanization": "Mne ne nravitsya etot kommentariy."
+    },
+    {
+      "id": "3000-a2-redes_sociales-013",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Я хочу сменить фото профиля.",
+      "romanization": "Ya khochu smenit' foto profilya."
+    },
+    {
+      "id": "3000-a2-redes_sociales-014",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Увидимся в групповом чате.",
+      "romanization": "Uvidimsya v gruppovom chate."
+    },
+    {
+      "id": "3000-a2-redes_sociales-015",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Мой друг вчера заблокировал меня.",
+      "romanization": "Moy drug vchera zablokiroval menya."
+    },
+    {
+      "id": "3000-a2-redes_sociales-016",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Тебе попалась на глаза история Марты?",
+      "romanization": "Tebe popalas' na glaza istoriya Marty?"
+    },
+    {
+      "id": "3000-a2-redes_sociales-017",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "У этого фото много лайков.",
+      "romanization": "U etogo foto mnogo laykov."
+    },
+    {
+      "id": "3000-a2-redes_sociales-018",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Я предпочитаю писать сообщения, а не разговаривать по телефону.",
+      "romanization": "Ya predpochitayu pisat' soobshcheniya, a ne razgovarivat' po telefonu."
+    },
+    {
+      "id": "3000-a2-redes_sociales-019",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Мои родители не пользуются соцсетями.",
+      "romanization": "Moi roditeli ne pol'zuyutsya sotssetyami."
+    },
+    {
+      "id": "3000-a2-redes_sociales-020",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Мой брат каждый день пишет сообщения.",
+      "romanization": "Moy brat kazhdyy den' pishet soobshcheniya."
+    },
+    {
+      "id": "3000-a2-invitaciones-001",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Хочешь прийти на мою вечеринку в субботу?",
+      "romanization": "Khochesh' priyti na moyu vecherinku v subbotu?"
+    },
+    {
+      "id": "3000-a2-invitaciones-002",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Хочешь выпить кофе сегодня днём?",
+      "romanization": "Khochesh' vypit' kofe segodnya dnyom?"
+    },
+    {
+      "id": "3000-a2-invitaciones-003",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Приглашаю тебя на ужин к себе домой.",
+      "romanization": "Priglashayu tebya na uzhin k sebe domoy."
+    },
+    {
+      "id": "3000-a2-invitaciones-004",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Спасибо за приглашение, но я не могу.",
+      "romanization": "Spasibo za priglasheniye, no ya ne mogu."
+    },
+    {
+      "id": "3000-a2-invitaciones-005",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Конечно! С удовольствием приду.",
+      "romanization": "Konechno! S udovol'stviyem pridu."
+    },
+    {
+      "id": "3000-a2-invitaciones-006",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Хочешь пойти с нами в кино?",
+      "romanization": "Khochesh' poyti s nami v kino?"
+    },
+    {
+      "id": "3000-a2-invitaciones-007",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Завтра я праздную день рождения. Ты приглашён!",
+      "romanization": "Zavtra ya prazdnuyu den' rozhdeniya. Ty priglashyon!"
+    },
+    {
+      "id": "3000-a2-invitaciones-008",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Во сколько начинается вечеринка?",
+      "romanization": "Vo skol'ko nachinayetsya vecherinka?"
+    },
+    {
+      "id": "3000-a2-invitaciones-009",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Можно привести друга?",
+      "romanization": "Mozhno privesti druga?"
+    },
+    {
+      "id": "3000-a2-invitaciones-010",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Извини, у меня уже другие планы.",
+      "romanization": "Izvini, u menya uzhe drugiye plany."
+    },
+    {
+      "id": "3000-a2-invitaciones-011",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Поедем на пляж в воскресенье?",
+      "romanization": "Poyedem na plyazh v voskresen'ye?"
+    },
+    {
+      "id": "3000-a2-invitaciones-012",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Мы приглашаем вас на нашу свадьбу в июне.",
+      "romanization": "My priglashayem vas na nashu svad'bu v iyune."
+    },
+    {
+      "id": "3000-a2-invitaciones-013",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Сегодня вечером я угощаю, не волнуйся.",
+      "romanization": "Segodnya vecherom ya ugoshchayu, ne volnuysya."
+    },
+    {
+      "id": "3000-a2-invitaciones-014",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Хочешь пообедать с нами завтра?",
+      "romanization": "Khochesh' poobedat' s nami zavtra?"
+    },
+    {
+      "id": "3000-a2-invitaciones-015",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Мне хотелось бы пригласить вас на концерт, госпожа.",
+      "romanization": "Mne khotelos' by priglasit' vas na kontsert, gospozha."
+    },
+    {
+      "id": "3000-a2-invitaciones-016",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Заходи ко мне, когда захочешь.",
+      "romanization": "Zakhodi ko mne, kogda zakhochesh'."
+    },
+    {
+      "id": "3000-a2-invitaciones-017",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Мы собираемся в пятницу у меня в квартире. Придёшь?",
+      "romanization": "My sobirayemsya v pyatnitsu u menya v kvartire. Pridyosh'?"
+    },
+    {
+      "id": "3000-a2-invitaciones-018",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Спасибо, но сегодня я очень устал.",
+      "romanization": "Spasibo, no segodnya ya ochen' ustal."
+    },
+    {
+      "id": "3000-a2-invitaciones-019",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Встретимся завтра, чтобы погулять в парке?",
+      "romanization": "Vstretimsya zavtra, chtoby pogulyat' v parke?"
+    },
+    {
+      "id": "3000-a2-invitaciones-020",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Вы все приглашены ко мне домой в субботу.",
+      "romanization": "Vy vse priglasheny ko mne domoy v subbotu."
+    },
+    {
+      "id": "3000-a2-disculpas-001",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Прости, что я опаздываю.",
+      "romanization": "Prosti, chto ya opazdyvayu."
+    },
+    {
+      "id": "3000-a2-disculpas-002",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Извини, я опаздываю, потому что автобус ушёл без меня.",
+      "romanization": "Izvini, ya opazdyvayu, potomu chto avtobus ushyol bez menya."
+    },
+    {
+      "id": "3000-a2-disculpas-003",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Извините, вы можете повторить, пожалуйста?",
+      "romanization": "Izvinite, vy mozhete povtorit', pozhaluysta?"
+    },
+    {
+      "id": "3000-a2-disculpas-004",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Это не входило в мои намерения.",
+      "romanization": "Eto ne vkhodilo v moi namereniya."
+    },
+    {
+      "id": "3000-a2-disculpas-005",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Прости, кажется, я не туда звоню.",
+      "romanization": "Prosti, kazhetsya, ya ne tuda zvonyu."
+    },
+    {
+      "id": "3000-a2-disculpas-006",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Прости, мне было тебя не слышно.",
+      "romanization": "Prosti, mne bylo tebya ne slyshno."
+    },
+    {
+      "id": "3000-a2-disculpas-007",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Мне жаль, что не получилось ответить раньше.",
+      "romanization": "Mne zhal', chto ne poluchilos' otvetit' ran'she."
+    },
+    {
+      "id": "3000-a2-disculpas-008",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Ты меня простишь, пожалуйста?",
+      "romanization": "Ty menya prostish', pozhaluysta?"
+    },
+    {
+      "id": "3000-a2-disculpas-009",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Ничего страшного, не волнуйся.",
+      "romanization": "Nichego strashnogo, ne volnuysya."
+    },
+    {
+      "id": "3000-a2-disculpas-010",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Извините за беспокойство.",
+      "romanization": "Izvinite za bespokoystvo."
+    },
+    {
+      "id": "3000-a2-disculpas-011",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Мне жаль, что у меня из головы вылетел твой день рождения.",
+      "romanization": "Mne zhal', chto u menya iz golovy vyletel tvoy den' rozhdeniya."
+    },
+    {
+      "id": "3000-a2-disculpas-012",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Извините, это место занято?",
+      "romanization": "Izvinite, eto mesto zanyato?"
+    },
+    {
+      "id": "3000-a2-disculpas-013",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Прости, у меня нечаянно разбился твой стакан.",
+      "romanization": "Prosti, u menya nechayanno razbilsya tvoy stakan."
+    },
+    {
+      "id": "3000-a2-disculpas-014",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Ты прав, это была моя вина.",
+      "romanization": "Ty prav, eto byla moya vina."
+    },
+    {
+      "id": "3000-a2-disculpas-015",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Мне жаль, я не могу пойти на вечеринку.",
+      "romanization": "Mne zhal', ya ne mogu poyti na vecherinku."
+    },
+    {
+      "id": "3000-a2-disculpas-016",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Прости, мне не хотелось тебя беспокоить.",
+      "romanization": "Prosti, mne ne khotelos' tebya bespokoit'."
+    },
+    {
+      "id": "3000-a2-disculpas-017",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Я приношу извинения за ошибку.",
+      "romanization": "Ya prinoshu izvineniya za oshibku."
+    },
+    {
+      "id": "3000-a2-disculpas-018",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Мне жаль, завтра у меня нет времени.",
+      "romanization": "Mne zhal', zavtra u menya net vremeni."
+    },
+    {
+      "id": "3000-a2-disculpas-019",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Извините за шум вчера вечером.",
+      "romanization": "Izvinite za shum vchera vecherom."
+    },
+    {
+      "id": "3000-a2-disculpas-020",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Ты сердишься на меня? Мне жаль.",
+      "romanization": "Ty serdish'sya na menya? Mne zhal'."
+    },
+    {
+      "id": "3000-b1-correos-001",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Пишу тебе, чтобы подтвердить завтрашнюю встречу.",
+      "romanization": "Pishu tebe, chtoby podtverdit' zavtrashnyuyu vstrechu."
+    },
+    {
+      "id": "3000-b1-correos-002",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Тебе пришло письмо, которое я тебе вчера послал?",
+      "romanization": "Tebe prishlo pis'mo, kotoroye ya tebe vchera poslal?"
+    },
+    {
+      "id": "3000-b1-correos-003",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Извини, мне не удалось открыть файл, который ты мне прислал.",
+      "romanization": "Izvini, mne ne udalos' otkryt' fayl, kotoryy ty mne prislal."
+    },
+    {
+      "id": "3000-b1-correos-004",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Буду вам очень благодарен, если вы ответите как можно скорее.",
+      "romanization": "Budu vam ochen' blagodaren, yesli vy otvetite kak mozhno skoreye."
+    },
+    {
+      "id": "3000-b1-correos-005",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Твоё письмо попало в папку со спамом.",
+      "romanization": "Tvoyo pis'mo popalo v papku so spamom."
+    },
+    {
+      "id": "3000-b1-correos-006",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Я перешлю тебе сообщение начальника.",
+      "romanization": "Ya pereshlyu tebe soobshcheniye nachal'nika."
+    },
+    {
+      "id": "3000-b1-correos-007",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Можешь, пожалуйста, добавить Марту в копию?",
+      "romanization": "Mozhesh', pozhaluysta, dobavit' Martu v kopiyu?"
+    },
+    {
+      "id": "3000-b1-correos-008",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Меня не будет в офисе до понедельника, и я отвечу, когда вернусь.",
+      "romanization": "Menya ne budet v ofise do ponedel'nika, i ya otvechu, kogda vernus'."
+    },
+    {
+      "id": "3000-b1-correos-009",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Мне ещё предстоит ответить на ваше письмо.",
+      "romanization": "Mne yeshchyo predstoit otvetit' na vashe pis'mo."
+    },
+    {
+      "id": "3000-b1-correos-010",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Мой почтовый ящик полон непрочитанных писем.",
+      "romanization": "Moy pochtovyy yashchik polon neprochitannykh pisem."
+    },
+    {
+      "id": "3000-b1-correos-011",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Если у тебя есть вопросы, спокойно пиши мне.",
+      "romanization": "Yesli u tebya yest' voprosy, spokoyno pishi mne."
+    },
+    {
+      "id": "3000-b1-correos-012",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Как мне начать письмо клиенту?",
+      "romanization": "Kak mne nachat' pis'mo kliyentu?"
+    },
+    {
+      "id": "3000-b1-correos-013",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Прилагаю смету, которую вы просили.",
+      "romanization": "Prilagayu smetu, kotoruyu vy prosili."
+    },
+    {
+      "id": "3000-b1-correos-014",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Меня раздражает, что ты отправляешь так много ненужных писем.",
+      "romanization": "Menya razdrazhayet, chto ty otpravlyayesh' tak mnogo nenuzhnykh pisem."
+    },
+    {
+      "id": "3000-b1-correos-015",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Письмо ушло не тому адресату, прости.",
+      "romanization": "Pis'mo ushlo ne tomu adresatu, prosti."
+    },
+    {
+      "id": "3000-b1-correos-016",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Предлагаю обсудить это по электронной почте до встречи.",
+      "romanization": "Predlagayu obsudit' eto po elektronnoy pochte do vstrechi."
+    },
+    {
+      "id": "3000-b1-correos-017",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Мне пришло странное письмо от моего банка.",
+      "romanization": "Mne prishlo strannoye pis'mo ot moyego banka."
+    },
+    {
+      "id": "3000-b1-correos-018",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Когда получишь моё письмо, дай мне знать, пожалуйста.",
+      "romanization": "Kogda poluchish' moyo pis'mo, day mne znat', pozhaluysta."
+    },
+    {
+      "id": "3000-b1-correos-019",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Мой начальник подписывает все свои письма словами «с уважением».",
+      "romanization": "Moy nachal'nik podpisyvayet vse svoi pis'ma slovami «s uvazheniyem»."
+    },
+    {
+      "id": "3000-b1-correos-020",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Пишу вам, чтобы подать жалобу на мой заказ.",
+      "romanization": "Pishu vam, chtoby podat' zhalobu na moy zakaz."
+    },
+    {
+      "id": "3000-b1-redes_sociales-001",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Почему ты не отвечаешь на мои личные сообщения?",
+      "romanization": "Pochemu ty ne otvechayesh' na moi lichnyye soobshcheniya?"
+    },
+    {
+      "id": "3000-b1-redes_sociales-002",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Если ты это опубликуешь, многие люди это увидят.",
+      "romanization": "Yesli ty eto opublikuyesh', mnogiye lyudi eto uvidyat."
+    },
+    {
+      "id": "3000-b1-redes_sociales-003",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Мне нужно сменить пароль, потому что кто-то взломал мой аккаунт.",
+      "romanization": "Mne nuzhno smenit' parol', potomu chto kto-to vzlomal moy akkaunt."
+    },
+    {
+      "id": "3000-b1-redes_sociales-004",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Мне кажется, ты выкладываешь слишком много фотографий своей еды.",
+      "romanization": "Mne kazhetsya, ty vykladyvayesh' slishkom mnogo fotografiy svoyey yedy."
+    },
+    {
+      "id": "3000-b1-redes_sociales-005",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Ты видел сообщение, которое написали в группе?",
+      "romanization": "Ty videl soobshcheniye, kotoroye napisali v gruppe?"
+    },
+    {
+      "id": "3000-b1-redes_sociales-006",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Мне стыдно, что люди видят мои старые фотографии.",
+      "romanization": "Mne stydno, chto lyudi vidyat moi staryye fotografii."
+    },
+    {
+      "id": "3000-b1-redes_sociales-007",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Я отправлю тебе скриншот, чтобы ты посмотрел.",
+      "romanization": "Ya otpravlyu tebe skrinshot, chtoby ty posmotrel."
+    },
+    {
+      "id": "3000-b1-redes_sociales-008",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Ты можешь убрать моё имя из этой публикации, пожалуйста?",
+      "romanization": "Ty mozhesh' ubrat' moyo imya iz etoy publikatsii, pozhaluysta?"
+    },
+    {
+      "id": "3000-b1-redes_sociales-009",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "В моей молодости социальных сетей не существовало.",
+      "romanization": "V moyey molodosti sotsial'nykh setey ne sushchestvovalo."
+    },
+    {
+      "id": "3000-b1-redes_sociales-010",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "У этого видео тысяча просмотров, это невероятно!",
+      "romanization": "U etogo video tysyacha prosmotrov, eto neveroyatno!"
+    },
+    {
+      "id": "3000-b1-redes_sociales-011",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Я создам группу, чтобы организовать вечеринку.",
+      "romanization": "Ya sozdam gruppu, chtoby organizovat' vecherinku."
+    },
+    {
+      "id": "3000-b1-redes_sociales-012",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Мне не нравится, когда друзья публикуют мои фотографии, не спросив.",
+      "romanization": "Mne ne nravitsya, kogda druz'ya publikuyut moi fotografii, ne sprosiv."
+    },
+    {
+      "id": "3000-b1-redes_sociales-013",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Ты знаешь какой-нибудь хороший аккаунт для изучения языков?",
+      "romanization": "Ty znayesh' kakoy-nibud' khoroshiy akkaunt dlya izucheniya yazykov?"
+    },
+    {
+      "id": "3000-b1-redes_sociales-014",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Я всегда смотрю в телефон перед сном и плохо сплю.",
+      "romanization": "Ya vsegda smotryu v telefon pered snom i plokho splyu."
+    },
+    {
+      "id": "3000-b1-redes_sociales-015",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Вчера мне написала незнакомка, и я не знаю, кто она.",
+      "romanization": "Vchera mne napisala neznakomka, i ya ne znayu, kto ona."
+    },
+    {
+      "id": "3000-b1-redes_sociales-016",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Если у тебя есть время, посмотри видео, которое пришло тебе от меня.",
+      "romanization": "Yesli u tebya yest' vremya, posmotri video, kotoroye prishlo tebe ot menya."
+    },
+    {
+      "id": "3000-b1-redes_sociales-017",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Моя двоюродная сестра открыла канал, чтобы учить готовить.",
+      "romanization": "Moya dvoyurodnaya sestra otkryla kanal, chtoby uchit' gotovit'."
+    },
+    {
+      "id": "3000-b1-redes_sociales-018",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Не верь всему, что видишь в соцсетях.",
+      "romanization": "Ne ver' vsemu, chto vidish' v sotssetyakh."
+    },
+    {
+      "id": "3000-b1-redes_sociales-019",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Он отправил мне запрос в друзья, но этот запрос у меня не принят.",
+      "romanization": "On otpravil mne zapros v druz'ya, no etot zapros u menya ne prinyat."
+    },
+    {
+      "id": "3000-b1-redes_sociales-020",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Я хочу удалить эту публикацию, потому что она меня больше не отражает.",
+      "romanization": "Ya khochu udalit' etu publikatsiyu, potomu chto ona menya bol'she ne otrazhayet."
+    },
+    {
+      "id": "3000-b1-opiniones-001",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Я думаю, что сегодняшнее совещание ни к чему не привело.",
+      "romanization": "Ya dumayu, chto segodnyashneye soveshchaniye ni k chemu ne privelo."
+    },
+    {
+      "id": "3000-b1-opiniones-002",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Мне кажется, ты говоришь слишком быстро, и тебя плохо понимают.",
+      "romanization": "Mne kazhetsya, ty govorish' slishkom bystro, i tebya plokho ponimayut."
+    },
+    {
+      "id": "3000-b1-opiniones-003",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "По-моему, жить в центре удобнее, чем жить на окраине.",
+      "romanization": "Po-moyemu, zhit' v tsentre udobneye, chem zhit' na okraine."
+    },
+    {
+      "id": "3000-b1-opiniones-004",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "У меня другое мнение, но я понимаю твою точку зрения.",
+      "romanization": "U menya drugoye mneniye, no ya ponimayu tvoyu tochku zreniya."
+    },
+    {
+      "id": "3000-b1-opiniones-005",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Мне кажется, это отличная идея.",
+      "romanization": "Mne kazhetsya, eto otlichnaya ideya."
+    },
+    {
+      "id": "3000-b1-opiniones-006",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "По моему мнению, нам стоит поговорить с начальником, прежде чем принимать решение.",
+      "romanization": "Po moyemu mneniyu, nam stoit pogovorit' s nachal'nikom, prezhde chem prinimat' resheniye."
+    },
+    {
+      "id": "3000-b1-opiniones-007",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "А ты что бы сделал на моём месте?",
+      "romanization": "A ty chto by sdelal na moyom meste?"
+    },
+    {
+      "id": "3000-b1-opiniones-008",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Мне кажется несправедливым, что за такой плохой сервис берут так много.",
+      "romanization": "Mne kazhetsya nespravedlivym, chto za takoy plokhoy servis berut tak mnogo."
+    },
+    {
+      "id": "3000-b1-opiniones-009",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Твоя правда, мне не приходило в голову взглянуть на это так.",
+      "romanization": "Tvoya pravda, mne ne prikhodilo v golovu vzglyanut' na eto tak."
+    },
+    {
+      "id": "3000-b1-opiniones-010",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Лично я предпочитаю работать дома, потому что так лучше сосредоточиваюсь.",
+      "romanization": "Lichno ya predpochitayu rabotat' doma, potomu chto tak luchshe sosredotochivayus'."
+    },
+    {
+      "id": "3000-b1-opiniones-011",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Эта еда показалась мне слишком дорогой для того, что она из себя представляла.",
+      "romanization": "Eta yeda pokazalas' mne slishkom dorogoy dlya togo, chto ona iz sebya predstavlyala."
+    },
+    {
+      "id": "3000-b1-opiniones-012",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Я думаю, что изучать языки — лучшее вложение, какое только можно сделать.",
+      "romanization": "Ya dumayu, chto izuchat' yazyki — luchsheye vlozheniye, kakoye tol'ko mozhno sdelat'."
+    },
+    {
+      "id": "3000-b1-opiniones-013",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "План меня не убеждает, он кажется очень рискованным.",
+      "romanization": "Plan menya ne ubezhdayet, on kazhetsya ochen' riskovannym."
+    },
+    {
+      "id": "3000-b1-opiniones-014",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Я придерживаюсь того же мнения, что и ты, по этому вопросу.",
+      "romanization": "Ya priderzhivayus' togo zhe mneniya, chto i ty, po etomu voprosu."
+    },
+    {
+      "id": "3000-b1-opiniones-015",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Мне хотелось бы узнать, что вы думаете об этом предложении.",
+      "romanization": "Mne khotelos' by uznat', chto vy dumayete ob etom predlozhenii."
+    },
+    {
+      "id": "3000-b1-opiniones-016",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "По-моему, лучше позвонить, чем писать электронное письмо.",
+      "romanization": "Po-moyemu, luchshe pozvonit', chem pisat' elektronnoye pis'mo."
+    },
+    {
+      "id": "3000-b1-opiniones-017",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Та книга меня разочаровала, мои ожидания были гораздо выше.",
+      "romanization": "Ta kniga menya razocharovala, moi ozhidaniya byli gorazdo vyshe."
+    },
+    {
+      "id": "3000-b1-opiniones-018",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Если хочешь знать моё честное мнение, тебе не стоит принимать эту работу.",
+      "romanization": "Yesli khochesh' znat' moyo chestnoye mneniye, tebe ne stoit prinimat' etu rabotu."
+    },
+    {
+      "id": "3000-b1-opiniones-019",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Каждый человек имеет право думать по-своему.",
+      "romanization": "Kazhdyy chelovek imeyet pravo dumat' po-svoyemu."
+    },
+    {
+      "id": "3000-b1-opiniones-020",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "По-моему, это неправильно, что он так с нами разговаривает.",
+      "romanization": "Po-moyemu, eto nepravil'no, chto on tak s nami razgovarivayet."
+    },
+    {
+      "id": "3000-b1-acuerdos-001",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Хорошо, мы согласны.",
+      "romanization": "Khorosho, my soglasny."
+    },
+    {
+      "id": "3000-b1-acuerdos-002",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Тебе подходит, если мы встретимся в пятницу?",
+      "romanization": "Tebe podkhodit, yesli my vstretimsya v pyatnitsu?"
+    },
+    {
+      "id": "3000-b1-acuerdos-003",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Если ты предупредишь меня заранее, я могу поменяться сменой, чтобы помочь тебе.",
+      "romanization": "Yesli ty predupredish' menya zaraneye, ya mogu pomenyat'sya smenoy, chtoby pomoch' tebe."
+    },
+    {
+      "id": "3000-b1-acuerdos-004",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Я соглашусь, если вы дадите мне больше времени.",
+      "romanization": "Ya soglashus', yesli vy dadite mne bol'she vremeni."
+    },
+    {
+      "id": "3000-b1-acuerdos-005",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Мы пришли к соглашению с продавцом.",
+      "romanization": "My prishli k soglasheniyu s prodavtsom."
+    },
+    {
+      "id": "3000-b1-acuerdos-006",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Предлагаю поделить расходы поровну.",
+      "romanization": "Predlagayu podelit' raskhody porovnu."
+    },
+    {
+      "id": "3000-b1-acuerdos-007",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Можем ли мы изменить время встречи?",
+      "romanization": "Mozhem li my izmenit' vremya vstrechi?"
+    },
+    {
+      "id": "3000-b1-acuerdos-008",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Если ты приготовишь, я помою посуду.",
+      "romanization": "Yesli ty prigotovish', ya pomoyu posudu."
+    },
+    {
+      "id": "3000-b1-acuerdos-009",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Обещаю, я приду вовремя.",
+      "romanization": "Obeshchayu, ya pridu vovremya."
+    },
+    {
+      "id": "3000-b1-acuerdos-010",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Эта сделка кажется мне несправедливой.",
+      "romanization": "Eta sdelka kazhetsya mne nespravedlivoy."
+    },
+    {
+      "id": "3000-b1-acuerdos-011",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Прежде чем подписать, я хочу внимательно прочитать договор.",
+      "romanization": "Prezhde chem podpisat', ya khochu vnimatel'no prochitat' dogovor."
+    },
+    {
+      "id": "3000-b1-acuerdos-012",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Мы можем найти компромисс.",
+      "romanization": "My mozhem nayti kompromiss."
+    },
+    {
+      "id": "3000-b1-acuerdos-013",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Мы договорились встретиться в восемь, да?",
+      "romanization": "My dogovorilis' vstretit'sya v vosem', da?"
+    },
+    {
+      "id": "3000-b1-acuerdos-014",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Извините, но я не могу принять эти условия.",
+      "romanization": "Izvinite, no ya ne mogu prinyat' eti usloviya."
+    },
+    {
+      "id": "3000-b1-acuerdos-015",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Мне кажется, это хорошая идея, давай сделаем так.",
+      "romanization": "Mne kazhetsya, eto khoroshaya ideya, davay sdelayem tak."
+    },
+    {
+      "id": "3000-b1-acuerdos-016",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Мой начальник ещё не подтвердил соглашение.",
+      "romanization": "Moy nachal'nik yeshchyo ne podtverdil soglasheniye."
+    },
+    {
+      "id": "3000-b1-acuerdos-017",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Они выполнили то, что обещали.",
+      "romanization": "Oni vypolnili to, chto obeshchali."
+    },
+    {
+      "id": "3000-b1-acuerdos-018",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Закрепим сделку рукопожатием?",
+      "romanization": "Zakrepim sdelku rukopozhatiyem?"
+    },
+    {
+      "id": "3000-b1-acuerdos-019",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Если вы не против, я лучше немного подожду.",
+      "romanization": "Yesli vy ne protiv, ya luchshe nemnogo podozhdu."
+    },
+    {
+      "id": "3000-b1-acuerdos-020",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Нам нужно договориться до понедельника.",
+      "romanization": "Nam nuzhno dogovorit'sya do ponedel'nika."
+    },
+    {
+      "id": "3000-b1-disculpas-001",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Мне очень жаль, что тебе пришлось так долго меня ждать.",
+      "romanization": "Mne ochen' zhal', chto tebe prishlos' tak dolgo menya zhdat'."
+    },
+    {
+      "id": "3000-b1-disculpas-002",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Извините, я не в ту дверь.",
+      "romanization": "Izvinite, ya ne v tu dver'."
+    },
+    {
+      "id": "3000-b1-disculpas-003",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Если тебе стало обидно из-за меня, прошу прощения.",
+      "romanization": "Yesli tebe stalo obidno iz-za menya, proshu proshcheniya."
+    },
+    {
+      "id": "3000-b1-disculpas-004",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Прости, я не хотел показаться грубым.",
+      "romanization": "Prosti, ya ne khotel pokazat'sya grubym."
+    },
+    {
+      "id": "3000-b1-disculpas-005",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Мне жаль, что тебе пришлось ждать из-за меня.",
+      "romanization": "Mne zhal', chto tebe prishlos' zhdat' iz-za menya."
+    },
+    {
+      "id": "3000-b1-disculpas-006",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Прости, до меня не дошло, что ты говоришь.",
+      "romanization": "Prosti, do menya ne doshlo, chto ty govorish'."
+    },
+    {
+      "id": "3000-b1-disculpas-007",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Ты мог бы простить меня за вчерашнее?",
+      "romanization": "Ty mog by prostit' menya za vcherashneye?"
+    },
+    {
+      "id": "3000-b1-disculpas-008",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Мне хотелось бы извиниться за своё поведение.",
+      "romanization": "Mne khotelos' by izvinit'sya za svoyo povedeniye."
+    },
+    {
+      "id": "3000-b1-disculpas-009",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Прости, меня занесло.",
+      "romanization": "Prosti, menya zaneslo."
+    },
+    {
+      "id": "3000-b1-disculpas-010",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Мне не хотелось причинять тебе боль, правда.",
+      "romanization": "Mne ne khotelos' prichinyat' tebe bol', pravda."
+    },
+    {
+      "id": "3000-b1-disculpas-011",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Извини, что звоню тебе так поздно.",
+      "romanization": "Izvini, chto zvonyu tebe tak pozdno."
+    },
+    {
+      "id": "3000-b1-disculpas-012",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Мне жаль, что я не могу помочь тебе с переездом.",
+      "romanization": "Mne zhal', chto ya ne mogu pomoch' tebe s pereyezdom."
+    },
+    {
+      "id": "3000-b1-disculpas-013",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Ты должен меня простить, я очень нервничал.",
+      "romanization": "Ty dolzhen menya prostit', ya ochen' nervnichal."
+    },
+    {
+      "id": "3000-b1-disculpas-014",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Извините, кажется, я лезу без очереди.",
+      "romanization": "Izvinite, kazhetsya, ya lezu bez ocheredi."
+    },
+    {
+      "id": "3000-b1-disculpas-015",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Я сожалею о своих словах. Прости меня.",
+      "romanization": "Ya sozhaleyu o svoikh slovakh. Prosti menya."
+    },
+    {
+      "id": "3000-b1-disculpas-016",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Прошу прощения за задержку заказа, мы решим этот вопрос сегодня.",
+      "romanization": "Proshu proshcheniya za zaderzhku zakaza, my reshim etot vopros segodnya."
+    },
+    {
+      "id": "3000-b1-disculpas-017",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Извини, что не написал тебе раньше, я был занят.",
+      "romanization": "Izvini, chto ne napisal tebe ran'she, ya byl zanyat."
+    },
+    {
+      "id": "3000-b1-disculpas-018",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Ты не против, если я извинюсь лично?",
+      "romanization": "Ty ne protiv, yesli ya izvinyus' lichno?"
+    },
+    {
+      "id": "3000-b1-disculpas-019",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Это было недоразумение, извини за путаницу.",
+      "romanization": "Eto bylo nedorazumeniye, izvini za putanitsu."
+    },
+    {
+      "id": "3000-b1-disculpas-020",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Я принимаю твои извинения, но мне было очень больно.",
+      "romanization": "Ya prinimayu tvoi izvineniya, no mne bylo ochen' bol'no."
+    },
+    {
+      "id": "3000-b2-opiniones-001",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Я думаю, нам стоит выслушать все стороны, прежде чем принимать решение.",
+      "romanization": "Ya dumayu, nam stoit vyslushat' vse storony, prezhde chem prinimat' resheniye."
+    },
+    {
+      "id": "3000-b2-opiniones-002",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Как бы ты ни старался, ты не убедишь меня, что эта мера действительно необходима.",
+      "romanization": "Kak by ty ni staralsya, ty ne ubedish' menya, chto eta mera deystvitel'no neobkhodima."
+    },
+    {
+      "id": "3000-b2-opiniones-003",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "По моему мнению, этот фильм довольно переоценён.",
+      "romanization": "Po moyemu mneniyu, etot fil'm dovol'no pereotsenyon."
+    },
+    {
+      "id": "3000-b2-opiniones-004",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Что ты думаешь о новом предложении начальника?",
+      "romanization": "Chto ty dumayesh' o novom predlozhenii nachal'nika?"
+    },
+    {
+      "id": "3000-b2-opiniones-005",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Больше всего меня раздражает, что никто не берёт на себя ответственность за случившееся.",
+      "romanization": "Bol'she vsego menya razdrazhayet, chto nikto ne beryot na sebya otvetstvennost' za sluchivsheyesya."
+    },
+    {
+      "id": "3000-b2-opiniones-006",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Если честно, этот план меня совсем не убеждает.",
+      "romanization": "Yesli chestno, etot plan menya sovsem ne ubezhdayet."
+    },
+    {
+      "id": "3000-b2-opiniones-007",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Ты отчасти прав, но не хватает одной важной детали.",
+      "romanization": "Ty otchasti prav, no ne khvatayet odnoy vazhnoy detali."
+    },
+    {
+      "id": "3000-b2-opiniones-008",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Я считаю, что образование должно быть приоритетом для правительства.",
+      "romanization": "Ya schitayu, chto obrazovaniye dolzhno byt' prioritetom dlya pravitel'stva."
+    },
+    {
+      "id": "3000-b2-opiniones-009",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Тебе не кажется несправедливым, что мы платим больше за ту же услугу?",
+      "romanization": "Tebe ne kazhetsya nespravedlivym, chto my platim bol'she za tu zhe uslugu?"
+    },
+    {
+      "id": "3000-b2-opiniones-010",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "После прочтения всего отчёта моё мнение изменилось.",
+      "romanization": "Posle prochteniya vsego otchyota moyo mneniye izmenilos'."
+    },
+    {
+      "id": "3000-b2-opiniones-011",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Для меня важнее всего, чтобы все чувствовали, что их слышат.",
+      "romanization": "Dlya menya vazhneye vsego, chtoby vse chuvstvovali, chto ikh slyshat."
+    },
+    {
+      "id": "3000-b2-opiniones-012",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Не думаю, что сейчас хорошая идея менять правила.",
+      "romanization": "Ne dumayu, chto seychas khoroshaya ideya menyat' pravila."
+    },
+    {
+      "id": "3000-b2-opiniones-013",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Его аргумент кажется мне слабым и неубедительным.",
+      "romanization": "Yego argument kazhetsya mne slabym i neubeditel'nym."
+    },
+    {
+      "id": "3000-b2-opiniones-014",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Пусть это непопулярно, но я считаю, что решение правильное.",
+      "romanization": "Pust' eto nepopulyarno, no ya schitayu, chto resheniye pravil'noye."
+    },
+    {
+      "id": "3000-b2-opiniones-015",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Надо бы обдумать это спокойнее, прежде чем высказывать мнение.",
+      "romanization": "Nado by obdumat' eto spokoyneye, prezhde chem vyskazyvat' mneniye."
+    },
+    {
+      "id": "3000-b2-opiniones-016",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Каждый вправе высказывать своё мнение, даже если мы его не разделяем.",
+      "romanization": "Kazhdyy vprave vyskazyvat' svoyo mneniye, dazhe yesli my yego ne razdelyayem."
+    },
+    {
+      "id": "3000-b2-opiniones-017",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "На мой взгляд, проблема не в бюджете, а в плохой организации.",
+      "romanization": "Na moy vzglyad, problema ne v byudzhete, a v plokhoy organizatsii."
+    },
+    {
+      "id": "3000-b2-opiniones-018",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Ты правда думаешь, что командная работа всегда даёт лучшие результаты?",
+      "romanization": "Ty pravda dumayesh', chto komandnaya rabota vsegda dayot luchshiye rezul'taty?"
+    },
+    {
+      "id": "3000-b2-opiniones-019",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Меня удивляет, что так много людей защищают эту позицию, не зная фактов.",
+      "romanization": "Menya udivlyayet, chto tak mnogo lyudey zashchishchayut etu pozitsiyu, ne znaya faktov."
+    },
+    {
+      "id": "3000-b2-opiniones-020",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Думаю, его критика была жёсткой, но довольно справедливой.",
+      "romanization": "Dumayu, yego kritika byla zhyostkoy, no dovol'no spravedlivoy."
+    },
+    {
+      "id": "3000-b2-acuerdos-001",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "В главном я с тобой соглашаюсь, но не по срокам.",
+      "romanization": "V glavnom ya s toboy soglashayus', no ne po srokam."
+    },
+    {
+      "id": "3000-b2-acuerdos-002",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Если вы не против, мы заключим сделку уже на этой неделе.",
+      "romanization": "Yesli vy ne protiv, my zaklyuchim sdelku uzhe na etoy nedele."
+    },
+    {
+      "id": "3000-b2-acuerdos-003",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Мы пришли к соглашению после долгих переговоров.",
+      "romanization": "My prishli k soglasheniyu posle dolgikh peregovorov."
+    },
+    {
+      "id": "3000-b2-acuerdos-004",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Могли бы мы найти компромисс по цене?",
+      "romanization": "Mogli by my nayti kompromiss po tsene?"
+    },
+    {
+      "id": "3000-b2-acuerdos-005",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Боюсь, я не могу принять эти условия.",
+      "romanization": "Boyus', ya ne mogu prinyat' eti usloviya."
+    },
+    {
+      "id": "3000-b2-acuerdos-006",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "То, о чём мы договорились вчера, не совпадает с тем, что написано в договоре.",
+      "romanization": "To, o chyom my dogovorilis' vchera, ne sovpadayet s tem, chto napisano v dogovore."
+    },
+    {
+      "id": "3000-b2-acuerdos-007",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Если мы оба немного уступим, мы сможем заключить соглашение так, чтобы никто не остался в проигрыше.",
+      "romanization": "Yesli my oba nemnogo ustupim, my smozhem zaklyuchit' soglasheniye tak, chtoby nikto ne ostalsya v proigryshe."
+    },
+    {
+      "id": "3000-b2-acuerdos-008",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Я подпишу только в том случае, если они включат пункт об отмене.",
+      "romanization": "Ya podpishu tol'ko v tom sluchaye, yesli oni vklyuchat punkt ob otmene."
+    },
+    {
+      "id": "3000-b2-acuerdos-009",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Мы договорились поделить расходы поровну.",
+      "romanization": "My dogovorilis' podelit' raskhody porovnu."
+    },
+    {
+      "id": "3000-b2-acuerdos-010",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Значит, договорились, что ты пришлёшь мне черновик в понедельник?",
+      "romanization": "Znachit, dogovorilis', chto ty prishlyosh' mne chernovik v ponedel'nik?"
+    },
+    {
+      "id": "3000-b2-acuerdos-011",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Я не до конца убеждён, но готов попробовать.",
+      "romanization": "Ya ne do kontsa ubezhdyon, no gotov poprobovat'."
+    },
+    {
+      "id": "3000-b2-acuerdos-012",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Мы бы приняли предложение, если бы они улучшили срок поставки.",
+      "romanization": "My by prinyali predlozheniye, yesli by oni uluchshili srok postavki."
+    },
+    {
+      "id": "3000-b2-acuerdos-013",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Обеим сторонам нужно немного уступить, чтобы это сработало.",
+      "romanization": "Obeim storonam nuzhno nemnogo ustupit', chtoby eto srabotalo."
+    },
+    {
+      "id": "3000-b2-acuerdos-014",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Этот пункт не обсуждается, извини.",
+      "romanization": "Etot punkt ne obsuzhdayetsya, izvini."
+    },
+    {
+      "id": "3000-b2-acuerdos-015",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Мы же договорились, что половину заплатишь ты, разве ты не помнишь?",
+      "romanization": "My zhe dogovorilis', chto polovinu zaplatish' ty, razve ty ne pomnish'?"
+    },
+    {
+      "id": "3000-b2-acuerdos-016",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Прежде чем решать, мне нужно посоветоваться с партнёром.",
+      "romanization": "Prezhde chem reshat', mne nuzhno posovetovat'sya s partnyorom."
+    },
+    {
+      "id": "3000-b2-acuerdos-017",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Я уважаю твою позицию, хотя я вижу это иначе.",
+      "romanization": "Ya uvazhayu tvoyu pozitsiyu, khotya ya vizhu eto inache."
+    },
+    {
+      "id": "3000-b2-acuerdos-018",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Если они не выполнят то, о чём мы договорились, мы расторгнем контракт.",
+      "romanization": "Yesli oni ne vypolnyat to, o chyom my dogovorilis', my rastorgnem kontrakt."
+    },
+    {
+      "id": "3000-b2-acuerdos-019",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Мне это кажется справедливым решением для всех.",
+      "romanization": "Mne eto kazhetsya spravedlivym resheniyem dlya vsekh."
+    },
+    {
+      "id": "3000-b2-acuerdos-020",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Дай мне ещё один день, и я подтвержу, согласны ли мы.",
+      "romanization": "Day mne yeshchyo odin den', i ya podtverzhu, soglasny li my."
+    },
+    {
+      "id": "3000-b2-malentendidos-001",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Кажется, ты меня неправильно понял; я имею в виду совсем не это.",
+      "romanization": "Kazhetsya, ty menya nepravil'no ponyal; ya imeyu v vidu sovsem ne eto."
+    },
+    {
+      "id": "3000-b2-malentendidos-002",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Извини, не мог бы ты повторить? Мне не удалось толком разобрать, что ты сказал.",
+      "romanization": "Izvini, ne mog by ty povtorit'? Mne ne udalos' tolkom razobrat', chto ty skazal."
+    },
+    {
+      "id": "3000-b2-malentendidos-003",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Всё это было недоразумением, у меня не было никакого намерения тебя обидеть.",
+      "romanization": "Vsyo eto bylo nedorazumeniyem, u menya ne bylo nikakogo namereniya tebya obidet'."
+    },
+    {
+      "id": "3000-b2-malentendidos-004",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Мне казалось, что совещание во вторник, но у меня получилась путаница с днём.",
+      "romanization": "Mne kazalos', chto soveshchaniye vo vtornik, no u menya poluchilas' putanitsa s dnyom."
+    },
+    {
+      "id": "3000-b2-malentendidos-005",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Ты хочешь сказать, что не придёшь, или что ещё не знаешь?",
+      "romanization": "Ty khochesh' skazat', chto ne pridyosh', ili chto yeshchyo ne znayesh'?"
+    },
+    {
+      "id": "3000-b2-malentendidos-006",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Его сообщение было настолько двусмысленным, что каждый понял его по-своему.",
+      "romanization": "Yego soobshcheniye bylo nastol'ko dvusmyslennym, chto kazhdyy ponyal yego po-svoyemu."
+    },
+    {
+      "id": "3000-b2-malentendidos-007",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Если бы ты выразился яснее, у нас не было бы этой проблемы.",
+      "romanization": "Yesli by ty vyrazilsya yasneye, u nas ne bylo by etoy problemy."
+    },
+    {
+      "id": "3000-b2-malentendidos-008",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Его замечание меня задело, pero теперь я понимаю, что это была шутка.",
+      "romanization": "Yego zamechaniye menya zadelo, pero teper' ya ponimayu, chto eto byla shutka."
+    },
+    {
+      "id": "3000-b2-malentendidos-009",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Моя мысль была в том, что мне нужно больше времени, а не в том, что я не хочу тебе помогать.",
+      "romanization": "Moya mysl' byla v tom, chto mne nuzhno bol'she vremeni, a ne v tom, chto ya ne khochu tebe pomogat'."
+    },
+    {
+      "id": "3000-b2-malentendidos-010",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "По телефону легко запутаться, потому что не видишь жестов собеседника.",
+      "romanization": "Po telefonu legko zaputat'sya, potomu chto ne vidish' zhestov sobesednika."
+    },
+    {
+      "id": "3000-b2-malentendidos-011",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Можем ли мы прояснить это, пока ситуация не ухудшилась?",
+      "romanization": "Mozhem li my proyasnit' eto, poka situatsiya ne ukhudshilas'?"
+    },
+    {
+      "id": "3000-b2-malentendidos-012",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Он рассердился на меня из-за простой ошибки в понимании.",
+      "romanization": "On rasserdilsya na menya iz-za prostoy oshibki v ponimanii."
+    },
+    {
+      "id": "3000-b2-malentendidos-013",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Не пойми меня неправильно: я не критикую твою работу, а лишь предлагаю другой способ.",
+      "romanization": "Ne poymi menya nepravil'no: ya ne kritikuyu tvoyu rabotu, a lish' predlagayu drugoy sposob."
+    },
+    {
+      "id": "3000-b2-malentendidos-014",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Мне послышалось «пять» вместо «пятнадцать» — отсюда и опоздание.",
+      "romanization": "Mne poslyshalos' «pyat'» vmesto «pyatnadtsat'» — otsyuda i opozdaniye."
+    },
+    {
+      "id": "3000-b2-malentendidos-015",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Прости, если мои такие длинные объяснения тебя запутали.",
+      "romanization": "Prosti, yesli moi takiye dlinnyye ob\"yasneniya tebya zaputali."
+    },
+    {
+      "id": "3000-b2-malentendidos-016",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Иногда люди из разных культур плохо понимают шутки друг друга.",
+      "romanization": "Inogda lyudi iz raznykh kul'tur plokho ponimayut shutki drug druga."
+    },
+    {
+      "id": "3000-b2-malentendidos-017",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Возможно ли, что мы говорили о разных вещах, сами того не замечая?",
+      "romanization": "Vozmozhno li, chto my govorili o raznykh veshchakh, sami togo ne zamechaya?"
+    },
+    {
+      "id": "3000-b2-malentendidos-018",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Ты сказал мне прийти в восемь, а не в девять; поэтому мне и пришлось так долго тебя ждать.",
+      "romanization": "Ty skazal mne priyti v vosem', a ne v devyat'; poetomu mne i prishlos' tak dolgo tebya zhdat'."
+    },
+    {
+      "id": "3000-b2-malentendidos-019",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Я лучше спрошу сейчас, чем буду что-то предполагать, а потом ошибусь.",
+      "romanization": "Ya luchshe sproshu seychas, chem budu chto-to predpolagat', a potom oshibus'."
+    },
+    {
+      "id": "3000-b2-malentendidos-020",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Твоё письмо звучало очень сухо, и мне показалось, что ты на меня сердишься.",
+      "romanization": "Tvoyo pis'mo zvuchalo ochen' sukho, i mne pokazalos', chto ty na menya serdish'sya."
+    },
+    {
+      "id": "3000-b2-videollamadas-001",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Меня хорошо слышно, или у меня выключен микрофон?",
+      "romanization": "Menya khorosho slyshno, ili u menya vyklyuchen mikrofon?"
+    },
+    {
+      "id": "3000-b2-videollamadas-002",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Можно попросить тебя показать свой экран, чтобы мы увидели презентацию?",
+      "romanization": "Mozhno poprosit' tebya pokazat' svoy ekran, chtoby my uvideli prezentatsiyu?"
+    },
+    {
+      "id": "3000-b2-videollamadas-003",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "У тебя зависло изображение; кажется, у тебя пропала связь.",
+      "romanization": "U tebya zavislo izobrazheniye; kazhetsya, u tebya propala svyaz'."
+    },
+    {
+      "id": "3000-b2-videollamadas-004",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Извини, у тебя был выключен звук, и мы тебя не слышали.",
+      "romanization": "Izvini, u tebya byl vyklyuchen zvuk, i my tebya ne slyshali."
+    },
+    {
+      "id": "3000-b2-videollamadas-005",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Ты не против, если мы включим камеры? Так проще разговаривать.",
+      "romanization": "Ty ne protiv, yesli my vklyuchim kamery? Tak proshche razgovarivat'."
+    },
+    {
+      "id": "3000-b2-videollamadas-006",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Мне нужно уйти на другую встречу, но я могу подключиться позже.",
+      "romanization": "Mne nuzhno uyti na druguyu vstrechu, no ya mogu podklyuchit'sya pozzhe."
+    },
+    {
+      "id": "3000-b2-videollamadas-007",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Если ты не против, я запишу встречу для тех, кто не смог прийти.",
+      "romanization": "Yesli ty ne protiv, ya zapishu vstrechu dlya tekh, kto ne smog priyti."
+    },
+    {
+      "id": "3000-b2-videollamadas-008",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Сильное эхо; не могли бы вы надеть наушники, пожалуйста?",
+      "romanization": "Sil'noye ekho; ne mogli by vy nadet' naushniki, pozhaluysta?"
+    },
+    {
+      "id": "3000-b2-videollamadas-009",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Сейчас отправлю тебе ссылку на встречу по электронной почте.",
+      "romanization": "Seychas otpravlyu tebe ssylku na vstrechu po elektronnoy pochte."
+    },
+    {
+      "id": "3000-b2-videollamadas-010",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Я не могу зайти в комнату: запрашивает пароль.",
+      "romanization": "Ya ne mogu zayti v komnatu: zaprashivayet parol'."
+    },
+    {
+      "id": "3000-b2-videollamadas-011",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Можешь повторить последнее? Звук прервался.",
+      "romanization": "Mozhesh' povtorit' posledneye? Zvuk prervalsya."
+    },
+    {
+      "id": "3000-b2-videollamadas-012",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Было бы лучше отключить виртуальный фон, потому что он обрезает тебе волосы.",
+      "romanization": "Bylo by luchshe otklyuchit' virtual'nyy fon, potomu chto on obrezayet tebe volosy."
+    },
+    {
+      "id": "3000-b2-videollamadas-013",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Я предпочитаю поговорить по видеосвязи; в переписке легко неправильно понять друг друга.",
+      "romanization": "Ya predpochitayu pogovorit' po videosvyazi; v perepiske legko nepravil'no ponyat' drug druga."
+    },
+    {
+      "id": "3000-b2-videollamadas-014",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Сегодня у нас было три видеозвонка, и я вымотан.",
+      "romanization": "Segodnya u nas bylo tri videozvonka, i ya vymotan."
+    },
+    {
+      "id": "3000-b2-videollamadas-015",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Если бы я знал, что это видеозвонок, я бы причесался.",
+      "romanization": "Yesli by ya znal, chto eto videozvonok, ya by prichesalsya."
+    },
+    {
+      "id": "3000-b2-videollamadas-016",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "У меня нестабильное соединение; если я выпаду, сразу подключусь снова.",
+      "romanization": "U menya nestabil'noye soyedineniye; yesli ya vypadu, srazu podklyuchus' snova."
+    },
+    {
+      "id": "3000-b2-videollamadas-017",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Поднимите руку, если хотите выступить, чтобы мы не говорили все одновременно.",
+      "romanization": "Podnimite ruku, yesli khotite vystupit', chtoby my ne govorili vse odnovremenno."
+    },
+    {
+      "id": "3000-b2-videollamadas-018",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Ничего не видно; кажется, камера закрыта.",
+      "romanization": "Nichego ne vidno; kazhetsya, kamera zakryta."
+    },
+    {
+      "id": "3000-b2-videollamadas-019",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Прошу прощения за опоздание; у меня были проблемы с подключением.",
+      "romanization": "Proshu proshcheniya za opozdaniye; u menya byli problemy s podklyucheniyem."
+    },
+    {
+      "id": "3000-b2-videollamadas-020",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Я выведу чат на экран, чтобы вы могли оставить свои вопросы.",
+      "romanization": "Ya vyvedu chat na ekran, chtoby vy mogli ostavit' svoi voprosy."
+    },
+    {
+      "id": "3000-b2-noticias-001",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Если заголовки меня не убеждают, я не открываю статью.",
+      "romanization": "Yesli zagolovki menya ne ubezhdayut, ya ne otkryvayu stat'yu."
+    },
+    {
+      "id": "3000-b2-noticias-002",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Ты видел сегодняшние утренние новости?",
+      "romanization": "Ty videl segodnyashniye utrenniye novosti?"
+    },
+    {
+      "id": "3000-b2-noticias-003",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Президент уйдёт в отставку завтра, как сообщают источники, близкие к партии.",
+      "romanization": "Prezident uydyot v otstavku zavtra, kak soobshchayut istochniki, blizkiye k partii."
+    },
+    {
+      "id": "3000-b2-noticias-004",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Я не доверяю таким сенсационным заголовкам.",
+      "romanization": "Ya ne doveryayu takim sensatsionnym zagolovkam."
+    },
+    {
+      "id": "3000-b2-noticias-005",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Не мог бы ты объяснить мне, почему эта новость так важна?",
+      "romanization": "Ne mog by ty ob\"yasnit' mne, pochemu eta novost' tak vazhna?"
+    },
+    {
+      "id": "3000-b2-noticias-006",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Когда я читаю новости по утрам, я чувствую себя подавленным.",
+      "romanization": "Kogda ya chitayu novosti po utram, ya chuvstvuyu sebya podavlennym."
+    },
+    {
+      "id": "3000-b2-noticias-007",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Газете пришлось исправить информацию, опубликованную вчера.",
+      "romanization": "Gazete prishlos' ispravit' informatsiyu, opublikovannuyu vchera."
+    },
+    {
+      "id": "3000-b2-noticias-008",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Мне кажется невероятным, что раньше никто не говорил об этом.",
+      "romanization": "Mne kazhetsya neveroyatnym, chto ran'she nikto ne govoril ob etom."
+    },
+    {
+      "id": "3000-b2-noticias-009",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Хорошо бы в выпусках новостей показывали больше позитивных сюжетов.",
+      "romanization": "Khorosho by v vypuskakh novostey pokazyvali bol'she pozitivnykh syuzhetov."
+    },
+    {
+      "id": "3000-b2-noticias-010",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Новость вызвала большой переполох среди жителей района.",
+      "romanization": "Novost' vyzvala bol'shoy perepolokh sredi zhiteley rayona."
+    },
+    {
+      "id": "3000-b2-noticias-011",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Я предпочитаю подождать, пока подтвердят новость, прежде чем высказывать мнение.",
+      "romanization": "Ya predpochitayu podozhdat', poka podtverdyat novost', prezhde chem vyskazyvat' mneniye."
+    },
+    {
+      "id": "3000-b2-noticias-012",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Был опубликован пресс-релиз с последними данными об аварии.",
+      "romanization": "Byl opublikovan press-reliz s poslednimi dannymi ob avarii."
+    },
+    {
+      "id": "3000-b2-noticias-013",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Почему этот канал никогда не рассказывает о том, что происходит за границей?",
+      "romanization": "Pochemu etot kanal nikogda ne rasskazyvayet o tom, chto proiskhodit za granitsey?"
+    },
+    {
+      "id": "3000-b2-noticias-014",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Нужно перепроверять информацию, прежде чем считать её верной.",
+      "romanization": "Nuzhno pereproveryat' informatsiyu, prezhde chem schitat' yeyo vernoy."
+    },
+    {
+      "id": "3000-b2-noticias-015",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Мне удалось подписаться на рассылку, чтобы получать главные новости.",
+      "romanization": "Mne udalos' podpisat'sya na rassylku, chtoby poluchat' glavnyye novosti."
+    },
+    {
+      "id": "3000-b2-noticias-016",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Прочитай я новость целиком, такого мнения у меня бы не было.",
+      "romanization": "Prochitay ya novost' tselikom, takogo mneniya u menya by ne bylo."
+    },
+    {
+      "id": "3000-b2-noticias-017",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Ведущий сообщил новость очень серьёзным тоном.",
+      "romanization": "Vedushchiy soobshchil novost' ochen' ser'yoznym tonom."
+    },
+    {
+      "id": "3000-b2-noticias-018",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Это агентство опровергло слух вскоре после его появления.",
+      "romanization": "Eto agentstvo oproverglo slukh vskore posle yego poyavleniya."
+    },
+    {
+      "id": "3000-b2-noticias-019",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Даже если новость кажется правдивой, стоит проверить, кто её автор.",
+      "romanization": "Dazhe yesli novost' kazhetsya pravdivoy, stoit proverit', kto yeyo avtor."
+    },
+    {
+      "id": "3000-b2-noticias-020",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "СМИ не придали значения протестам, и это меня возмущает.",
+      "romanization": "SMI ne pridali znacheniya protestam, i eto menya vozmushchayet."
+    },
+    {
+      "id": "3000-c1-debate-001",
+      "level": "C1",
+      "topic": "debate",
+      "target": "При всём уважении, мне кажется, ты путаешь причину и следствие.",
+      "romanization": "Pri vsyom uvazhenii, mne kazhetsya, ty putayesh' prichinu i sledstviye."
+    },
+    {
+      "id": "3000-c1-debate-002",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Не могу с этим согласиться, но признаю, что твой аргумент обоснован.",
+      "romanization": "Ne mogu s etim soglasit'sya, no priznayu, chto tvoy argument obosnovan."
+    },
+    {
+      "id": "3000-c1-debate-003",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Можешь привести данные, которые подтверждают то, что ты сейчас утверждаешь?",
+      "romanization": "Mozhesh' privesti dannyye, kotoryye podtverzhdayut to, chto ty seychas utverzhdayesh'?"
+    },
+    {
+      "id": "3000-c1-debate-004",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Это преувеличение; никто не говорил, что это запретят.",
+      "romanization": "Eto preuvelicheniye; nikto ne govoril, chto eto zapretyat."
+    },
+    {
+      "id": "3000-c1-debate-005",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Если ты дашь мне закончить, я сразу дам тебе слово.",
+      "romanization": "Yesli ty dash' mne zakonchit', ya srazu dam tebe slovo."
+    },
+    {
+      "id": "3000-c1-debate-006",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Этот аргумент не выдерживает критики, потому что противоречит твоей прежней позиции.",
+      "romanization": "Etot argument ne vyderzhivayet kritiki, potomu chto protivorechit tvoyey prezhney pozitsii."
+    },
+    {
+      "id": "3000-c1-debate-007",
+      "level": "C1",
+      "topic": "debate",
+      "target": "То, что ты предлагаешь, логично в теории, но неосуществимо на практике.",
+      "romanization": "To, chto ty predlagayesh', logichno v teorii, no neosushchestvimo na praktike."
+    },
+    {
+      "id": "3000-c1-debate-008",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Я сильно сомневаюсь, что с такими аргументами ты кого-нибудь убедишь.",
+      "romanization": "Ya sil'no somnevayus', chto s takimi argumentami ty kogo-nibud' ubedish'."
+    },
+    {
+      "id": "3000-c1-debate-009",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Давайте придерживаться темы, мы уходим в сторону.",
+      "romanization": "Davayte priderzhivat'sya temy, my ukhodim v storonu."
+    },
+    {
+      "id": "3000-c1-debate-010",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Я понимаю твою точку зрения, хотя вижу всё совсем иначе.",
+      "romanization": "Ya ponimayu tvoyu tochku zreniya, khotya vizhu vsyo sovsem inache."
+    },
+    {
+      "id": "3000-c1-debate-011",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Хотя так и не кажется, для защиты этой позиции нужно гораздо больше смелости.",
+      "romanization": "Khotya tak i ne kazhetsya, dlya zashchity etoy pozitsii nuzhno gorazdo bol'she smelosti."
+    },
+    {
+      "id": "3000-c1-debate-012",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Ставить под сомнение цифры — это не то же самое, что отрицать проблему.",
+      "romanization": "Stavit' pod somneniye tsifry — eto ne to zhe samoye, chto otritsat' problemu."
+    },
+    {
+      "id": "3000-c1-debate-013",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Мне кажется ошибочным представлять только два варианта, когда их гораздо больше.",
+      "romanization": "Mne kazhetsya oshibochnym predstavlyat' tol'ko dva varianta, kogda ikh gorazdo bol'she."
+    },
+    {
+      "id": "3000-c1-debate-014",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Если бы правда была на твоей стороне, результаты были бы совсем другими.",
+      "romanization": "Yesli by pravda byla na tvoyey storone, rezul'taty byli by sovsem drugimi."
+    },
+    {
+      "id": "3000-c1-debate-015",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Я предпочитаю, чтобы мы обсуждали идеи, а не нападали друг на друга лично.",
+      "romanization": "Ya predpochitayu, chtoby my obsuzhdali idei, a ne napadali drug na druga lichno."
+    },
+    {
+      "id": "3000-c1-debate-016",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Этот пункт спорный, но он не меняет сути вопроса.",
+      "romanization": "Etot punkt spornyy, no on ne menyayet suti voprosa."
+    },
+    {
+      "id": "3000-c1-debate-017",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Разве ты не понимаешь, что твоё предложение навредило бы именно тем, кого ты хочешь защитить?",
+      "romanization": "Razve ty ne ponimayesh', chto tvoyo predlozheniye navredilo by imenno tem, kogo ty khochesh' zashchitit'?"
+    },
+    {
+      "id": "3000-c1-debate-018",
+      "level": "C1",
+      "topic": "debate",
+      "target": "В этом пункте я уступаю, но во всём остальном остаюсь при своём мнении.",
+      "romanization": "V etom punkte ya ustupayu, no vo vsyom ostal'nom ostayus' pri svoyom mnenii."
+    },
+    {
+      "id": "3000-c1-debate-019",
+      "level": "C1",
+      "topic": "debate",
+      "target": "То, что ты говоришь, звучит хорошо, но не отвечает на мой вопрос.",
+      "romanization": "To, chto ty govorish', zvuchit khorosho, no ne otvechayet na moy vopros."
+    },
+    {
+      "id": "3000-c1-debate-020",
+      "level": "C1",
+      "topic": "debate",
+      "target": "В конечном счёте дебаты показали, что обе стороны отчасти были правы.",
+      "romanization": "V konechnom schyote debaty pokazali, chto obe storony otchasti byli pravy."
+    },
+    {
+      "id": "3000-c1-persuasion-001",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Если ты позволишь мне спокойно всё объяснить, ты увидишь, что моё предложение тебе подходит.",
+      "romanization": "Yesli ty pozvolish' mne spokoyno vsyo ob\"yasnit', ty uvidish', chto moyo predlozheniye tebe podkhodit."
+    },
+    {
+      "id": "3000-c1-persuasion-002",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Я не прошу тебя менять мнение, а только выслушать мои аргументы.",
+      "romanization": "Ya ne proshu tebya menyat' mneniye, a tol'ko vyslushat' moi argumenty."
+    },
+    {
+      "id": "3000-c1-persuasion-003",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Ты правда думаешь, что стоит так рисковать ради такой мелочи?",
+      "romanization": "Ty pravda dumayesh', chto stoit tak riskovat' radi takoy melochi?"
+    },
+    {
+      "id": "3000-c1-persuasion-004",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Подумай хорошенько: если мы не начнём действовать сейчас, потом будет слишком поздно.",
+      "romanization": "Podumay khoroshen'ko: yesli my ne nachnyom deystvovat' seychas, potom budet slishkom pozdno."
+    },
+    {
+      "id": "3000-c1-persuasion-005",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Я понимаю твои сомнения, но позволь мне показать тебе данные.",
+      "romanization": "Ya ponimayu tvoi somneniya, no pozvol' mne pokazat' tebe dannyye."
+    },
+    {
+      "id": "3000-c1-persuasion-006",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "При всём уважении, я думаю, что вы недооцениваете преимущества этого плана.",
+      "romanization": "Pri vsyom uvazhenii, ya dumayu, chto vy nedootsenivayete preimushchestva etogo plana."
+    },
+    {
+      "id": "3000-c1-persuasion-007",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "А что, если мы неделю попробуем мою идею, а потом решим вместе?",
+      "romanization": "A chto, yesli my nedelyu poprobuyem moyu ideyu, a potom reshim vmeste?"
+    },
+    {
+      "id": "3000-c1-persuasion-008",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Тебе удалось меня убедить, хотя поначалу мне это совсем не нравилось.",
+      "romanization": "Tebe udalos' menya ubedit', khotya ponachalu mne eto sovsem ne nravilos'."
+    },
+    {
+      "id": "3000-c1-persuasion-009",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Не пытайся на меня давить: я предпочитаю принимать решение в своём темпе.",
+      "romanization": "Ne pytaysya na menya davit': ya predpochitayu prinimat' resheniye v svoyom tempe."
+    },
+    {
+      "id": "3000-c1-persuasion-010",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Если хорошенько подумать, это предложение — шанс, который больше не повторится.",
+      "romanization": "Yesli khoroshen'ko podumat', eto predlozheniye — shans, kotoryy bol'she ne povtoritsya."
+    },
+    {
+      "id": "3000-c1-persuasion-011",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Я ценю твою настойчивость, но мой ответ остаётся прежним.",
+      "romanization": "Ya tsenyu tvoyu nastoychivost', no moy otvet ostayotsya prezhnim."
+    },
+    {
+      "id": "3000-c1-persuasion-012",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Хорошему аргументу не нужны крики, чтобы быть убедительным.",
+      "romanization": "Khoroshemu argumentu ne nuzhny kriki, chtoby byt' ubeditel'nym."
+    },
+    {
+      "id": "3000-c1-persuasion-013",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Если бы вы подписали сегодня, мы сделали бы вам скидку, от которой вы не смогли бы отказаться.",
+      "romanization": "Yesli by vy podpisali segodnya, my sdelali by vam skidku, ot kotoroy vy ne smogli by otkazat'sya."
+    },
+    {
+      "id": "3000-c1-persuasion-014",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Меня беспокоит не стоимость, а то, что никто не берёт на себя ответственность.",
+      "romanization": "Menya bespokoit ne stoimost', a to, chto nikto ne beryot na sebya otvetstvennost'."
+    },
+    {
+      "id": "3000-c1-persuasion-015",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Прежде чем отказываться, поставь себя на минуту на моё место.",
+      "romanization": "Prezhde chem otkazyvat'sya, postav' sebya na minutu na moyo mesto."
+    },
+    {
+      "id": "3000-c1-persuasion-016",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Тебя никто не заставляет, но было бы жаль упустить эту возможность.",
+      "romanization": "Tebya nikto ne zastavlyayet, no bylo by zhal' upustit' etu vozmozhnost'."
+    },
+    {
+      "id": "3000-c1-persuasion-017",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Чем больше я об этом думаю, тем яснее понимаю, что нам следует принять их предложение.",
+      "romanization": "Chem bol'she ya ob etom dumayu, tem yasneye ponimayu, chto nam sleduyet prinyat' ikh predlozheniye."
+    },
+    {
+      "id": "3000-c1-persuasion-018",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Говорю тебе как друг: не упускай эту возможность из гордости.",
+      "romanization": "Govoryu tebe kak drug: ne upuskay etu vozmozhnost' iz gordosti."
+    },
+    {
+      "id": "3000-c1-persuasion-019",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "У тебя могут быть сомнения, но не думаешь ли ты, что стоило бы выслушать меня, прежде чем отказываться от решения, которое выгодно нам обоим?",
+      "romanization": "U tebya mogut byt' somneniya, no ne dumayesh' li ty, chto stoilo by vyslushat' menya, prezhde chem otkazyvat'sya ot resheniya, kotoroye vygodno nam oboim?"
+    },
+    {
+      "id": "3000-c1-persuasion-020",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Если нам удастся их убедить, остальные члены команды без колебаний последуют за ними.",
+      "romanization": "Yesli nam udastsya ikh ubedit', ostal'nyye chleny komandy bez kolebaniy posleduyut za nimi."
+    },
+    {
+      "id": "3000-c1-malentendidos-001",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Мне кажется, ты меня неправильно понял: я вовсе не говорю, что не хочу идти.",
+      "romanization": "Mne kazhetsya, ty menya nepravil'no ponyal: ya vovse ne govoryu, chto ne khochu idti."
+    },
+    {
+      "id": "3000-c1-malentendidos-002",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Прости, это было недоразумение с моей стороны; у меня не было намерения тебя обидеть.",
+      "romanization": "Prosti, eto bylo nedorazumeniye s moyey storony; u menya ne bylo namereniya tebya obidet'."
+    },
+    {
+      "id": "3000-c1-malentendidos-003",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Не мог бы ты объяснить, что именно ты имел в виду этим?",
+      "romanization": "Ne mog by ty ob\"yasnit', chto imenno ty imel v vidu etim?"
+    },
+    {
+      "id": "3000-c1-malentendidos-004",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Это была шутка, но вижу, что тебя это сильно задело.",
+      "romanization": "Eto byla shutka, no vizhu, chto tebya eto sil'no zadelo."
+    },
+    {
+      "id": "3000-c1-malentendidos-005",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Видимо, эта деталь ускользнула от меня; мне казалось, что совещание в четверг.",
+      "romanization": "Vidimo, eta detal' uskol'znula ot menya; mne kazalos', chto soveshchaniye v chetverg."
+    },
+    {
+      "id": "3000-c1-malentendidos-006",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Это не то, что кажется; дай мне объяснить, прежде чем делать выводы.",
+      "romanization": "Eto ne to, chto kazhetsya; day mne ob\"yasnit', prezhde chem delat' vyvody."
+    },
+    {
+      "id": "3000-c1-malentendidos-007",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Должно быть, у тебя сложилось впечатление, что я тебя виню, но на самом деле мне лишь хотелось понять, что пошло не так.",
+      "romanization": "Dolzhno byt', u tebya slozhilos' vpechatleniye, chto ya tebya vinyu, no na samom dele mne lish' khotelos' ponyat', chto poshlo ne tak."
+    },
+    {
+      "id": "3000-c1-malentendidos-008",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Ты неверно истолковал моё молчание: я не злился, а просто думал.",
+      "romanization": "Ty neverno istolkoval moyo molchaniye: ya ne zlilsya, a prosto dumal."
+    },
+    {
+      "id": "3000-c1-malentendidos-009",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Извините, кажется, мои слова прозвучали неудачно; позвольте мне перефразировать.",
+      "romanization": "Izvinite, kazhetsya, moi slova prozvuchali neudachno; pozvol'te mne perefrazirovat'."
+    },
+    {
+      "id": "3000-c1-malentendidos-010",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Жаль, что ты не спросил меня, прежде чем решать, что это было сделано мной нарочно.",
+      "romanization": "Zhal', chto ty ne sprosil menya, prezhde chem reshat', chto eto bylo sdelano mnoy narochno."
+    },
+    {
+      "id": "3000-c1-malentendidos-011",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "В электронных письмах тон легко понять неправильно.",
+      "romanization": "V elektronnykh pis'makh ton legko ponyat' nepravil'no."
+    },
+    {
+      "id": "3000-c1-malentendidos-012",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Оказывается, каждый из нас понял прямо противоположное тому, что имел в виду другой.",
+      "romanization": "Okazyvayetsya, kazhdyy iz nas ponyal pryamo protivopolozhnoye tomu, chto imel v vidu drugoy."
+    },
+    {
+      "id": "3000-c1-malentendidos-013",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Вы уверены, что это не сбой в общении между двумя отделами?",
+      "romanization": "Vy uvereny, chto eto ne sboy v obshchenii mezhdu dvumya otdelami?"
+    },
+    {
+      "id": "3000-c1-malentendidos-014",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Не обижайся, но мне кажется, ты раздул из этого слишком много.",
+      "romanization": "Ne obizhaysya, no mne kazhetsya, ty razdul iz etogo slishkom mnogo."
+    },
+    {
+      "id": "3000-c1-malentendidos-015",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Мне хотелось бы уточнить, что мои слова вырвали из контекста.",
+      "romanization": "Mne khotelos' by utochnit', chto moi slova vyrvali iz konteksta."
+    },
+    {
+      "id": "3000-c1-malentendidos-016",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "По-видимому, никто не потрудился уточнить, кто предупредит клиента.",
+      "romanization": "Po-vidimomu, nikto ne potrudilsya utochnit', kto predupredit kliyenta."
+    },
+    {
+      "id": "3000-c1-malentendidos-017",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Будь мне это известно, ты бы узнал об этом от меня; всё это было недоразумением.",
+      "romanization": "Bud' mne eto izvestno, ty by uznal ob etom ot menya; vsyo eto bylo nedorazumeniyem."
+    },
+    {
+      "id": "3000-c1-malentendidos-018",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Слово «интересно» в моих устах не означало, что мне понравилось.",
+      "romanization": "Slovo «interesno» v moikh ustakh ne oznachalo, chto mne ponravilos'."
+    },
+    {
+      "id": "3000-c1-malentendidos-019",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Чтобы избежать путаницы, можем ли мы письменно повторить то, о чём мы только что договорились?",
+      "romanization": "Chtoby izbezhat' putanitsy, mozhem li my pis'menno povtorit' to, o chyom my tol'ko chto dogovorilis'?"
+    },
+    {
+      "id": "3000-c1-malentendidos-020",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Дело в том, что мне казалось само собой разумеющимся, что ты уже знаешь, а теперь вижу, что с моей стороны об этом не было сказано ни слова.",
+      "romanization": "Delo v tom, chto mne kazalos' samo soboy razumeyushchimsya, chto ty uzhe znayesh', a teper' vizhu, chto s moyey storony ob etom ne bylo skazano ni slova."
+    },
+    {
+      "id": "3000-c1-diplomacia-001",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Мы благодарим вас за откровенность, с которой вы изложили свою позицию.",
+      "romanization": "My blagodarim vas za otkrovennost', s kotoroy vy izlozhili svoyu pozitsiyu."
+    },
+    {
+      "id": "3000-c1-diplomacia-002",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Моё правительство хочет подтвердить свою приверженность урегулированию путём переговоров.",
+      "romanization": "Moyo pravitel'stvo khochet podtverdit' svoyu priverzhennost' uregulirovaniyu putyom peregovorov."
+    },
+    {
+      "id": "3000-c1-diplomacia-003",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Было бы преждевременно делать заявления до завершения переговоров.",
+      "romanization": "Bylo by prezhdevremenno delat' zayavleniya do zaversheniya peregovorov."
+    },
+    {
+      "id": "3000-c1-diplomacia-004",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Мы глубоко сожалеем, что переговоры зашли в тупик.",
+      "romanization": "My gluboko sozhaleyem, chto peregovory zashli v tupik."
+    },
+    {
+      "id": "3000-c1-diplomacia-005",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Были бы вы готовы рассмотреть компромиссное предложение?",
+      "romanization": "Byli by vy gotovy rassmotret' kompromissnoye predlozheniye?"
+    },
+    {
+      "id": "3000-c1-diplomacia-006",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Мы надеемся, что обе стороны проявят добрую волю.",
+      "romanization": "My nadeyemsya, chto obe storony proyavyat dobruyu volyu."
+    },
+    {
+      "id": "3000-c1-diplomacia-007",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Мы не можем принять это условие, предварительно не проконсультировавшись с нашим правительством.",
+      "romanization": "My ne mozhem prinyat' eto usloviye, predvaritel'no ne prokonsul'tirovavshis' s nashim pravitel'stvom."
+    },
+    {
+      "id": "3000-c1-diplomacia-008",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Посла вызвали, чтобы выразить ему официальный протест страны.",
+      "romanization": "Posla vyzvali, chtoby vyrazit' yemu ofitsial'nyy protest strany."
+    },
+    {
+      "id": "3000-c1-diplomacia-009",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Надеюсь, диалог позволит снизить напряжённость между двумя странами.",
+      "romanization": "Nadeyus', dialog pozvolit snizit' napryazhyonnost' mezhdu dvumya stranami."
+    },
+    {
+      "id": "3000-c1-diplomacia-010",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Это замечание было недипломатичным и подорвало доверие между делегациями.",
+      "romanization": "Eto zamechaniye bylo nediplomatichnym i podorvalo doveriye mezhdu delegatsiyami."
+    },
+    {
+      "id": "3000-c1-diplomacia-011",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Предлагаю возобновить заседание завтра в более конструктивном духе.",
+      "romanization": "Predlagayu vozobnovit' zasedaniye zavtra v boleye konstruktivnom dukhe."
+    },
+    {
+      "id": "3000-c1-diplomacia-012",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Наша позиция не изменилась, хотя мы готовы уточнить некоторые пункты.",
+      "romanization": "Nasha pozitsiya ne izmenilas', khotya my gotovy utochnit' nekotoryye punkty."
+    },
+    {
+      "id": "3000-c1-diplomacia-013",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Санкции лишь усугубят конфликт, вместо того чтобы разрешить его.",
+      "romanization": "Sanktsii lish' usugubyat konflikt, vmesto togo chtoby razreshit' yego."
+    },
+    {
+      "id": "3000-c1-diplomacia-014",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Соглашение было подписано после многомесячных трудных переговоров за закрытыми дверями.",
+      "romanization": "Soglasheniye bylo podpisano posle mnogomesyachnykh trudnykh peregovorov za zakrytymi dveryami."
+    },
+    {
+      "id": "3000-c1-diplomacia-015",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Позвольте выразить вам нашу искреннюю признательность за ваше гостеприимство.",
+      "romanization": "Pozvol'te vyrazit' vam nashu iskrennyuyu priznatel'nost' za vashe gostepriimstvo."
+    },
+    {
+      "id": "3000-c1-diplomacia-016",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Не могли бы мы решить этот вопрос без огласки, вдали от СМИ?",
+      "romanization": "Ne mogli by my reshit' etot vopros bez oglaski, vdali ot SMI?"
+    },
+    {
+      "id": "3000-c1-diplomacia-017",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Мы уважаем ваш суверенитет, но требуем гарантий для наших граждан.",
+      "romanization": "My uvazhayem vash suverenitet, no trebuyem garantiy dlya nashikh grazhdan."
+    },
+    {
+      "id": "3000-c1-diplomacia-018",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Саммит завершился крайне двусмысленным совместным заявлением.",
+      "romanization": "Sammit zavershilsya krayne dvusmyslennym sovmestnym zayavleniyem."
+    },
+    {
+      "id": "3000-c1-diplomacia-019",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Мы уверены, что посредничество поможет сблизить, казалось бы, непримиримые позиции.",
+      "romanization": "My uvereny, chto posrednichestvo pomozhet sblizit', kazalos' by, neprimirimyye pozitsii."
+    },
+    {
+      "id": "3000-c1-diplomacia-020",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Мы были бы признательны, если бы вы сообщили нам свой ответ до выходных.",
+      "romanization": "My byli by priznatel'ny, yesli by vy soobshchili nam svoy otvet do vykhodnykh."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-001",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Эта газета вполне заслужила репутацию сенсационного издания.",
+      "romanization": "Eta gazeta vpolne zasluzhila reputatsiyu sensatsionnogo izdaniya."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-002",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Тебе не кажется, что в выпусках новостей события слишком драматизируют?",
+      "romanization": "Tebe ne kazhetsya, chto v vypuskakh novostey sobytiya slishkom dramatiziruyut?"
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-003",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Если бы он проверил эту цифру, он не опубликовал бы такую серьёзную ошибку.",
+      "romanization": "Yesli by on proveril etu tsifru, on ne opublikoval by takuyu ser'yoznuyu oshibku."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-004",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Мне кажется прискорбным, что пресса превратила это происшествие в зрелище.",
+      "romanization": "Mne kazhetsya priskorbnym, chto pressa prevratila eto proisshestviye v zrelishche."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-005",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Хорошо бы было больше программ, которые развивали бы критическое мышление.",
+      "romanization": "Khorosho by bylo bol'she programm, kotoryye razvivali by kriticheskoye myshleniye."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-006",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Не могли бы вы дать мне интервью для нашей радиопрограммы?",
+      "romanization": "Ne mogli by vy dat' mne interv'yu dlya nashey radioprogrammy?"
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-007",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Официальное заявление ничего не проясняет; скорее, оно оставляет больше вопросов, чем ответов.",
+      "romanization": "Ofitsial'noye zayavleniye nichego ne proyasnyayet; skoreye, ono ostavlyayet bol'she voprosov, chem otvetov."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-008",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Всё труднее отличить добросовестную информацию от скрытой пропаганды.",
+      "romanization": "Vsyo trudneye otlichit' dobrosovestnuyu informatsiyu ot skrytoy propagandy."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-009",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Я подписан на рассылку, но письма всегда попадают в папку со спамом.",
+      "romanization": "Ya podpisan na rassylku, no pis'ma vsegda popadayut v papku so spamom."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-010",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Ведущему пришлось в прямом эфире поправить себя после лавины критики.",
+      "romanization": "Vedushchemu prishlos' v pryamom efire popravit' sebya posle laviny kritiki."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-011",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Раньше моим источником новостей было радио, а теперь я его почти не включаю.",
+      "romanization": "Ran'she moim istochnikom novostey bylo radio, a teper' ya yego pochti ne vklyuchayu."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-012",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Это фейк, не верь ему, пока его не подтвердит надёжный источник.",
+      "romanization": "Eto feyk, ne ver' yemu, poka yego ne podtverdit nadyozhnyy istochnik."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-013",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Телеканал уволил половину сотрудников, чтобы сократить расходы.",
+      "romanization": "Telekanal uvolil polovinu sotrudnikov, chtoby sokratit' raskhody."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-014",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Каждый раз, когда я вижу сенсационный заголовок, я не доверяю всей статье.",
+      "romanization": "Kazhdyy raz, kogda ya vizhu sensatsionnyy zagolovok, ya ne doveryayu vsey stat'ye."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-015",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "СМИ следовало бы освещать события тщательнее, а не гнаться за кликами.",
+      "romanization": "SMI sledovalo by osveshchat' sobytiya tshchatel'neye, a ne gnat'sya za klikami."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-016",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Не знаю, стоит ли доверять этому аккаунту: у него тысячи подписчиков, но он никогда не ссылается на источники.",
+      "romanization": "Ne znayu, stoit li doveryat' etomu akkauntu: u nego tysyachi podpischikov, no on nikogda ne ssylayetsya na istochniki."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-017",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Полемика вспыхнула с новой силой, когда газета обнародовала записи.",
+      "romanization": "Polemika vspykhnula s novoy siloy, kogda gazeta obnarodovala zapisi."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-018",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Хотя видео выглядело подлинным, оказалось, что оно смонтировано.",
+      "romanization": "Khotya video vyglyadelo podlinnym, okazalos', chto ono smontirovano."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-019",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Вы не возражаете, если мы запишем разговор для завтрашнего эфира?",
+      "romanization": "Vy ne vozrazhayete, yesli my zapishem razgovor dlya zavtrashnego efira?"
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-020",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Если бы СМИ не откликнулись на жалобу, скандал остался бы совершенно незамеченным.",
+      "romanization": "Yesli by SMI ne otkliknulis' na zhalobu, skandal ostalsya by sovershenno nezamechennym."
+    }
+  ]
+}

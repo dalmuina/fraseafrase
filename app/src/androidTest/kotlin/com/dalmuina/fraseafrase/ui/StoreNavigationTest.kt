@@ -27,7 +27,8 @@ import com.dalmuina.fraseafrase.feature.store.R as StoreR
 
 /**
  * Navigation between Settings and the pack store (specs `pack-store` and `settings-screen`), on the real debug graph:
- * the registry holds the `travel` and `debug` packs and purchases are simulated.
+ * the tests use the `travel` pack (its row, checkbox and samples) and purchases are simulated. They do not depend
+ * on how many packs the registry holds.
  */
 @HiltAndroidTest
 class StoreNavigationTest {
@@ -44,13 +45,13 @@ class StoreNavigationTest {
     @Inject
     lateinit var entitlementRepository: EntitlementRepository
 
-    // The simulated system keeps its state between runs: the debug pack must be for sale again.
+    // The simulated system keeps its state between runs: the travel pack must be for sale again.
     @Before
     fun setUp() {
         hiltRule.inject()
         runBlocking {
             controls.setPurchasesAvailable(true)
-            controls.refund(PackId("debug"))
+            controls.refund(PackId("travel"))
             entitlementRepository.refresh()
         }
     }
@@ -185,9 +186,9 @@ class StoreNavigationTest {
         const val NAV_TAG_SETTINGS = "nav-settings"
         const val SETTINGS_ROW_TAG = "settings-pack-store"
         const val STORE_BACK_TAG = "store-back"
-        const val PACK_TAG = "store-pack-debug"
-        const val CHECKBOX_TAG = "store-pack-debug-checkbox"
-        const val SAMPLES_TOGGLE_TAG = "store-pack-debug-samples-toggle"
+        const val PACK_TAG = "store-pack-travel"
+        const val CHECKBOX_TAG = "store-pack-travel-checkbox"
+        const val SAMPLES_TOGGLE_TAG = "store-pack-travel-samples-toggle"
         const val WAIT_TIMEOUT_MILLIS = 10_000L
     }
 }
