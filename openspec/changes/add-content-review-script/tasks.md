@@ -30,13 +30,13 @@ Tests: `python -m unittest discover -s scripts/content/tests`. Escenarios: `spec
 
 ## 3. Contenido de la herramienta (sin TDD)
 
-- [ ] 3.1 `style-guide.md` con las reglas de calidad de `design.md` y de la fase 1 del plan: contexto real, literalidad
+- [x] 3.1 `style-guide.md` con las reglas de calidad de `design.md` y de la fase 1 del plan: contexto real, literalidad
   respecto a `es-ES` sin perder naturalidad, mismo tiempo, persona, modalidad y registro, `pt-PT` europeo, género en
   ruso y puntuación
-- [ ] 3.2 `briefs/{business,communication,entertainment,food}.json`: bloque, 100 frases por nivel A1–C1 en 5 temas de 20
+- [x] 3.2 `briefs/{business,communication,entertainment,food}.json`: bloque, 100 frases por nivel A1–C1 en 5 temas de 20
   y temas relacionados del catálogo; verificar con un test que cada guion suma 500, que cada tema cumple
   `^[a-z]+(_[a-z]+)*$` (ADR-0029) y que los bloques son 2000, 3000, 4000 y 5000 sin repetirse
-- [ ] 3.3 `calibration.jsonl` con al menos 40 filas: 20 o más con error y 15 o más correctas; verificar los mínimos con
+- [x] 3.3 `calibration.jsonl` con al menos 40 filas: 20 o más con error y 15 o más correctas; verificar los mínimos con
   un test
 
 ## 4. Verificación final (sesión principal)

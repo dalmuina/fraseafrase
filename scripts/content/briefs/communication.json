@@ -1,0 +1,12 @@
+{
+  "pack": "communication",
+  "block": "3000",
+  "relatedTopics": ["saludos", "telefono", "redes_sociales", "internet", "relaciones", "emociones", "medios_comunicacion"],
+  "levels": {
+    "A1": {"saludos": 20, "presentaciones": 20, "telefono": 20, "mensajes": 20, "cortesia": 20},
+    "A2": {"telefono": 20, "mensajes": 20, "redes_sociales": 20, "invitaciones": 20, "disculpas": 20},
+    "B1": {"correos": 20, "redes_sociales": 20, "opiniones": 20, "acuerdos": 20, "disculpas": 20},
+    "B2": {"opiniones": 20, "acuerdos": 20, "malentendidos": 20, "videollamadas": 20, "noticias": 20},
+    "C1": {"debate": 20, "persuasion": 20, "malentendidos": 20, "diplomacia": 20, "medios_comunicacion": 20}
+  }
+}
