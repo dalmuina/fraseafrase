@@ -50,13 +50,13 @@ el contrato de `:core:data` obliga a commitear juntos los documentos y el regist
 
 ## 5. Paquete Gastronomía (`:core:data`)
 
-- [ ] 5.1 Generar `work/food.jsonl` con `generate.py briefs/food.json` partiendo de las 40 frases del piloto hasta 500 y corregir lo que marque `check.py`.
+- [x] 5.1 Generar `work/food.jsonl` con `generate.py briefs/food.json` partiendo de las 40 frases del piloto hasta 500 y corregir lo que marque `check.py`.
   Verificar: `generate.py` sin `--max-cost` indica 0 pendientes
-- [ ] 5.2 Validar con `review.py` y aplicar los hallazgos (con `--improvements`) según "Validación con correcciones de `es-ES` aparte"
+- [x] 5.2 Validar con `review.py` y aplicar los hallazgos (con `--improvements`) según "Validación con correcciones de `es-ES` aparte"
   (`design.md`). Verificar: `check.py` sin repeticiones nuevas y las 500 frases en `reviewed.jsonl`
-- [ ] 5.3 Test: añadir `food` a la lista esperada del registro en `RealCatalogContractTest` (escenario "El registro de
+- [x] 5.3 Test: añadir `food` a la lista esperada del registro en `RealCatalogContractTest` (escenario "El registro de
   publicación contiene los cinco paquetes en orden"). Verificar: falla porque falta `food`
-- [ ] 5.4 Escribir los documentos con `apply.py pack` y registrar el paquete: `packs.json` con sus 10 muestras,
+- [x] 5.4 Escribir los documentos con `apply.py pack` y registrar el paquete: `packs.json` con sus 10 muestras,
   `blocks.txt` (`5000`), `topics.txt` y `pack_food_name` y `pack_food_description` en los 7 `strings.xml`. Verificar:
   `./gradlew :core:data:testDebugUnitTest --rerun` y `:core:data:check` en verde
 

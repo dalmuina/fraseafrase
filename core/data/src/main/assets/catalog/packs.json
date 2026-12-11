@@ -82,5 +82,26 @@
       "4000-c1-critica_de_cine-001",
       "4000-c1-musica-001"
     ]
+  },
+  {
+    "id": "food",
+    "blocks": [
+      "5000"
+    ],
+    "productId": "pack_food",
+    "nameKey": "pack_food_name",
+    "descriptionKey": "pack_food_description",
+    "sampleIds": [
+      "5000-a1-comida-001",
+      "5000-a1-bebidas-001",
+      "5000-a2-restaurante-001",
+      "5000-a2-bar-001",
+      "5000-b1-cocina-001",
+      "5000-b1-recetas-001",
+      "5000-b2-recetas-001",
+      "5000-b2-gastronomia-001",
+      "5000-c1-gastronomia-001",
+      "5000-c1-nutricion-001"
+    ]
   }
 ]

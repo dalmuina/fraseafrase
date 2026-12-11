@@ -1,0 +1,3006 @@
+{
+  "schemaVersion": 1,
+  "targetLocale": "fr-FR",
+  "phrases": [
+    {
+      "id": "5000-a1-comida-001",
+      "level": "A1",
+      "topic": "comida",
+      "target": "J'aime le fromage."
+    },
+    {
+      "id": "5000-a1-comida-002",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Tu veux un peu de riz ?"
+    },
+    {
+      "id": "5000-a1-comida-003",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Je prends des tartines avec de la confiture au petit-déjeuner."
+    },
+    {
+      "id": "5000-a1-comida-004",
+      "level": "A1",
+      "topic": "comida",
+      "target": "L'œuf est cru."
+    },
+    {
+      "id": "5000-a1-comida-005",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Tu as soif ?"
+    },
+    {
+      "id": "5000-a1-comida-006",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Nous dînons à neuf heures."
+    },
+    {
+      "id": "5000-a1-comida-007",
+      "level": "A1",
+      "topic": "comida",
+      "target": "J'adore les frites."
+    },
+    {
+      "id": "5000-a1-comida-008",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Le thé est très sucré."
+    },
+    {
+      "id": "5000-a1-comida-009",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Tu me donnes une pomme ?"
+    },
+    {
+      "id": "5000-a1-comida-010",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Ma mère cuisine très bien."
+    },
+    {
+      "id": "5000-a1-comida-011",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Je n'aime pas l'oignon."
+    },
+    {
+      "id": "5000-a1-comida-012",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Aujourd'hui, nous mangeons des pâtes."
+    },
+    {
+      "id": "5000-a1-comida-013",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Le poulet est très bon."
+    },
+    {
+      "id": "5000-a1-comida-014",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Je veux un verre de lait."
+    },
+    {
+      "id": "5000-a1-comida-015",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Où est la cuisine ?"
+    },
+    {
+      "id": "5000-a1-comida-016",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Ces tomates sont très rouges."
+    },
+    {
+      "id": "5000-a1-comida-017",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Mon frère mange très vite."
+    },
+    {
+      "id": "5000-a1-comida-018",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Tu veux une glace au chocolat ?"
+    },
+    {
+      "id": "5000-a1-comida-019",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Je préfère le pain complet."
+    },
+    {
+      "id": "5000-a1-comida-020",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Ces biscuits sont délicieux."
+    },
+    {
+      "id": "5000-a1-bebidas-001",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Je voudrais de l'eau, s'il vous plaît."
+    },
+    {
+      "id": "5000-a1-bebidas-002",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Le thé est chaud."
+    },
+    {
+      "id": "5000-a1-bebidas-003",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "J'aime le jus de pomme."
+    },
+    {
+      "id": "5000-a1-bebidas-004",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Tu veux du lait ?"
+    },
+    {
+      "id": "5000-a1-bebidas-005",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "L'eau est froide."
+    },
+    {
+      "id": "5000-a1-bebidas-006",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "J'ai soif."
+    },
+    {
+      "id": "5000-a1-bebidas-007",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Un thé au citron, s'il vous plaît."
+    },
+    {
+      "id": "5000-a1-bebidas-008",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Je ne bois pas d'alcool."
+    },
+    {
+      "id": "5000-a1-bebidas-009",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Avez-vous de l'eau gazeuse ?"
+    },
+    {
+      "id": "5000-a1-bebidas-010",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Mon fils boit du lait le matin."
+    },
+    {
+      "id": "5000-a1-bebidas-011",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Un café au lait, s'il vous plaît."
+    },
+    {
+      "id": "5000-a1-bebidas-012",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Cette bière est très froide."
+    },
+    {
+      "id": "5000-a1-bebidas-013",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Tu veux un verre d'eau ?"
+    },
+    {
+      "id": "5000-a1-bebidas-014",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Nous buvons du thé tous les après-midi."
+    },
+    {
+      "id": "5000-a1-bebidas-015",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Le jus d'orange est naturel."
+    },
+    {
+      "id": "5000-a1-bebidas-016",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Que veux-tu boire ?"
+    },
+    {
+      "id": "5000-a1-bebidas-017",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "J'aime le café avec beaucoup de sucre."
+    },
+    {
+      "id": "5000-a1-bebidas-018",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Deux eaux et un soda, s'il vous plaît."
+    },
+    {
+      "id": "5000-a1-bebidas-019",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Le vin blanc est pour moi."
+    },
+    {
+      "id": "5000-a1-bebidas-020",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Y a-t-il du lait sans lactose ?"
+    },
+    {
+      "id": "5000-a1-restaurante-001",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Avez-vous une table pour trois ?"
+    },
+    {
+      "id": "5000-a1-restaurante-002",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Je voudrais une salade, s'il vous plaît."
+    },
+    {
+      "id": "5000-a1-restaurante-003",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "J'ai une réservation pour ce soir."
+    },
+    {
+      "id": "5000-a1-restaurante-004",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "La soupe est bonne."
+    },
+    {
+      "id": "5000-a1-restaurante-005",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Nous sommes quatre."
+    },
+    {
+      "id": "5000-a1-restaurante-006",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Je veux du riz au poulet."
+    },
+    {
+      "id": "5000-a1-restaurante-007",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Avez-vous du lait, s'il vous plaît ?"
+    },
+    {
+      "id": "5000-a1-restaurante-008",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "La salade est pour moi."
+    },
+    {
+      "id": "5000-a1-restaurante-009",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Avez-vous du pain ?"
+    },
+    {
+      "id": "5000-a1-restaurante-010",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Je n'ai pas de couteau."
+    },
+    {
+      "id": "5000-a1-restaurante-011",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Y a-t-il un menu pour enfants ?"
+    },
+    {
+      "id": "5000-a1-restaurante-012",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "La pizza est très bonne."
+    },
+    {
+      "id": "5000-a1-restaurante-013",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Je veux un sandwich au jambon."
+    },
+    {
+      "id": "5000-a1-restaurante-014",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Je voudrais une table, s'il vous plaît."
+    },
+    {
+      "id": "5000-a1-restaurante-015",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Ce plat est-il végétarien ?"
+    },
+    {
+      "id": "5000-a1-restaurante-016",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Mon plat est froid."
+    },
+    {
+      "id": "5000-a1-restaurante-017",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Une omelette et une salade."
+    },
+    {
+      "id": "5000-a1-restaurante-018",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Merci, tout est parfait."
+    },
+    {
+      "id": "5000-a1-restaurante-019",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Avez-vous de la glace au chocolat ?"
+    },
+    {
+      "id": "5000-a1-restaurante-020",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "J'ai besoin d'une autre serviette."
+    },
+    {
+      "id": "5000-a1-bar-001",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Un demi, s'il vous plaît."
+    },
+    {
+      "id": "5000-a1-bar-002",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Un verre de vin blanc, s'il vous plaît."
+    },
+    {
+      "id": "5000-a1-bar-003",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Une tartine à la tomate, s'il vous plaît."
+    },
+    {
+      "id": "5000-a1-bar-004",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Avez-vous des sandwichs ?"
+    },
+    {
+      "id": "5000-a1-bar-005",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Un sandwich au jambon, s'il vous plaît."
+    },
+    {
+      "id": "5000-a1-bar-006",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Le café est très bon."
+    },
+    {
+      "id": "5000-a1-bar-007",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Le serveur est très sympathique."
+    },
+    {
+      "id": "5000-a1-bar-008",
+      "level": "A1",
+      "topic": "bar",
+      "target": "C'est moi qui invite."
+    },
+    {
+      "id": "5000-a1-bar-009",
+      "level": "A1",
+      "topic": "bar",
+      "target": "J'aime ce bar."
+    },
+    {
+      "id": "5000-a1-bar-010",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Voici votre commande."
+    },
+    {
+      "id": "5000-a1-bar-011",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Avez-vous des frites ?"
+    },
+    {
+      "id": "5000-a1-bar-012",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Une omelette espagnole, s'il vous plaît."
+    },
+    {
+      "id": "5000-a1-bar-013",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Aujourd'hui, c'est toi qui invites."
+    },
+    {
+      "id": "5000-a1-bar-014",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Le jus est froid."
+    },
+    {
+      "id": "5000-a1-bar-015",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Un verre d'eau, s'il vous plaît."
+    },
+    {
+      "id": "5000-a1-bar-016",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Le serveur apporte la carte."
+    },
+    {
+      "id": "5000-a1-bar-017",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Cette chaise est-elle libre ?"
+    },
+    {
+      "id": "5000-a1-bar-018",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Une tapa au fromage, s'il vous plaît."
+    },
+    {
+      "id": "5000-a1-bar-019",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Il y a beaucoup de monde dans le bar."
+    },
+    {
+      "id": "5000-a1-bar-020",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Nous prenons deux sodas."
+    },
+    {
+      "id": "5000-a1-supermercado-001",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Où est le lait ?"
+    },
+    {
+      "id": "5000-a1-supermercado-002",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "J'ai besoin d'un chariot."
+    },
+    {
+      "id": "5000-a1-supermercado-003",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Je veux six œufs."
+    },
+    {
+      "id": "5000-a1-supermercado-004",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Avez-vous du riz ?"
+    },
+    {
+      "id": "5000-a1-supermercado-005",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Les pommes sont bon marché."
+    },
+    {
+      "id": "5000-a1-supermercado-006",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Où sont les tomates ?"
+    },
+    {
+      "id": "5000-a1-supermercado-007",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "J'ai besoin d'un sac, s'il vous plaît."
+    },
+    {
+      "id": "5000-a1-supermercado-008",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Le fromage est dans le frigo."
+    },
+    {
+      "id": "5000-a1-supermercado-009",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Combien coûte le poulet ?"
+    },
+    {
+      "id": "5000-a1-supermercado-010",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "J'achète de l'eau et du pain."
+    },
+    {
+      "id": "5000-a1-supermercado-011",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Où est la caisse ?"
+    },
+    {
+      "id": "5000-a1-supermercado-012",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Je veux un kilo de pommes de terre."
+    },
+    {
+      "id": "5000-a1-supermercado-013",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Ce fruit est très cher."
+    },
+    {
+      "id": "5000-a1-supermercado-014",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Avez-vous des yaourts ?"
+    },
+    {
+      "id": "5000-a1-supermercado-015",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Je n'ai pas de monnaie."
+    },
+    {
+      "id": "5000-a1-supermercado-016",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "J'ai besoin de papier toilette."
+    },
+    {
+      "id": "5000-a1-supermercado-017",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Le riz est dans l'allée trois."
+    },
+    {
+      "id": "5000-a1-supermercado-018",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "C'est gratuit ?"
+    },
+    {
+      "id": "5000-a1-supermercado-019",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "J'aime ce jambon."
+    },
+    {
+      "id": "5000-a1-supermercado-020",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Je cherche de l'huile d'olive."
+    },
+    {
+      "id": "5000-a2-restaurante-001",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Avez-vous un menu du jour ?"
+    },
+    {
+      "id": "5000-a2-restaurante-002",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Je suis végétarien."
+    },
+    {
+      "id": "5000-a2-restaurante-003",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Où sont les toilettes, s'il vous plaît ?"
+    },
+    {
+      "id": "5000-a2-restaurante-004",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Mon steak n'est pas assez cuit."
+    },
+    {
+      "id": "5000-a2-restaurante-005",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Je vais commander une salade."
+    },
+    {
+      "id": "5000-a2-restaurante-006",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Qu'y a-t-il dans ce plat ?"
+    },
+    {
+      "id": "5000-a2-restaurante-007",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Mon verre est sale."
+    },
+    {
+      "id": "5000-a2-restaurante-008",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Vous nous apportez encore de l'eau, s'il vous plaît ?"
+    },
+    {
+      "id": "5000-a2-restaurante-009",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Nous avons réservé au nom de Pérez."
+    },
+    {
+      "id": "5000-a2-restaurante-010",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "La viande est très dure."
+    },
+    {
+      "id": "5000-a2-restaurante-011",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "En dessert, je voudrais une glace."
+    },
+    {
+      "id": "5000-a2-restaurante-012",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Combien de temps le repas va-t-il prendre ?"
+    },
+    {
+      "id": "5000-a2-restaurante-013",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Je n'ai pas commandé ça."
+    },
+    {
+      "id": "5000-a2-restaurante-014",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Demain, nous dînons dans un restaurant italien."
+    },
+    {
+      "id": "5000-a2-restaurante-015",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Est-ce que ça contient des fruits à coque ?"
+    },
+    {
+      "id": "5000-a2-restaurante-016",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Nous voudrions deux menus, s'il vous plaît."
+    },
+    {
+      "id": "5000-a2-restaurante-017",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Le service a été très rapide."
+    },
+    {
+      "id": "5000-a2-restaurante-018",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Pouvez-vous m'apporter une fourchette propre ?"
+    },
+    {
+      "id": "5000-a2-restaurante-019",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Ce restaurant est bon marché et tout près."
+    },
+    {
+      "id": "5000-a2-restaurante-020",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Je préfère le poulet avec des pommes de terre."
+    },
+    {
+      "id": "5000-a2-bar-001",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Tu peux m'apporter l'addition, s'il te plaît ?"
+    },
+    {
+      "id": "5000-a2-bar-002",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Ce soir, je veux un verre de vin."
+    },
+    {
+      "id": "5000-a2-bar-003",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Quelles tapas avez-vous ?"
+    },
+    {
+      "id": "5000-a2-bar-004",
+      "level": "A2",
+      "topic": "bar",
+      "target": "C'est ma tournée."
+    },
+    {
+      "id": "5000-a2-bar-005",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Une portion de calamars à partager."
+    },
+    {
+      "id": "5000-a2-bar-006",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Mon thé est trop chaud."
+    },
+    {
+      "id": "5000-a2-bar-007",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Aujourd'hui, je ne bois pas d'alcool."
+    },
+    {
+      "id": "5000-a2-bar-008",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Le bar est bondé ce soir."
+    },
+    {
+      "id": "5000-a2-bar-009",
+      "level": "A2",
+      "topic": "bar",
+      "target": "On commande des patatas bravas à partager ?"
+    },
+    {
+      "id": "5000-a2-bar-010",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Ce café est très léger."
+    },
+    {
+      "id": "5000-a2-bar-011",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Je préfère m'asseoir au comptoir."
+    },
+    {
+      "id": "5000-a2-bar-012",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Tu as du feu ?"
+    },
+    {
+      "id": "5000-a2-bar-013",
+      "level": "A2",
+      "topic": "bar",
+      "target": "On se retrouve au bar à neuf heures."
+    },
+    {
+      "id": "5000-a2-bar-014",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Je vais au comptoir commander les boissons."
+    },
+    {
+      "id": "5000-a2-bar-015",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Vous avez de la musique live le vendredi ?"
+    },
+    {
+      "id": "5000-a2-bar-016",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Tu me mets une autre bière, s'il te plaît ?"
+    },
+    {
+      "id": "5000-a2-bar-017",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Excusez-moi, pouvez-vous nettoyer la table ?"
+    },
+    {
+      "id": "5000-a2-bar-018",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Il y a beaucoup de bruit ici."
+    },
+    {
+      "id": "5000-a2-bar-019",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Je vais commander un café au lait."
+    },
+    {
+      "id": "5000-a2-bar-020",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Demain, je veux prendre le petit-déjeuner dans ce bar."
+    },
+    {
+      "id": "5000-a2-mercado-001",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Combien coûte le kilo de tomates ?"
+    },
+    {
+      "id": "5000-a2-mercado-002",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Mettez-moi un demi-kilo de raisins, s'il vous plaît."
+    },
+    {
+      "id": "5000-a2-mercado-003",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Les pommes de cet étal sont très bonnes."
+    },
+    {
+      "id": "5000-a2-mercado-004",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Je peux goûter le fromage ?"
+    },
+    {
+      "id": "5000-a2-mercado-005",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Je vais au marché tous les samedis matin."
+    },
+    {
+      "id": "5000-a2-mercado-006",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Ces fraises ont l'air très sucrées."
+    },
+    {
+      "id": "5000-a2-mercado-007",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "J'ai besoin d'une douzaine d'œufs."
+    },
+    {
+      "id": "5000-a2-mercado-008",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Vous avez du poisson frais aujourd'hui ?"
+    },
+    {
+      "id": "5000-a2-mercado-009",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Les oranges sont en promotion, un euro le kilo seulement."
+    },
+    {
+      "id": "5000-a2-mercado-010",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Je préfère acheter les légumes au marché."
+    },
+    {
+      "id": "5000-a2-mercado-011",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Vous me donnez un sac, s'il vous plaît ?"
+    },
+    {
+      "id": "5000-a2-mercado-012",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Ces bananes sont encore vertes."
+    },
+    {
+      "id": "5000-a2-mercado-013",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Demain, j'achèterai de la viande et des pommes de terre."
+    },
+    {
+      "id": "5000-a2-mercado-014",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Ça fait combien en tout ?"
+    },
+    {
+      "id": "5000-a2-mercado-015",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Je n'ai pas de monnaie, seulement un billet de vingt."
+    },
+    {
+      "id": "5000-a2-mercado-016",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Cette laitue n'est pas très fraîche."
+    },
+    {
+      "id": "5000-a2-mercado-017",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Vous vendez des olives ?"
+    },
+    {
+      "id": "5000-a2-mercado-018",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Nous allons acheter des fleurs pour mamie."
+    },
+    {
+      "id": "5000-a2-mercado-019",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Le poulet de cet étal est très bon marché."
+    },
+    {
+      "id": "5000-a2-mercado-020",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Je voudrais un peu plus de jambon, merci."
+    },
+    {
+      "id": "5000-a2-cocina-001",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Je vais couper les oignons."
+    },
+    {
+      "id": "5000-a2-cocina-002",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Où est l'ouvre-boîte ?"
+    },
+    {
+      "id": "5000-a2-cocina-003",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Aujourd'hui, c'est moi qui cuisine."
+    },
+    {
+      "id": "5000-a2-cocina-004",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Le four est déjà chaud."
+    },
+    {
+      "id": "5000-a2-cocina-005",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "De combien d'œufs avons-nous besoin pour l'omelette ?"
+    },
+    {
+      "id": "5000-a2-cocina-006",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Mélange la farine avec le lait."
+    },
+    {
+      "id": "5000-a2-cocina-007",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "J'ai besoin de deux tomates pour la salade."
+    },
+    {
+      "id": "5000-a2-cocina-008",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Le riz met vingt minutes à cuire."
+    },
+    {
+      "id": "5000-a2-cocina-009",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "La viande est en train de brûler !"
+    },
+    {
+      "id": "5000-a2-cocina-010",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Tu veux m'aider à préparer le dîner ?"
+    },
+    {
+      "id": "5000-a2-cocina-011",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Lave bien les légumes avant de les cuisiner."
+    },
+    {
+      "id": "5000-a2-cocina-012",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Je n'ai pas de couteau pour le pain."
+    },
+    {
+      "id": "5000-a2-cocina-013",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Ajoute un peu d'huile dans la casserole."
+    },
+    {
+      "id": "5000-a2-cocina-014",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Hier, j'ai fait une tarte aux pommes."
+    },
+    {
+      "id": "5000-a2-cocina-015",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "La recette est très facile."
+    },
+    {
+      "id": "5000-a2-cocina-016",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Mets les assiettes sur la table, s'il te plaît."
+    },
+    {
+      "id": "5000-a2-cocina-017",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "L'eau bout déjà."
+    },
+    {
+      "id": "5000-a2-cocina-018",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "J'aime cuisiner le dimanche."
+    },
+    {
+      "id": "5000-a2-cocina-019",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Tu peux goûter la sauce ?"
+    },
+    {
+      "id": "5000-a2-cocina-020",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Coupe la tomate en petits morceaux."
+    },
+    {
+      "id": "5000-a2-alergias-001",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Je suis allergique aux fruits à coque."
+    },
+    {
+      "id": "5000-a2-alergias-002",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Est-ce que ce plat contient de l'œuf ?"
+    },
+    {
+      "id": "5000-a2-alergias-003",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Mon fils ne peut pas boire de lait."
+    },
+    {
+      "id": "5000-a2-alergias-004",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Avez-vous du pain sans gluten ?"
+    },
+    {
+      "id": "5000-a2-alergias-005",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Ma sœur est allergique au poisson."
+    },
+    {
+      "id": "5000-a2-alergias-006",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "S'il vous plaît, pas de cacahuètes dans mon plat."
+    },
+    {
+      "id": "5000-a2-alergias-007",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "La gorge me gratte après avoir mangé des fraises."
+    },
+    {
+      "id": "5000-a2-alergias-008",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Pouvez-vous lire les ingrédients, s'il vous plaît ?"
+    },
+    {
+      "id": "5000-a2-alergias-009",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Je ne peux rien manger avec du soja."
+    },
+    {
+      "id": "5000-a2-alergias-010",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Mon ami est allergique au lait."
+    },
+    {
+      "id": "5000-a2-alergias-011",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Hier, j'ai eu une éruption cutanée après le dîner."
+    },
+    {
+      "id": "5000-a2-alergias-012",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Y a-t-il un dessert sans fruits à coque ?"
+    },
+    {
+      "id": "5000-a2-alergias-013",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "J'ai toujours mon médicament contre l'allergie."
+    },
+    {
+      "id": "5000-a2-alergias-014",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "J'ai besoin d'un médecin, c'est une réaction allergique."
+    },
+    {
+      "id": "5000-a2-alergias-015",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Mon père ne tolère pas le lactose."
+    },
+    {
+      "id": "5000-a2-alergias-016",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Est-ce que cette sauce contient de la moutarde ?"
+    },
+    {
+      "id": "5000-a2-alergias-017",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Je préfère ne pas goûter aux fruits de mer, au cas où."
+    },
+    {
+      "id": "5000-a2-alergias-018",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Mon allergie s'aggrave au printemps."
+    },
+    {
+      "id": "5000-a2-alergias-019",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Ne touche pas à ça, il y a des cacahuètes."
+    },
+    {
+      "id": "5000-a2-alergias-020",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Ce gâteau peut contenir des traces d'œuf."
+    },
+    {
+      "id": "5000-b1-cocina-001",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Hache l'oignon avant de le mettre dans la poêle."
+    },
+    {
+      "id": "5000-b1-cocina-002",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Si tu laisses reposer la pâte une heure, elle sera beaucoup plus moelleuse."
+    },
+    {
+      "id": "5000-b1-cocina-003",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "J'ai encore fait brûler le riz."
+    },
+    {
+      "id": "5000-b1-cocina-004",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Si la soupe est fade, ajoute-lui un peu de sel."
+    },
+    {
+      "id": "5000-b1-cocina-005",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Ma grand-mère fait une excellente omelette aux pommes de terre."
+    },
+    {
+      "id": "5000-b1-cocina-006",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Si tu n'as pas d'œufs, tu peux utiliser une banane."
+    },
+    {
+      "id": "5000-b1-cocina-007",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "J'ai besoin d'une plus grande casserole pour cette recette."
+    },
+    {
+      "id": "5000-b1-cocina-008",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Je préfère rôtir le poulet plutôt que de le frire."
+    },
+    {
+      "id": "5000-b1-cocina-009",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Tu peux surveiller le lait pendant que je vais aux toilettes ?"
+    },
+    {
+      "id": "5000-b1-cocina-010",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Cette recette est si facile que n'importe qui peut la faire."
+    },
+    {
+      "id": "5000-b1-cocina-011",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Hier, j'ai essayé de faire du pain à la maison pour la première fois."
+    },
+    {
+      "id": "5000-b1-cocina-012",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Ajoute un peu d'huile si la pâte est sèche."
+    },
+    {
+      "id": "5000-b1-cocina-013",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Le four met beaucoup de temps à chauffer."
+    },
+    {
+      "id": "5000-b1-cocina-014",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Tu veux que je t'aide à éplucher les pommes de terre ?"
+    },
+    {
+      "id": "5000-b1-cocina-015",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "J'ai laissé la viande au réfrigérateur pour qu'elle décongèle."
+    },
+    {
+      "id": "5000-b1-cocina-016",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Mélange bien tous les ingrédients avant de les mettre au four."
+    },
+    {
+      "id": "5000-b1-cocina-017",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Ce couteau ne coupe pas du tout, il faut l'aiguiser."
+    },
+    {
+      "id": "5000-b1-cocina-018",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Quand la sauce bout, baisse le feu."
+    },
+    {
+      "id": "5000-b1-cocina-019",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "J'aimerais apprendre à cuisiner des plats d'autres pays."
+    },
+    {
+      "id": "5000-b1-cocina-020",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "La cuisine sent super bon, qu'est-ce que tu prépares ?"
+    },
+    {
+      "id": "5000-b1-recetas-001",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "D'abord, il faut hacher l'oignon très finement."
+    },
+    {
+      "id": "5000-b1-recetas-002",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Combien de temps faut-il faire cuire les pâtes ?"
+    },
+    {
+      "id": "5000-b1-recetas-003",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Ma grand-mère m'a appris à faire cette omelette."
+    },
+    {
+      "id": "5000-b1-recetas-004",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Si tu n'as pas de beurre, tu peux utiliser de l'huile."
+    },
+    {
+      "id": "5000-b1-recetas-005",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Ajoute un peu de sel et mélange bien le tout."
+    },
+    {
+      "id": "5000-b1-recetas-006",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Peux-tu me donner la recette de ce gâteau ?"
+    },
+    {
+      "id": "5000-b1-recetas-007",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Préchauffe le four à deux cents degrés."
+    },
+    {
+      "id": "5000-b1-recetas-008",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Cette recette est très facile et ne contient pas d'œufs."
+    },
+    {
+      "id": "5000-b1-recetas-009",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Il me manque deux ingrédients pour faire la sauce."
+    },
+    {
+      "id": "5000-b1-recetas-010",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Laisse reposer la pâte pendant une heure."
+    },
+    {
+      "id": "5000-b1-recetas-011",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Sans le vouloir, j'ai mis trop de poivre dans le ragoût."
+    },
+    {
+      "id": "5000-b1-recetas-012",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Coupe les pommes de terre en petits morceaux et fais-les frire."
+    },
+    {
+      "id": "5000-b1-recetas-013",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Peut-on congeler cette sauce sans problème ?"
+    },
+    {
+      "id": "5000-b1-recetas-014",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "La recette dit qu'il faut battre les blancs en neige."
+    },
+    {
+      "id": "5000-b1-recetas-015",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Je préfère cuisiner à feu doux pour que ça ne brûle pas."
+    },
+    {
+      "id": "5000-b1-recetas-016",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Ce soir, je vais essayer une nouvelle recette."
+    },
+    {
+      "id": "5000-b1-recetas-017",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Quand l'eau bout, verse le riz."
+    },
+    {
+      "id": "5000-b1-recetas-018",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Pourrais-tu remplacer la crème par du yaourt ?"
+    },
+    {
+      "id": "5000-b1-recetas-019",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Le gâteau était trop sec la dernière fois."
+    },
+    {
+      "id": "5000-b1-recetas-020",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Nous mettons la table pendant que le dîner finit de cuire."
+    },
+    {
+      "id": "5000-b1-restaurante-001",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Avez-vous des plats sans gluten ?"
+    },
+    {
+      "id": "5000-b1-restaurante-002",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Je préfère la viande saignante, s'il vous plaît."
+    },
+    {
+      "id": "5000-b1-restaurante-003",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Si ça ne te dérange pas, je préfère qu'on commande des plats à partager."
+    },
+    {
+      "id": "5000-b1-restaurante-004",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Je n'ai pas commandé ça, j'ai commandé la salade."
+    },
+    {
+      "id": "5000-b1-restaurante-005",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Le steak était un peu dur."
+    },
+    {
+      "id": "5000-b1-restaurante-006",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Pourriez-vous m'apporter une autre fourchette, s'il vous plaît ?"
+    },
+    {
+      "id": "5000-b1-restaurante-007",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Je vais prendre le menu du jour."
+    },
+    {
+      "id": "5000-b1-restaurante-008",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Nous sommes végétariens, que nous recommandez-vous ?"
+    },
+    {
+      "id": "5000-b1-restaurante-009",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Pouvez-vous m'apporter l'addition quand vous pourrez ?"
+    },
+    {
+      "id": "5000-b1-restaurante-010",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Je crois qu'il y a une erreur dans l'addition."
+    },
+    {
+      "id": "5000-b1-restaurante-011",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Nous avons laissé un pourboire parce que le service était excellent."
+    },
+    {
+      "id": "5000-b1-restaurante-012",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Si j'avais su que c'était complet, j'aurais réservé."
+    },
+    {
+      "id": "5000-b1-restaurante-013",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "La viande est-elle servie avec un accompagnement ?"
+    },
+    {
+      "id": "5000-b1-restaurante-014",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Nous attendons depuis un moment et on ne nous a toujours pas apporté les boissons."
+    },
+    {
+      "id": "5000-b1-restaurante-015",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Ma sœur est cœliaque, donc nous devons faire attention."
+    },
+    {
+      "id": "5000-b1-restaurante-016",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Je préfère partager les entrées."
+    },
+    {
+      "id": "5000-b1-restaurante-017",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "L'endroit est très chaleureux, mais il y a trop de bruit."
+    },
+    {
+      "id": "5000-b1-restaurante-018",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Pouvez-vous nous changer de table ? Il y a un courant d'air ici."
+    },
+    {
+      "id": "5000-b1-restaurante-019",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "On nous a dit que le dessert de la maison est spectaculaire."
+    },
+    {
+      "id": "5000-b1-restaurante-020",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Je vais commander le poulet, même si je ne sais pas s'il me plaira."
+    },
+    {
+      "id": "5000-b1-alergias-001",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Si j'avais une réaction, sauriez-vous quoi faire ?"
+    },
+    {
+      "id": "5000-b1-alergias-002",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Je suis allergique au lait et aux œufs."
+    },
+    {
+      "id": "5000-b1-alergias-003",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Pouvez-vous me dire si cela contient du gluten ?"
+    },
+    {
+      "id": "5000-b1-alergias-004",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Mon fils ne peut pas manger de cacahuètes."
+    },
+    {
+      "id": "5000-b1-alergias-005",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Si je mange des fraises, j'ai des plaques rouges sur la peau."
+    },
+    {
+      "id": "5000-b1-alergias-006",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "J'ai besoin d'un repas sans lactose."
+    },
+    {
+      "id": "5000-b1-alergias-007",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Je lis toujours les étiquettes avant d'acheter."
+    },
+    {
+      "id": "5000-b1-alergias-008",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Pouvez-vous le préparer sans sauce soja, s'il vous plaît ?"
+    },
+    {
+      "id": "5000-b1-alergias-009",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Ma sœur est cœliaque et ne mange rien avec du blé."
+    },
+    {
+      "id": "5000-b1-alergias-010",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Après avoir mangé des crevettes, mon visage a gonflé."
+    },
+    {
+      "id": "5000-b1-alergias-011",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "J'ai toujours un médicament sur moi au cas où j'aurais une réaction."
+    },
+    {
+      "id": "5000-b1-alergias-012",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Est-ce que cette sauce est faite avec de l'œuf ?"
+    },
+    {
+      "id": "5000-b1-alergias-013",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Je ne peux pas y goûter parce que c'est dangereux pour moi."
+    },
+    {
+      "id": "5000-b1-alergias-014",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "J'ai découvert mon allergie au kiwi quand j'étais petit."
+    },
+    {
+      "id": "5000-b1-alergias-015",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Y a-t-il une option pour les personnes allergiques au poisson ?"
+    },
+    {
+      "id": "5000-b1-alergias-016",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Merci d'utiliser une autre poêle pour cuisiner mon plat."
+    },
+    {
+      "id": "5000-b1-alergias-017",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Mon médecin m'a recommandé d'éviter le soja."
+    },
+    {
+      "id": "5000-b1-alergias-018",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "J'ai la gorge bizarre, je crois que c'est une réaction allergique."
+    },
+    {
+      "id": "5000-b1-alergias-019",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Les desserts de la carte contiennent-ils des traces de fruits à coque ?"
+    },
+    {
+      "id": "5000-b1-alergias-020",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Je préfère demander avant de manger quelque chose que je ne connais pas."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-001",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "J'essaie de manger moins gras pour prendre soin de mon cœur."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-002",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "As-tu une idée pour un petit-déjeuner sain ?"
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-003",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Si tu dors peu, tu as plus envie de sucreries."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-004",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Je préfère les fruits frais aux jus en brique."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-005",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Cette salade contient-elle beaucoup de calories ?"
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-006",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Mon médecin m'a dit que je devrais manger plus de fibres."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-007",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Je n'ai vraiment pas envie d'un dîner lourd ce soir."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-008",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Pourquoi n'essayons-nous pas un régime avec moins de sucre ?"
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-009",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Je trouve important de prendre un bon petit-déjeuner avant d'aller travailler."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-010",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Mes enfants ne veulent pas manger de légumes, que puis-je faire ?"
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-011",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Je préfère le pain complet parce qu'il me rassasie davantage."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-012",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Dîner tard n'est pas bon pour bien dormir."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-013",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Quand j'ai faim entre les repas, je mange une poignée de fruits à coque."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-014",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Sais-tu combien de fruits sont recommandés par jour ?"
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-015",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Je préfère cuire au four plutôt que frire."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-016",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Je lis toujours les étiquettes pour savoir combien de sucre contiennent les produits."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-017",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Si tu manges lentement, tu remarques plus vite quand tu es rassasié."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-018",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Je mange du yaourt nature avec du miel au lieu d'un dessert."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-019",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Il vaudrait mieux que tu ne sautes pas le petit-déjeuner."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-020",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Le poisson gras est très sain, mais je n'en mange pas souvent."
+    },
+    {
+      "id": "5000-b2-recetas-001",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Si tu y ajoutes un peu de crème, la sauce sera beaucoup plus onctueuse."
+    },
+    {
+      "id": "5000-b2-recetas-002",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Il faut laisser reposer la pâte pendant une heure avant de l'étaler."
+    },
+    {
+      "id": "5000-b2-recetas-003",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Puis-je remplacer le beurre par de l'huile d'olive dans cette recette ?"
+    },
+    {
+      "id": "5000-b2-recetas-004",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "La recette de ma grand-mère contient une touche de cannelle qui change tout."
+    },
+    {
+      "id": "5000-b2-recetas-005",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Le riz a brûlé parce que j'ai oublié de baisser le feu."
+    },
+    {
+      "id": "5000-b2-recetas-006",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Coupe l'oignon en petits morceaux et fais-le revenir à feu doux."
+    },
+    {
+      "id": "5000-b2-recetas-007",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Combien de temps dois-je cuire le poulet pour qu'il reste juteux ?"
+    },
+    {
+      "id": "5000-b2-recetas-008",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Cette recette est si facile que n'importe qui pourrait la préparer en vingt minutes."
+    },
+    {
+      "id": "5000-b2-recetas-009",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "N'oublie pas de préchauffer le four avant d'enfourner la plaque."
+    },
+    {
+      "id": "5000-b2-recetas-010",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Si tu n'as pas de crème, tu peux utiliser du lait, même si le résultat sera moins épais."
+    },
+    {
+      "id": "5000-b2-recetas-011",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "J'ai fait une omelette tellement bonne que mes amis m'ont demandé la recette."
+    },
+    {
+      "id": "5000-b2-recetas-012",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Mélange bien les œufs avec le sucre jusqu'à obtenir une crème épaisse."
+    },
+    {
+      "id": "5000-b2-recetas-013",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Je préfère suivre la recette à la lettre la première fois que je cuisine quelque chose."
+    },
+    {
+      "id": "5000-b2-recetas-014",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "La sauce était trop liquide, alors je l'ai laissée bouillir dix minutes de plus."
+    },
+    {
+      "id": "5000-b2-recetas-015",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Tu me passes la recette de ce gâteau à la carotte que tu as apporté hier ?"
+    },
+    {
+      "id": "5000-b2-recetas-016",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Ajoute du sel selon ton goût et remue jusqu'à ce que tout soit bien mélangé."
+    },
+    {
+      "id": "5000-b2-recetas-017",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Si j'avais eu plus de temps, j'aurais préparé un dessert plus élaboré."
+    },
+    {
+      "id": "5000-b2-recetas-018",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Pour que le gâteau gonfle bien, n'ouvre pas le four pendant la cuisson."
+    },
+    {
+      "id": "5000-b2-recetas-019",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Cette recette peut facilement être adaptée pour les personnes qui ne tolèrent pas le gluten."
+    },
+    {
+      "id": "5000-b2-recetas-020",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Le ragoût sera meilleur si vous le préparez un jour à l'avance."
+    },
+    {
+      "id": "5000-b2-gastronomia-001",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Ce restaurant s'est forgé une réputation grâce à la qualité de ses ingrédients."
+    },
+    {
+      "id": "5000-b2-gastronomia-002",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Si j'avais su que c'était si épicé, j'aurais commandé autre chose."
+    },
+    {
+      "id": "5000-b2-gastronomia-003",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "La viande est à point, mais l'accompagnement me semble fade."
+    },
+    {
+      "id": "5000-b2-gastronomia-004",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Pourriez-vous me dire si ce plat contient des fruits à coque ? C'est que je suis allergique."
+    },
+    {
+      "id": "5000-b2-gastronomia-005",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Le chef associe des saveurs traditionnelles à des techniques très modernes."
+    },
+    {
+      "id": "5000-b2-gastronomia-006",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Pour moi, une bonne paella demande du temps et un bon bouillon."
+    },
+    {
+      "id": "5000-b2-gastronomia-007",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Quel vin nous conseilleriez-vous pour accompagner l'agneau ?"
+    },
+    {
+      "id": "5000-b2-gastronomia-008",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Bien que l'endroit soit simple, la cuisine est excellente."
+    },
+    {
+      "id": "5000-b2-gastronomia-009",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Je préfère que la sauce soit servie à part, si cela ne vous dérange pas."
+    },
+    {
+      "id": "5000-b2-gastronomia-010",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Le secret de ce ragoût, c'est de le laisser mijoter à feu doux pendant des heures."
+    },
+    {
+      "id": "5000-b2-gastronomia-011",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "J'ai été surpris de voir à quel point le chocolat et le sel s'accordent bien."
+    },
+    {
+      "id": "5000-b2-gastronomia-012",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "J'achète toujours le poisson au marché parce qu'il est beaucoup plus frais."
+    },
+    {
+      "id": "5000-b2-gastronomia-013",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Ça vous dit d'essayer le menu dégustation ce week-end ?"
+    },
+    {
+      "id": "5000-b2-gastronomia-014",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Je trouve honteux que les restaurants jettent autant de nourriture."
+    },
+    {
+      "id": "5000-b2-gastronomia-015",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Le fromage affiné donne à la salade une touche très particulière."
+    },
+    {
+      "id": "5000-b2-gastronomia-016",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Si ça ne te dérange pas, je préfère partager les entrées plutôt que d'en commander une chacun."
+    },
+    {
+      "id": "5000-b2-gastronomia-017",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "La pâte de cette pizza est fine et croustillante, comme il se doit."
+    },
+    {
+      "id": "5000-b2-gastronomia-018",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Chaque région du pays a ses propres plats typiques, et c'est un plaisir de les découvrir."
+    },
+    {
+      "id": "5000-b2-gastronomia-019",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Bien que je ne sois pas végétarien, j'apprécie de plus en plus la cuisine végétale."
+    },
+    {
+      "id": "5000-b2-gastronomia-020",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Ce que j'aime le plus en voyage, c'est goûter la cuisine de rue de chaque ville."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-001",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "J'ai commandé le steak saignant et on me l'a apporté complètement sec."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-002",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Nous attendons les plats principaux depuis une heure et personne ne nous a donné d'explications."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-003",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Excusez-moi, ce n'est pas ce que j'ai commandé. Pouvez-vous le changer, s'il vous plaît ?"
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-004",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Je trouve incroyable qu'ils facturent le couvert sans prévenir."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-005",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Il y a une erreur sur l'addition : on nous a facturé deux desserts que nous n'avons pas pris."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-006",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Si nous avions su qu'ils mettraient autant de temps, nous serions allés ailleurs."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-007",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Le serveur a été assez impoli quand nous lui avons demandé de refaire le plat."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-008",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Je voudrais parler au responsable, car c'est inacceptable."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-009",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "La viande était crue à l'intérieur et la garniture était glacée."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-010",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Il y avait un cheveu dans ma salade et ils ne se sont même pas excusés."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-011",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Le restaurant est tellement bruyant que nous ne pouvons pas discuter."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-012",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Ils ont dit que la table serait prête dans dix minutes et il s'est déjà écoulé presque une heure."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-013",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "La portion était bien plus petite que ce qu'indiquait la carte."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-014",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Je leur ai demandé de ne pas mettre d'oignon et la salade en est pleine."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-015",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Ce vin a un goût de bouchon. Cela vous dérangerait-il de le goûter ?"
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-016",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "On nous a installés près de la cuisine et il y fait une chaleur insupportable."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-017",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Pour ce prix, je m'attendais à un bien meilleur service."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-018",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Personne n'a resservi nos verres et les assiettes sales sont sur la table depuis vingt minutes."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-019",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Je ne compte pas payer ce plat, car il est arrivé froid et je l'ai à peine goûté."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-020",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "J'espérais qu'on nous offrirait au moins quelque chose pour le dérangement."
+    },
+    {
+      "id": "5000-b2-nutricion-001",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Si tu veux perdre du poids, il ne suffit pas de faire un régime ; il faut aussi bouger."
+    },
+    {
+      "id": "5000-b2-nutricion-002",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Tu savais que les fibres aident à réguler la glycémie ?"
+    },
+    {
+      "id": "5000-b2-nutricion-003",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "On m'a dit que j'avais du cholestérol et que je devais faire attention à ce que je mange."
+    },
+    {
+      "id": "5000-b2-nutricion-004",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Si tu mangeais plus de protéines au petit-déjeuner, tu aurais moins faim en milieu de matinée."
+    },
+    {
+      "id": "5000-b2-nutricion-005",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Une graisse saturée n'est pas la même chose qu'une graisse insaturée, comme celle de l'avocat."
+    },
+    {
+      "id": "5000-b2-nutricion-006",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Si tu mangeais plus de fibres et moins de sucre raffiné, tu remarquerais la différence dans ton énergie."
+    },
+    {
+      "id": "5000-b2-nutricion-007",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "J'ai du mal à comprendre pourquoi certains aliments « light » font autant grossir que les normaux."
+    },
+    {
+      "id": "5000-b2-nutricion-008",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Dîner tard et copieusement n'est pas une bonne idée si tu veux bien dormir."
+    },
+    {
+      "id": "5000-b2-nutricion-009",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Je suis intolérant au lactose, alors je bois du lait végétal."
+    },
+    {
+      "id": "5000-b2-nutricion-010",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Les glucides ne sont pas l'ennemi ; l'important, c'est de choisir les complets."
+    },
+    {
+      "id": "5000-b2-nutricion-011",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Même si je mange sainement, j'ai besoin de prendre un complément de fer."
+    },
+    {
+      "id": "5000-b2-nutricion-012",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Tu crois qu'il vaut mieux manger cinq fois par jour ou faire trois gros repas ?"
+    },
+    {
+      "id": "5000-b2-nutricion-013",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Je trouve exagéré de supprimer le gluten si tu n'es pas cœliaque."
+    },
+    {
+      "id": "5000-b2-nutricion-014",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Même si tu t'entraînes beaucoup, si tu ne manges pas assez de protéines, tu auras du mal à récupérer."
+    },
+    {
+      "id": "5000-b2-nutricion-015",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Pour conserver la masse musculaire, il convient de manger assez de légumineuses et de poisson."
+    },
+    {
+      "id": "5000-b2-nutricion-016",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Je ne me fie pas aux régimes miracles qui promettent des résultats en une semaine."
+    },
+    {
+      "id": "5000-b2-nutricion-017",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Manger le fruit entier est plus rassasiant que de boire le jus."
+    },
+    {
+      "id": "5000-b2-nutricion-018",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Mon fils est très difficile pour la nourriture et ne mange presque pas de légumes."
+    },
+    {
+      "id": "5000-b2-nutricion-019",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Après le sport, il est important de s'hydrater et de reconstituer les sels minéraux."
+    },
+    {
+      "id": "5000-b2-nutricion-020",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Si j'avais su ce que contenait ce yaourt, je ne l'aurais pas acheté."
+    },
+    {
+      "id": "5000-b2-mercado-001",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Pourriez-vous me peser un demi-kilo de tomates, s'il vous plaît ?"
+    },
+    {
+      "id": "5000-b2-mercado-002",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Les étals du marché ouvrent très tôt."
+    },
+    {
+      "id": "5000-b2-mercado-003",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Ces cerises sont-elles de saison ?"
+    },
+    {
+      "id": "5000-b2-mercado-004",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Je marchande toujours un peu avec le poissonnier."
+    },
+    {
+      "id": "5000-b2-mercado-005",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Ces œufs viennent de poules élevées en plein air."
+    },
+    {
+      "id": "5000-b2-mercado-006",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Puis-je goûter un morceau de ce fromage avant de l'acheter ?"
+    },
+    {
+      "id": "5000-b2-mercado-007",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Si tu achètes trois kilos, je te fais un meilleur prix."
+    },
+    {
+      "id": "5000-b2-mercado-008",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Ces pêches sont trop mûres."
+    },
+    {
+      "id": "5000-b2-mercado-009",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Je préfère acheter les légumes directement aux agriculteurs."
+    },
+    {
+      "id": "5000-b2-mercado-010",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Même si c'est plus cher, je préfère qu'on me vende les fruits sans emballage."
+    },
+    {
+      "id": "5000-b2-mercado-011",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Ne me donne pas les pommes abîmées, s'il te plaît."
+    },
+    {
+      "id": "5000-b2-mercado-012",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Chaque samedi, nous allons au marché faire les courses de la semaine."
+    },
+    {
+      "id": "5000-b2-mercado-013",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Le vendeur m'a assuré que les fraises étaient du jour."
+    },
+    {
+      "id": "5000-b2-mercado-014",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Si j'étais arrivé plus tôt, j'aurais trouvé de meilleurs avocats."
+    },
+    {
+      "id": "5000-b2-mercado-015",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Pourriez-vous tout me mettre dans un sac en tissu ?"
+    },
+    {
+      "id": "5000-b2-mercado-016",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Cette boucherie est au marché depuis trois générations."
+    },
+    {
+      "id": "5000-b2-mercado-017",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Même si les produits bio coûtent plus cher, je trouve que ça vaut la peine de les payer."
+    },
+    {
+      "id": "5000-b2-mercado-018",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Que me recommandez-vous pour un ragoût d'hiver ?"
+    },
+    {
+      "id": "5000-b2-mercado-019",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Avant la fermeture, ils baissent les prix des fruits."
+    },
+    {
+      "id": "5000-b2-mercado-020",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Ces olives sont maison, c'est ma voisine qui les prépare."
+    },
+    {
+      "id": "5000-c1-gastronomia-001",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Le cuisinier fait réduire la sauce à feu doux depuis des heures pour en concentrer la saveur."
+    },
+    {
+      "id": "5000-c1-gastronomia-002",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Ce qui distingue ce fromage, c'est son affinage dans des grottes naturelles."
+    },
+    {
+      "id": "5000-c1-gastronomia-003",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Pourriez-vous me dire si le menu dégustation comprend un accord mets et vins ?"
+    },
+    {
+      "id": "5000-c1-gastronomia-004",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Si j'avais su que le dessert était aussi généreux, je n'aurais pas commandé d'entrée."
+    },
+    {
+      "id": "5000-c1-gastronomia-005",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "La viande était cuite à point, juteuse à l'intérieur et croustillante à l'extérieur."
+    },
+    {
+      "id": "5000-c1-gastronomia-006",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Cette cuisine d'auteur réinterprète les plats traditionnels sans trahir leur essence."
+    },
+    {
+      "id": "5000-c1-gastronomia-007",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Je préfère les ingrédients de saison, même s'ils sont un peu plus chers."
+    },
+    {
+      "id": "5000-c1-gastronomia-008",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Le sommelier nous a conseillé un blanc très acide pour accompagner les fruits de mer."
+    },
+    {
+      "id": "5000-c1-gastronomia-009",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Cela vous dérangerait-il de servir les plats au fur et à mesure qu'ils sortent de la cuisine ?"
+    },
+    {
+      "id": "5000-c1-gastronomia-010",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Le levain demande du temps, mais le résultat en vaut la peine."
+    },
+    {
+      "id": "5000-c1-gastronomia-011",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Je trouve excessif de facturer autant pour une quantité de nourriture aussi ridicule."
+    },
+    {
+      "id": "5000-c1-gastronomia-012",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Le secret d'un bon riz, c'est de respecter les temps de cuisson et de repos."
+    },
+    {
+      "id": "5000-c1-gastronomia-013",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Bien que je ne sois pas un grand amateur de piquant, cette sauce a une pointe délicieuse."
+    },
+    {
+      "id": "5000-c1-gastronomia-014",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "J'espère qu'ils ouvriront bientôt un restaurant comme celui-ci dans mon quartier."
+    },
+    {
+      "id": "5000-c1-gastronomia-015",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Le chef a surpris tout le monde avec un dessert qui associait chocolat et olives."
+    },
+    {
+      "id": "5000-c1-gastronomia-016",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Ce que j'apprécie le plus dans un bon restaurant, c'est qu'on sache rester simple sans renoncer à la technique."
+    },
+    {
+      "id": "5000-c1-gastronomia-017",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Cette huile d'olive vierge extra a un goût fruité avec une légère amertume."
+    },
+    {
+      "id": "5000-c1-gastronomia-018",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Serait-il possible d'adapter le plat pour un cœliaque sans qu'il perde de sa saveur ?"
+    },
+    {
+      "id": "5000-c1-gastronomia-019",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Rien de tel qu'un long repas qui s'éternise entre amis pour refaire le monde."
+    },
+    {
+      "id": "5000-c1-gastronomia-020",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Cette recette s'est transmise de génération en génération dans ma famille."
+    },
+    {
+      "id": "5000-c1-nutricion-001",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Si tu veux perdre du poids, il ne suffit pas de compter les calories ; ce qui compte, c'est la qualité de ce que tu manges."
+    },
+    {
+      "id": "5000-c1-nutricion-002",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Mon médecin m'a conseillé de limiter ma consommation de sel à cause de ma tension."
+    },
+    {
+      "id": "5000-c1-nutricion-003",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Même si tu fais très attention à ton alimentation, si tu dors mal et que tu vis stressé, ton métabolisme finira par en pâtir."
+    },
+    {
+      "id": "5000-c1-nutricion-004",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Bien qu'ils se vantent d'être sains, beaucoup de céréales du petit-déjeuner contiennent énormément de sucre ajouté."
+    },
+    {
+      "id": "5000-c1-nutricion-005",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Je préfère les graisses insaturées, comme celles de l'huile d'olive et des fruits à coque."
+    },
+    {
+      "id": "5000-c1-nutricion-006",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Ce régime miracle ne me convainc pas ; je pense qu'il ne donne des résultats qu'à court terme."
+    },
+    {
+      "id": "5000-c1-nutricion-007",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Lis bien les étiquettes, car certains produits allégés en matières grasses contiennent beaucoup de sucre."
+    },
+    {
+      "id": "5000-c1-nutricion-008",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Si tu sautes le petit-déjeuner, il est probable que tu arrives en milieu de matinée avec une faim de loup."
+    },
+    {
+      "id": "5000-c1-nutricion-009",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Mon frère suit un régime riche en protéines parce qu'il s'entraîne tous les jours."
+    },
+    {
+      "id": "5000-c1-nutricion-010",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "On m'a diagnostiqué une intolérance au lactose, donc je dois vérifier les ingrédients."
+    },
+    {
+      "id": "5000-c1-nutricion-011",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Tu devrais peut-être réduire le gluten s'il te fait tant de mal."
+    },
+    {
+      "id": "5000-c1-nutricion-012",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "L'idéal serait de manger de tout, mais avec modération."
+    },
+    {
+      "id": "5000-c1-nutricion-013",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Tu crois que les compléments vitaminiques sont vraiment nécessaires si tu manges déjà bien ?"
+    },
+    {
+      "id": "5000-c1-nutricion-014",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Il est essentiel de répartir l'apport alimentaire tout au long de la journée."
+    },
+    {
+      "id": "5000-c1-nutricion-015",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Les produits ultra-transformés sont devenus si courants qu'il est difficile de les éviter."
+    },
+    {
+      "id": "5000-c1-nutricion-016",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "J'ai du mal à résister aux sucreries quand j'ai beaucoup de stress."
+    },
+    {
+      "id": "5000-c1-nutricion-017",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Une alimentation variée apporte presque tous les nutriments dont nous avons besoin sans recourir aux compléments."
+    },
+    {
+      "id": "5000-c1-nutricion-018",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Il convient de limiter les graisses saturées, surtout si ton cholestérol est élevé."
+    },
+    {
+      "id": "5000-c1-nutricion-019",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Selon le nutritionniste, il n'existe pas d'aliments bons ou mauvais, mais des régimes équilibrés ou déséquilibrés."
+    },
+    {
+      "id": "5000-c1-nutricion-020",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Dîner léger et tôt m'aide à mieux dormir."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-001",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "J'essaie d'acheter des produits de saison pour réduire l'impact environnemental."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-002",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Jeter de la nourriture me paraît un gaspillage inacceptable."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-003",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Si nous n'achetions que le nécessaire, nous gaspillerions beaucoup moins de nourriture."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-004",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Tu savais que l'élevage génère une grande part des émissions de gaz à effet de serre ?"
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-005",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Je préfère payer plus cher des aliments issus de producteurs locaux qui prennent soin de la terre."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-006",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Nous utilisons les restes pour préparer un autre repas le lendemain."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-007",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "La pêche intensive épuise les océans plus vite qu'ils ne se régénèrent."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-008",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Nous avons un potager sur le toit et nous n'achetons plus d'herbes aromatiques."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-009",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Je trouve excessif d'emballer chaque fruit dans du plastique."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-010",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Les légumineuses sont une source de protéines bon marché et bien plus durable que la viande."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-011",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Il faudrait que les supermarchés donnent les aliments qui sont sur le point d'être périmés."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-012",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Je fais du compost avec les épluchures de légumes et je le donne à mes plantes."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-013",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Le problème n'est pas le manque de nourriture, mais sa mauvaise répartition."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-014",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Et si nous essayions de monter un groupement d'achat avec des producteurs de la région ?"
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-015",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Je me suis plaint parce que le restaurant servait d'énormes portions et jetait ensuite ce qui restait."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-016",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Cultiver des avocats dans des zones où l'eau manque a un coût écologique énorme."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-017",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Chaque fois que je peux, je choisis des aliments qui ont fait moins de kilomètres."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-018",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Les insectes pourraient être une alternative protéique viable, même s'il est difficile de l'accepter."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-019",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Avant que nous commencions à congeler les restes, le frigo était toujours plein de nourriture oubliée."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-020",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Une alimentation plus végétale n'est pas un sacrifice, mais un investissement dans l'avenir de la planète."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-001",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "La viande était cuite à point, mais la sauce était beaucoup trop lourde."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-002",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Le menu dégustation m'a semblé une proposition très audacieuse et, en même temps, équilibrée."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-003",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Pour ce prix-là, je m'attendais à une présentation plus soignée et à des portions moins maigres."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-004",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Le riz était trop cuit et manquait de caractère, comme s'il avait été préparé à la hâte."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-005",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Le meilleur de la soirée, c'était le dessert : une texture soyeuse et un magnifique contraste de saveurs."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-006",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "La fusion des saveurs ne m'a pas convaincu ; elle ressemblait plus à un caprice du chef qu'à une idée solide."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-007",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Le service était attentionné sans être pesant, et c'est appréciable dans un établissement de ce niveau."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-008",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Le poulpe était tendre à l'intérieur et croustillant à l'extérieur ; tout simplement impeccable."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-009",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "La carte des vins est vaste, mais les suggestions d'accords n'étaient pas à la hauteur."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-010",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Si le produit est si bon, pourquoi le masquer avec autant de sauce ?"
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-011",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Je reviendrai sans aucun doute, ne serait-ce que pour goûter l'agneau dont tout le monde fait tant l'éloge."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-012",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "La cuisine traditionnelle se réinvente ici sans jamais trahir l'essence de chaque plat."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-013",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Cet endroit m'a paru surfait : beaucoup de bruit, beaucoup de façade et peu de substance dans l'assiette."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-014",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Les entrées étaient correctes, mais aucune ne m'a marqué."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-015",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Un bon bouillon exige de la patience, et ici on sent que personne n'était pressé."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-016",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "J'aurais apprécié qu'on me prévienne que le plat était aussi épicé."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-017",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Le rapport qualité-prix est excellent : nous avons mangé comme des rois sans nous ruiner."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-018",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Le poisson est arrivé tiède à table, ce qui est impardonnable dans un restaurant avec de telles prétentions."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-019",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "On sent la main d'un cuisinier qui respecte le produit et n'a pas besoin de l'enjoliver à l'excès."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-020",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "J'attendais beaucoup de la réputation du restaurant, mais la cuisson des légumes était si inégale qu'elle a gâché l'ensemble."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-001",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "La traçabilité des ingrédients est essentielle pour garantir la sécurité alimentaire."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-002",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Notre usine a réduit le gaspillage de matières premières de vingt pour cent."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-003",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Si le lot ne passe pas le contrôle qualité, il faudra le retirer du marché."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-004",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Quelle est la date de péremption indiquée sur l'emballage de ce yaourt ?"
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-005",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Les consommateurs exigent des étiquettes plus claires sur l'origine des produits."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-006",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Depuis des années, l'entreprise mise sur des emballages biodégradables pour réduire son empreinte écologique."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-007",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Ce fromage est fabriqué avec du lait cru et laissé à affiner pendant dix-huit mois."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-008",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Les additifs artificiels doivent obligatoirement figurer sur la liste des ingrédients."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-009",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Le secteur agroalimentaire fait face à une hausse sans précédent du coût de l'énergie."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-010",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "On nous a retiré la certification parce que nous ne respections pas les normes d'hygiène."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-011",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Nous espérons que le nouveau procédé de pasteurisation prolongera la durée de conservation du jus."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-012",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Les petits producteurs ne peuvent pas rivaliser avec les prix des grandes chaînes de distribution."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-013",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Un allergène non déclaré a été détecté, il faut donc arrêter la chaîne de production."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-014",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Pourriez-vous m'envoyer la fiche technique de l'huile d'olive vierge extra que vous distribuez ?"
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-015",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Bien que le produit soit artisanal, il satisfait à toutes les exigences sanitaires d'exportation."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-016",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "La récolte de cette année a été si mauvaise que nous devrons importer du blé."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-017",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Si seulement la réglementation sur l'étiquetage nutritionnel était plus stricte envers la publicité destinée aux enfants."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-018",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Avant de lancer la nouvelle gamme, nous avons fait une dégustation à l'aveugle avec trois cents consommateurs."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-019",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "La chaîne du froid ne doit être rompue à aucun moment du transport."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-020",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Les conserves de la maison ne contiennent pas de conservateurs, seulement du sel et de l'huile."
+    }
+  ]
+}

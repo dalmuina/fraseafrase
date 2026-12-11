@@ -1,0 +1,3506 @@
+{
+  "schemaVersion": 1,
+  "targetLocale": "ru-RU",
+  "phrases": [
+    {
+      "id": "5000-a1-comida-001",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Я люблю сыр.",
+      "romanization": "Ya lyublyu syr."
+    },
+    {
+      "id": "5000-a1-comida-002",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Хочешь немного риса?",
+      "romanization": "Khochesh' nemnogo risa?"
+    },
+    {
+      "id": "5000-a1-comida-003",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Я завтракаю тостами с джемом.",
+      "romanization": "Ya zavtrakayu tostami s dzhemom."
+    },
+    {
+      "id": "5000-a1-comida-004",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Яйцо сырое.",
+      "romanization": "Yaytso syroye."
+    },
+    {
+      "id": "5000-a1-comida-005",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Ты хочешь пить?",
+      "romanization": "Ty khochesh' pit'?"
+    },
+    {
+      "id": "5000-a1-comida-006",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Мы ужинаем в девять часов.",
+      "romanization": "My uzhinayem v devyat' chasov."
+    },
+    {
+      "id": "5000-a1-comida-007",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Я обожаю картошку фри.",
+      "romanization": "Ya obozhayu kartoshku fri."
+    },
+    {
+      "id": "5000-a1-comida-008",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Чай очень сладкий.",
+      "romanization": "Chay ochen' sladkiy."
+    },
+    {
+      "id": "5000-a1-comida-009",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Дашь мне яблоко?",
+      "romanization": "Dash' mne yabloko?"
+    },
+    {
+      "id": "5000-a1-comida-010",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Моя мама очень хорошо готовит.",
+      "romanization": "Moya mama ochen' khorosho gotovit."
+    },
+    {
+      "id": "5000-a1-comida-011",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Я не люблю лук.",
+      "romanization": "Ya ne lyublyu luk."
+    },
+    {
+      "id": "5000-a1-comida-012",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Сегодня мы едим макароны.",
+      "romanization": "Segodnya my yedim makarony."
+    },
+    {
+      "id": "5000-a1-comida-013",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Курица очень вкусная.",
+      "romanization": "Kuritsa ochen' vkusnaya."
+    },
+    {
+      "id": "5000-a1-comida-014",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Я хочу стакан молока.",
+      "romanization": "Ya khochu stakan moloka."
+    },
+    {
+      "id": "5000-a1-comida-015",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Где кухня?",
+      "romanization": "Gde kukhnya?"
+    },
+    {
+      "id": "5000-a1-comida-016",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Эти помидоры очень красные.",
+      "romanization": "Eti pomidory ochen' krasnyye."
+    },
+    {
+      "id": "5000-a1-comida-017",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Мой брат ест очень быстро.",
+      "romanization": "Moy brat yest ochen' bystro."
+    },
+    {
+      "id": "5000-a1-comida-018",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Хочешь шоколадное мороженое?",
+      "romanization": "Khochesh' shokoladnoye morozhenoye?"
+    },
+    {
+      "id": "5000-a1-comida-019",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Я предпочитаю цельнозерновой хлеб.",
+      "romanization": "Ya predpochitayu tsel'nozernovoy khleb."
+    },
+    {
+      "id": "5000-a1-comida-020",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Это печенье очень вкусное.",
+      "romanization": "Eto pechen'ye ochen' vkusnoye."
+    },
+    {
+      "id": "5000-a1-bebidas-001",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Я хочу воды, пожалуйста.",
+      "romanization": "Ya khochu vody, pozhaluysta."
+    },
+    {
+      "id": "5000-a1-bebidas-002",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Чай горячий.",
+      "romanization": "Chay goryachiy."
+    },
+    {
+      "id": "5000-a1-bebidas-003",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Я люблю яблочный сок.",
+      "romanization": "Ya lyublyu yablochnyy sok."
+    },
+    {
+      "id": "5000-a1-bebidas-004",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Ты хочешь молока?",
+      "romanization": "Ty khochesh' moloka?"
+    },
+    {
+      "id": "5000-a1-bebidas-005",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Вода холодная.",
+      "romanization": "Voda kholodnaya."
+    },
+    {
+      "id": "5000-a1-bebidas-006",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Я хочу пить.",
+      "romanization": "Ya khochu pit'."
+    },
+    {
+      "id": "5000-a1-bebidas-007",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Чай с лимоном, пожалуйста.",
+      "romanization": "Chay s limonom, pozhaluysta."
+    },
+    {
+      "id": "5000-a1-bebidas-008",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Я не пью алкоголь.",
+      "romanization": "Ya ne p'yu alkogol'."
+    },
+    {
+      "id": "5000-a1-bebidas-009",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "У вас есть газированная вода?",
+      "romanization": "U vas yest' gazirovannaya voda?"
+    },
+    {
+      "id": "5000-a1-bebidas-010",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Мой сын пьёт молоко по утрам.",
+      "romanization": "Moy syn p'yot moloko po utram."
+    },
+    {
+      "id": "5000-a1-bebidas-011",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Кофе с молоком, пожалуйста.",
+      "romanization": "Kofe s molokom, pozhaluysta."
+    },
+    {
+      "id": "5000-a1-bebidas-012",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Это пиво очень холодное.",
+      "romanization": "Eto pivo ochen' kholodnoye."
+    },
+    {
+      "id": "5000-a1-bebidas-013",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Хочешь стакан воды?",
+      "romanization": "Khochesh' stakan vody?"
+    },
+    {
+      "id": "5000-a1-bebidas-014",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Мы пьём чай каждый день после обеда.",
+      "romanization": "My p'yom chay kazhdyy den' posle obeda."
+    },
+    {
+      "id": "5000-a1-bebidas-015",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Апельсиновый сок натуральный.",
+      "romanization": "Apel'sinovyy sok natural'nyy."
+    },
+    {
+      "id": "5000-a1-bebidas-016",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Что ты хочешь пить?",
+      "romanization": "Chto ty khochesh' pit'?"
+    },
+    {
+      "id": "5000-a1-bebidas-017",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Я люблю кофе с большим количеством сахара.",
+      "romanization": "Ya lyublyu kofe s bol'shim kolichestvom sakhara."
+    },
+    {
+      "id": "5000-a1-bebidas-018",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Две воды и лимонад, пожалуйста.",
+      "romanization": "Dve vody i limonad, pozhaluysta."
+    },
+    {
+      "id": "5000-a1-bebidas-019",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Белое вино для меня.",
+      "romanization": "Beloye vino dlya menya."
+    },
+    {
+      "id": "5000-a1-bebidas-020",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Есть молоко без лактозы?",
+      "romanization": "Yest' moloko bez laktozy?"
+    },
+    {
+      "id": "5000-a1-restaurante-001",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "У вас есть столик на троих?",
+      "romanization": "U vas yest' stolik na troikh?"
+    },
+    {
+      "id": "5000-a1-restaurante-002",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Мне салат, пожалуйста.",
+      "romanization": "Mne salat, pozhaluysta."
+    },
+    {
+      "id": "5000-a1-restaurante-003",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "У меня есть бронь на сегодняшний вечер.",
+      "romanization": "U menya yest' bron' na segodnyashniy vecher."
+    },
+    {
+      "id": "5000-a1-restaurante-004",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Суп вкусный.",
+      "romanization": "Sup vkusnyy."
+    },
+    {
+      "id": "5000-a1-restaurante-005",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Нас четверо.",
+      "romanization": "Nas chetvero."
+    },
+    {
+      "id": "5000-a1-restaurante-006",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Я хочу рис с курицей.",
+      "romanization": "Ya khochu ris s kuritsey."
+    },
+    {
+      "id": "5000-a1-restaurante-007",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Скажите, пожалуйста, у вас есть молоко?",
+      "romanization": "Skazhite, pozhaluysta, u vas yest' moloko?"
+    },
+    {
+      "id": "5000-a1-restaurante-008",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Салат для меня.",
+      "romanization": "Salat dlya menya."
+    },
+    {
+      "id": "5000-a1-restaurante-009",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "У вас есть хлеб?",
+      "romanization": "U vas yest' khleb?"
+    },
+    {
+      "id": "5000-a1-restaurante-010",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "У меня нет ножа.",
+      "romanization": "U menya net nozha."
+    },
+    {
+      "id": "5000-a1-restaurante-011",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Есть детское меню?",
+      "romanization": "Yest' detskoye menyu?"
+    },
+    {
+      "id": "5000-a1-restaurante-012",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Пицца очень вкусная.",
+      "romanization": "Pitstsa ochen' vkusnaya."
+    },
+    {
+      "id": "5000-a1-restaurante-013",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Я хочу бутерброд с ветчиной.",
+      "romanization": "Ya khochu buterbrod s vetchinoy."
+    },
+    {
+      "id": "5000-a1-restaurante-014",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Я хочу столик, пожалуйста.",
+      "romanization": "Ya khochu stolik, pozhaluysta."
+    },
+    {
+      "id": "5000-a1-restaurante-015",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Это блюдо вегетарианское?",
+      "romanization": "Eto blyudo vegetarianskoye?"
+    },
+    {
+      "id": "5000-a1-restaurante-016",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Моё блюдо холодное.",
+      "romanization": "Moyo blyudo kholodnoye."
+    },
+    {
+      "id": "5000-a1-restaurante-017",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Омлет и салат.",
+      "romanization": "Omlet i salat."
+    },
+    {
+      "id": "5000-a1-restaurante-018",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Спасибо, всё отлично.",
+      "romanization": "Spasibo, vsyo otlichno."
+    },
+    {
+      "id": "5000-a1-restaurante-019",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "У вас есть шоколадное мороженое?",
+      "romanization": "U vas yest' shokoladnoye morozhenoye?"
+    },
+    {
+      "id": "5000-a1-restaurante-020",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Мне нужна ещё одна салфетка.",
+      "romanization": "Mne nuzhna yeshchyo odna salfetka."
+    },
+    {
+      "id": "5000-a1-bar-001",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Маленькое пиво, пожалуйста.",
+      "romanization": "Malen'koye pivo, pozhaluysta."
+    },
+    {
+      "id": "5000-a1-bar-002",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Бокал белого вина, пожалуйста.",
+      "romanization": "Bokal belogo vina, pozhaluysta."
+    },
+    {
+      "id": "5000-a1-bar-003",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Тост с помидором, пожалуйста.",
+      "romanization": "Tost s pomidorom, pozhaluysta."
+    },
+    {
+      "id": "5000-a1-bar-004",
+      "level": "A1",
+      "topic": "bar",
+      "target": "У вас есть бутерброды?",
+      "romanization": "U vas yest' buterbrody?"
+    },
+    {
+      "id": "5000-a1-bar-005",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Бутерброд с ветчиной, пожалуйста.",
+      "romanization": "Buterbrod s vetchinoy, pozhaluysta."
+    },
+    {
+      "id": "5000-a1-bar-006",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Кофе очень вкусный.",
+      "romanization": "Kofe ochen' vkusnyy."
+    },
+    {
+      "id": "5000-a1-bar-007",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Официант очень приятный.",
+      "romanization": "Ofitsiant ochen' priyatnyy."
+    },
+    {
+      "id": "5000-a1-bar-008",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Я угощаю.",
+      "romanization": "Ya ugoshchayu."
+    },
+    {
+      "id": "5000-a1-bar-009",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Мне нравится этот бар.",
+      "romanization": "Mne nravitsya etot bar."
+    },
+    {
+      "id": "5000-a1-bar-010",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Вот ваш заказ.",
+      "romanization": "Vot vash zakaz."
+    },
+    {
+      "id": "5000-a1-bar-011",
+      "level": "A1",
+      "topic": "bar",
+      "target": "У вас есть картофель фри?",
+      "romanization": "U vas yest' kartofel' fri?"
+    },
+    {
+      "id": "5000-a1-bar-012",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Испанский омлет, пожалуйста.",
+      "romanization": "Ispanskiy omlet, pozhaluysta."
+    },
+    {
+      "id": "5000-a1-bar-013",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Сегодня ты угощаешь.",
+      "romanization": "Segodnya ty ugoshchayesh'."
+    },
+    {
+      "id": "5000-a1-bar-014",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Сок холодный.",
+      "romanization": "Sok kholodnyy."
+    },
+    {
+      "id": "5000-a1-bar-015",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Стакан воды, пожалуйста.",
+      "romanization": "Stakan vody, pozhaluysta."
+    },
+    {
+      "id": "5000-a1-bar-016",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Официант приносит меню.",
+      "romanization": "Ofitsiant prinosit menyu."
+    },
+    {
+      "id": "5000-a1-bar-017",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Этот стул свободен?",
+      "romanization": "Etot stul svoboden?"
+    },
+    {
+      "id": "5000-a1-bar-018",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Тапас с сыром, пожалуйста.",
+      "romanization": "Tapas s syrom, pozhaluysta."
+    },
+    {
+      "id": "5000-a1-bar-019",
+      "level": "A1",
+      "topic": "bar",
+      "target": "В баре много людей.",
+      "romanization": "V bare mnogo lyudey."
+    },
+    {
+      "id": "5000-a1-bar-020",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Мы берём две газировки.",
+      "romanization": "My beryom dve gazirovki."
+    },
+    {
+      "id": "5000-a1-supermercado-001",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Где молоко?",
+      "romanization": "Gde moloko?"
+    },
+    {
+      "id": "5000-a1-supermercado-002",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Мне нужна тележка.",
+      "romanization": "Mne nuzhna telezhka."
+    },
+    {
+      "id": "5000-a1-supermercado-003",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Я хочу шесть яиц.",
+      "romanization": "Ya khochu shest' yaits."
+    },
+    {
+      "id": "5000-a1-supermercado-004",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "У вас есть рис?",
+      "romanization": "U vas yest' ris?"
+    },
+    {
+      "id": "5000-a1-supermercado-005",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Яблоки дешёвые.",
+      "romanization": "Yabloki deshyovyye."
+    },
+    {
+      "id": "5000-a1-supermercado-006",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Где помидоры?",
+      "romanization": "Gde pomidory?"
+    },
+    {
+      "id": "5000-a1-supermercado-007",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Мне нужен пакет, пожалуйста.",
+      "romanization": "Mne nuzhen paket, pozhaluysta."
+    },
+    {
+      "id": "5000-a1-supermercado-008",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Сыр в холодильнике.",
+      "romanization": "Syr v kholodil'nike."
+    },
+    {
+      "id": "5000-a1-supermercado-009",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Сколько стоит курица?",
+      "romanization": "Skol'ko stoit kuritsa?"
+    },
+    {
+      "id": "5000-a1-supermercado-010",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Я покупаю воду и хлеб.",
+      "romanization": "Ya pokupayu vodu i khleb."
+    },
+    {
+      "id": "5000-a1-supermercado-011",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Где касса?",
+      "romanization": "Gde kassa?"
+    },
+    {
+      "id": "5000-a1-supermercado-012",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Я хочу килограмм картошки.",
+      "romanization": "Ya khochu kilogramm kartoshki."
+    },
+    {
+      "id": "5000-a1-supermercado-013",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Эти фрукты очень дорогие.",
+      "romanization": "Eti frukty ochen' dorogiye."
+    },
+    {
+      "id": "5000-a1-supermercado-014",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "У вас есть йогурты?",
+      "romanization": "U vas yest' yogurty?"
+    },
+    {
+      "id": "5000-a1-supermercado-015",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "У меня нет мелочи.",
+      "romanization": "U menya net melochi."
+    },
+    {
+      "id": "5000-a1-supermercado-016",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Мне нужна туалетная бумага.",
+      "romanization": "Mne nuzhna tualetnaya bumaga."
+    },
+    {
+      "id": "5000-a1-supermercado-017",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Рис в третьем ряду.",
+      "romanization": "Ris v tret'yem ryadu."
+    },
+    {
+      "id": "5000-a1-supermercado-018",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Это бесплатно?",
+      "romanization": "Eto besplatno?"
+    },
+    {
+      "id": "5000-a1-supermercado-019",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Мне нравится эта ветчина.",
+      "romanization": "Mne nravitsya eta vetchina."
+    },
+    {
+      "id": "5000-a1-supermercado-020",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Я ищу оливковое масло.",
+      "romanization": "Ya ishchu olivkovoye maslo."
+    },
+    {
+      "id": "5000-a2-restaurante-001",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "У вас есть комплексное меню?",
+      "romanization": "U vas yest' kompleksnoye menyu?"
+    },
+    {
+      "id": "5000-a2-restaurante-002",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Я вегетарианец.",
+      "romanization": "Ya vegetarianets."
+    },
+    {
+      "id": "5000-a2-restaurante-003",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Скажите, пожалуйста, где туалет?",
+      "romanization": "Skazhite, pozhaluysta, gde tualet?"
+    },
+    {
+      "id": "5000-a2-restaurante-004",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Мой стейк недожарен.",
+      "romanization": "Moy steyk nedozharen."
+    },
+    {
+      "id": "5000-a2-restaurante-005",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Я закажу салат.",
+      "romanization": "Ya zakazhu salat."
+    },
+    {
+      "id": "5000-a2-restaurante-006",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Что входит в это блюдо?",
+      "romanization": "Chto vkhodit v eto blyudo?"
+    },
+    {
+      "id": "5000-a2-restaurante-007",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Мой стакан грязный.",
+      "romanization": "Moy stakan gryaznyy."
+    },
+    {
+      "id": "5000-a2-restaurante-008",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Не принесёте нам ещё воды, пожалуйста?",
+      "romanization": "Ne prinesyote nam yeshchyo vody, pozhaluysta?"
+    },
+    {
+      "id": "5000-a2-restaurante-009",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Мы забронировали столик на фамилию Перес.",
+      "romanization": "My zabronirovali stolik na familiyu Peres."
+    },
+    {
+      "id": "5000-a2-restaurante-010",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Мясо очень жёсткое.",
+      "romanization": "Myaso ochen' zhyostkoye."
+    },
+    {
+      "id": "5000-a2-restaurante-011",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "На десерт я хочу мороженое.",
+      "romanization": "Na desert ya khochu morozhenoye."
+    },
+    {
+      "id": "5000-a2-restaurante-012",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Сколько будет готовиться еда?",
+      "romanization": "Skol'ko budet gotovit'sya yeda?"
+    },
+    {
+      "id": "5000-a2-restaurante-013",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Это не мой заказ.",
+      "romanization": "Eto ne moy zakaz."
+    },
+    {
+      "id": "5000-a2-restaurante-014",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Завтра мы ужинаем в итальянском ресторане.",
+      "romanization": "Zavtra my uzhinayem v ital'yanskom restorane."
+    },
+    {
+      "id": "5000-a2-restaurante-015",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "В этом есть орехи?",
+      "romanization": "V etom yest' orekhi?"
+    },
+    {
+      "id": "5000-a2-restaurante-016",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Нам два комплексных обеда, пожалуйста.",
+      "romanization": "Nam dva kompleksnykh obeda, pozhaluysta."
+    },
+    {
+      "id": "5000-a2-restaurante-017",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Обслуживание было очень быстрым.",
+      "romanization": "Obsluzhivaniye bylo ochen' bystrym."
+    },
+    {
+      "id": "5000-a2-restaurante-018",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Принесёте мне чистую вилку?",
+      "romanization": "Prinesyote mne chistuyu vilku?"
+    },
+    {
+      "id": "5000-a2-restaurante-019",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Этот ресторан недорогой и находится рядом.",
+      "romanization": "Etot restoran nedorogoy i nakhoditsya ryadom."
+    },
+    {
+      "id": "5000-a2-restaurante-020",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Я предпочитаю курицу с картошкой.",
+      "romanization": "Ya predpochitayu kuritsu s kartoshkoy."
+    },
+    {
+      "id": "5000-a2-bar-001",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Принесёшь мне счёт, пожалуйста?",
+      "romanization": "Prinesyosh' mne schyot, pozhaluysta?"
+    },
+    {
+      "id": "5000-a2-bar-002",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Сегодня вечером я хочу бокал вина.",
+      "romanization": "Segodnya vecherom ya khochu bokal vina."
+    },
+    {
+      "id": "5000-a2-bar-003",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Какие тапас у вас есть?",
+      "romanization": "Kakiye tapas u vas yest'?"
+    },
+    {
+      "id": "5000-a2-bar-004",
+      "level": "A2",
+      "topic": "bar",
+      "target": "За эту выпивку плачу я.",
+      "romanization": "Za etu vypivku plachu ya."
+    },
+    {
+      "id": "5000-a2-bar-005",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Порцию кальмаров на всех.",
+      "romanization": "Portsiyu kal'marov na vsekh."
+    },
+    {
+      "id": "5000-a2-bar-006",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Мой чай слишком горячий.",
+      "romanization": "Moy chay slishkom goryachiy."
+    },
+    {
+      "id": "5000-a2-bar-007",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Сегодня я не пью алкоголь.",
+      "romanization": "Segodnya ya ne p'yu alkogol'."
+    },
+    {
+      "id": "5000-a2-bar-008",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Сегодня вечером в баре очень многолюдно.",
+      "romanization": "Segodnya vecherom v bare ochen' mnogolyudno."
+    },
+    {
+      "id": "5000-a2-bar-009",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Закажем картошку бравас на всех?",
+      "romanization": "Zakazhem kartoshku bravas na vsekh?"
+    },
+    {
+      "id": "5000-a2-bar-010",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Этот кофе очень слабый.",
+      "romanization": "Etot kofe ochen' slabyy."
+    },
+    {
+      "id": "5000-a2-bar-011",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Я предпочитаю сидеть у стойки.",
+      "romanization": "Ya predpochitayu sidet' u stoyki."
+    },
+    {
+      "id": "5000-a2-bar-012",
+      "level": "A2",
+      "topic": "bar",
+      "target": "У тебя есть зажигалка?",
+      "romanization": "U tebya yest' zazhigalka?"
+    },
+    {
+      "id": "5000-a2-bar-013",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Увидимся в баре в девять.",
+      "romanization": "Uvidimsya v bare v devyat'."
+    },
+    {
+      "id": "5000-a2-bar-014",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Я иду к стойке заказать напитки.",
+      "romanization": "Ya idu k stoyke zakazat' napitki."
+    },
+    {
+      "id": "5000-a2-bar-015",
+      "level": "A2",
+      "topic": "bar",
+      "target": "У вас по пятницам бывает живая музыка?",
+      "romanization": "U vas po pyatnitsam byvayet zhivaya muzyka?"
+    },
+    {
+      "id": "5000-a2-bar-016",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Можешь налить мне ещё пива, пожалуйста?",
+      "romanization": "Mozhesh' nalit' mne yeshchyo piva, pozhaluysta?"
+    },
+    {
+      "id": "5000-a2-bar-017",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Извините, вы можете протереть стол?",
+      "romanization": "Izvinite, vy mozhete proteret' stol?"
+    },
+    {
+      "id": "5000-a2-bar-018",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Здесь очень шумно.",
+      "romanization": "Zdes' ochen' shumno."
+    },
+    {
+      "id": "5000-a2-bar-019",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Я закажу кофе с молоком.",
+      "romanization": "Ya zakazhu kofe s molokom."
+    },
+    {
+      "id": "5000-a2-bar-020",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Завтра я хочу позавтракать в этом баре.",
+      "romanization": "Zavtra ya khochu pozavtrakat' v etom bare."
+    },
+    {
+      "id": "5000-a2-mercado-001",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Сколько стоит килограмм помидоров?",
+      "romanization": "Skol'ko stoit kilogramm pomidorov?"
+    },
+    {
+      "id": "5000-a2-mercado-002",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Дайте мне, пожалуйста, полкило винограда.",
+      "romanization": "Dayte mne, pozhaluysta, polkilo vinograda."
+    },
+    {
+      "id": "5000-a2-mercado-003",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Яблоки на этом прилавке очень хорошие.",
+      "romanization": "Yabloki na etom prilavke ochen' khoroshiye."
+    },
+    {
+      "id": "5000-a2-mercado-004",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Можно попробовать сыр?",
+      "romanization": "Mozhno poprobovat' syr?"
+    },
+    {
+      "id": "5000-a2-mercado-005",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Я хожу на рынок каждую субботу утром.",
+      "romanization": "Ya khozhu na rynok kazhduyu subbotu utrom."
+    },
+    {
+      "id": "5000-a2-mercado-006",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Эта клубника выглядит очень сладкой.",
+      "romanization": "Eta klubnika vyglyadit ochen' sladkoy."
+    },
+    {
+      "id": "5000-a2-mercado-007",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Мне нужен десяток яиц.",
+      "romanization": "Mne nuzhen desyatok yaits."
+    },
+    {
+      "id": "5000-a2-mercado-008",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "У вас сегодня есть свежая рыба?",
+      "romanization": "U vas segodnya yest' svezhaya ryba?"
+    },
+    {
+      "id": "5000-a2-mercado-009",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Апельсины со скидкой, всего один евро за килограмм.",
+      "romanization": "Apel'siny so skidkoy, vsego odin yevro za kilogramm."
+    },
+    {
+      "id": "5000-a2-mercado-010",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Я предпочитаю покупать овощи на рынке.",
+      "romanization": "Ya predpochitayu pokupat' ovoshchi na rynke."
+    },
+    {
+      "id": "5000-a2-mercado-011",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Дадите мне пакет, пожалуйста?",
+      "romanization": "Dadite mne paket, pozhaluysta?"
+    },
+    {
+      "id": "5000-a2-mercado-012",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Эти бананы ещё зелёные.",
+      "romanization": "Eti banany yeshchyo zelyonyye."
+    },
+    {
+      "id": "5000-a2-mercado-013",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Завтра я куплю мясо и картошку.",
+      "romanization": "Zavtra ya kuplyu myaso i kartoshku."
+    },
+    {
+      "id": "5000-a2-mercado-014",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Сколько всего с меня?",
+      "romanization": "Skol'ko vsego s menya?"
+    },
+    {
+      "id": "5000-a2-mercado-015",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "У меня нет мелочи, только купюра в двадцать.",
+      "romanization": "U menya net melochi, tol'ko kupyura v dvadtsat'."
+    },
+    {
+      "id": "5000-a2-mercado-016",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Этот салат не очень свежий.",
+      "romanization": "Etot salat ne ochen' svezhiy."
+    },
+    {
+      "id": "5000-a2-mercado-017",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Вы продаёте оливки?",
+      "romanization": "Vy prodayote olivki?"
+    },
+    {
+      "id": "5000-a2-mercado-018",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Мы купим цветы для бабушки.",
+      "romanization": "My kupim tsvety dlya babushki."
+    },
+    {
+      "id": "5000-a2-mercado-019",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Курица на этом прилавке очень дешёвая.",
+      "romanization": "Kuritsa na etom prilavke ochen' deshyovaya."
+    },
+    {
+      "id": "5000-a2-mercado-020",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Я хочу ещё немного ветчины, спасибо.",
+      "romanization": "Ya khochu yeshchyo nemnogo vetchiny, spasibo."
+    },
+    {
+      "id": "5000-a2-cocina-001",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Я сейчас порежу лук.",
+      "romanization": "Ya seychas porezhu luk."
+    },
+    {
+      "id": "5000-a2-cocina-002",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Где консервный нож?",
+      "romanization": "Gde konservnyy nozh?"
+    },
+    {
+      "id": "5000-a2-cocina-003",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Сегодня готовлю я.",
+      "romanization": "Segodnya gotovlyu ya."
+    },
+    {
+      "id": "5000-a2-cocina-004",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Духовка уже горячая.",
+      "romanization": "Dukhovka uzhe goryachaya."
+    },
+    {
+      "id": "5000-a2-cocina-005",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Сколько яиц нам нужно для омлета?",
+      "romanization": "Skol'ko yaits nam nuzhno dlya omleta?"
+    },
+    {
+      "id": "5000-a2-cocina-006",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Смешай муку с молоком.",
+      "romanization": "Smeshay muku s molokom."
+    },
+    {
+      "id": "5000-a2-cocina-007",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Мне нужны два помидора для салата.",
+      "romanization": "Mne nuzhny dva pomidora dlya salata."
+    },
+    {
+      "id": "5000-a2-cocina-008",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Рис варится двадцать минут.",
+      "romanization": "Ris varitsya dvadtsat' minut."
+    },
+    {
+      "id": "5000-a2-cocina-009",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Мясо подгорает!",
+      "romanization": "Myaso podgorayet!"
+    },
+    {
+      "id": "5000-a2-cocina-010",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Хочешь помочь мне приготовить ужин?",
+      "romanization": "Khochesh' pomoch' mne prigotovit' uzhin?"
+    },
+    {
+      "id": "5000-a2-cocina-011",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Хорошо вымой овощи перед приготовлением.",
+      "romanization": "Khorosho vymoy ovoshchi pered prigotovleniyem."
+    },
+    {
+      "id": "5000-a2-cocina-012",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "У меня нет ножа для хлеба.",
+      "romanization": "U menya net nozha dlya khleba."
+    },
+    {
+      "id": "5000-a2-cocina-013",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Добавь немного масла в кастрюлю.",
+      "romanization": "Dobav' nemnogo masla v kastryulyu."
+    },
+    {
+      "id": "5000-a2-cocina-014",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Вчера у меня получился яблочный пирог.",
+      "romanization": "Vchera u menya poluchilsya yablochnyy pirog."
+    },
+    {
+      "id": "5000-a2-cocina-015",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Рецепт очень простой.",
+      "romanization": "Retsept ochen' prostoy."
+    },
+    {
+      "id": "5000-a2-cocina-016",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Поставь тарелки на стол, пожалуйста.",
+      "romanization": "Postav' tarelki na stol, pozhaluysta."
+    },
+    {
+      "id": "5000-a2-cocina-017",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Вода уже кипит.",
+      "romanization": "Voda uzhe kipit."
+    },
+    {
+      "id": "5000-a2-cocina-018",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Мне нравится готовить по воскресеньям.",
+      "romanization": "Mne nravitsya gotovit' po voskresen'yam."
+    },
+    {
+      "id": "5000-a2-cocina-019",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Можешь попробовать соус?",
+      "romanization": "Mozhesh' poprobovat' sous?"
+    },
+    {
+      "id": "5000-a2-cocina-020",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Нарежь помидор маленькими кусочками.",
+      "romanization": "Narezh' pomidor malen'kimi kusochkami."
+    },
+    {
+      "id": "5000-a2-alergias-001",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "У меня аллергия на орехи.",
+      "romanization": "U menya allergiya na orekhi."
+    },
+    {
+      "id": "5000-a2-alergias-002",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "В этом блюде есть яйцо?",
+      "romanization": "V etom blyude yest' yaytso?"
+    },
+    {
+      "id": "5000-a2-alergias-003",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Мой сын не может пить молоко.",
+      "romanization": "Moy syn ne mozhet pit' moloko."
+    },
+    {
+      "id": "5000-a2-alergias-004",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "У вас есть хлеб без глютена?",
+      "romanization": "U vas yest' khleb bez glyutena?"
+    },
+    {
+      "id": "5000-a2-alergias-005",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "У моей сестры аллергия на рыбу.",
+      "romanization": "U moyey sestry allergiya na rybu."
+    },
+    {
+      "id": "5000-a2-alergias-006",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Пожалуйста, без арахиса в моём блюде.",
+      "romanization": "Pozhaluysta, bez arakhisa v moyom blyude."
+    },
+    {
+      "id": "5000-a2-alergias-007",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "У меня першит в горле после клубники.",
+      "romanization": "U menya pershit v gorle posle klubniki."
+    },
+    {
+      "id": "5000-a2-alergias-008",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Вы можете прочитать состав, пожалуйста?",
+      "romanization": "Vy mozhete prochitat' sostav, pozhaluysta?"
+    },
+    {
+      "id": "5000-a2-alergias-009",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Я не могу есть ничего с соей.",
+      "romanization": "Ya ne mogu yest' nichego s soyey."
+    },
+    {
+      "id": "5000-a2-alergias-010",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "У моего друга аллергия на молоко.",
+      "romanization": "U moyego druga allergiya na moloko."
+    },
+    {
+      "id": "5000-a2-alergias-011",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Вчера после ужина у меня появилась сыпь.",
+      "romanization": "Vchera posle uzhina u menya poyavilas' syp'."
+    },
+    {
+      "id": "5000-a2-alergias-012",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Есть ли десерт без орехов?",
+      "romanization": "Yest' li desert bez orekhov?"
+    },
+    {
+      "id": "5000-a2-alergias-013",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Я всегда ношу с собой лекарство от аллергии.",
+      "romanization": "Ya vsegda noshu s soboy lekarstvo ot allergii."
+    },
+    {
+      "id": "5000-a2-alergias-014",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Мне нужен врач, это аллергическая реакция.",
+      "romanization": "Mne nuzhen vrach, eto allergicheskaya reaktsiya."
+    },
+    {
+      "id": "5000-a2-alergias-015",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Мой отец не переносит лактозу.",
+      "romanization": "Moy otets ne perenosit laktozu."
+    },
+    {
+      "id": "5000-a2-alergias-016",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "В этом соусе есть горчица?",
+      "romanization": "V etom souse yest' gorchitsa?"
+    },
+    {
+      "id": "5000-a2-alergias-017",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Лучше я не буду пробовать морепродукты, на всякий случай.",
+      "romanization": "Luchshe ya ne budu probovat' moreprodukty, na vsyakiy sluchay."
+    },
+    {
+      "id": "5000-a2-alergias-018",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Моя аллергия обостряется весной.",
+      "romanization": "Moya allergiya obostryayetsya vesnoy."
+    },
+    {
+      "id": "5000-a2-alergias-019",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Не трогай это, там арахис.",
+      "romanization": "Ne trogay eto, tam arakhis."
+    },
+    {
+      "id": "5000-a2-alergias-020",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "В этом пироге могут быть следы яйца.",
+      "romanization": "V etom piroge mogut byt' sledy yaytsa."
+    },
+    {
+      "id": "5000-b1-cocina-001",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Нарежь лук, прежде чем класть его на сковороду.",
+      "romanization": "Narezh' luk, prezhde chem klast' yego na skovorodu."
+    },
+    {
+      "id": "5000-b1-cocina-002",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Если оставить тесто на час отдохнуть, оно получится намного пышнее.",
+      "romanization": "Yesli ostavit' testo na chas otdokhnut', ono poluchitsya namnogo pyshneye."
+    },
+    {
+      "id": "5000-b1-cocina-003",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "У меня опять подгорел рис.",
+      "romanization": "U menya opyat' podgorel ris."
+    },
+    {
+      "id": "5000-b1-cocina-004",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Если суп пресный, добавь в него немного соли.",
+      "romanization": "Yesli sup presnyy, dobav' v nego nemnogo soli."
+    },
+    {
+      "id": "5000-b1-cocina-005",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Моя бабушка готовит очень вкусную картофельную тортилью.",
+      "romanization": "Moya babushka gotovit ochen' vkusnuyu kartofel'nuyu tortil'yu."
+    },
+    {
+      "id": "5000-b1-cocina-006",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Если у тебя нет яиц, можно использовать банан.",
+      "romanization": "Yesli u tebya net yaits, mozhno ispol'zovat' banan."
+    },
+    {
+      "id": "5000-b1-cocina-007",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Мне нужна кастрюля побольше для этого рецепта.",
+      "romanization": "Mne nuzhna kastryulya pobol'she dlya etogo retsepta."
+    },
+    {
+      "id": "5000-b1-cocina-008",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Я предпочитаю запекать курицу, а не жарить её.",
+      "romanization": "Ya predpochitayu zapekat' kuritsu, a ne zharit' yeyo."
+    },
+    {
+      "id": "5000-b1-cocina-009",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Присмотришь за молоком, пока я схожу в туалет?",
+      "romanization": "Prismotrish' za molokom, poka ya skhozhu v tualet?"
+    },
+    {
+      "id": "5000-b1-cocina-010",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Этот рецепт такой простой, что его может приготовить любой.",
+      "romanization": "Etot retsept takoy prostoy, chto yego mozhet prigotovit' lyuboy."
+    },
+    {
+      "id": "5000-b1-cocina-011",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Вчера у меня был первый опыт выпечки хлеба дома.",
+      "romanization": "Vchera u menya byl pervyy opyt vypechki khleba doma."
+    },
+    {
+      "id": "5000-b1-cocina-012",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Добавь немного масла, если тесто сухое.",
+      "romanization": "Dobav' nemnogo masla, yesli testo sukhoye."
+    },
+    {
+      "id": "5000-b1-cocina-013",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Духовка очень долго нагревается.",
+      "romanization": "Dukhovka ochen' dolgo nagrevayetsya."
+    },
+    {
+      "id": "5000-b1-cocina-014",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Хочешь, я помогу тебе почистить картошку?",
+      "romanization": "Khochesh', ya pomogu tebe pochistit' kartoshku?"
+    },
+    {
+      "id": "5000-b1-cocina-015",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Мясо у меня было оставлено в холодильнике, чтобы оно разморозилось.",
+      "romanization": "Myaso u menya bylo ostavleno v kholodil'nike, chtoby ono razmorozilos'."
+    },
+    {
+      "id": "5000-b1-cocina-016",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Хорошо перемешай все ингредиенты перед выпечкой.",
+      "romanization": "Khorosho peremeshay vse ingrediyenty pered vypechkoy."
+    },
+    {
+      "id": "5000-b1-cocina-017",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Этот нож совсем не режет, его надо наточить.",
+      "romanization": "Etot nozh sovsem ne rezhet, yego nado natochit'."
+    },
+    {
+      "id": "5000-b1-cocina-018",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Когда соус закипит, убавь огонь.",
+      "romanization": "Kogda sous zakipit, ubav' ogon'."
+    },
+    {
+      "id": "5000-b1-cocina-019",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Мне хотелось бы научиться готовить блюда других стран.",
+      "romanization": "Mne khotelos' by nauchit'sya gotovit' blyuda drugikh stran."
+    },
+    {
+      "id": "5000-b1-cocina-020",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "На кухне так вкусно пахнет, что ты готовишь?",
+      "romanization": "Na kukhne tak vkusno pakhnet, chto ty gotovish'?"
+    },
+    {
+      "id": "5000-b1-recetas-001",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Сначала нужно очень мелко нарезать лук.",
+      "romanization": "Snachala nuzhno ochen' melko narezat' luk."
+    },
+    {
+      "id": "5000-b1-recetas-002",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Сколько времени нужно варить макароны?",
+      "romanization": "Skol'ko vremeni nuzhno varit' makarony?"
+    },
+    {
+      "id": "5000-b1-recetas-003",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Моя бабушка научила меня готовить этот омлет.",
+      "romanization": "Moya babushka nauchila menya gotovit' etot omlet."
+    },
+    {
+      "id": "5000-b1-recetas-004",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Если у тебя нет сливочного масла, можешь использовать растительное.",
+      "romanization": "Yesli u tebya net slivochnogo masla, mozhesh' ispol'zovat' rastitel'noye."
+    },
+    {
+      "id": "5000-b1-recetas-005",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Добавь немного соли и хорошо всё перемешай.",
+      "romanization": "Dobav' nemnogo soli i khorosho vsyo peremeshay."
+    },
+    {
+      "id": "5000-b1-recetas-006",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Можешь дать мне рецепт этого пирога?",
+      "romanization": "Mozhesh' dat' mne retsept etogo piroga?"
+    },
+    {
+      "id": "5000-b1-recetas-007",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Разогрей духовку до двухсот градусов.",
+      "romanization": "Razogrey dukhovku do dvukhsot gradusov."
+    },
+    {
+      "id": "5000-b1-recetas-008",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Этот рецепт очень простой, и в нём нет яиц.",
+      "romanization": "Etot retsept ochen' prostoy, i v nyom net yaits."
+    },
+    {
+      "id": "5000-b1-recetas-009",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Мне не хватает двух ингредиентов для соуса.",
+      "romanization": "Mne ne khvatayet dvukh ingrediyentov dlya sousa."
+    },
+    {
+      "id": "5000-b1-recetas-010",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Дай тесту отдохнуть час.",
+      "romanization": "Day testu otdokhnut' chas."
+    },
+    {
+      "id": "5000-b1-recetas-011",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Нечаянно в рагу попало слишком много перца.",
+      "romanization": "Nechayanno v ragu popalo slishkom mnogo pertsa."
+    },
+    {
+      "id": "5000-b1-recetas-012",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Нарежь картошку маленькими кусочками и пожарь её.",
+      "romanization": "Narezh' kartoshku malen'kimi kusochkami i pozhar' yeyo."
+    },
+    {
+      "id": "5000-b1-recetas-013",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Этот соус можно спокойно замораживать?",
+      "romanization": "Etot sous mozhno spokoyno zamorazhivat'?"
+    },
+    {
+      "id": "5000-b1-recetas-014",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "В рецепте сказано, что нужно взбить белки.",
+      "romanization": "V retsepte skazano, chto nuzhno vzbit' belki."
+    },
+    {
+      "id": "5000-b1-recetas-015",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Я предпочитаю готовить на медленном огне, чтобы не подгорело.",
+      "romanization": "Ya predpochitayu gotovit' na medlennom ogne, chtoby ne podgorelo."
+    },
+    {
+      "id": "5000-b1-recetas-016",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Сегодня вечером я попробую новый рецепт.",
+      "romanization": "Segodnya vecherom ya poprobuyu novyy retsept."
+    },
+    {
+      "id": "5000-b1-recetas-017",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Когда вода закипит, добавь рис.",
+      "romanization": "Kogda voda zakipit, dobav' ris."
+    },
+    {
+      "id": "5000-b1-recetas-018",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Ты мог бы заменить сливки йогуртом?",
+      "romanization": "Ty mog by zamenit' slivki yogurtom?"
+    },
+    {
+      "id": "5000-b1-recetas-019",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "В прошлый раз пирог получился слишком сухим.",
+      "romanization": "V proshlyy raz pirog poluchilsya slishkom sukhim."
+    },
+    {
+      "id": "5000-b1-recetas-020",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Мы накрываем на стол, пока ужин доходит до готовности.",
+      "romanization": "My nakryvayem na stol, poka uzhin dokhodit do gotovnosti."
+    },
+    {
+      "id": "5000-b1-restaurante-001",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "У вас есть блюда без глютена?",
+      "romanization": "U vas yest' blyuda bez glyutena?"
+    },
+    {
+      "id": "5000-b1-restaurante-002",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Я предпочитаю мясо с кровью, пожалуйста.",
+      "romanization": "Ya predpochitayu myaso s krov'yu, pozhaluysta."
+    },
+    {
+      "id": "5000-b1-restaurante-003",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Если ты не против, я предпочитаю, чтобы мы заказали общие блюда.",
+      "romanization": "Yesli ty ne protiv, ya predpochitayu, chtoby my zakazali obshchiye blyuda."
+    },
+    {
+      "id": "5000-b1-restaurante-004",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Это не мой заказ, у меня в заказе был салат.",
+      "romanization": "Eto ne moy zakaz, u menya v zakaze byl salat."
+    },
+    {
+      "id": "5000-b1-restaurante-005",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Стейк был немного жёстким.",
+      "romanization": "Steyk byl nemnogo zhyostkim."
+    },
+    {
+      "id": "5000-b1-restaurante-006",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Не могли бы вы принести мне другую вилку, пожалуйста?",
+      "romanization": "Ne mogli by vy prinesti mne druguyu vilku, pozhaluysta?"
+    },
+    {
+      "id": "5000-b1-restaurante-007",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Я возьму комплексное меню.",
+      "romanization": "Ya voz'mu kompleksnoye menyu."
+    },
+    {
+      "id": "5000-b1-restaurante-008",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Мы вегетарианцы, что вы нам порекомендуете?",
+      "romanization": "My vegetariantsy, chto vy nam porekomenduyete?"
+    },
+    {
+      "id": "5000-b1-restaurante-009",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Вы можете принести мне счёт, когда сможете?",
+      "romanization": "Vy mozhete prinesti mne schyot, kogda smozhete?"
+    },
+    {
+      "id": "5000-b1-restaurante-010",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Мне кажется, в счёте ошибка.",
+      "romanization": "Mne kazhetsya, v schyote oshibka."
+    },
+    {
+      "id": "5000-b1-restaurante-011",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Мы оставили чаевые, потому что обслуживание было отличным.",
+      "romanization": "My ostavili chayevyye, potomu chto obsluzhivaniye bylo otlichnym."
+    },
+    {
+      "id": "5000-b1-restaurante-012",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Если бы мне было известно, что там всё занято, можно было бы заранее забронировать столик.",
+      "romanization": "Yesli by mne bylo izvestno, chto tam vsyo zanyato, mozhno bylo by zaraneye zabronirovat' stolik."
+    },
+    {
+      "id": "5000-b1-restaurante-013",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Мясо подаётся с гарниром?",
+      "romanization": "Myaso podayotsya s garnirom?"
+    },
+    {
+      "id": "5000-b1-restaurante-014",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Мы ждём уже какое-то время, а нам до сих пор не принесли напитки.",
+      "romanization": "My zhdyom uzhe kakoye-to vremya, a nam do sikh por ne prinesli napitki."
+    },
+    {
+      "id": "5000-b1-restaurante-015",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "У моей сестры целиакия, так что нам нужно быть осторожными.",
+      "romanization": "U moyey sestry tseliakiya, tak chto nam nuzhno byt' ostorozhnymi."
+    },
+    {
+      "id": "5000-b1-restaurante-016",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Я предпочитаю заказать закуски на всех.",
+      "romanization": "Ya predpochitayu zakazat' zakuski na vsekh."
+    },
+    {
+      "id": "5000-b1-restaurante-017",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Заведение очень уютное, но здесь слишком шумно.",
+      "romanization": "Zavedeniye ochen' uyutnoye, no zdes' slishkom shumno."
+    },
+    {
+      "id": "5000-b1-restaurante-018",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Можно пересесть за другой столик? Здесь сквозняк.",
+      "romanization": "Mozhno peresest' za drugoy stolik? Zdes' skvoznyak."
+    },
+    {
+      "id": "5000-b1-restaurante-019",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Нам сказали, что фирменный десерт просто потрясающий.",
+      "romanization": "Nam skazali, chto firmennyy desert prosto potryasayushchiy."
+    },
+    {
+      "id": "5000-b1-restaurante-020",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Я закажу курицу, хотя не знаю, понравится ли она мне.",
+      "romanization": "Ya zakazhu kuritsu, khotya ne znayu, ponravitsya li ona mne."
+    },
+    {
+      "id": "5000-b1-alergias-001",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Если бы у меня была реакция, вы бы знали, что делать?",
+      "romanization": "Yesli by u menya byla reaktsiya, vy by znali, chto delat'?"
+    },
+    {
+      "id": "5000-b1-alergias-002",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "У меня аллергия на молоко и яйца.",
+      "romanization": "U menya allergiya na moloko i yaytsa."
+    },
+    {
+      "id": "5000-b1-alergias-003",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Вы можете сказать мне, есть ли в этом глютен?",
+      "romanization": "Vy mozhete skazat' mne, yest' li v etom glyuten?"
+    },
+    {
+      "id": "5000-b1-alergias-004",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Мой сын не может есть арахис.",
+      "romanization": "Moy syn ne mozhet yest' arakhis."
+    },
+    {
+      "id": "5000-b1-alergias-005",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Если я ем клубнику, у меня появляется сыпь на коже.",
+      "romanization": "Yesli ya yem klubniku, u menya poyavlyayetsya syp' na kozhe."
+    },
+    {
+      "id": "5000-b1-alergias-006",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Мне нужно блюдо без лактозы.",
+      "romanization": "Mne nuzhno blyudo bez laktozy."
+    },
+    {
+      "id": "5000-b1-alergias-007",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Я всегда читаю этикетки перед покупкой.",
+      "romanization": "Ya vsegda chitayu etiketki pered pokupkoy."
+    },
+    {
+      "id": "5000-b1-alergias-008",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Вы можете приготовить это без соевого соуса, пожалуйста?",
+      "romanization": "Vy mozhete prigotovit' eto bez soyevogo sousa, pozhaluysta?"
+    },
+    {
+      "id": "5000-b1-alergias-009",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Моя сестра больна целиакией и не ест ничего с пшеницей.",
+      "romanization": "Moya sestra bol'na tseliakiyey i ne yest nichego s pshenitsey."
+    },
+    {
+      "id": "5000-b1-alergias-010",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "После креветок у меня опухло лицо.",
+      "romanization": "Posle krevetok u menya opukhlo litso."
+    },
+    {
+      "id": "5000-b1-alergias-011",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Я всегда ношу с собой лекарство на случай реакции.",
+      "romanization": "Ya vsegda noshu s soboy lekarstvo na sluchay reaktsii."
+    },
+    {
+      "id": "5000-b1-alergias-012",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Этот соус делают с яйцом?",
+      "romanization": "Etot sous delayut s yaytsom?"
+    },
+    {
+      "id": "5000-b1-alergias-013",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Я не могу это попробовать, потому что это опасно для меня.",
+      "romanization": "Ya ne mogu eto poprobovat', potomu chto eto opasno dlya menya."
+    },
+    {
+      "id": "5000-b1-alergias-014",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Об аллергии на киви я узнал в детстве.",
+      "romanization": "Ob allergii na kivi ya uznal v detstve."
+    },
+    {
+      "id": "5000-b1-alergias-015",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Есть ли вариант для людей с аллергией на рыбу?",
+      "romanization": "Yest' li variant dlya lyudey s allergiyey na rybu?"
+    },
+    {
+      "id": "5000-b1-alergias-016",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Пожалуйста, приготовьте моё блюдо на другой сковороде.",
+      "romanization": "Pozhaluysta, prigotov'te moyo blyudo na drugoy skovorode."
+    },
+    {
+      "id": "5000-b1-alergias-017",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Мой врач посоветовал мне избегать сои.",
+      "romanization": "Moy vrach posovetoval mne izbegat' soi."
+    },
+    {
+      "id": "5000-b1-alergias-018",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "У меня странное ощущение в горле, думаю, это аллергическая реакция.",
+      "romanization": "U menya strannoye oshchushcheniye v gorle, dumayu, eto allergicheskaya reaktsiya."
+    },
+    {
+      "id": "5000-b1-alergias-019",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "В десертах из меню есть следы орехов?",
+      "romanization": "V desertakh iz menyu yest' sledy orekhov?"
+    },
+    {
+      "id": "5000-b1-alergias-020",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Я предпочитаю спросить, прежде чем есть что-то незнакомое.",
+      "romanization": "Ya predpochitayu sprosit', prezhde chem yest' chto-to neznakomoye."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-001",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Я стараюсь есть меньше жирного, чтобы беречь своё сердце.",
+      "romanization": "Ya starayus' yest' men'she zhirnogo, chtoby berech' svoyo serdtse."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-002",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "У тебя есть идеи для полезного завтрака?",
+      "romanization": "U tebya yest' idei dlya poleznogo zavtraka?"
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-003",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Если ты мало спишь, тебе сильнее хочется сладкого.",
+      "romanization": "Yesli ty malo spish', tebe sil'neye khochetsya sladkogo."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-004",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Я предпочитаю свежие фрукты соку из пакета.",
+      "romanization": "Ya predpochitayu svezhiye frukty soku iz paketa."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-005",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "В этом салате много калорий?",
+      "romanization": "V etom salate mnogo kaloriy?"
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-006",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Мой врач сказал, что мне стоит есть больше клетчатки.",
+      "romanization": "Moy vrach skazal, chto mne stoit yest' bol'she kletchatki."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-007",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Мне совсем не хочется тяжёлого ужина сегодня вечером.",
+      "romanization": "Mne sovsem ne khochetsya tyazhyologo uzhina segodnya vecherom."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-008",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Почему бы нам не попробовать питание с меньшим количеством сахара?",
+      "romanization": "Pochemu by nam ne poprobovat' pitaniye s men'shim kolichestvom sakhara?"
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-009",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Мне кажется важным хорошо позавтракать перед работой.",
+      "romanization": "Mne kazhetsya vazhnym khorosho pozavtrakat' pered rabotoy."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-010",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Мои дети не хотят есть овощи, что мне делать?",
+      "romanization": "Moi deti ne khotyat yest' ovoshchi, chto mne delat'?"
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-011",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Я предпочитаю цельнозерновой хлеб, потому что он лучше насыщает.",
+      "romanization": "Ya predpochitayu tsel'nozernovoy khleb, potomu chto on luchshe nasyshchayet."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-012",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Поздний ужин не полезен для хорошего сна.",
+      "romanization": "Pozdniy uzhin ne polezen dlya khoroshego sna."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-013",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Когда мне хочется есть между приёмами пищи, я ем горсть орехов.",
+      "romanization": "Kogda mne khochetsya yest' mezhdu priyomami pishchi, ya yem gorst' orekhov."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-014",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Ты знаешь, сколько фруктов рекомендуется есть в день?",
+      "romanization": "Ty znayesh', skol'ko fruktov rekomenduyetsya yest' v den'?"
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-015",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Я предпочитаю готовить в духовке, а не жарить.",
+      "romanization": "Ya predpochitayu gotovit' v dukhovke, a ne zharit'."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-016",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Я всегда читаю этикетки, чтобы узнать, сколько сахара в продуктах.",
+      "romanization": "Ya vsegda chitayu etiketki, chtoby uznat', skol'ko sakhara v produktakh."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-017",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Если есть медленно, раньше замечаешь, что наелся.",
+      "romanization": "Yesli yest' medlenno, ran'she zamechayesh', chto nayelsya."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-018",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Я ем натуральный йогурт с мёдом вместо десерта.",
+      "romanization": "Ya yem natural'nyy yogurt s myodom vmesto deserta."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-019",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Тебе было бы лучше не пропускать завтрак.",
+      "romanization": "Tebe bylo by luchshe ne propuskat' zavtrak."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-020",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Жирная рыба очень полезна, но я ем её нечасто.",
+      "romanization": "Zhirnaya ryba ochen' polezna, no ya yem yeyo nechasto."
+    },
+    {
+      "id": "5000-b2-recetas-001",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Если добавить немного сливок, соус станет намного более кремовым.",
+      "romanization": "Yesli dobavit' nemnogo slivok, sous stanet namnogo boleye kremovym."
+    },
+    {
+      "id": "5000-b2-recetas-002",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Тесто нужно оставить на час, прежде чем раскатывать его.",
+      "romanization": "Testo nuzhno ostavit' na chas, prezhde chem raskatyvat' yego."
+    },
+    {
+      "id": "5000-b2-recetas-003",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Можно заменить в этом рецепте сливочное масло оливковым?",
+      "romanization": "Mozhno zamenit' v etom retsepte slivochnoye maslo olivkovym?"
+    },
+    {
+      "id": "5000-b2-recetas-004",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "В рецепте моей бабушки есть щепотка корицы, которая меняет всё.",
+      "romanization": "V retsepte moyey babushki yest' shchepotka koritsy, kotoraya menyayet vsyo."
+    },
+    {
+      "id": "5000-b2-recetas-005",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Рис подгорел, потому что у меня вылетело из головы убавить огонь.",
+      "romanization": "Ris podgorel, potomu chto u menya vyletelo iz golovy ubavit' ogon'."
+    },
+    {
+      "id": "5000-b2-recetas-006",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Нарежь лук мелкими кусочками и обжарь его на медленном огне.",
+      "romanization": "Narezh' luk melkimi kusochkami i obzhar' yego na medlennom ogne."
+    },
+    {
+      "id": "5000-b2-recetas-007",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Сколько времени нужно запекать курицу, чтобы она осталась сочной?",
+      "romanization": "Skol'ko vremeni nuzhno zapekat' kuritsu, chtoby ona ostalas' sochnoy?"
+    },
+    {
+      "id": "5000-b2-recetas-008",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Этот рецепт такой простой, что любой мог бы приготовить его за двадцать минут.",
+      "romanization": "Etot retsept takoy prostoy, chto lyuboy mog by prigotovit' yego za dvadtsat' minut."
+    },
+    {
+      "id": "5000-b2-recetas-009",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Не забудь разогреть духовку, прежде чем ставить противень.",
+      "romanization": "Ne zabud' razogret' dukhovku, prezhde chem stavit' protiven'."
+    },
+    {
+      "id": "5000-b2-recetas-010",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Если нет сливок, можно взять молоко, хотя результат будет менее густым.",
+      "romanization": "Yesli net slivok, mozhno vzyat' moloko, khotya rezul'tat budet meneye gustym."
+    },
+    {
+      "id": "5000-b2-recetas-011",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Омлет получился таким вкусным, что друзья попросили у меня рецепт.",
+      "romanization": "Omlet poluchilsya takim vkusnym, chto druz'ya poprosili u menya retsept."
+    },
+    {
+      "id": "5000-b2-recetas-012",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Хорошо смешай яйца с сахаром, пока не получится густой крем.",
+      "romanization": "Khorosho smeshay yaytsa s sakharom, poka ne poluchitsya gustoy krem."
+    },
+    {
+      "id": "5000-b2-recetas-013",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Когда я готовлю что-то впервые, я предпочитаю строго следовать рецепту.",
+      "romanization": "Kogda ya gotovlyu chto-to vpervyye, ya predpochitayu strogo sledovat' retseptu."
+    },
+    {
+      "id": "5000-b2-recetas-014",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Соус был слишком жидким, поэтому пришлось дать ему покипеть ещё десять минут.",
+      "romanization": "Sous byl slishkom zhidkim, poetomu prishlos' dat' yemu pokipet' yeshchyo desyat' minut."
+    },
+    {
+      "id": "5000-b2-recetas-015",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Передашь мне рецепт того морковного пирога, который ты принёс вчера?",
+      "romanization": "Peredash' mne retsept togo morkovnogo piroga, kotoryy ty prinyos vchera?"
+    },
+    {
+      "id": "5000-b2-recetas-016",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Добавь соль по вкусу и перемешивай, пока всё хорошо не соединится.",
+      "romanization": "Dobav' sol' po vkusu i peremeshivay, poka vsyo khorosho ne soyedinitsya."
+    },
+    {
+      "id": "5000-b2-recetas-017",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Если бы у меня было больше времени, можно было бы приготовить более сложный десерт.",
+      "romanization": "Yesli by u menya bylo bol'she vremeni, mozhno bylo by prigotovit' boleye slozhnyy desert."
+    },
+    {
+      "id": "5000-b2-recetas-018",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Чтобы бисквит хорошо поднялся, не открывай духовку, пока он печётся.",
+      "romanization": "Chtoby biskvit khorosho podnyalsya, ne otkryvay dukhovku, poka on pechyotsya."
+    },
+    {
+      "id": "5000-b2-recetas-019",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Этот рецепт легко адаптировать для людей, которые не переносят глютен.",
+      "romanization": "Etot retsept legko adaptirovat' dlya lyudey, kotoryye ne perenosyat glyuten."
+    },
+    {
+      "id": "5000-b2-recetas-020",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Рагу получается лучше, если вы приготовите его за день до подачи.",
+      "romanization": "Ragu poluchayetsya luchshe, yesli vy prigotovite yego za den' do podachi."
+    },
+    {
+      "id": "5000-b2-gastronomia-001",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Этот ресторан заслужил свою славу благодаря качеству ингредиентов.",
+      "romanization": "Etot restoran zasluzhil svoyu slavu blagodarya kachestvu ingrediyentov."
+    },
+    {
+      "id": "5000-b2-gastronomia-002",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Если бы мне сказали, что это так остро, мой заказ был бы другим.",
+      "romanization": "Yesli by mne skazali, chto eto tak ostro, moy zakaz byl by drugim."
+    },
+    {
+      "id": "5000-b2-gastronomia-003",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Мясо приготовлено идеально, но гарнир кажется мне пресным.",
+      "romanization": "Myaso prigotovleno ideal'no, no garnir kazhetsya mne presnym."
+    },
+    {
+      "id": "5000-b2-gastronomia-004",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Не могли бы вы сказать, есть ли в этом блюде орехи? Дело в том, что у меня аллергия.",
+      "romanization": "Ne mogli by vy skazat', yest' li v etom blyude orekhi? Delo v tom, chto u menya allergiya."
+    },
+    {
+      "id": "5000-b2-gastronomia-005",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Шеф-повар сочетает традиционные вкусы с очень современными техниками.",
+      "romanization": "Shef-povar sochetayet traditsionnyye vkusy s ochen' sovremennymi tekhnikami."
+    },
+    {
+      "id": "5000-b2-gastronomia-006",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "По-моему, хорошей паэлье нужны время и хороший бульон.",
+      "romanization": "Po-moyemu, khoroshey pael'ye nuzhny vremya i khoroshiy bul'on."
+    },
+    {
+      "id": "5000-b2-gastronomia-007",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Какое вино вы посоветовали бы нам к ягнёнку?",
+      "romanization": "Kakoye vino vy posovetovali by nam k yagnyonku?"
+    },
+    {
+      "id": "5000-b2-gastronomia-008",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Хотя заведение простое, кухня превосходная.",
+      "romanization": "Khotya zavedeniye prostoye, kukhnya prevoskhodnaya."
+    },
+    {
+      "id": "5000-b2-gastronomia-009",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Предпочитаю, чтобы соус подали отдельно, если это не трудно.",
+      "romanization": "Predpochitayu, chtoby sous podali otdel'no, yesli eto ne trudno."
+    },
+    {
+      "id": "5000-b2-gastronomia-010",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Секрет этого рагу в том, чтобы томить его на медленном огне несколько часов.",
+      "romanization": "Sekret etogo ragu v tom, chtoby tomit' yego na medlennom ogne neskol'ko chasov."
+    },
+    {
+      "id": "5000-b2-gastronomia-011",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Меня удивило, как хорошо сочетаются шоколад и соль.",
+      "romanization": "Menya udivilo, kak khorosho sochetayutsya shokolad i sol'."
+    },
+    {
+      "id": "5000-b2-gastronomia-012",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Я всегда покупаю рыбу на рынке, потому что она намного свежее.",
+      "romanization": "Ya vsegda pokupayu rybu na rynke, potomu chto ona namnogo svezheye."
+    },
+    {
+      "id": "5000-b2-gastronomia-013",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Хотите, попробуем дегустационное меню в эти выходные?",
+      "romanization": "Khotite, poprobuyem degustatsionnoye menyu v eti vykhodnyye?"
+    },
+    {
+      "id": "5000-b2-gastronomia-014",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "По-моему, это позор, что рестораны выбрасывают так много еды.",
+      "romanization": "Po-moyemu, eto pozor, chto restorany vybrasyvayut tak mnogo yedy."
+    },
+    {
+      "id": "5000-b2-gastronomia-015",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Выдержанный сыр придаёт салату особую изюминку.",
+      "romanization": "Vyderzhannyy syr pridayot salatu osobuyu izyuminku."
+    },
+    {
+      "id": "5000-b2-gastronomia-016",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Если ты не против, я предпочитаю разделить закуски, а не заказывать по одной каждому.",
+      "romanization": "Yesli ty ne protiv, ya predpochitayu razdelit' zakuski, a ne zakazyvat' po odnoy kazhdomu."
+    },
+    {
+      "id": "5000-b2-gastronomia-017",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Тесто у этой пиццы тонкое и хрустящее, как и должно быть.",
+      "romanization": "Testo u etoy pitstsy tonkoye i khrustyashcheye, kak i dolzhno byt'."
+    },
+    {
+      "id": "5000-b2-gastronomia-018",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "В каждом регионе страны есть свои типичные блюда, и открывать их — одно удовольствие.",
+      "romanization": "V kazhdom regione strany yest' svoi tipichnyye blyuda, i otkryvat' ikh — odno udovol'stviye."
+    },
+    {
+      "id": "5000-b2-gastronomia-019",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Хотя я не вегетарианец, мне всё больше нравится растительная кухня.",
+      "romanization": "Khotya ya ne vegetarianets, mne vsyo bol'she nravitsya rastitel'naya kukhnya."
+    },
+    {
+      "id": "5000-b2-gastronomia-020",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Больше всего в путешествиях я люблю пробовать уличную еду в каждом городе.",
+      "romanization": "Bol'she vsego v puteshestviyakh ya lyublyu probovat' ulichnuyu yedu v kazhdom gorode."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-001",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Стейк был заказан с кровью, а мне его принесли совершенно сухим.",
+      "romanization": "Steyk byl zakazan s krov'yu, a mne yego prinesli sovershenno sukhim."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-002",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Мы уже час ждём основные блюда, и никто нам ничего не объяснил.",
+      "romanization": "My uzhe chas zhdyom osnovnyye blyuda, i nikto nam nichego ne ob\"yasnil."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-003",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Извините, это не мой заказ. Не могли бы вы его заменить, пожалуйста?",
+      "romanization": "Izvinite, eto ne moy zakaz. Ne mogli by vy yego zamenit', pozhaluysta?"
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-004",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Мне кажется невероятным, что плату за кувер берут без предупреждения.",
+      "romanization": "Mne kazhetsya neveroyatnym, chto platu za kuver berut bez preduprezhdeniya."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-005",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "В счёте ошибка: нам включили два десерта, которые мы не заказывали.",
+      "romanization": "V schyote oshibka: nam vklyuchili dva deserta, kotoryye my ne zakazyvali."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-006",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Если бы мы знали, что они так долго будут возиться, мы пошли бы в другое место.",
+      "romanization": "Yesli by my znali, chto oni tak dolgo budut vozit'sya, my poshli by v drugoye mesto."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-007",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Официант был довольно груб, когда мы попросили его переделать блюдо.",
+      "romanization": "Ofitsiant byl dovol'no grub, kogda my poprosili yego peredelat' blyudo."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-008",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Мне хотелось бы поговорить с управляющим, потому что это недопустимо.",
+      "romanization": "Mne khotelos' by pogovorit' s upravlyayushchim, potomu chto eto nedopustimo."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-009",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Мясо внутри было сырым, а гарнир совсем холодным.",
+      "romanization": "Myaso vnutri bylo syrym, a garnir sovsem kholodnym."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-010",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "В моём салате был волос, а они даже не извинились.",
+      "romanization": "V moyom salate byl volos, a oni dazhe ne izvinilis'."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-011",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "В ресторане так шумно, что мы не можем разговаривать.",
+      "romanization": "V restorane tak shumno, chto my ne mozhem razgovarivat'."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-012",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Нам сказали, что столик будет готов через десять минут, а прошёл уже почти час.",
+      "romanization": "Nam skazali, chto stolik budet gotov cherez desyat' minut, a proshyol uzhe pochti chas."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-013",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Порция была намного меньше, чем указано в меню.",
+      "romanization": "Portsiya byla namnogo men'she, chem ukazano v menyu."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-014",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Моя просьба была не класть лук, а салат весь в луке.",
+      "romanization": "Moya pros'ba byla ne klast' luk, a salat ves' v luke."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-015",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Это вино отдаёт пробкой. Не могли бы вы попробовать его?",
+      "romanization": "Eto vino otdayot probkoy. Ne mogli by vy poprobovat' yego?"
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-016",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Нас посадили возле кухни, и тут невыносимая жара.",
+      "romanization": "Nas posadili vozle kukhni, i tut nevynosimaya zhara."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-017",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "За такую цену можно было ожидать гораздо лучшего обслуживания.",
+      "romanization": "Za takuyu tsenu mozhno bylo ozhidat' gorazdo luchshego obsluzhivaniya."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-018",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Нам никто не подливал в бокалы, а грязные тарелки стоят на столе уже двадцать минут.",
+      "romanization": "Nam nikto ne podlival v bokaly, a gryaznyye tarelki stoyat na stole uzhe dvadtsat' minut."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-019",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Я не собираюсь платить за это блюдо, потому что его принесли холодным, и от него почти ничего не съедено.",
+      "romanization": "Ya ne sobirayus' platit' za eto blyudo, potomu chto yego prinesli kholodnym, i ot nego pochti nichego ne s\"yedeno."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-020",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "У меня была надежда, что нам хотя бы что-нибудь предложат за доставленные неудобства.",
+      "romanization": "U menya byla nadezhda, chto nam khotya by chto-nibud' predlozhat za dostavlennyye neudobstva."
+    },
+    {
+      "id": "5000-b2-nutricion-001",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Если хочешь похудеть, одной диеты недостаточно; тебе нужно ещё и двигаться.",
+      "romanization": "Yesli khochesh' pokhudet', odnoy diyety nedostatochno; tebe nuzhno yeshchyo i dvigat'sya."
+    },
+    {
+      "id": "5000-b2-nutricion-002",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "А ты знаешь, что клетчатка помогает регулировать уровень сахара в крови?",
+      "romanization": "A ty znayesh', chto kletchatka pomogayet regulirovat' uroven' sakhara v krovi?"
+    },
+    {
+      "id": "5000-b2-nutricion-003",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Мне сказали, что у меня повышенный холестерин и что нужно следить за питанием.",
+      "romanization": "Mne skazali, chto u menya povyshennyy kholesterin i chto nuzhno sledit' za pitaniyem."
+    },
+    {
+      "id": "5000-b2-nutricion-004",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Если бы на завтрак у тебя было больше белка, к середине утра тебе меньше хотелось бы есть.",
+      "romanization": "Yesli by na zavtrak u tebya bylo bol'she belka, k seredine utra tebe men'she khotelos' by yest'."
+    },
+    {
+      "id": "5000-b2-nutricion-005",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Насыщенный жир — это не то же самое, что ненасыщенный, как в авокадо.",
+      "romanization": "Nasyshchennyy zhir — eto ne to zhe samoye, chto nenasyshchennyy, kak v avokado."
+    },
+    {
+      "id": "5000-b2-nutricion-006",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Если бы в твоём рационе было больше клетчатки и меньше рафинированного сахара, тебе стала бы заметна разница в энергии.",
+      "romanization": "Yesli by v tvoyom ratsione bylo bol'she kletchatki i men'she rafinirovannogo sakhara, tebe stala by zametna raznitsa v energii."
+    },
+    {
+      "id": "5000-b2-nutricion-007",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Мне трудно понять, почему некоторые «лёгкие» продукты так же калорийны, как обычные.",
+      "romanization": "Mne trudno ponyat', pochemu nekotoryye «lyogkiye» produkty tak zhe kaloriyny, kak obychnyye."
+    },
+    {
+      "id": "5000-b2-nutricion-008",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Плотно ужинать поздно — не лучшая идея, если хочешь хорошо спать.",
+      "romanization": "Plotno uzhinat' pozdno — ne luchshaya ideya, yesli khochesh' khorosho spat'."
+    },
+    {
+      "id": "5000-b2-nutricion-009",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "У меня непереносимость лактозы, поэтому я пью растительное молоко.",
+      "romanization": "U menya neperenosimost' laktozy, poetomu ya p'yu rastitel'noye moloko."
+    },
+    {
+      "id": "5000-b2-nutricion-010",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Углеводы — не враг; главное — выбирать цельнозерновые.",
+      "romanization": "Uglevody — ne vrag; glavnoye — vybirat' tsel'nozernovyye."
+    },
+    {
+      "id": "5000-b2-nutricion-011",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Хотя я питаюсь здорово, мне нужно принимать добавку с железом.",
+      "romanization": "Khotya ya pitayus' zdorovo, mne nuzhno prinimat' dobavku s zhelezom."
+    },
+    {
+      "id": "5000-b2-nutricion-012",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Как думаешь, лучше есть пять раз в день или три раза плотно?",
+      "romanization": "Kak dumayesh', luchshe yest' pyat' raz v den' ili tri raza plotno?"
+    },
+    {
+      "id": "5000-b2-nutricion-013",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "По-моему, исключать глютен чрезмерно, если у тебя нет целиакии.",
+      "romanization": "Po-moyemu, isklyuchat' glyuten chrezmerno, yesli u tebya net tseliakii."
+    },
+    {
+      "id": "5000-b2-nutricion-014",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Даже если ты много тренируешься, без достаточного количества белка тебе будет трудно восстанавливаться.",
+      "romanization": "Dazhe yesli ty mnogo treniruyesh'sya, bez dostatochnogo kolichestva belka tebe budet trudno vosstanavlivat'sya."
+    },
+    {
+      "id": "5000-b2-nutricion-015",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Чтобы сохранить мышечную массу, стоит есть достаточно бобовых и рыбы.",
+      "romanization": "Chtoby sokhranit' myshechnuyu massu, stoit yest' dostatochno bobovykh i ryby."
+    },
+    {
+      "id": "5000-b2-nutricion-016",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Я не доверяю чудо-диетам, которые обещают результат за неделю.",
+      "romanization": "Ya ne doveryayu chudo-diyetam, kotoryye obeshchayut rezul'tat za nedelyu."
+    },
+    {
+      "id": "5000-b2-nutricion-017",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Съесть целый фрукт сытнее, чем выпить сок.",
+      "romanization": "S\"yest' tselyy frukt sytneye, chem vypit' sok."
+    },
+    {
+      "id": "5000-b2-nutricion-018",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Мой сын очень разборчив в еде и почти не ест овощи.",
+      "romanization": "Moy syn ochen' razborchiv v yede i pochti ne yest ovoshchi."
+    },
+    {
+      "id": "5000-b2-nutricion-019",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "После занятий спортом важно восстановить водный баланс и пополнить запас минеральных солей.",
+      "romanization": "Posle zanyatiy sportom vazhno vosstanovit' vodnyy balans i popolnit' zapas mineral'nykh soley."
+    },
+    {
+      "id": "5000-b2-nutricion-020",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Если бы мне было известно, что входит в состав этого йогурта, покупать его мне бы и в голову не пришло.",
+      "romanization": "Yesli by mne bylo izvestno, chto vkhodit v sostav etogo yogurta, pokupat' yego mne by i v golovu ne prishlo."
+    },
+    {
+      "id": "5000-b2-mercado-001",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Взвесите мне полкило помидоров, пожалуйста?",
+      "romanization": "Vzvesite mne polkilo pomidorov, pozhaluysta?"
+    },
+    {
+      "id": "5000-b2-mercado-002",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Прилавки на рынке открываются очень рано.",
+      "romanization": "Prilavki na rynke otkryvayutsya ochen' rano."
+    },
+    {
+      "id": "5000-b2-mercado-003",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Эта черешня сейчас сезонная?",
+      "romanization": "Eta chereshnya seychas sezonnaya?"
+    },
+    {
+      "id": "5000-b2-mercado-004",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Я всегда немного торгуюсь с продавцом рыбы.",
+      "romanization": "Ya vsegda nemnogo torguyus' s prodavtsom ryby."
+    },
+    {
+      "id": "5000-b2-mercado-005",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Эти яйца от кур свободного выгула.",
+      "romanization": "Eti yaytsa ot kur svobodnogo vygula."
+    },
+    {
+      "id": "5000-b2-mercado-006",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Можно попробовать кусочек этого сыра, прежде чем его купить?",
+      "romanization": "Mozhno poprobovat' kusochek etogo syra, prezhde chem yego kupit'?"
+    },
+    {
+      "id": "5000-b2-mercado-007",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Если возьмёшь три килограмма, я сделаю тебе цену получше.",
+      "romanization": "Yesli voz'myosh' tri kilogramma, ya sdelayu tebe tsenu poluchshe."
+    },
+    {
+      "id": "5000-b2-mercado-008",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Эти персики слишком спелые.",
+      "romanization": "Eti persiki slishkom spelyye."
+    },
+    {
+      "id": "5000-b2-mercado-009",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Я предпочитаю покупать овощи прямо у фермеров.",
+      "romanization": "Ya predpochitayu pokupat' ovoshchi pryamo u fermerov."
+    },
+    {
+      "id": "5000-b2-mercado-010",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Даже если это дороже, я предпочитаю, чтобы мне продавали фрукты без упаковки.",
+      "romanization": "Dazhe yesli eto dorozhe, ya predpochitayu, chtoby mne prodavali frukty bez upakovki."
+    },
+    {
+      "id": "5000-b2-mercado-011",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Не давай мне побитые яблоки, пожалуйста.",
+      "romanization": "Ne davay mne pobityye yabloki, pozhaluysta."
+    },
+    {
+      "id": "5000-b2-mercado-012",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Каждую субботу мы ходим на рынок за недельными покупками.",
+      "romanization": "Kazhduyu subbotu my khodim na rynok za nedel'nymi pokupkami."
+    },
+    {
+      "id": "5000-b2-mercado-013",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Продавец уверил меня, что клубника сегодняшняя.",
+      "romanization": "Prodavets uveril menya, chto klubnika segodnyashnyaya."
+    },
+    {
+      "id": "5000-b2-mercado-014",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Приди я раньше, мне достались бы авокадо получше.",
+      "romanization": "Pridi ya ran'she, mne dostalis' by avokado poluchshe."
+    },
+    {
+      "id": "5000-b2-mercado-015",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Не могли бы вы положить всё в тканевую сумку?",
+      "romanization": "Ne mogli by vy polozhit' vsyo v tkanevuyu sumku?"
+    },
+    {
+      "id": "5000-b2-mercado-016",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Эта мясная лавка работает на рынке уже три поколения.",
+      "romanization": "Eta myasnaya lavka rabotayet na rynke uzhe tri pokoleniya."
+    },
+    {
+      "id": "5000-b2-mercado-017",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Хотя экологически чистые продукты стоят дороже, мне кажется, что за них стоит платить.",
+      "romanization": "Khotya ekologicheski chistyye produkty stoyat dorozhe, mne kazhetsya, chto za nikh stoit platit'."
+    },
+    {
+      "id": "5000-b2-mercado-018",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Что вы посоветуете для зимнего рагу?",
+      "romanization": "Chto vy posovetuyete dlya zimnego ragu?"
+    },
+    {
+      "id": "5000-b2-mercado-019",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Перед закрытием они снижают цены на фрукты.",
+      "romanization": "Pered zakrytiyem oni snizhayut tseny na frukty."
+    },
+    {
+      "id": "5000-b2-mercado-020",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Эти оливки домашние, их готовит моя соседка.",
+      "romanization": "Eti olivki domashniye, ikh gotovit moya sosedka."
+    },
+    {
+      "id": "5000-c1-gastronomia-001",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Повар уже несколько часов томит соус на медленном огне, чтобы сконцентрировать вкус.",
+      "romanization": "Povar uzhe neskol'ko chasov tomit sous na medlennom ogne, chtoby skontsentrirovat' vkus."
+    },
+    {
+      "id": "5000-c1-gastronomia-002",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Этот сыр отличается тем, что он выдерживается в естественных пещерах.",
+      "romanization": "Etot syr otlichayetsya tem, chto on vyderzhivayetsya v yestestvennykh peshcherakh."
+    },
+    {
+      "id": "5000-c1-gastronomia-003",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Не могли бы вы сказать, включает ли дегустационное меню подбор вин?",
+      "romanization": "Ne mogli by vy skazat', vklyuchayet li degustatsionnoye menyu podbor vin?"
+    },
+    {
+      "id": "5000-c1-gastronomia-004",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Если бы мне было известно, что десерт такой большой, заказывать закуску было бы незачем.",
+      "romanization": "Yesli by mne bylo izvestno, chto desert takoy bol'shoy, zakazyvat' zakusku bylo by nezachem."
+    },
+    {
+      "id": "5000-c1-gastronomia-005",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Мясо было приготовлено идеально: сочное внутри и хрустящее снаружи.",
+      "romanization": "Myaso bylo prigotovleno ideal'no: sochnoye vnutri i khrustyashcheye snaruzhi."
+    },
+    {
+      "id": "5000-c1-gastronomia-006",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Эта авторская кухня по-новому трактует традиционные блюда, не изменяя их сути.",
+      "romanization": "Eta avtorskaya kukhnya po-novomu traktuyet traditsionnyye blyuda, ne izmenyaya ikh suti."
+    },
+    {
+      "id": "5000-c1-gastronomia-007",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Я предпочитаю сезонные продукты, даже если они немного дороже.",
+      "romanization": "Ya predpochitayu sezonnyye produkty, dazhe yesli oni nemnogo dorozhe."
+    },
+    {
+      "id": "5000-c1-gastronomia-008",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Сомелье посоветовал нам белое вино с высокой кислотностью к морепродуктам.",
+      "romanization": "Somel'ye posovetoval nam beloye vino s vysokoy kislotnost'yu k moreproduktam."
+    },
+    {
+      "id": "5000-c1-gastronomia-009",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Вы не могли бы подавать блюда по мере того, как они выходят из кухни?",
+      "romanization": "Vy ne mogli by podavat' blyuda po mere togo, kak oni vykhodyat iz kukhni?"
+    },
+    {
+      "id": "5000-c1-gastronomia-010",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Закваске нужно время, но результат того стоит.",
+      "romanization": "Zakvaske nuzhno vremya, no rezul'tat togo stoit."
+    },
+    {
+      "id": "5000-c1-gastronomia-011",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "По-моему, это чересчур — брать столько денег за такую смехотворную порцию.",
+      "romanization": "Po-moyemu, eto chereschur — brat' stol'ko deneg za takuyu smekhotvornuyu portsiyu."
+    },
+    {
+      "id": "5000-c1-gastronomia-012",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Секрет хорошего риса в том, чтобы соблюдать время варки и настаивания.",
+      "romanization": "Sekret khoroshego risa v tom, chtoby soblyudat' vremya varki i nastaivaniya."
+    },
+    {
+      "id": "5000-c1-gastronomia-013",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Хотя я не большой любитель острого, в этом соусе есть восхитительная изюминка.",
+      "romanization": "Khotya ya ne bol'shoy lyubitel' ostrogo, v etom souse yest' voskhititel'naya izyuminka."
+    },
+    {
+      "id": "5000-c1-gastronomia-014",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Хорошо бы, чтобы такой ресторан скоро открыли в моём районе.",
+      "romanization": "Khorosho by, chtoby takoy restoran skoro otkryli v moyom rayone."
+    },
+    {
+      "id": "5000-c1-gastronomia-015",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Шеф-повар удивил всех десертом, в котором сочетались шоколад и оливки.",
+      "romanization": "Shef-povar udivil vsekh desertom, v kotorom sochetalis' shokolad i olivki."
+    },
+    {
+      "id": "5000-c1-gastronomia-016",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Больше всего в хорошем ресторане я ценю умение сохранять простоту, не отказываясь от мастерства.",
+      "romanization": "Bol'she vsego v khoroshem restorane ya tsenyu umeniye sokhranyat' prostotu, ne otkazyvayas' ot masterstva."
+    },
+    {
+      "id": "5000-c1-gastronomia-017",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "У этого оливкового масла первого отжима фруктовый вкус с лёгкой горчинкой.",
+      "romanization": "U etogo olivkovogo masla pervogo otzhima fruktovyy vkus s lyogkoy gorchinkoy."
+    },
+    {
+      "id": "5000-c1-gastronomia-018",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Можно ли приготовить это блюдо для человека с целиакией так, чтобы оно не потеряло вкус?",
+      "romanization": "Mozhno li prigotovit' eto blyudo dlya cheloveka s tseliakiyey tak, chtoby ono ne poteryalo vkus?"
+    },
+    {
+      "id": "5000-c1-gastronomia-019",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Нет ничего лучше долгих застольных разговоров с друзьями, чтобы переустроить мир.",
+      "romanization": "Net nichego luchshe dolgikh zastol'nykh razgovorov s druz'yami, chtoby pereustroit' mir."
+    },
+    {
+      "id": "5000-c1-gastronomia-020",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Этот рецепт передавался в моей семье из поколения в поколение.",
+      "romanization": "Etot retsept peredavalsya v moyey sem'ye iz pokoleniya v pokoleniye."
+    },
+    {
+      "id": "5000-c1-nutricion-001",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Если хочешь похудеть, недостаточно считать калории; важно качество того, что ты ешь.",
+      "romanization": "Yesli khochesh' pokhudet', nedostatochno schitat' kalorii; vazhno kachestvo togo, chto ty yesh'."
+    },
+    {
+      "id": "5000-c1-nutricion-002",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Мой врач посоветовал мне ограничить потребление соли из-за давления.",
+      "romanization": "Moy vrach posovetoval mne ogranichit' potrebleniye soli iz-za davleniya."
+    },
+    {
+      "id": "5000-c1-nutricion-003",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Как бы ты ни следил за питанием, если ты плохо спишь и живёшь в стрессе, твой обмен веществ в конце концов пострадает.",
+      "romanization": "Kak by ty ni sledil za pitaniyem, yesli ty plokho spish' i zhivyosh' v stresse, tvoy obmen veshchestv v kontse kontsov postradayet."
+    },
+    {
+      "id": "5000-c1-nutricion-004",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Хотя они хвастаются своей полезностью, во многих хлопьях для завтрака очень много добавленного сахара.",
+      "romanization": "Khotya oni khvastayutsya svoyey poleznost'yu, vo mnogikh khlop'yakh dlya zavtraka ochen' mnogo dobavlennogo sakhara."
+    },
+    {
+      "id": "5000-c1-nutricion-005",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Я предпочитаю ненасыщенные жиры, например из оливкового масла и орехов.",
+      "romanization": "Ya predpochitayu nenasyshchennyye zhiry, naprimer iz olivkovogo masla i orekhov."
+    },
+    {
+      "id": "5000-c1-nutricion-006",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Эта чудо-диета меня не убеждает; думаю, она даёт результат только в краткосрочной перспективе.",
+      "romanization": "Eta chudo-diyeta menya ne ubezhdayet; dumayu, ona dayot rezul'tat tol'ko v kratkosrochnoy perspektive."
+    },
+    {
+      "id": "5000-c1-nutricion-007",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Внимательно читай этикетки, потому что в некоторых обезжиренных продуктах много сахара.",
+      "romanization": "Vnimatel'no chitay etiketki, potomu chto v nekotorykh obezzhirennykh produktakh mnogo sakhara."
+    },
+    {
+      "id": "5000-c1-nutricion-008",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Если пропустишь завтрак, к середине утра, скорее всего, тебя будет мучить сильный голод.",
+      "romanization": "Yesli propustish' zavtrak, k seredine utra, skoreye vsego, tebya budet muchit' sil'nyy golod."
+    },
+    {
+      "id": "5000-c1-nutricion-009",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Мой брат придерживается диеты с высоким содержанием белка, потому что тренируется каждый день.",
+      "romanization": "Moy brat priderzhivayetsya diyety s vysokim soderzhaniyem belka, potomu chto treniruyetsya kazhdyy den'."
+    },
+    {
+      "id": "5000-c1-nutricion-010",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "У меня диагностировали непереносимость лактозы, так что мне приходится проверять состав.",
+      "romanization": "U menya diagnostirovali neperenosimost' laktozy, tak chto mne prikhoditsya proveryat' sostav."
+    },
+    {
+      "id": "5000-c1-nutricion-011",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Может, тебе стоит сократить глютен, раз он так плохо на тебя действует.",
+      "romanization": "Mozhet, tebe stoit sokratit' glyuten, raz on tak plokho na tebya deystvuyet."
+    },
+    {
+      "id": "5000-c1-nutricion-012",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Идеально было бы есть всё, но умеренно.",
+      "romanization": "Ideal'no bylo by yest' vsyo, no umerenno."
+    },
+    {
+      "id": "5000-c1-nutricion-013",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Ты думаешь, витаминные добавки действительно нужны, если ты и так хорошо питаешься?",
+      "romanization": "Ty dumayesh', vitaminnyye dobavki deystvitel'no nuzhny, yesli ty i tak khorosho pitayesh'sya?"
+    },
+    {
+      "id": "5000-c1-nutricion-014",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Крайне важно распределять приём пищи в течение дня.",
+      "romanization": "Krayne vazhno raspredelyat' priyom pishchi v techeniye dnya."
+    },
+    {
+      "id": "5000-c1-nutricion-015",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Ультрапереработанные продукты стали настолько привычными, что их трудно избежать.",
+      "romanization": "Ul'trapererabotannyye produkty stali nastol'ko privychnymi, chto ikh trudno izbezhat'."
+    },
+    {
+      "id": "5000-c1-nutricion-016",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Мне трудно устоять перед сладостями, когда я в сильном стрессе.",
+      "romanization": "Mne trudno ustoyat' pered sladostyami, kogda ya v sil'nom stresse."
+    },
+    {
+      "id": "5000-c1-nutricion-017",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Разнообразное питание обеспечивает почти все необходимые нам питательные вещества без обращения к добавкам.",
+      "romanization": "Raznoobraznoye pitaniye obespechivayet pochti vse neobkhodimyye nam pitatel'nyye veshchestva bez obrashcheniya k dobavkam."
+    },
+    {
+      "id": "5000-c1-nutricion-018",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Стоит ограничивать насыщенные жиры, особенно если у тебя высокий холестерин.",
+      "romanization": "Stoit ogranichivat' nasyshchennyye zhiry, osobenno yesli u tebya vysokiy kholesterin."
+    },
+    {
+      "id": "5000-c1-nutricion-019",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "По словам диетолога, не бывает хороших или плохих продуктов, а бывает сбалансированное или несбалансированное питание.",
+      "romanization": "Po slovam diyetologa, ne byvayet khoroshikh ili plokhikh produktov, a byvayet sbalansirovannoye ili nesbalansirovannoye pitaniye."
+    },
+    {
+      "id": "5000-c1-nutricion-020",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Лёгкий и ранний ужин помогает мне лучше спать.",
+      "romanization": "Lyogkiy i ranniy uzhin pomogayet mne luchshe spat'."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-001",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Я стараюсь покупать сезонные продукты, чтобы снизить нагрузку на окружающую среду.",
+      "romanization": "Ya starayus' pokupat' sezonnyye produkty, chtoby snizit' nagruzku na okruzhayushchuyu sredu."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-002",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Выбрасывать еду мне кажется недопустимым расточительством.",
+      "romanization": "Vybrasyvat' yedu mne kazhetsya nedopustimym rastochitel'stvom."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-003",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Если бы мы покупали только необходимое, мы выбрасывали бы гораздо меньше еды.",
+      "romanization": "Yesli by my pokupali tol'ko neobkhodimoye, my vybrasyvali by gorazdo men'she yedy."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-004",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Знаешь ли ты, что животноводство даёт значительную часть выбросов парниковых газов?",
+      "romanization": "Znayesh' li ty, chto zhivotnovodstvo dayot znachitel'nuyu chast' vybrosov parnikovykh gazov?"
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-005",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Я предпочитаю платить больше за продукты местных производителей, которые заботятся о земле.",
+      "romanization": "Ya predpochitayu platit' bol'she za produkty mestnykh proizvoditeley, kotoryye zabotyatsya o zemle."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-006",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Мы используем остатки, чтобы приготовить ещё одно блюдо на следующий день.",
+      "romanization": "My ispol'zuyem ostatki, chtoby prigotovit' yeshchyo odno blyudo na sleduyushchiy den'."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-007",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Интенсивный вылов рыбы истощает океаны быстрее, чем они успевают восстанавливаться.",
+      "romanization": "Intensivnyy vylov ryby istoshchayet okeany bystreye, chem oni uspevayut vosstanavlivat'sya."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-008",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "У нас на крыше огород, и мы больше не покупаем зелень.",
+      "romanization": "U nas na kryshe ogorod, i my bol'she ne pokupayem zelen'."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-009",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Мне кажется чрезмерным упаковывать каждый фрукт в пластик.",
+      "romanization": "Mne kazhetsya chrezmernym upakovyvat' kazhdyy frukt v plastik."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-010",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Бобовые — недорогой источник белка, гораздо более экологичный, чем мясо.",
+      "romanization": "Bobovyye — nedorogoy istochnik belka, gorazdo boleye ekologichnyy, chem myaso."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-011",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Супермаркетам стоило бы передавать продукты, срок годности которых вот-вот истечёт.",
+      "romanization": "Supermarketam stoilo by peredavat' produkty, srok godnosti kotorykh vot-vot istechyot."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-012",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Я делаю компост из кожуры овощей и подкармливаю им растения.",
+      "romanization": "Ya delayu kompost iz kozhury ovoshchey i podkarmlivayu im rasteniya."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-013",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Проблема не в нехватке еды, а в её неравномерном распределении.",
+      "romanization": "Problema ne v nekhvatke yedy, a v yeyo neravnomernom raspredelenii."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-014",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "А что, если мы попробуем организовать закупочную группу с местными производителями?",
+      "romanization": "A chto, yesli my poprobuyem organizovat' zakupochnuyu gruppu s mestnymi proizvoditelyami?"
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-015",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Мою жалобу вызвало то, что ресторан подавал огромные порции, а потом выбрасывал остатки.",
+      "romanization": "Moyu zhalobu vyzvalo to, chto restoran podaval ogromnyye portsii, a potom vybrasyval ostatki."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-016",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Выращивание авокадо в регионах с нехваткой воды наносит огромный ущерб экологии.",
+      "romanization": "Vyrashchivaniye avokado v regionakh s nekhvatkoy vody nanosit ogromnyy ushcherb ekologii."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-017",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Когда могу, я выбираю продукты, которым пришлось преодолеть меньше километров.",
+      "romanization": "Kogda mogu, ya vybirayu produkty, kotorym prishlos' preodolet' men'she kilometrov."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-018",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Насекомые могли бы стать жизнеспособным альтернативным источником белка, хотя с этим трудно смириться.",
+      "romanization": "Nasekomyye mogli by stat' zhiznesposobnym al'ternativnym istochnikom belka, khotya s etim trudno smirit'sya."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-019",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Пока мы не начали замораживать остатки, холодильник всегда был забит забытой едой.",
+      "romanization": "Poka my ne nachali zamorazhivat' ostatki, kholodil'nik vsegda byl zabit zabytoy yedoy."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-020",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Более растительное питание — это не жертва, а вклад в будущее планеты.",
+      "romanization": "Boleye rastitel'noye pitaniye — eto ne zhertva, a vklad v budushcheye planety."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-001",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Мясо было приготовлено идеально, но соус был слишком тяжёлым.",
+      "romanization": "Myaso bylo prigotovleno ideal'no, no sous byl slishkom tyazhyolym."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-002",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Дегустационное меню показалось мне очень смелым и в то же время сбалансированным предложением.",
+      "romanization": "Degustatsionnoye menyu pokazalos' mne ochen' smelym i v to zhe vremya sbalansirovannym predlozheniyem."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-003",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "За такую цену можно было ожидать более аккуратной подачи и не таких скудных порций.",
+      "romanization": "Za takuyu tsenu mozhno bylo ozhidat' boleye akkuratnoy podachi i ne takikh skudnykh portsiy."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-004",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Рис был переварен и лишён характера, как будто его приготовили наспех.",
+      "romanization": "Ris byl perevaren i lishyon kharaktera, kak budto yego prigotovili naspekh."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-005",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Лучшим за вечер был десерт: шелковистая текстура и великолепный контраст вкусов.",
+      "romanization": "Luchshim za vecher byl desert: shelkovistaya tekstura i velikolepnyy kontrast vkusov."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-006",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Сочетание вкусов меня не убедило; это было больше похоже на каприз шефа, чем на продуманную идею.",
+      "romanization": "Sochetaniye vkusov menya ne ubedilo; eto bylo bol'she pokhozhe na kapriz shefa, chem na produmannuyu ideyu."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-007",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Обслуживание было внимательным, но не навязчивым, а это ценно в заведении такого уровня.",
+      "romanization": "Obsluzhivaniye bylo vnimatel'nym, no ne navyazchivym, a eto tsenno v zavedenii takogo urovnya."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-008",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Осьминог был нежным внутри и хрустящим снаружи; просто безупречно.",
+      "romanization": "Os'minog byl nezhnym vnutri i khrustyashchim snaruzhi; prosto bezuprechno."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-009",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Винная карта обширная, но рекомендации по сочетанию вин с блюдами оказались не на высоте.",
+      "romanization": "Vinnaya karta obshirnaya, no rekomendatsii po sochetaniyu vin s blyudami okazalis' ne na vysote."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-010",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Если продукт так хорош, зачем скрывать его под таким количеством соуса?",
+      "romanization": "Yesli produkt tak khorosh, zachem skryvat' yego pod takim kolichestvom sousa?"
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-011",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Я обязательно вернусь, хотя бы ради ягнёнка, которого все так хвалят.",
+      "romanization": "Ya obyazatel'no vernus', khotya by radi yagnyonka, kotorogo vse tak khvalyat."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-012",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Традиционная кухня здесь обновляется, никогда не предавая сути каждого блюда.",
+      "romanization": "Traditsionnaya kukhnya zdes' obnovlyayetsya, nikogda ne predavaya suti kazhdogo blyuda."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-013",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Мне это место показалось переоценённым: много шума, много показного и мало содержания в тарелке.",
+      "romanization": "Mne eto mesto pokazalos' pereotsenyonnym: mnogo shuma, mnogo pokaznogo i malo soderzhaniya v tarelke."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-014",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Закуски были неплохими, но ни одна не произвела на меня впечатления.",
+      "romanization": "Zakuski byli neplokhimi, no ni odna ne proizvela na menya vpechatleniya."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-015",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Хороший бульон требует терпения, и здесь чувствуется, что никто не торопился.",
+      "romanization": "Khoroshiy bul'on trebuyet terpeniya, i zdes' chuvstvuyetsya, chto nikto ne toropilsya."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-016",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Мне бы хотелось, чтобы меня предупредили, что блюдо такое острое.",
+      "romanization": "Mne by khotelos', chtoby menya predupredili, chto blyudo takoye ostroye."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-017",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Соотношение цены и качества отличное: мы пообедали по-королевски и не разорились.",
+      "romanization": "Sootnosheniye tseny i kachestva otlichnoye: my poobedali po-korolevski i ne razorilis'."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-018",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Рыбу подали на стол чуть тёплой, а это непростительно для ресторана с такими претензиями.",
+      "romanization": "Rybu podali na stol chut' tyoploy, a eto neprostitel'no dlya restorana s takimi pretenziyami."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-019",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Чувствуется рука повара, который уважает продукт и не нуждается в чрезмерных украшательствах.",
+      "romanization": "Chuvstvuyetsya ruka povara, kotoryy uvazhayet produkt i ne nuzhdayetsya v chrezmernykh ukrashatel'stvakh."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-020",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Репутация заведения обещала многое, но овощи были приготовлены так неравномерно, что это испортило всё блюдо.",
+      "romanization": "Reputatsiya zavedeniya obeshchala mnogoye, no ovoshchi byli prigotovleny tak neravnomerno, chto eto isportilo vsyo blyudo."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-001",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Прослеживаемость ингредиентов необходима для обеспечения безопасности пищевых продуктов.",
+      "romanization": "Proslezhivayemost' ingrediyentov neobkhodima dlya obespecheniya bezopasnosti pishchevykh produktov."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-002",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Наша фабрика сократила потери сырья на двадцать процентов.",
+      "romanization": "Nasha fabrika sokratila poteri syr'ya na dvadtsat' protsentov."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-003",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Если партия не пройдёт контроль качества, её придётся снять с продажи.",
+      "romanization": "Yesli partiya ne proydyot kontrol' kachestva, yeyo pridyotsya snyat' s prodazhi."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-004",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Какой срок годности указан на упаковке этого йогурта?",
+      "romanization": "Kakoy srok godnosti ukazan na upakovke etogo yogurta?"
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-005",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Потребители требуют более понятных этикеток с указанием происхождения продуктов.",
+      "romanization": "Potrebiteli trebuyut boleye ponyatnykh etiketok s ukazaniyem proiskhozhdeniya produktov."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-006",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Компания уже много лет делает ставку на биоразлагаемую упаковку, чтобы уменьшить свой экологический след.",
+      "romanization": "Kompaniya uzhe mnogo let delayet stavku na biorazlagayemuyu upakovku, chtoby umen'shit' svoy ekologicheskiy sled."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-007",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Этот сыр делают из сырого молока и выдерживают восемнадцать месяцев.",
+      "romanization": "Etot syr delayut iz syrogo moloka i vyderzhivayut vosemnadtsat' mesyatsev."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-008",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Искусственные добавки обязательно должны быть указаны в списке ингредиентов.",
+      "romanization": "Iskusstvennyye dobavki obyazatel'no dolzhny byt' ukazany v spiske ingrediyentov."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-009",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Агропродовольственный сектор сталкивается с беспрецедентным ростом стоимости энергии.",
+      "romanization": "Agroprodovol'stvennyy sektor stalkivayetsya s bespretsedentnym rostom stoimosti energii."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-010",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "У нас отозвали сертификат, потому что мы не соблюдали санитарные нормы.",
+      "romanization": "U nas otozvali sertifikat, potomu chto my ne soblyudali sanitarnyye normy."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-011",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Мы надеемся, что новый процесс пастеризации продлит срок хранения сока.",
+      "romanization": "My nadeyemsya, chto novyy protsess pasterizatsii prodlit srok khraneniya soka."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-012",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Мелкие производители не могут конкурировать по ценам с крупными торговыми сетями.",
+      "romanization": "Melkiye proizvoditeli ne mogut konkurirovat' po tsenam s krupnymi torgovymi setyami."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-013",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Обнаружен незаявленный аллерген, поэтому нужно остановить производственную линию.",
+      "romanization": "Obnaruzhen nezayavlennyy allergen, poetomu nuzhno ostanovit' proizvodstvennuyu liniyu."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-014",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Не могли бы вы прислать мне техническое описание оливкового масла первого отжима, которое вы поставляете?",
+      "romanization": "Ne mogli by vy prislat' mne tekhnicheskoye opisaniye olivkovogo masla pervogo otzhima, kotoroye vy postavlyayete?"
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-015",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Хотя продукт изготовлен кустарным способом, он отвечает всем санитарным требованиям для экспорта.",
+      "romanization": "Khotya produkt izgotovlen kustarnym sposobom, on otvechayet vsem sanitarnym trebovaniyam dlya eksporta."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-016",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Урожай в этом году был таким плохим, что нам придётся импортировать пшеницу.",
+      "romanization": "Urozhay v etom godu byl takim plokhim, chto nam pridyotsya importirovat' pshenitsu."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-017",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Хорошо бы, чтобы правила о маркировке пищевой ценности были строже в отношении рекламы для детей.",
+      "romanization": "Khorosho by, chtoby pravila o markirovke pishchevoy tsennosti byli strozhe v otnoshenii reklamy dlya detey."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-018",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Перед запуском новой линейки мы провели слепую дегустацию с участием трёхсот потребителей.",
+      "romanization": "Pered zapuskom novoy lineyki my proveli slepuyu degustatsiyu s uchastiyem tryokhsot potrebiteley."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-019",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Холодовая цепь не должна нарушаться ни на одном этапе транспортировки.",
+      "romanization": "Kholodovaya tsep' ne dolzhna narushat'sya ni na odnom etape transportirovki."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-020",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "В наших консервах нет консервантов, только соль и масло.",
+      "romanization": "V nashikh konservakh net konservantov, tol'ko sol' i maslo."
+    }
+  ]
+}

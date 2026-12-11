@@ -1,10 +1,13 @@
 acuerdos
 aeropuerto
 aficiones
+alergias
 alimentacion_saludable
 animales
 antropologia
 banco
+bar
+bebidas
 bienestar
 bioetica
 cambio_climatico
@@ -15,6 +18,7 @@ citas_medicas
 ciudad
 clientes
 clima
+cocina
 colores
 comida
 companeros
@@ -25,6 +29,7 @@ correos_de_trabajo
 cortesia
 crisis_economica
 critica_de_cine
+critica_gastronomica
 critica_literaria
 cuerpo
 cultura
@@ -60,6 +65,7 @@ fiestas
 filosofia
 filosofia_moral
 finanzas
+gastronomia
 geopolitica
 globalizacion
 hermeneutica
@@ -70,6 +76,7 @@ horario_laboral
 hoteles
 igualdad
 imprevistos
+industria_alimentaria
 industria_cultural
 inmigracion
 innovacion
@@ -89,6 +96,7 @@ medioambiente
 medios
 medios_comunicacion
 mensajes
+mercado
 mercado_inmobiliario
 mercado_laboral
 meses
@@ -101,6 +109,7 @@ neurociencia
 noticias
 nuevas_tecnologias
 numeros
+nutricion
 ocio
 ocio_cultural
 oficina
@@ -116,6 +125,8 @@ profesiones
 proyectos
 psicologia
 puesto_de_trabajo
+quejas_en_restaurantes
+recetas
 reclamaciones
 redes_sociales
 relaciones
@@ -133,6 +144,7 @@ series
 sociedad
 sociologia
 sostenibilidad
+sostenibilidad_alimentaria
 supermercado
 teatro_y_espectaculos
 tecnologia

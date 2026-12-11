@@ -8,4 +8,6 @@
     <string name="pack_communication_description">Des phrases pour échanger avec les autres : salutations, messages, invitations, opinions et malentendus.</string>
     <string name="pack_entertainment_name">Divertissement</string>
     <string name="pack_entertainment_description">Des phrases pour votre temps libre : cinéma, musique, sport, jeux vidéo et fêtes.</string>
+    <string name="pack_food_name">Gastronomie</string>
+    <string name="pack_food_description">Phrases pour manger et cuisiner : restaurants, bars, marchés, recettes et allergies.</string>
 </resources>

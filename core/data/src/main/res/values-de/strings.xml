@@ -8,4 +8,6 @@
     <string name="pack_communication_description">Sätze für den Umgang mit anderen: Begrüßungen, Nachrichten, Einladungen, Meinungen und Missverständnisse.</string>
     <string name="pack_entertainment_name">Unterhaltung</string>
     <string name="pack_entertainment_description">Sätze für deine Freizeit: Kino, Musik, Sport, Videospiele und Partys.</string>
+    <string name="pack_food_name">Essen und Trinken</string>
+    <string name="pack_food_description">Sätze zum Essen und Kochen: Restaurants, Bars, Märkte, Rezepte und Allergien.</string>
 </resources>

@@ -8,4 +8,6 @@
     <string name="pack_communication_description">Фразы для общения: приветствия, сообщения, приглашения, мнения и недоразумения.</string>
     <string name="pack_entertainment_name">Развлечения</string>
     <string name="pack_entertainment_description">Фразы для свободного времени: кино, музыка, спорт, видеоигры и вечеринки.</string>
+    <string name="pack_food_name">Еда</string>
+    <string name="pack_food_description">Фразы для еды и готовки: рестораны, бары, рынки, рецепты и аллергии.</string>
 </resources>
