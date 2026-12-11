@@ -2,4 +2,6 @@
 <resources>
     <string name="pack_travel_name">Viajes</string>
     <string name="pack_travel_description">Frases para cada momento del viaje: transporte, alojamiento, visitas, imprevistos y reclamaciones.</string>
+    <string name="pack_business_name">Negocios</string>
+    <string name="pack_business_description">Frases para el trabajo: oficina, reuniones, entrevistas, clientes y negociaciones.</string>
 </resources>

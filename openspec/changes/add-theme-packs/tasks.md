@@ -12,15 +12,15 @@ el contrato de `:core:data` obliga a commitear juntos los documentos y el regist
 
 ## 2. Paquete Negocios (`:core:data`)
 
-- [ ] 2.1 Generar `work/business.jsonl` con `generate.py briefs/business.json` con 500 frases y corregir lo que marque `check.py`.
+- [x] 2.1 Generar `work/business.jsonl` con `generate.py briefs/business.json` con 500 frases y corregir lo que marque `check.py`.
   Verificar: `generate.py` sin `--max-cost` indica 0 pendientes
-- [ ] 2.2 Validar con `review.py` y aplicar los hallazgos (con `--improvements`) según "Validación con correcciones de `es-ES` aparte"
+- [x] 2.2 Validar con `review.py` y aplicar los hallazgos (con `--improvements`) según "Validación con correcciones de `es-ES` aparte"
   (`design.md`). Verificar: `check.py` sin repeticiones nuevas y las 500 frases en `reviewed.jsonl`
-- [ ] 2.3 Test: renombrar el caso del registro de publicación a `… then it has the published packs in order`, citar en su
+- [x] 2.3 Test: renombrar el caso del registro de publicación a `… then it has the published packs in order`, citar en su
   comentario los escenarios "El registro de publicación contiene el paquete Viajes" y "… los cinco paquetes en orden", y
   añadir `business` a la lista esperada del registro en `RealCatalogContractTest` (escenario "El registro de
   publicación contiene los cinco paquetes en orden"). Verificar: falla porque falta `business`
-- [ ] 2.4 Escribir los documentos con `apply.py pack` y registrar el paquete: `packs.json` con sus 10 muestras,
+- [x] 2.4 Escribir los documentos con `apply.py pack` y registrar el paquete: `packs.json` con sus 10 muestras,
   `blocks.txt` (`2000`), `topics.txt` y `pack_business_name` y `pack_business_description` en los 7 `strings.xml`. Verificar:
   `./gradlew :core:data:testDebugUnitTest --rerun` y `:core:data:check` en verde
 

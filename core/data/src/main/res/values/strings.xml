@@ -2,4 +2,6 @@
 <resources>
     <string name="pack_travel_name">Travel</string>
     <string name="pack_travel_description">Phrases for every stage of a trip: transport, accommodation, sightseeing, mishaps and complaints.</string>
+    <string name="pack_business_name">Business</string>
+    <string name="pack_business_description">Phrases for work: the office, meetings, interviews, clients and negotiations.</string>
 </resources>

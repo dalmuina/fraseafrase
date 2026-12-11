@@ -2,4 +2,6 @@
 <resources>
     <string name="pack_travel_name">Reisen</string>
     <string name="pack_travel_description">Sätze für jede Etappe der Reise: Verkehrsmittel, Unterkunft, Besichtigungen, Zwischenfälle und Beschwerden.</string>
+    <string name="pack_business_name">Beruf</string>
+    <string name="pack_business_description">Sätze für die Arbeit: Büro, Besprechungen, Vorstellungsgespräche, Kunden und Verhandlungen.</string>
 </resources>

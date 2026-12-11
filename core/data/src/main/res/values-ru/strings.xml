@@ -2,4 +2,6 @@
 <resources>
     <string name="pack_travel_name">Путешествия</string>
     <string name="pack_travel_description">Фразы для любого этапа поездки: транспорт, жильё, экскурсии, непредвиденные ситуации и жалобы.</string>
+    <string name="pack_business_name">Бизнес</string>
+    <string name="pack_business_description">Фразы для работы: офис, совещания, собеседования, клиенты и переговоры.</string>
 </resources>
