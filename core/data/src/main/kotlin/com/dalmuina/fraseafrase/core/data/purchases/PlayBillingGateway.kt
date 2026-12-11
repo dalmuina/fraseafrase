@@ -96,7 +96,7 @@ class PlayBillingGateway @Inject constructor(
     }
 
     private fun Purchase.toPlay() = PlayPurchase(
-        productIds = products,
+        productIds = productsList.map { it.productId },
         state = when (purchaseState) {
             Purchase.PurchaseState.PURCHASED -> PurchaseState.PURCHASED
             Purchase.PurchaseState.PENDING -> PurchaseState.PENDING
