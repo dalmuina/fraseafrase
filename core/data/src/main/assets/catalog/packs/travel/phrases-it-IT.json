@@ -204,7 +204,7 @@
       "id": "1000-a1-hoteles-014",
       "level": "A1",
       "topic": "hoteles",
-      "target": "A che ora è il check-out?"
+      "target": "A che ora bisogna lasciare la camera?"
     },
     {
       "id": "1000-a1-hoteles-015",
@@ -408,7 +408,7 @@
       "id": "1000-a1-restaurante-008",
       "level": "A1",
       "topic": "restaurante",
-      "target": "Vorremmo il dolce adesso."
+      "target": "Vogliamo il dolce adesso."
     },
     {
       "id": "1000-a1-restaurante-009",
@@ -798,7 +798,7 @@
       "id": "1000-a2-hoteles-013",
       "level": "A2",
       "topic": "hoteles",
-      "target": "La camera puzzava di fumo."
+      "target": "La camera odorava di tabacco."
     },
     {
       "id": "1000-a2-hoteles-014",
@@ -1092,7 +1092,7 @@
       "id": "1000-a2-compras-002",
       "level": "A2",
       "topic": "compras",
-      "target": "Quanto costano queste calamite?"
+      "target": "Avete delle calamite più economiche di queste?"
     },
     {
       "id": "1000-a2-compras-003",
@@ -1584,7 +1584,7 @@
       "id": "1000-b1-imprevistos-004",
       "level": "B1",
       "topic": "imprevistos",
-      "target": "Ci siamo ritrovati senza batteria e senza mappa."
+      "target": "Ci siamo ritrovati con il cellulare scarico e senza mappa."
     },
     {
       "id": "1000-b1-imprevistos-005",
@@ -1710,7 +1710,7 @@
       "id": "1000-b1-documentacion-005",
       "level": "B1",
       "topic": "documentacion",
-      "target": "La richiesta del visto ha richiesto più di un mese."
+      "target": "Per la richiesta del visto ci è voluto più di un mese."
     },
     {
       "id": "1000-b1-documentacion-006",
@@ -1848,7 +1848,7 @@
       "id": "1000-b2-viajes-008",
       "level": "B2",
       "topic": "viajes",
-      "target": "Nel caso il tempo peggiorasse, dovremo rimandare la traversata."
+      "target": "Nel caso in cui il tempo peggiori, dovremo rimandare la traversata."
     },
     {
       "id": "1000-b2-viajes-009",
@@ -2574,7 +2574,7 @@
       "id": "1000-c1-reclamaciones-009",
       "level": "C1",
       "topic": "reclamaciones",
-      "target": "L'azienda ha declinato ogni responsabilità, il che riteniamo inammissibile."
+      "target": "L'azienda ha declinato ogni responsabilità, cosa che riteniamo inammissibile."
     },
     {
       "id": "1000-c1-reclamaciones-010",
@@ -2616,7 +2616,7 @@
       "id": "1000-c1-reclamaciones-016",
       "level": "C1",
       "topic": "reclamaciones",
-      "target": "La politica di cancellazione è stata modificata solo dopo che avevamo pagato."
+      "target": "La politica di cancellazione è stata modificata dopo che avevamo pagato."
     },
     {
       "id": "1000-c1-reclamaciones-017",

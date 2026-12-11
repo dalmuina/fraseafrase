@@ -54,7 +54,7 @@
       "id": "0000-a1-comida-005",
       "level": "A1",
       "topic": "comida",
-      "target": "La sopa está caliente."
+      "target": "¡Cuidado, la sopa está muy caliente!"
     },
     {
       "id": "0000-a1-familia-001",
@@ -168,7 +168,7 @@
       "id": "0000-a1-colores-003",
       "level": "A1",
       "topic": "colores",
-      "target": "La camisa es blanca."
+      "target": "¿Tienes una camisa blanca?"
     },
     {
       "id": "0000-a1-animales-001",
@@ -324,7 +324,7 @@
       "id": "0000-a2-ocio-004",
       "level": "A2",
       "topic": "ocio",
-      "target": "Jugamos fútbol en el parque."
+      "target": "Jugamos al fútbol en el parque."
     },
     {
       "id": "0000-a2-transporte-001",
@@ -348,7 +348,7 @@
       "id": "0000-a2-tecnologia-001",
       "level": "A2",
       "topic": "tecnologia",
-      "target": "Mi móvil se quedó sin batería."
+      "target": "¿Me dejas tu cargador? Mi móvil se quedó sin batería."
     },
     {
       "id": "0000-a2-tecnologia-002",
@@ -804,7 +804,7 @@
       "id": "0000-c1-ciencia-002",
       "level": "C1",
       "topic": "ciencia",
-      "target": "El avance de la genómica plantea dilemas éticos todavía sin respuesta."
+      "target": "Los avances en genómica nos obligan a replantear qué entendemos por consentimiento."
     },
     {
       "id": "0000-c1-ciencia-003",
@@ -1002,7 +1002,7 @@
       "id": "0000-a1-cuerpo-007",
       "level": "A1",
       "topic": "cuerpo",
-      "target": "Mi brazo está dañado."
+      "target": "Tengo el brazo herido."
     },
     {
       "id": "0000-a1-cuerpo-008",
@@ -1062,7 +1062,7 @@
       "id": "0000-a1-escuela-007",
       "level": "A1",
       "topic": "escuela",
-      "target": "Me gusta mucho las matemáticas."
+      "target": "Me gustan mucho las matemáticas."
     },
     {
       "id": "0000-a1-escuela-008",
@@ -1446,7 +1446,7 @@
       "id": "0000-a1-deportes_basico-001",
       "level": "A1",
       "topic": "deportes_basico",
-      "target": "Me gusta jugar fútbol."
+      "target": "Me gusta jugar al fútbol."
     },
     {
       "id": "0000-a1-deportes_basico-002",
@@ -1464,7 +1464,7 @@
       "id": "0000-a1-deportes_basico-004",
       "level": "A1",
       "topic": "deportes_basico",
-      "target": "Jugamos baloncesto por la tarde."
+      "target": "Jugamos al baloncesto por la tarde."
     },
     {
       "id": "0000-a1-deportes_basico-005",
@@ -1476,7 +1476,7 @@
       "id": "0000-a1-deportes_basico-006",
       "level": "A1",
       "topic": "deportes_basico",
-      "target": "Juego tenis con mi amigo."
+      "target": "Juego al tenis con mi amigo."
     },
     {
       "id": "0000-a1-deportes_basico-007",
@@ -1494,7 +1494,7 @@
       "id": "0000-a1-deportes_basico-009",
       "level": "A1",
       "topic": "deportes_basico",
-      "target": "Mi hijo juega fútbol en la escuela."
+      "target": "Mi hijo juega al fútbol en el colegio."
     },
     {
       "id": "0000-a1-deportes_basico-010",
@@ -1554,7 +1554,7 @@
       "id": "0000-a1-musica-009",
       "level": "A1",
       "topic": "musica",
-      "target": "Ella tiene una banda con los amigos."
+      "target": "Ella tiene una banda con sus amigos."
     },
     {
       "id": "0000-a1-musica-010",
@@ -1614,7 +1614,7 @@
       "id": "0000-a1-mascotas-009",
       "level": "A1",
       "topic": "mascotas",
-      "target": "Llevamos al perro al veterinario."
+      "target": "¿Llevamos al perro al veterinario hoy?"
     },
     {
       "id": "0000-a1-mascotas-010",
@@ -1878,7 +1878,7 @@
       "id": "0000-a1-telefono-003",
       "level": "A1",
       "topic": "telefono",
-      "target": "Me olvidé el teléfono en casa."
+      "target": "¿Me prestas tu teléfono? Me olvidé el mío en casa."
     },
     {
       "id": "0000-a1-telefono-004",
@@ -2064,7 +2064,7 @@
       "id": "0000-a2-citas_medicas-004",
       "level": "A2",
       "topic": "citas_medicas",
-      "target": "La médica me receptó un antibiótico."
+      "target": "La médica me recetó un antibiótico."
     },
     {
       "id": "0000-a2-citas_medicas-005",
@@ -2244,7 +2244,7 @@
       "id": "0000-a2-vecinos-004",
       "level": "A2",
       "topic": "vecinos",
-      "target": "Le pedí al vecino que riegue las plantas."
+      "target": "Le pedí al vecino que regara las plantas."
     },
     {
       "id": "0000-a2-vecinos-005",
@@ -2844,7 +2844,7 @@
       "id": "0000-a2-vida_social-004",
       "level": "A2",
       "topic": "vida_social",
-      "target": "Invité a mis amigos a jugar juegos de mesa."
+      "target": "Invité a mis amigos a jugar a juegos de mesa."
     },
     {
       "id": "0000-a2-vida_social-005",
@@ -3882,7 +3882,7 @@
       "id": "0000-b1-turismo_sostenible-007",
       "level": "B1",
       "topic": "turismo_sostenible",
-      "target": "El exceso de turistas afecta la vida de los vecinos."
+      "target": "El exceso de turistas afecta a la vida de los vecinos."
     },
     {
       "id": "0000-b1-turismo_sostenible-008",
@@ -4038,7 +4038,7 @@
       "id": "0000-b2-union_europea-003",
       "level": "B2",
       "topic": "union_europea",
-      "target": "El país todavía no adoptó la moneda única."
+      "target": "El país todavía no ha adoptado la moneda única."
     },
     {
       "id": "0000-b2-union_europea-004",
@@ -4056,7 +4056,7 @@
       "id": "0000-b2-union_europea-006",
       "level": "B2",
       "topic": "union_europea",
-      "target": "El parlamento europeo votó a favor de la nueva directiva."
+      "target": "El Parlamento Europeo votó a favor de la nueva directiva."
     },
     {
       "id": "0000-b2-union_europea-007",
@@ -4098,7 +4098,7 @@
       "id": "0000-b2-cambio_climatico-003",
       "level": "B2",
       "topic": "cambio_climatico",
-      "target": "Las sequías prolongadas afectan la producción agrícola."
+      "target": "Las sequías prolongadas afectan a la producción agrícola."
     },
     {
       "id": "0000-b2-cambio_climatico-004",
@@ -4278,7 +4278,7 @@
       "id": "0000-b2-desigualdad_social-003",
       "level": "B2",
       "topic": "desigualdad_social",
-      "target": "El acceso a una educación de calidad no es igual para todos."
+      "target": "La brecha entre los barrios ricos y los pobres no deja de crecer."
     },
     {
       "id": "0000-b2-desigualdad_social-004",
@@ -4554,7 +4554,7 @@
       "id": "0000-b2-crisis_economica-009",
       "level": "B2",
       "topic": "crisis_economica",
-      "target": "Varios sectores todavía no se recuperaron totalmente de la crisis."
+      "target": "Varios sectores todavía no se han recuperado totalmente de la crisis."
     },
     {
       "id": "0000-b2-crisis_economica-010",
@@ -4578,7 +4578,7 @@
       "id": "0000-b2-demografia-003",
       "level": "B2",
       "topic": "demografia",
-      "target": "Muchas zonas rurales perdieron población en las últimas décadas."
+      "target": "Muchas zonas rurales han perdido población en las últimas décadas."
     },
     {
       "id": "0000-b2-demografia-004",
@@ -4974,7 +4974,7 @@
       "id": "0000-b2-sostenibilidad-009",
       "level": "B2",
       "topic": "sostenibilidad",
-      "target": "El reciclaje de electrónicos sigue siendo insuficiente."
+      "target": "El reciclaje de aparatos electrónicos sigue siendo insuficiente."
     },
     {
       "id": "0000-b2-sostenibilidad-010",
@@ -5070,7 +5070,7 @@
       "id": "0000-c1-geopolitica-005",
       "level": "C1",
       "topic": "geopolitica",
-      "target": "Un conflicto regional puede tener repercusiones económicas muy más allá de sus fronteras."
+      "target": "Un conflicto regional puede tener repercusiones económicas mucho más allá de sus fronteras."
     },
     {
       "id": "0000-c1-geopolitica-006",
@@ -5244,7 +5244,7 @@
       "id": "0000-c1-teoria_economica-004",
       "level": "C1",
       "topic": "teoria_economica",
-      "target": "No toda falla de mercado justifica una intervención estatal directa."
+      "target": "No todo fallo de mercado justifica una intervención estatal directa."
     },
     {
       "id": "0000-c1-teoria_economica-005",
@@ -5886,61 +5886,61 @@
       "id": "0000-c1-retorica-001",
       "level": "C1",
       "topic": "retorica",
-      "target": "La persuasión eficaz combina argumentos racionales con apelaciones emocionales."
+      "target": "Si quieres convencer al público, no te bastará con datos: también tendrás que tocarle la fibra."
     },
     {
       "id": "0000-c1-retorica-002",
       "level": "C1",
       "topic": "retorica",
-      "target": "El ethos del orador influye en la credibilidad atribuida a su discurso."
+      "target": "Por muy bueno que sea tu discurso, si el público no se fía de ti, no te van a creer."
     },
     {
       "id": "0000-c1-retorica-003",
       "level": "C1",
       "topic": "retorica",
-      "target": "Un argumento retóricamente eficaz no siempre es lógicamente sólido."
+      "target": "Reconozco que su argumento convence, pero, si lo analizas con calma, no se sostiene."
     },
     {
       "id": "0000-c1-retorica-004",
       "level": "C1",
       "topic": "retorica",
-      "target": "La repetición estratégica refuerza la memorización de un mensaje político."
+      "target": "¿Te has fijado en que repite el mismo lema en cada mitin? Lo hace para que se nos quede grabado."
     },
     {
       "id": "0000-c1-retorica-005",
       "level": "C1",
       "topic": "retorica",
-      "target": "El silencio puede ser tan retóricamente eficaz como la palabra explícita."
+      "target": "Cuando le preguntaron por el escándalo, su silencio dijo más que cualquier respuesta."
     },
     {
       "id": "0000-c1-retorica-006",
       "level": "C1",
       "topic": "retorica",
-      "target": "La elección del público condiciona inevitablemente la construcción del discurso."
+      "target": "Antes de escribir el discurso, tendrías que saber a quién va dirigido, porque eso lo cambia todo."
     },
     {
       "id": "0000-c1-retorica-007",
       "level": "C1",
       "topic": "retorica",
-      "target": "Ciertas falacias retóricas convencen a pesar de basarse en premisas frágiles."
+      "target": "Lo que más me irrita es que la gente se trague falacias tan endebles sin pestañear."
     },
     {
       "id": "0000-c1-retorica-008",
       "level": "C1",
       "topic": "retorica",
-      "target": "La ironía exige que el público comparta un contexto interpretativo común."
+      "target": "Yo no usaría la ironía con ese público: si no captan la referencia, se lo tomarán al pie de la letra."
     },
     {
       "id": "0000-c1-retorica-009",
       "level": "C1",
       "topic": "retorica",
-      "target": "La oratoria clásica distinguía claramente entre género deliberativo y judicial."
+      "target": "En el examen de mañana seguro que nos piden distinguir entre el género deliberativo y el judicial."
     },
     {
       "id": "0000-c1-retorica-010",
       "level": "C1",
       "topic": "retorica",
-      "target": "Un discurso bien construido anticipa y neutraliza las objeciones más previsibles."
+      "target": "Adelántate a las objeciones más obvias y desmóntalas antes de que te las planteen."
     },
     {
       "id": "0000-c1-hermeneutica-001",

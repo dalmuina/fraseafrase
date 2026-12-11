@@ -798,7 +798,7 @@
       "id": "1000-a2-hoteles-013",
       "level": "A2",
       "topic": "hoteles",
-      "target": "Das Zimmer roch nach Rauch."
+      "target": "Das Zimmer roch nach Zigarettenrauch."
     },
     {
       "id": "1000-a2-hoteles-014",
@@ -810,7 +810,7 @@
       "id": "1000-a2-hoteles-015",
       "level": "A2",
       "topic": "hoteles",
-      "target": "Ist die Kurtaxe im Preis enthalten?"
+      "target": "Ist die Touristenabgabe im Preis enthalten?"
     },
     {
       "id": "1000-a2-hoteles-016",
@@ -1092,7 +1092,7 @@
       "id": "1000-a2-compras-002",
       "level": "A2",
       "topic": "compras",
-      "target": "Was kosten diese Magnete?"
+      "target": "Haben Sie günstigere Magnete als diese?"
     },
     {
       "id": "1000-a2-compras-003",
@@ -1248,7 +1248,7 @@
       "id": "1000-b1-viajes-008",
       "level": "B1",
       "topic": "viajes",
-      "target": "Vor der Abfahrt sollte man den Wetterbericht ansehen."
+      "target": "Vor der Abfahrt sollte man sich den Wetterbericht ansehen."
     },
     {
       "id": "1000-b1-viajes-009",
@@ -1356,7 +1356,7 @@
       "id": "1000-b1-aeropuerto-006",
       "level": "B1",
       "topic": "aeropuerto",
-      "target": "Als wir gelandet sind, regnete es schon."
+      "target": "Als wir landeten, regnete es schon."
     },
     {
       "id": "1000-b1-aeropuerto-007",
@@ -1602,7 +1602,7 @@
       "id": "1000-b1-imprevistos-007",
       "level": "B1",
       "topic": "imprevistos",
-      "target": "Morgen ist ein Bahnstreik."
+      "target": "Morgen ist Bahnstreik."
     },
     {
       "id": "1000-b1-imprevistos-008",
@@ -1728,7 +1728,7 @@
       "id": "1000-b1-documentacion-008",
       "level": "B1",
       "topic": "documentacion",
-      "target": "An der Grenze wollte man die Hotelbestätigung sehen."
+      "target": "An der Grenze hat man uns nach der Hotelbestätigung gefragt."
     },
     {
       "id": "1000-b1-documentacion-009",
@@ -1980,7 +1980,7 @@
       "id": "1000-b2-reclamaciones-010",
       "level": "B2",
       "topic": "reclamaciones",
-      "target": "Der Koffer kam beschädigt und mit einem gebrochenen Rad an."
+      "target": "Der Koffer kam beschädigt und mit einem kaputten Rad an."
     },
     {
       "id": "1000-b2-reclamaciones-011",
@@ -2010,7 +2010,7 @@
       "id": "1000-b2-reclamaciones-015",
       "level": "B2",
       "topic": "reclamaciones",
-      "target": "Wir haben verlangt, mit dem Hotelmanager zu sprechen."
+      "target": "Wir haben darum gebeten, mit dem Hotelmanager zu sprechen."
     },
     {
       "id": "1000-b2-reclamaciones-016",
@@ -2172,13 +2172,13 @@
       "id": "1000-b2-turismo-002",
       "level": "B2",
       "topic": "turismo",
-      "target": "Es lohnt sich, einen Führer zu nehmen, der die örtliche Geschichte gut kennt."
+      "target": "Es lohnt sich, einen Fremdenführer zu engagieren, der die örtliche Geschichte gut kennt."
     },
     {
       "id": "1000-b2-turismo-003",
       "level": "B2",
       "topic": "turismo",
-      "target": "Wegen der Restaurierungsarbeiten konnten wir den Altar nicht sehen."
+      "target": "Wegen der Restaurierungsarbeiten konnten wir das Altarbild nicht sehen."
     },
     {
       "id": "1000-b2-turismo-004",
@@ -2214,7 +2214,7 @@
       "id": "1000-b2-turismo-009",
       "level": "B2",
       "topic": "turismo",
-      "target": "So touristisch es auch ist, das Viertel hat seinen Charme behalten."
+      "target": "So touristisch es auch ist, das Viertel bewahrt seinen Charme."
     },
     {
       "id": "1000-b2-turismo-010",
@@ -2232,7 +2232,7 @@
       "id": "1000-b2-turismo-012",
       "level": "B2",
       "topic": "turismo",
-      "target": "Wenn wir Zeit haben, machen wir auch die Weinstraße."
+      "target": "Wenn wir Zeit haben, fahren wir auch die Weinstraße entlang."
     },
     {
       "id": "1000-b2-turismo-013",
@@ -2520,7 +2520,7 @@
       "id": "1000-c1-viajes-020",
       "level": "C1",
       "topic": "viajes",
-      "target": "So paradox es klingt, erst im Ausland haben wir uns zu Hause gefühlt."
+      "target": "So paradox es klingt, gerade im Ausland haben wir uns zu Hause gefühlt."
     },
     {
       "id": "1000-c1-reclamaciones-001",
@@ -2616,7 +2616,7 @@
       "id": "1000-c1-reclamaciones-016",
       "level": "C1",
       "topic": "reclamaciones",
-      "target": "Die Stornobedingungen wurden erst geändert, nachdem wir bezahlt hatten."
+      "target": "Die Stornobedingungen wurden geändert, nachdem wir bezahlt hatten."
     },
     {
       "id": "1000-c1-reclamaciones-017",
@@ -2736,7 +2736,7 @@
       "id": "1000-c1-turismo_sostenible-016",
       "level": "C1",
       "topic": "turismo_sostenible",
-      "target": "Die Einnahmen aus der Kurtaxe sollten den Bewohnern zugutekommen."
+      "target": "Die Einnahmen aus der Touristenabgabe sollten den Bewohnern zugutekommen."
     },
     {
       "id": "1000-c1-turismo_sostenible-017",

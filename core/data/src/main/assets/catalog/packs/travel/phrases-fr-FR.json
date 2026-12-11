@@ -408,7 +408,7 @@
       "id": "1000-a1-restaurante-008",
       "level": "A1",
       "topic": "restaurante",
-      "target": "Nous voudrions le dessert maintenant."
+      "target": "Nous voulons le dessert maintenant."
     },
     {
       "id": "1000-a1-restaurante-009",
@@ -816,7 +816,7 @@
       "id": "1000-a2-hoteles-016",
       "level": "A2",
       "topic": "hoteles",
-      "target": "Nous avons trouvé une auberge pas chère dans le centre."
+      "target": "Nous avons trouvé une auberge de jeunesse pas chère dans le centre."
     },
     {
       "id": "1000-a2-hoteles-017",
@@ -1056,7 +1056,7 @@
       "id": "1000-a2-turismo-016",
       "level": "A2",
       "topic": "turismo",
-      "target": "Hier, nous sommes allés à une plage très calme."
+      "target": "Hier, nous sommes allés sur une plage très calme."
     },
     {
       "id": "1000-a2-turismo-017",
@@ -1092,7 +1092,7 @@
       "id": "1000-a2-compras-002",
       "level": "A2",
       "topic": "compras",
-      "target": "Combien coûtent ces magnets ?"
+      "target": "Vous avez des aimants moins chers que ceux-ci ?"
     },
     {
       "id": "1000-a2-compras-003",
@@ -1218,7 +1218,7 @@
       "id": "1000-b1-viajes-003",
       "level": "B1",
       "topic": "viajes",
-      "target": "Voyager seul apprend beaucoup."
+      "target": "Voyager seul vous apprend beaucoup."
     },
     {
       "id": "1000-b1-viajes-004",
@@ -1584,7 +1584,7 @@
       "id": "1000-b1-imprevistos-004",
       "level": "B1",
       "topic": "imprevistos",
-      "target": "Nous n'avions plus de batterie ni de carte."
+      "target": "Nous nous sommes retrouvés sans batterie sur le portable et sans carte."
     },
     {
       "id": "1000-b1-imprevistos-005",
@@ -1788,7 +1788,7 @@
       "id": "1000-b1-documentacion-018",
       "level": "B1",
       "topic": "documentacion",
-      "target": "Nous avons toujours une copie numérique du passeport."
+      "target": "Nous avons toujours sur nous une copie numérique du passeport."
     },
     {
       "id": "1000-b1-documentacion-019",
@@ -1842,7 +1842,7 @@
       "id": "1000-b2-viajes-007",
       "level": "B2",
       "topic": "viajes",
-      "target": "Je n'avais aucune idée que l'île était si grande."
+      "target": "Je ne me doutais pas que l'île était aussi grande."
     },
     {
       "id": "1000-b2-viajes-008",
@@ -2112,7 +2112,7 @@
       "id": "1000-b2-imprevistos-012",
       "level": "B2",
       "topic": "imprevistos",
-      "target": "Nous avons eu de la chance que l'accident ne soit pas plus grave."
+      "target": "Nous avons eu de la chance que l'accident n'ait pas été plus grave."
     },
     {
       "id": "1000-b2-imprevistos-013",
@@ -2340,7 +2340,7 @@
       "id": "1000-b2-transporte-010",
       "level": "B2",
       "topic": "transporte",
-      "target": "L'assurance de la voiture ne couvrait pas les pneus."
+      "target": "L'assurance de la voiture ne couvrait pas les dommages aux pneus."
     },
     {
       "id": "1000-b2-transporte-011",
@@ -2466,13 +2466,13 @@
       "id": "1000-c1-viajes-011",
       "level": "C1",
       "topic": "viajes",
-      "target": "L'authenticité que nous recherchons est souvent une construction de notre part."
+      "target": "L'authenticité que nous recherchons est souvent notre propre construction."
     },
     {
       "id": "1000-c1-viajes-012",
       "level": "C1",
       "topic": "viajes",
-      "target": "Il aurait fallu prévoir une marge pour d'éventuels contretemps."
+      "target": "Nous aurions dû prévoir une marge pour d'éventuels contretemps."
     },
     {
       "id": "1000-c1-viajes-013",
@@ -2616,7 +2616,7 @@
       "id": "1000-c1-reclamaciones-016",
       "level": "C1",
       "topic": "reclamaciones",
-      "target": "La politique d'annulation n'a été modifiée qu'après notre paiement."
+      "target": "La politique d'annulation a été modifiée après notre paiement."
     },
     {
       "id": "1000-c1-reclamaciones-017",
@@ -2628,7 +2628,7 @@
       "id": "1000-c1-reclamaciones-018",
       "level": "C1",
       "topic": "reclamaciones",
-      "target": "Il serait souhaitable que l'entreprise revoie ses procédures d'accueil."
+      "target": "Il serait souhaitable que l'entreprise revoie ses procédures de service client."
     },
     {
       "id": "1000-c1-reclamaciones-019",
@@ -2706,7 +2706,7 @@
       "id": "1000-c1-turismo_sostenible-011",
       "level": "C1",
       "topic": "turismo_sostenible",
-      "target": "Voyager de manière responsable implique de renoncer à certains conforts."
+      "target": "Voyager de manière consciente implique de renoncer à certaines commodités."
     },
     {
       "id": "1000-c1-turismo_sostenible-012",
@@ -2832,7 +2832,7 @@
       "id": "1000-c1-cultura-012",
       "level": "C1",
       "topic": "cultura",
-      "target": "Photographier des gens sans leur demander est, pour le moins, irrespectueux."
+      "target": "Photographier des gens sans leur demander la permission est, pour le moins, irrespectueux."
     },
     {
       "id": "1000-c1-cultura-013",
@@ -2880,7 +2880,7 @@
       "id": "1000-c1-cultura-020",
       "level": "C1",
       "topic": "cultura",
-      "target": "Voyager sans renoncer à ses habitudes, c'est au fond ne pas quitter sa maison."
+      "target": "Voyager sans renoncer à ses habitudes, c'est au fond ne pas sortir de chez soi."
     },
     {
       "id": "1000-c1-documentacion-001",
@@ -2952,7 +2952,7 @@
       "id": "1000-c1-documentacion-012",
       "level": "C1",
       "topic": "documentacion",
-      "target": "Il est recommandé de conserver des copies certifiées ailleurs que les originaux."
+      "target": "Il est recommandé de conserver des copies certifiées conformes dans un endroit différent de celui des originaux."
     },
     {
       "id": "1000-c1-documentacion-013",
@@ -2994,7 +2994,7 @@
       "id": "1000-c1-documentacion-019",
       "level": "C1",
       "topic": "documentacion",
-      "target": "Bien que la frontière fût ouverte, les contrôles avaient été renforcés."
+      "target": "Bien que la frontière soit ouverte, les contrôles avaient été renforcés."
     },
     {
       "id": "1000-c1-documentacion-020",

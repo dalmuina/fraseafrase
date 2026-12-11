@@ -54,7 +54,7 @@
       "id": "0000-a1-comida-005",
       "level": "A1",
       "topic": "comida",
-      "target": "Die Suppe ist heiß."
+      "target": "Vorsicht, die Suppe ist sehr heiß!"
     },
     {
       "id": "0000-a1-familia-001",
@@ -168,7 +168,7 @@
       "id": "0000-a1-colores-003",
       "level": "A1",
       "topic": "colores",
-      "target": "Das Hemd ist weiß."
+      "target": "Hast du ein weißes Hemd?"
     },
     {
       "id": "0000-a1-animales-001",
@@ -234,7 +234,7 @@
       "id": "0000-a2-trabajo-001",
       "level": "A2",
       "topic": "trabajo",
-      "target": "Ich arbeite in einer Schule in der Nähe meines Hauses."
+      "target": "Ich arbeite in einer Schule in der Nähe von zu Hause."
     },
     {
       "id": "0000-a2-trabajo-002",
@@ -348,7 +348,7 @@
       "id": "0000-a2-tecnologia-001",
       "level": "A2",
       "topic": "tecnologia",
-      "target": "Mein Handy hat keinen Akku mehr."
+      "target": "Leihst du mir dein Ladegerät? Mein Handyakku ist leer."
     },
     {
       "id": "0000-a2-tecnologia-002",
@@ -432,7 +432,7 @@
       "id": "0000-b1-relaciones-004",
       "level": "B1",
       "topic": "relaciones",
-      "target": "Ich vertraue ihrer Meinung ziemlich stark."
+      "target": "Ich vertraue ihrer Meinung ziemlich."
     },
     {
       "id": "0000-b1-medioambiente-001",
@@ -486,7 +486,7 @@
       "id": "0000-b1-deportes-001",
       "level": "B1",
       "topic": "deportes",
-      "target": "Der Spieler verletzte sich in der zweiten Halbzeit."
+      "target": "Der Spieler musste in der zweiten Halbzeit verletzt vom Platz."
     },
     {
       "id": "0000-b1-deportes-002",
@@ -498,7 +498,7 @@
       "id": "0000-b1-deportes-003",
       "level": "B1",
       "topic": "deportes",
-      "target": "Wir haben das Finale mit einem Punkt gewonnen."
+      "target": "Wir haben das Finale mit einem Punkt Vorsprung gewonnen."
     },
     {
       "id": "0000-b1-deportes-004",
@@ -534,7 +534,7 @@
       "id": "0000-b1-tecnologia-002",
       "level": "B1",
       "topic": "tecnologia",
-      "target": "Sie haben ein Update gemacht, das das Problem behoben hat."
+      "target": "Sie haben ein Update herausgebracht, das das Problem behoben hat."
     },
     {
       "id": "0000-b1-tecnologia-003",
@@ -666,7 +666,7 @@
       "id": "0000-b2-trabajo-001",
       "level": "B2",
       "topic": "trabajo",
-      "target": "Das Unternehmen hat die Fernarbeit dauerhaft eingeführt."
+      "target": "Das Unternehmen hat das Homeoffice dauerhaft eingeführt."
     },
     {
       "id": "0000-b2-trabajo-002",
@@ -726,7 +726,7 @@
       "id": "0000-c1-filosofia-001",
       "level": "C1",
       "topic": "filosofia",
-      "target": "Die These, nach der Fortschritt immer linear verläuft, sollte hinterfragt werden."
+      "target": "Die These, nach der Fortschritt immer linear verläuft, verdient es, hinterfragt zu werden."
     },
     {
       "id": "0000-c1-filosofia-002",
@@ -756,7 +756,7 @@
       "id": "0000-c1-economia-002",
       "level": "C1",
       "topic": "economia",
-      "target": "Obwohl die Produktivität gestiegen ist, sind die Löhne stagniert."
+      "target": "Obwohl die Produktivität gestiegen ist, haben die Löhne stagniert."
     },
     {
       "id": "0000-c1-economia-003",
@@ -804,7 +804,7 @@
       "id": "0000-c1-ciencia-002",
       "level": "C1",
       "topic": "ciencia",
-      "target": "Der Fortschritt der Genomik wirft ethische Dilemmata auf, die noch unbeantwortet sind."
+      "target": "Die Fortschritte in der Genomik zwingen uns, zu überdenken, was wir unter Einwilligung verstehen."
     },
     {
       "id": "0000-c1-ciencia-003",
@@ -870,7 +870,7 @@
       "id": "0000-c1-medios-001",
       "level": "C1",
       "topic": "medios",
-      "target": "Desinformation verbreitet sich schneller, als Tatsachen korrigiert werden können."
+      "target": "Desinformation verbreitet sich schneller als die Richtigstellung von Fakten."
     },
     {
       "id": "0000-c1-medios-002",
@@ -1290,7 +1290,7 @@
       "id": "0000-a1-estaciones-005",
       "level": "A1",
       "topic": "estaciones",
-      "target": "Ich mag den Sommer mehr als den Winter."
+      "target": "Ich mag den Sommer lieber als den Winter."
     },
     {
       "id": "0000-a1-estaciones-006",
@@ -1614,7 +1614,7 @@
       "id": "0000-a1-mascotas-009",
       "level": "A1",
       "topic": "mascotas",
-      "target": "Wir bringen den Hund zum Tierarzt."
+      "target": "Bringen wir den Hund heute zum Tierarzt?"
     },
     {
       "id": "0000-a1-mascotas-010",
@@ -1776,7 +1776,7 @@
       "id": "0000-a1-horario-006",
       "level": "A1",
       "topic": "horario",
-      "target": "Ich habe um die Mittagszeit einen Termin."
+      "target": "Ich habe um zwölf Uhr mittags einen Termin."
     },
     {
       "id": "0000-a1-horario-007",
@@ -1788,7 +1788,7 @@
       "id": "0000-a1-horario-008",
       "level": "A1",
       "topic": "horario",
-      "target": "Ich verlasse die Arbeit um sechs Uhr."
+      "target": "Ich habe um sechs Uhr Feierabend."
     },
     {
       "id": "0000-a1-horario-009",
@@ -1878,7 +1878,7 @@
       "id": "0000-a1-telefono-003",
       "level": "A1",
       "topic": "telefono",
-      "target": "Ich habe das Telefon zu Hause vergessen."
+      "target": "Leihst du mir dein Handy? Ich habe meins zu Hause vergessen."
     },
     {
       "id": "0000-a1-telefono-004",
@@ -1944,7 +1944,7 @@
       "id": "0000-a2-restaurante-004",
       "level": "A2",
       "topic": "restaurante",
-      "target": "Dieses Gericht hat viel Salz."
+      "target": "In diesem Gericht ist viel Salz."
     },
     {
       "id": "0000-a2-restaurante-005",
@@ -1998,7 +1998,7 @@
       "id": "0000-a2-hogar-003",
       "level": "A2",
       "topic": "hogar",
-      "target": "Wir werden das Schlafzimmer blau anmalen."
+      "target": "Wir werden das Schlafzimmer blau streichen."
     },
     {
       "id": "0000-a2-hogar-004",
@@ -2052,7 +2052,7 @@
       "id": "0000-a2-citas_medicas-002",
       "level": "A2",
       "topic": "citas_medicas",
-      "target": "Der Arzt hat eine Blutuntersuchung angeordnet."
+      "target": "Der Arzt hat bei mir eine Blutuntersuchung angeordnet."
     },
     {
       "id": "0000-a2-citas_medicas-003",
@@ -2076,7 +2076,7 @@
       "id": "0000-a2-citas_medicas-006",
       "level": "A2",
       "topic": "citas_medicas",
-      "target": "Ich muss nächste Woche eine Untersuchung machen."
+      "target": "Ich muss nächste Woche eine Untersuchung machen lassen."
     },
     {
       "id": "0000-a2-citas_medicas-007",
@@ -2124,7 +2124,7 @@
       "id": "0000-a2-banco-004",
       "level": "A2",
       "topic": "banco",
-      "target": "Wie hoch ist der Kontostand?"
+      "target": "Wie hoch ist mein Kontostand?"
     },
     {
       "id": "0000-a2-banco-005",
@@ -2304,7 +2304,7 @@
       "id": "0000-a2-fiestas-004",
       "level": "A2",
       "topic": "fiestas",
-      "target": "Wir haben den Saal für die Feier dekoriert."
+      "target": "Wir haben das Wohnzimmer für die Feier dekoriert."
     },
     {
       "id": "0000-a2-fiestas-005",
@@ -2370,13 +2370,13 @@
       "id": "0000-a2-cine-005",
       "level": "A2",
       "topic": "cine",
-      "target": "Die Vorstellung um zehn Uhr war ausgebucht."
+      "target": "Die Vorstellung um zehn Uhr war ausverkauft."
     },
     {
       "id": "0000-a2-cine-006",
       "level": "A2",
       "topic": "cine",
-      "target": "Ich bevorzuge Filme mit Untertiteln statt synchronisierte Filme."
+      "target": "Ich sehe Filme lieber mit Untertiteln als synchronisiert."
     },
     {
       "id": "0000-a2-cine-007",
@@ -2448,7 +2448,7 @@
       "id": "0000-a2-supermercado-008",
       "level": "A2",
       "topic": "supermercado",
-      "target": "Ich habe meine eigene Tasche zum Supermarkt mitgebracht."
+      "target": "Ich habe meine eigene Tasche zum Supermarkt mitgenommen."
     },
     {
       "id": "0000-a2-supermercado-009",
@@ -2460,7 +2460,7 @@
       "id": "0000-a2-supermercado-010",
       "level": "A2",
       "topic": "supermercado",
-      "target": "Diese Woche gibt es ein Angebot für Milch."
+      "target": "Diese Woche ist Milch im Angebot."
     },
     {
       "id": "0000-a2-hoteles-001",
@@ -2472,7 +2472,7 @@
       "id": "0000-a2-hoteles-002",
       "level": "A2",
       "topic": "hoteles",
-      "target": "Das Hotel bietet Frühstück inklusive an."
+      "target": "Im Hotel ist das Frühstück inklusive."
     },
     {
       "id": "0000-a2-hoteles-003",
@@ -2490,7 +2490,7 @@
       "id": "0000-a2-hoteles-005",
       "level": "A2",
       "topic": "hoteles",
-      "target": "Wir haben gebeten, das Zimmer zu wechseln."
+      "target": "Wir haben darum gebeten, das Zimmer zu wechseln."
     },
     {
       "id": "0000-a2-hoteles-006",
@@ -2520,7 +2520,7 @@
       "id": "0000-a2-hoteles-010",
       "level": "A2",
       "topic": "hoteles",
-      "target": "Dieses Hotel hat gute Bewertungen online."
+      "target": "Dieses Hotel hat online gute Bewertungen."
     },
     {
       "id": "0000-a2-aeropuerto-001",
@@ -2634,7 +2634,7 @@
       "id": "0000-a2-ropa_compras-009",
       "level": "A2",
       "topic": "ropa_compras",
-      "target": "Das Geschäft akzeptiert keine Rückgaben ohne Quittung."
+      "target": "Das Geschäft akzeptiert keine Rückgaben ohne Kassenbon."
     },
     {
       "id": "0000-a2-ropa_compras-010",
@@ -2868,7 +2868,7 @@
       "id": "0000-a2-vida_social-008",
       "level": "A2",
       "topic": "vida_social",
-      "target": "Wir haben eine Reise mit der Freundesgruppe organisiert."
+      "target": "Wir haben mit unserem Freundeskreis eine Reise organisiert."
     },
     {
       "id": "0000-a2-vida_social-009",
@@ -2946,13 +2946,13 @@
       "id": "0000-b1-politica_local-001",
       "level": "B1",
       "topic": "politica_local",
-      "target": "Das Rathaus hat einen neuen Haushalt verabschiedet."
+      "target": "Der Gemeinderat hat einen neuen Haushalt verabschiedet."
     },
     {
       "id": "0000-b1-politica_local-002",
       "level": "B1",
       "topic": "politica_local",
-      "target": "Wir werden im Oktober bei den Kommunalwahlen abstimmen."
+      "target": "Wir werden im Oktober bei den Kommunalwahlen wählen gehen."
     },
     {
       "id": "0000-b1-politica_local-003",
@@ -2976,7 +2976,7 @@
       "id": "0000-b1-politica_local-006",
       "level": "B1",
       "topic": "politica_local",
-      "target": "Das Rathaus wird eine neue Bibliothek bauen."
+      "target": "Die Stadt wird eine neue Bibliothek bauen."
     },
     {
       "id": "0000-b1-politica_local-007",
@@ -3006,7 +3006,7 @@
       "id": "0000-b1-voluntariado-001",
       "level": "B1",
       "topic": "voluntariado",
-      "target": "Sie ist Freiwillige in einem Tierheim."
+      "target": "Sie arbeitet ehrenamtlich in einem Tierheim."
     },
     {
       "id": "0000-b1-voluntariado-002",
@@ -3060,7 +3060,7 @@
       "id": "0000-b1-voluntariado-010",
       "level": "B1",
       "topic": "voluntariado",
-      "target": "Viele junge Menschen sammeln Erfahrung durch ehrenamtliche Arbeit."
+      "target": "Viele junge Menschen suchen durch ehrenamtliche Arbeit Erfahrung."
     },
     {
       "id": "0000-b1-inmigracion-001",
@@ -3216,7 +3216,7 @@
       "id": "0000-b1-nuevas_tecnologias-006",
       "level": "B1",
       "topic": "nuevas_tecnologias",
-      "target": "Die virtuelle Realität verändert die Videospiele."
+      "target": "Virtuelle Realität verändert Videospiele."
     },
     {
       "id": "0000-b1-nuevas_tecnologias-007",
@@ -3228,7 +3228,7 @@
       "id": "0000-b1-nuevas_tecnologias-008",
       "level": "B1",
       "topic": "nuevas_tecnologias",
-      "target": "Dieser 3D-Drucker erstellt sehr präzise Teile."
+      "target": "Dieser 3D-Drucker stellt sehr präzise Teile her."
     },
     {
       "id": "0000-b1-nuevas_tecnologias-009",
@@ -3240,7 +3240,7 @@
       "id": "0000-b1-nuevas_tecnologias-010",
       "level": "B1",
       "topic": "nuevas_tecnologias",
-      "target": "Die virtuellen Assistenten verstehen bereits mehrere Sprachen."
+      "target": "Virtuelle Assistenten verstehen bereits mehrere Sprachen."
     },
     {
       "id": "0000-b1-emprendimiento-001",
@@ -3354,7 +3354,7 @@
       "id": "0000-b1-ocio_cultural-009",
       "level": "B1",
       "topic": "ocio_cultural",
-      "target": "Wir sind ins örtliche Filmforum gegangen, um eine Dokumentation zu sehen."
+      "target": "Wir sind in den örtlichen Filmclub gegangen, um uns einen Dokumentarfilm anzusehen."
     },
     {
       "id": "0000-b1-ocio_cultural-010",
@@ -3492,13 +3492,13 @@
       "id": "0000-b1-urbanismo-002",
       "level": "B1",
       "topic": "urbanismo",
-      "target": "Das neue Viertel wurde nachhaltig geplant."
+      "target": "Das neue Viertel wurde so geplant, dass es nachhaltig ist."
     },
     {
       "id": "0000-b1-urbanismo-003",
       "level": "B1",
       "topic": "urbanismo",
-      "target": "Sie haben den Platz für Autos in der historischen Altstadt reduziert."
+      "target": "Sie haben den Platz für Autos in der Altstadt reduziert."
     },
     {
       "id": "0000-b1-urbanismo-004",
@@ -3684,7 +3684,7 @@
       "id": "0000-b1-familia_moderna-004",
       "level": "B1",
       "topic": "familia_moderna",
-      "target": "Alleinerziehende Familien stehen vor besonderen Herausforderungen."
+      "target": "Familien mit nur einem Elternteil stehen vor besonderen Herausforderungen."
     },
     {
       "id": "0000-b1-familia_moderna-005",
@@ -3714,7 +3714,7 @@
       "id": "0000-b1-familia_moderna-009",
       "level": "B1",
       "topic": "familia_moderna",
-      "target": "Die Großeltern helfen sehr bei der Betreuung der Kinder."
+      "target": "Die Großeltern helfen viel bei der Betreuung der Kinder."
     },
     {
       "id": "0000-b1-familia_moderna-010",
@@ -3792,7 +3792,7 @@
       "id": "0000-b1-mercado_laboral-002",
       "level": "B1",
       "topic": "mercado_laboral",
-      "target": "Viele Unternehmen bieten jetzt hybride Arbeit an."
+      "target": "Viele Unternehmen bieten jetzt hybrides Arbeiten an."
     },
     {
       "id": "0000-b1-mercado_laboral-003",
@@ -3816,7 +3816,7 @@
       "id": "0000-b1-mercado_laboral-006",
       "level": "B1",
       "topic": "mercado_laboral",
-      "target": "Praktische Erfahrung zählt mehr als der Titel."
+      "target": "Praktische Erfahrung zählt mehr als der Abschluss."
     },
     {
       "id": "0000-b1-mercado_laboral-007",
@@ -3882,7 +3882,7 @@
       "id": "0000-b1-turismo_sostenible-007",
       "level": "B1",
       "topic": "turismo_sostenible",
-      "target": "Der Touristenüberschuss beeinträchtigt das Leben der Anwohner."
+      "target": "Die Überzahl an Touristen beeinträchtigt das Leben der Anwohner."
     },
     {
       "id": "0000-b1-turismo_sostenible-008",
@@ -4062,7 +4062,7 @@
       "id": "0000-b2-union_europea-007",
       "level": "B2",
       "topic": "union_europea",
-      "target": "Mehrere Länder forderten mehr Hilfe für die Energiekrise."
+      "target": "Mehrere Länder baten angesichts der Energiekrise um mehr Hilfe."
     },
     {
       "id": "0000-b2-union_europea-008",
@@ -4146,7 +4146,7 @@
       "id": "0000-b2-inteligencia_artificial-001",
       "level": "B2",
       "topic": "inteligencia_artificial",
-      "target": "Die künstliche Intelligenz beeinflusst bereits wichtige medizinische Entscheidungen."
+      "target": "Künstliche Intelligenz beeinflusst bereits wichtige medizinische Entscheidungen."
     },
     {
       "id": "0000-b2-inteligencia_artificial-002",
@@ -4182,7 +4182,7 @@
       "id": "0000-b2-inteligencia_artificial-007",
       "level": "B2",
       "topic": "inteligencia_artificial",
-      "target": "Es gibt Besorgnis über den Verlust von Arbeitsplätzen durch die Automatisierung."
+      "target": "Es gibt Sorgen wegen des Verlusts von Arbeitsplätzen durch die Automatisierung."
     },
     {
       "id": "0000-b2-inteligencia_artificial-008",
@@ -4254,7 +4254,7 @@
       "id": "0000-b2-mercado_inmobiliario-009",
       "level": "B2",
       "topic": "mercado_inmobiliario",
-      "target": "Touristenunterkünfte haben das Angebot an Wohnungsmieten verringert."
+      "target": "Touristenunterkünfte haben das Angebot an Mietwohnungen verringert."
     },
     {
       "id": "0000-b2-mercado_inmobiliario-010",
@@ -4278,7 +4278,7 @@
       "id": "0000-b2-desigualdad_social-003",
       "level": "B2",
       "topic": "desigualdad_social",
-      "target": "Der Zugang zu einer qualitativ hochwertigen Bildung ist nicht für alle gleich."
+      "target": "Die Kluft zwischen reichen und armen Vierteln wird immer größer."
     },
     {
       "id": "0000-b2-desigualdad_social-004",
@@ -4494,7 +4494,7 @@
       "id": "0000-b2-politica_internacional-009",
       "level": "B2",
       "topic": "politica_internacional",
-      "target": "Der Vertrag garantiert Zusammenarbeit in Sicherheit und Handel."
+      "target": "Der Vertrag garantiert Zusammenarbeit in den Bereichen Sicherheit und Handel."
     },
     {
       "id": "0000-b2-politica_internacional-010",
@@ -4518,7 +4518,7 @@
       "id": "0000-b2-crisis_economica-003",
       "level": "B2",
       "topic": "crisis_economica",
-      "target": "Viele kleine Unternehmen haben während der Krise schließen müssen."
+      "target": "Viele kleine Unternehmen haben während der Krise geschlossen."
     },
     {
       "id": "0000-b2-crisis_economica-004",
@@ -4704,7 +4704,7 @@
       "id": "0000-b2-etica_empresarial-004",
       "level": "B2",
       "topic": "etica_empresarial",
-      "target": "Sie haben prekäre Arbeitsbedingungen in der Lieferkette angezeigt."
+      "target": "Sie haben prekäre Arbeitsbedingungen in der Lieferkette angeprangert."
     },
     {
       "id": "0000-b2-etica_empresarial-005",
@@ -4752,19 +4752,19 @@
       "id": "0000-b2-seguridad_informatica-002",
       "level": "B2",
       "topic": "seguridad_informatica",
-      "target": "Die Nutzerdaten wurden bei einem jüngsten Angriff kompromittiert."
+      "target": "Die Nutzerdaten wurden bei einem kürzlich erfolgten Angriff kompromittiert."
     },
     {
       "id": "0000-b2-seguridad_informatica-003",
       "level": "B2",
       "topic": "seguridad_informatica",
-      "target": "Es ist wichtig, die Passwörter regelmäßig zu aktualisieren."
+      "target": "Es ist unerlässlich, die Passwörter regelmäßig zu aktualisieren."
     },
     {
       "id": "0000-b2-seguridad_informatica-004",
       "level": "B2",
       "topic": "seguridad_informatica",
-      "target": "Die Zwei-Faktor-Authentifizierung verringert das Risiko von Eindringversuchen."
+      "target": "Die Zwei-Faktor-Authentifizierung verringert das Risiko unbefugter Zugriffe."
     },
     {
       "id": "0000-b2-seguridad_informatica-005",
@@ -4788,7 +4788,7 @@
       "id": "0000-b2-seguridad_informatica-008",
       "level": "B2",
       "topic": "seguridad_informatica",
-      "target": "Sie haben die Mitarbeiter geschult, Phishing-Versuche zu erkennen."
+      "target": "Sie haben die Mitarbeiter darin geschult, Phishing-Versuche zu erkennen."
     },
     {
       "id": "0000-b2-seguridad_informatica-009",
@@ -4908,7 +4908,7 @@
       "id": "0000-b2-justicia_social-008",
       "level": "B2",
       "topic": "justicia_social",
-      "target": "Rassistische Diskriminierung im Justizsystem wird weiterhin angeklagt."
+      "target": "Rassistische Diskriminierung im Justizsystem wird weiterhin angeprangert."
     },
     {
       "id": "0000-b2-justicia_social-009",
@@ -5016,7 +5016,7 @@
       "id": "0000-c1-epistemologia-006",
       "level": "C1",
       "topic": "epistemologia",
-      "target": "Die Beobachtung ist niemals völlig unabhängig von der Theorie, die sie rahmt."
+      "target": "Die Beobachtung ist niemals völlig unabhängig von der Theorie, in die sie eingebettet ist."
     },
     {
       "id": "0000-c1-epistemologia-007",
@@ -5250,7 +5250,7 @@
       "id": "0000-c1-teoria_economica-005",
       "level": "C1",
       "topic": "teoria_economica",
-      "target": "Nachhaltiges Wirtschaftswachstum hängt von realen Produktivitätsgewinnen ab."
+      "target": "Anhaltendes Wirtschaftswachstum hängt von realen Produktivitätsgewinnen ab."
     },
     {
       "id": "0000-c1-teoria_economica-006",
@@ -5292,7 +5292,7 @@
       "id": "0000-c1-critica_literaria-002",
       "level": "C1",
       "topic": "critica_literaria",
-      "target": "Ein Werk auf die Biografie des Autors zu reduzieren, verarmt seine Lektüre."
+      "target": "Ein Werk auf die Biografie des Autors zu reduzieren, macht seine Lektüre ärmer."
     },
     {
       "id": "0000-c1-critica_literaria-003",
@@ -5358,7 +5358,7 @@
       "id": "0000-c1-sociologia-003",
       "level": "C1",
       "topic": "sociologia",
-      "target": "Die intergenerationale soziale Mobilität ist in mehreren entwickelten Wirtschaften zurückgegangen."
+      "target": "Die intergenerationale soziale Mobilität ist in mehreren entwickelten Volkswirtschaften zurückgegangen."
     },
     {
       "id": "0000-c1-sociologia-004",
@@ -5370,7 +5370,7 @@
       "id": "0000-c1-sociologia-005",
       "level": "C1",
       "topic": "sociologia",
-      "target": "Institutionen formen individuelle Präferenzen genauso, wie sie sie widerspiegeln."
+      "target": "Institutionen formen individuelle Präferenzen ebenso sehr, wie sie sie widerspiegeln."
     },
     {
       "id": "0000-c1-sociologia-006",
@@ -5406,7 +5406,7 @@
       "id": "0000-c1-antropologia-001",
       "level": "C1",
       "topic": "antropologia",
-      "target": "Keine kulturelle Praxis sollte außerhalb ihres Herkunftskontexts bewertet werden."
+      "target": "Keine kulturelle Praxis darf außerhalb ihres Herkunftskontexts bewertet werden."
     },
     {
       "id": "0000-c1-antropologia-002",
@@ -5436,7 +5436,7 @@
       "id": "0000-c1-antropologia-006",
       "level": "C1",
       "topic": "antropologia",
-      "target": "Die teilnehmende Beobachtung erfordert ein heikles Gleichgewicht zwischen Nähe und Distanz."
+      "target": "Die teilnehmende Beobachtung erfordert ein feines Gleichgewicht zwischen Nähe und Distanz."
     },
     {
       "id": "0000-c1-antropologia-007",
@@ -5454,7 +5454,7 @@
       "id": "0000-c1-antropologia-009",
       "level": "C1",
       "topic": "antropologia",
-      "target": "Jede Gesellschaft definiert die Grenzen zwischen öffentlich und privat auf unterschiedliche Weise."
+      "target": "Jede Gesellschaft definiert die Grenzen zwischen Öffentlichem und Privatem auf unterschiedliche Weise."
     },
     {
       "id": "0000-c1-antropologia-010",
@@ -5502,7 +5502,7 @@
       "id": "0000-c1-linguistica-007",
       "level": "C1",
       "topic": "linguistica",
-      "target": "Die lexikalische Semantik stimmt nicht immer zwischen scheinbar gleichwertigen Übersetzungen überein."
+      "target": "Die lexikalische Semantik stimmt zwischen scheinbar gleichwertigen Übersetzungen nicht immer überein."
     },
     {
       "id": "0000-c1-linguistica-008",
@@ -5664,7 +5664,7 @@
       "id": "0000-c1-teoria_politica-004",
       "level": "C1",
       "topic": "teoria_politica",
-      "target": "Die Volkssouveränität besteht in liberalen Demokratien gemeinsam mit verfassungsrechtlichen Grenzen."
+      "target": "Die Volkssouveränität koexistiert in liberalen Demokratien mit verfassungsrechtlichen Grenzen."
     },
     {
       "id": "0000-c1-teoria_politica-005",
@@ -5760,7 +5760,7 @@
       "id": "0000-c1-estetica-010",
       "level": "C1",
       "topic": "estetica",
-      "target": "Die Banalisierung bestimmter Bilder entleert mit der Zeit ihre ästhetische Wirkung."
+      "target": "Die Banalisierung bestimmter Bilder nimmt ihnen mit der Zeit ihre ästhetische Wirkung."
     },
     {
       "id": "0000-c1-logica-001",
@@ -5856,19 +5856,19 @@
       "id": "0000-c1-metafisica-006",
       "level": "C1",
       "topic": "metafisica",
-      "target": "Realismus und Idealismus bieten unvereinbare Antworten auf die Natur der Realität."
+      "target": "Realismus und Idealismus bieten unvereinbare Antworten auf die Frage nach der Natur der Realität."
     },
     {
       "id": "0000-c1-metafisica-007",
       "level": "C1",
       "topic": "metafisica",
-      "target": "Die Existenz von Universalien teilt weiterhin realistische und nominalistische Philosophen."
+      "target": "Die Existenz von Universalien spaltet weiterhin realistische und nominalistische Philosophen."
     },
     {
       "id": "0000-c1-metafisica-008",
       "level": "C1",
       "topic": "metafisica",
-      "target": "Kausalität könnte eher eine Konstruktion des Geistes sein als eine Eigenschaft der Welt."
+      "target": "Kausalität kann eher eine Konstruktion des Geistes sein als eine Eigenschaft der Welt."
     },
     {
       "id": "0000-c1-metafisica-009",
@@ -5886,61 +5886,61 @@
       "id": "0000-c1-retorica-001",
       "level": "C1",
       "topic": "retorica",
-      "target": "Wirksame Überzeugung verbindet rationale Argumente mit emotionalen Appellen."
+      "target": "Wenn du das Publikum überzeugen willst, werden dir Daten nicht reichen: Du wirst es auch emotional packen müssen."
     },
     {
       "id": "0000-c1-retorica-002",
       "level": "C1",
       "topic": "retorica",
-      "target": "Das Ethos des Redners beeinflusst die seiner Rede zugeschriebene Glaubwürdigkeit."
+      "target": "So gut deine Rede auch sein mag: Wenn das Publikum dir nicht traut, wird man dir nicht glauben."
     },
     {
       "id": "0000-c1-retorica-003",
       "level": "C1",
       "topic": "retorica",
-      "target": "Ein rhetorisch wirksames Argument ist nicht immer logisch stichhaltig."
+      "target": "Ich gebe zu, dass das Argument überzeugt, aber wenn du es in Ruhe analysierst, hält es nicht stand."
     },
     {
       "id": "0000-c1-retorica-004",
       "level": "C1",
       "topic": "retorica",
-      "target": "Die strategische Wiederholung verstärkt das Einprägen einer politischen Botschaft."
+      "target": "Ist dir aufgefallen, dass er auf jeder Kundgebung denselben Slogan wiederholt? Er macht das, damit er sich uns einprägt."
     },
     {
       "id": "0000-c1-retorica-005",
       "level": "C1",
       "topic": "retorica",
-      "target": "Schweigen kann rhetorisch genauso wirksam sein wie das ausdrückliche Wort."
+      "target": "Als man ihn nach dem Skandal fragte, sagte sein Schweigen mehr als jede Antwort."
     },
     {
       "id": "0000-c1-retorica-006",
       "level": "C1",
       "topic": "retorica",
-      "target": "Die Wahl des Publikums bestimmt unvermeidlich den Aufbau der Rede."
+      "target": "Bevor du die Rede schreibst, solltest du wissen, an wen sie sich richtet, denn das ändert alles."
     },
     {
       "id": "0000-c1-retorica-007",
       "level": "C1",
       "topic": "retorica",
-      "target": "Bestimmte rhetorische Fehlschlüsse überzeugen, obwohl sie auf schwachen Prämissen beruhen."
+      "target": "Was mich am meisten ärgert, ist, dass die Leute so schwache Trugschlüsse schlucken, ohne mit der Wimper zu zucken."
     },
     {
       "id": "0000-c1-retorica-008",
       "level": "C1",
       "topic": "retorica",
-      "target": "Ironie erfordert, dass das Publikum einen gemeinsamen Interpretationskontext teilt."
+      "target": "Ich würde bei diesem Publikum keine Ironie verwenden: Wenn sie die Anspielung nicht verstehen, nehmen sie es wörtlich."
     },
     {
       "id": "0000-c1-retorica-009",
       "level": "C1",
       "topic": "retorica",
-      "target": "Die klassische Rhetorik unterschied klar zwischen der beratenden und der gerichtlichen Gattung."
+      "target": "In der Prüfung morgen sollen wir bestimmt zwischen Beratungsrede und Gerichtsrede unterscheiden."
     },
     {
       "id": "0000-c1-retorica-010",
       "level": "C1",
       "topic": "retorica",
-      "target": "Eine gut aufgebaute Rede nimmt die vorhersehbarsten Einwände vorweg und entkräftet sie."
+      "target": "Komm den naheliegendsten Einwänden zuvor und entkräfte sie, bevor man sie dir vorhält."
     },
     {
       "id": "0000-c1-hermeneutica-001",
@@ -5970,7 +5970,7 @@
       "id": "0000-c1-hermeneutica-005",
       "level": "C1",
       "topic": "hermeneutica",
-      "target": "Einen alten Text wörtlich zu interpretieren kann seinen ursprünglichen Sinn verfehlen."
+      "target": "Einen alten Text wörtlich zu interpretieren, kann seinen ursprünglichen Sinn verfälschen."
     },
     {
       "id": "0000-c1-hermeneutica-006",

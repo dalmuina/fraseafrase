@@ -153,8 +153,8 @@
       "id": "1000-a1-hoteles-002",
       "level": "A1",
       "topic": "hoteles",
-      "target": "Мне нужен номер на две ночи.",
-      "romanization": "Mne nuzhen nomer na dve nochi."
+      "target": "Я хочу номер на две ночи.",
+      "romanization": "Ya khochu nomer na dve nochi."
     },
     {
       "id": "1000-a1-hoteles-003",
@@ -251,8 +251,8 @@
       "id": "1000-a1-hoteles-016",
       "level": "A1",
       "topic": "hoteles",
-      "target": "Не могли бы вы разбудить меня в семь?",
-      "romanization": "Ne mogli by vy razbudit' menya v sem'?"
+      "target": "Вы можете разбудить меня в семь?",
+      "romanization": "Vy mozhete razbudit' menya v sem'?"
     },
     {
       "id": "1000-a1-hoteles-017",
@@ -377,8 +377,8 @@
       "id": "1000-a1-transporte-014",
       "level": "A1",
       "topic": "transporte",
-      "target": "Корабль отходит в девять.",
-      "romanization": "Korabl' otkhodit v devyat'."
+      "target": "Корабль выходит из порта в девять.",
+      "romanization": "Korabl' vykhodit iz porta v devyat'."
     },
     {
       "id": "1000-a1-transporte-015",
@@ -440,8 +440,8 @@
       "id": "1000-a1-restaurante-003",
       "level": "A1",
       "topic": "restaurante",
-      "target": "Можно меню, пожалуйста?",
-      "romanization": "Mozhno menyu, pozhaluysta?"
+      "target": "Вы можете принести меню?",
+      "romanization": "Vy mozhete prinesti menyu?"
     },
     {
       "id": "1000-a1-restaurante-004",
@@ -475,8 +475,8 @@
       "id": "1000-a1-restaurante-008",
       "level": "A1",
       "topic": "restaurante",
-      "target": "Мы бы хотели десерт сейчас.",
-      "romanization": "My by khoteli desert seychas."
+      "target": "Мы хотим десерт сейчас.",
+      "romanization": "My khotim desert seychas."
     },
     {
       "id": "1000-a1-restaurante-009",
@@ -517,8 +517,8 @@
       "id": "1000-a1-restaurante-014",
       "level": "A1",
       "topic": "restaurante",
-      "target": "Какое сегодня блюдо дня?",
-      "romanization": "Kakoye segodnya blyudo dnya?"
+      "target": "Какое блюдо дня?",
+      "romanization": "Kakoye blyudo dnya?"
     },
     {
       "id": "1000-a1-restaurante-015",
@@ -727,8 +727,8 @@
       "id": "1000-a2-aeropuerto-004",
       "level": "A2",
       "topic": "aeropuerto",
-      "target": "Мне бы хотелось место у окна.",
-      "romanization": "Mne by khotelos' mesto u okna."
+      "target": "Я предпочитаю место у окна.",
+      "romanization": "Ya predpochitayu mesto u okna."
     },
     {
       "id": "1000-a2-aeropuerto-005",
@@ -762,8 +762,8 @@
       "id": "1000-a2-aeropuerto-009",
       "level": "A2",
       "topic": "aeropuerto",
-      "target": "Мой чемодан так и не появился на ленте.",
-      "romanization": "Moy chemodan tak i ne poyavilsya na lente."
+      "target": "Мой чемодан не появился на ленте.",
+      "romanization": "Moy chemodan ne poyavilsya na lente."
     },
     {
       "id": "1000-a2-aeropuerto-010",
@@ -790,8 +790,8 @@
       "id": "1000-a2-aeropuerto-013",
       "level": "A2",
       "topic": "aeropuerto",
-      "target": "Мне пришлось заплатить за лишний чемодан.",
-      "romanization": "Mne prishlos' zaplatit' za lishniy chemodan."
+      "target": "Мне пришлось заплатить за дополнительный чемодан.",
+      "romanization": "Mne prishlos' zaplatit' za dopolnitel'nyy chemodan."
     },
     {
       "id": "1000-a2-aeropuerto-014",
@@ -993,8 +993,8 @@
       "id": "1000-a2-transporte-002",
       "level": "A2",
       "topic": "transporte",
-      "target": "Перед посадкой нужно прокомпостировать билет.",
-      "romanization": "Pered posadkoy nuzhno prokompostirovat' bilet."
+      "target": "Перед посадкой тебе нужно прокомпостировать билет.",
+      "romanization": "Pered posadkoy tebe nuzhno prokompostirovat' bilet."
     },
     {
       "id": "1000-a2-transporte-003",
@@ -1063,8 +1063,8 @@
       "id": "1000-a2-transporte-012",
       "level": "A2",
       "topic": "transporte",
-      "target": "Трамвай двадцать восемь проходит мимо замка.",
-      "romanization": "Tramvay dvadtsat' vosem' prokhodit mimo zamka."
+      "target": "Двадцать восьмой трамвай проходит мимо замка.",
+      "romanization": "Dvadtsat' vos'moy tramvay prokhodit mimo zamka."
     },
     {
       "id": "1000-a2-transporte-013",
@@ -1273,8 +1273,8 @@
       "id": "1000-a2-compras-002",
       "level": "A2",
       "topic": "compras",
-      "target": "Сколько стоят эти магниты?",
-      "romanization": "Skol'ko stoyat eti magnity?"
+      "target": "У вас есть магниты подешевле этих?",
+      "romanization": "U vas yest' magnity podeshevle etikh?"
     },
     {
       "id": "1000-a2-compras-003",
@@ -1413,8 +1413,8 @@
       "id": "1000-b1-viajes-002",
       "level": "B1",
       "topic": "viajes",
-      "target": "Мы спланировали поездку за три месяца.",
-      "romanization": "My splanirovali poyezdku za tri mesyatsa."
+      "target": "Мы спланировали поездку за три месяца до отъезда.",
+      "romanization": "My splanirovali poyezdku za tri mesyatsa do ot\"yezda."
     },
     {
       "id": "1000-b1-viajes-003",
@@ -1574,8 +1574,8 @@
       "id": "1000-b1-aeropuerto-005",
       "level": "B1",
       "topic": "aeropuerto",
-      "target": "Ноутбук нужно достать из сумки.",
-      "romanization": "Noutbuk nuzhno dostat' iz sumki."
+      "target": "Тебе нужно достать ноутбук из сумки.",
+      "romanization": "Tebe nuzhno dostat' noutbuk iz sumki."
     },
     {
       "id": "1000-b1-aeropuerto-006",
@@ -1756,8 +1756,8 @@
       "id": "1000-b1-hoteles-011",
       "level": "B1",
       "topic": "hoteles",
-      "target": "Если заплатить сейчас, цена будет ниже.",
-      "romanization": "Yesli zaplatit' seychas, tsena budet nizhe."
+      "target": "Если вы заплатите сейчас, цена будет ниже.",
+      "romanization": "Yesli vy zaplatite seychas, tsena budet nizhe."
     },
     {
       "id": "1000-b1-hoteles-012",
@@ -1896,8 +1896,8 @@
       "id": "1000-b1-imprevistos-011",
       "level": "B1",
       "topic": "imprevistos",
-      "target": "Мы позвонили в страховую компанию.",
-      "romanization": "My pozvonili v strakhovuyu kompaniyu."
+      "target": "Мы позвонили в компанию, где оформили страховку для поездки.",
+      "romanization": "My pozvonili v kompaniyu, gde oformili strakhovku dlya poyezdki."
     },
     {
       "id": "1000-b1-imprevistos-012",
@@ -1931,8 +1931,8 @@
       "id": "1000-b1-imprevistos-016",
       "level": "B1",
       "topic": "imprevistos",
-      "target": "Меня ужалила оса в руку.",
-      "romanization": "Menya uzhalila osa v ruku."
+      "target": "Оса ужалила меня в руку.",
+      "romanization": "Osa uzhalila menya v ruku."
     },
     {
       "id": "1000-b1-imprevistos-017",
@@ -2022,8 +2022,8 @@
       "id": "1000-b1-documentacion-009",
       "level": "B1",
       "topic": "documentacion",
-      "target": "Чтобы арендовать машину, нужны водительские права.",
-      "romanization": "Chtoby arendovat' mashinu, nuzhny voditel'skiye prava."
+      "target": "Чтобы арендовать машину, тебе нужны водительские права.",
+      "romanization": "Chtoby arendovat' mashinu, tebe nuzhny voditel'skiye prava."
     },
     {
       "id": "1000-b1-documentacion-010",
@@ -2043,15 +2043,15 @@
       "id": "1000-b1-documentacion-012",
       "level": "B1",
       "topic": "documentacion",
-      "target": "Для въезда в страну обязательна страховка.",
-      "romanization": "Dlya v\"yezda v stranu obyazatel'na strakhovka."
+      "target": "Для въезда в страну обязательна туристическая страховка.",
+      "romanization": "Dlya v\"yezda v stranu obyazatel'na turisticheskaya strakhovka."
     },
     {
       "id": "1000-b1-documentacion-013",
       "level": "B1",
       "topic": "documentacion",
-      "target": "Перед посадкой нам пришлось заполнить анкету.",
-      "romanization": "Pered posadkoy nam prishlos' zapolnit' anketu."
+      "target": "Перед приземлением нам пришлось заполнить анкету.",
+      "romanization": "Pered prizemleniyem nam prishlos' zapolnit' anketu."
     },
     {
       "id": "1000-b1-documentacion-014",
@@ -2400,8 +2400,8 @@
       "id": "1000-b2-imprevistos-003",
       "level": "B2",
       "topic": "imprevistos",
-      "target": "Из-за шторма мы застряли на острове на три дня.",
-      "romanization": "Iz-za shtorma my zastryali na ostrove na tri dnya."
+      "target": "Из-за неспокойного моря мы застряли на острове на три дня.",
+      "romanization": "Iz-za nespokoynogo morya my zastryali na ostrove na tri dnya."
     },
     {
       "id": "1000-b2-imprevistos-004",
@@ -2610,8 +2610,8 @@
       "id": "1000-b2-turismo-013",
       "level": "B2",
       "topic": "turismo",
-      "target": "Туристическая карта окупается, только если посетить много достопримечательностей.",
-      "romanization": "Turisticheskaya karta okupayetsya, tol'ko yesli posetit' mnogo dostoprimechatel'nostey."
+      "target": "Туристическая карта окупается, только если вы посетите много достопримечательностей.",
+      "romanization": "Turisticheskaya karta okupayetsya, tol'ko yesli vy posetite mnogo dostoprimechatel'nostey."
     },
     {
       "id": "1000-b2-turismo-014",
@@ -2624,8 +2624,8 @@
       "id": "1000-b2-turismo-015",
       "level": "B2",
       "topic": "turismo",
-      "target": "Шоу показалось нам слишком коммерческим.",
-      "romanization": "Shou pokazalos' nam slishkom kommercheskim."
+      "target": "Шоу показалось нам слишком коммерческим на наш вкус.",
+      "romanization": "Shou pokazalos' nam slishkom kommercheskim na nash vkus."
     },
     {
       "id": "1000-b2-turismo-016",
@@ -2673,8 +2673,8 @@
       "id": "1000-b2-transporte-002",
       "level": "B2",
       "topic": "transporte",
-      "target": "Если ездите по левой стороне, будьте очень осторожны на круговых развязках.",
-      "romanization": "Yesli yezdite po levoy storone, bud'te ochen' ostorozhny na krugovykh razvyazkakh."
+      "target": "Если вы ездите по левой стороне, будьте очень осторожны на круговых развязках.",
+      "romanization": "Yesli vy yezdite po levoy storone, bud'te ochen' ostorozhny na krugovykh razvyazkakh."
     },
     {
       "id": "1000-b2-transporte-003",
@@ -2708,8 +2708,8 @@
       "id": "1000-b2-transporte-007",
       "level": "B2",
       "topic": "transporte",
-      "target": "Мы ездили с попутчиками через приложение.",
-      "romanization": "My yezdili s poputchikami cherez prilozheniye."
+      "target": "Мы ездили в одной машине с незнакомыми людьми, которых нашли через приложение.",
+      "romanization": "My yezdili v odnoy mashine s neznakomymi lyud'mi, kotorykh nashli cherez prilozheniye."
     },
     {
       "id": "1000-b2-transporte-008",
@@ -2729,15 +2729,15 @@
       "id": "1000-b2-transporte-010",
       "level": "B2",
       "topic": "transporte",
-      "target": "Страховка не покрывала повреждение шин.",
-      "romanization": "Strakhovka ne pokryvala povrezhdeniye shin."
+      "target": "Страховка машины не покрывала повреждение шин.",
+      "romanization": "Strakhovka mashiny ne pokryvala povrezhdeniye shin."
     },
     {
       "id": "1000-b2-transporte-011",
       "level": "B2",
       "topic": "transporte",
-      "target": "Мы бы успели вовремя, если бы не ремонт на трассе.",
-      "romanization": "My by uspeli vovremya, yesli by ne remont na trasse."
+      "target": "Мы бы приехали вовремя, если бы не ремонт на трассе.",
+      "romanization": "My by priyekhali vovremya, yesli by ne remont na trasse."
     },
     {
       "id": "1000-b2-transporte-012",
@@ -2764,8 +2764,8 @@
       "id": "1000-b2-transporte-015",
       "level": "B2",
       "topic": "transporte",
-      "target": "Переправа на лодке оказалась беспокойнее, чем мы ожидали.",
-      "romanization": "Pereprava na lodke okazalas' bespokoyneye, chem my ozhidali."
+      "target": "Переправа на корабле оказалась более неспокойной, чем мы ожидали.",
+      "romanization": "Pereprava na korable okazalas' boleye nespokoynoy, chem my ozhidali."
     },
     {
       "id": "1000-b2-transporte-016",
@@ -2890,8 +2890,8 @@
       "id": "1000-c1-viajes-013",
       "level": "C1",
       "topic": "viajes",
-      "target": "Пейзаж был настолько пустынным, что казался другой планетой.",
-      "romanization": "Peyzazh byl nastol'ko pustynnym, chto kazalsya drugoy planetoy."
+      "target": "Пейзаж был настолько пустынным, что казалось, будто это другая планета.",
+      "romanization": "Peyzazh byl nastol'ko pustynnym, chto kazalos', budto eto drugaya planeta."
     },
     {
       "id": "1000-c1-viajes-014",
@@ -3009,15 +3009,15 @@
       "id": "1000-c1-reclamaciones-010",
       "level": "C1",
       "topic": "reclamaciones",
-      "target": "Мы требуем полного возврата средств, а также возмещения расходов на проживание.",
-      "romanization": "My trebuyem polnogo vozvrata sredstv, a takzhe vozmeshcheniya raskhodov na prozhivaniye."
+      "target": "Мы требуем полного возврата средств, а также возмещения расходов на проживание, которые нам пришлось понести.",
+      "romanization": "My trebuyem polnogo vozvrata sredstv, a takzhe vozmeshcheniya raskhodov na prozhivaniye, kotoryye nam prishlos' ponesti."
     },
     {
       "id": "1000-c1-reclamaciones-011",
       "level": "C1",
       "topic": "reclamaciones",
-      "target": "В описании жилья умалчивалось, что по соседству стройка идёт день и ночь.",
-      "romanization": "V opisanii zhil'ya umalchivalos', chto po sosedstvu stroyka idyot den' i noch'."
+      "target": "В описании жилья умалчивалось о том, что по соседству день и ночь шла стройка.",
+      "romanization": "V opisanii zhil'ya umalchivalos' o tom, chto po sosedstvu den' i noch' shla stroyka."
     },
     {
       "id": "1000-c1-reclamaciones-012",
@@ -3051,8 +3051,8 @@
       "id": "1000-c1-reclamaciones-016",
       "level": "C1",
       "topic": "reclamaciones",
-      "target": "Условия отмены изменили только после того, как мы заплатили.",
-      "romanization": "Usloviya otmeny izmenili tol'ko posle togo, kak my zaplatili."
+      "target": "Условия отмены изменили после того, как мы заплатили.",
+      "romanization": "Usloviya otmeny izmenili posle togo, kak my zaplatili."
     },
     {
       "id": "1000-c1-reclamaciones-017",
@@ -3212,8 +3212,8 @@
       "id": "1000-c1-turismo_sostenible-019",
       "level": "C1",
       "topic": "turismo_sostenible",
-      "target": "Опустение внутренних районов резко контрастирует с переполненным побережьем.",
-      "romanization": "Opusteniye vnutrennikh rayonov rezko kontrastiruyet s perepolnennym poberezh'yem."
+      "target": "Обезлюдение внутренних районов контрастирует с перенасыщенностью побережья.",
+      "romanization": "Obezlyudeniye vnutrennikh rayonov kontrastiruyet s perenasyshchennost'yu poberezh'ya."
     },
     {
       "id": "1000-c1-turismo_sostenible-020",
@@ -3478,8 +3478,8 @@
       "id": "1000-c1-documentacion-017",
       "level": "C1",
       "topic": "documentacion",
-      "target": "Срочное оформление паспорта обходится значительно дороже.",
-      "romanization": "Srochnoye oformleniye pasporta obkhoditsya znachitel'no dorozhe."
+      "target": "Срочная замена паспорта требует уплаты значительно более высокой пошлины.",
+      "romanization": "Srochnaya zamena pasporta trebuyet uplaty znachitel'no boleye vysokoy poshliny."
     },
     {
       "id": "1000-c1-documentacion-018",

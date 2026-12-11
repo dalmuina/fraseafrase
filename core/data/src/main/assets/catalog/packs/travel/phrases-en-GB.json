@@ -108,7 +108,7 @@
       "id": "1000-a1-viajes-018",
       "level": "A1",
       "topic": "viajes",
-      "target": "We go back home on Sunday."
+      "target": "We're going back home on Sunday."
     },
     {
       "id": "1000-a1-viajes-019",
@@ -204,7 +204,7 @@
       "id": "1000-a1-hoteles-014",
       "level": "A1",
       "topic": "hoteles",
-      "target": "What time is check-out?"
+      "target": "What time do we have to leave the room?"
     },
     {
       "id": "1000-a1-hoteles-015",
@@ -216,7 +216,7 @@
       "id": "1000-a1-hoteles-016",
       "level": "A1",
       "topic": "hoteles",
-      "target": "Can you wake me at seven?"
+      "target": "Could you wake me up at seven?"
     },
     {
       "id": "1000-a1-hoteles-017",
@@ -288,7 +288,7 @@
       "id": "1000-a1-transporte-008",
       "level": "A1",
       "topic": "transporte",
-      "target": "I want to rent a bike."
+      "target": "I want to hire a bike."
     },
     {
       "id": "1000-a1-transporte-009",
@@ -786,7 +786,7 @@
       "id": "1000-a2-hoteles-011",
       "level": "A2",
       "topic": "hoteles",
-      "target": "The room is cleaned every day."
+      "target": "The maid cleans the room every day."
     },
     {
       "id": "1000-a2-hoteles-012",
@@ -798,7 +798,7 @@
       "id": "1000-a2-hoteles-013",
       "level": "A2",
       "topic": "hoteles",
-      "target": "The room smelled of smoke."
+      "target": "The room smelled of cigarette smoke."
     },
     {
       "id": "1000-a2-hoteles-014",
@@ -1092,7 +1092,7 @@
       "id": "1000-a2-compras-002",
       "level": "A2",
       "topic": "compras",
-      "target": "How much are these magnets?"
+      "target": "Do you have any magnets cheaper than these?"
     },
     {
       "id": "1000-a2-compras-003",
@@ -1194,7 +1194,7 @@
       "id": "1000-a2-compras-019",
       "level": "A2",
       "topic": "compras",
-      "target": "Where is there a cash machine?"
+      "target": "Where can I find a cash machine?"
     },
     {
       "id": "1000-a2-compras-020",
@@ -1380,7 +1380,7 @@
       "id": "1000-b1-aeropuerto-010",
       "level": "B1",
       "topic": "aeropuerto",
-      "target": "Nobody explained the reason for the delay."
+      "target": "Nobody explained the reason for the delay to us."
     },
     {
       "id": "1000-b1-aeropuerto-011",
@@ -1596,7 +1596,7 @@
       "id": "1000-b1-imprevistos-006",
       "level": "B1",
       "topic": "imprevistos",
-      "target": "We had to find a late-night pharmacy."
+      "target": "We had to find an out-of-hours pharmacy."
     },
     {
       "id": "1000-b1-imprevistos-007",
@@ -2070,7 +2070,7 @@
       "id": "1000-b2-imprevistos-005",
       "level": "B2",
       "topic": "imprevistos",
-      "target": "We very nearly missed the last ferry."
+      "target": "We nearly missed the last ferry."
     },
     {
       "id": "1000-b2-imprevistos-006",
@@ -2454,7 +2454,7 @@
       "id": "1000-c1-viajes-009",
       "level": "C1",
       "topic": "viajes",
-      "target": "The moment we set foot in the station, we realised nothing was like the guidebooks."
+      "target": "The moment we set foot in the station, we realised nothing was as the guidebooks described."
     },
     {
       "id": "1000-c1-viajes-010",
@@ -2616,7 +2616,7 @@
       "id": "1000-c1-reclamaciones-016",
       "level": "C1",
       "topic": "reclamaciones",
-      "target": "The cancellation policy was only changed after we had paid."
+      "target": "The cancellation policy was changed after we had paid."
     },
     {
       "id": "1000-c1-reclamaciones-017",
@@ -2628,13 +2628,13 @@
       "id": "1000-c1-reclamaciones-018",
       "level": "C1",
       "topic": "reclamaciones",
-      "target": "It would be advisable for the company to review its customer service procedures."
+      "target": "It would be desirable for the company to review its customer service procedures."
     },
     {
       "id": "1000-c1-reclamaciones-019",
       "level": "C1",
       "topic": "reclamaciones",
-      "target": "We were treated with a carelessness that hardly matches the price we paid."
+      "target": "We were treated with a carelessness unworthy of the price we paid."
     },
     {
       "id": "1000-c1-reclamaciones-020",
@@ -2820,7 +2820,7 @@
       "id": "1000-c1-cultura-010",
       "level": "C1",
       "topic": "cultura",
-      "target": "It's easy to mistake servility for hospitality when you're paying for it."
+      "target": "It's easy to mistake hospitality for servility when you're paying for it."
     },
     {
       "id": "1000-c1-cultura-011",
@@ -2970,7 +2970,7 @@
       "id": "1000-c1-documentacion-015",
       "level": "C1",
       "topic": "documentacion",
-      "target": "The work visa depends on a formal job offer."
+      "target": "The work visa is subject to a formal job offer."
     },
     {
       "id": "1000-c1-documentacion-016",
