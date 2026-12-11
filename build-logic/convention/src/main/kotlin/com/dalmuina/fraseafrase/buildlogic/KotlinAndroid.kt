@@ -27,7 +27,9 @@ internal val PROJECT_JAVA_VERSION = JavaVersion.VERSION_17
 internal fun Project.configureKotlinAndroid(commonExtension: CommonExtension) {
     commonExtension.apply {
         compileSdk {
-            version = release(libs.version("compileSdk").toInt())
+            version = release(libs.version("compileSdk").toInt()) {
+                minorApiLevel = libs.version("compileSdkMinor").toInt()
+            }
         }
         defaultConfig.apply {
             minSdk {
