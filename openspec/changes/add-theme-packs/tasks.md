@@ -38,13 +38,13 @@ el contrato de `:core:data` obliga a commitear juntos los documentos y el regist
 
 ## 4. Paquete Entretenimiento (`:core:data`)
 
-- [ ] 4.1 Generar `work/entertainment.jsonl` con `generate.py briefs/entertainment.json` con 500 frases y corregir lo que marque `check.py`.
+- [x] 4.1 Generar `work/entertainment.jsonl` con `generate.py briefs/entertainment.json` con 500 frases y corregir lo que marque `check.py`.
   Verificar: `generate.py` sin `--max-cost` indica 0 pendientes
-- [ ] 4.2 Validar con `review.py` y aplicar los hallazgos (con `--improvements`) según "Validación con correcciones de `es-ES` aparte"
+- [x] 4.2 Validar con `review.py` y aplicar los hallazgos (con `--improvements`) según "Validación con correcciones de `es-ES` aparte"
   (`design.md`). Verificar: `check.py` sin repeticiones nuevas y las 500 frases en `reviewed.jsonl`
-- [ ] 4.3 Test: añadir `entertainment` a la lista esperada del registro en `RealCatalogContractTest` (escenario "El registro de
+- [x] 4.3 Test: añadir `entertainment` a la lista esperada del registro en `RealCatalogContractTest` (escenario "El registro de
   publicación contiene los cinco paquetes en orden"). Verificar: falla porque falta `entertainment`
-- [ ] 4.4 Escribir los documentos con `apply.py pack` y registrar el paquete: `packs.json` con sus 10 muestras,
+- [x] 4.4 Escribir los documentos con `apply.py pack` y registrar el paquete: `packs.json` con sus 10 muestras,
   `blocks.txt` (`4000`), `topics.txt` y `pack_entertainment_name` y `pack_entertainment_description` en los 7 `strings.xml`. Verificar:
   `./gradlew :core:data:testDebugUnitTest --rerun` y `:core:data:check` en verde
 

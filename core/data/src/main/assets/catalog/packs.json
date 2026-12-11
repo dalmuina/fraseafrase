@@ -61,5 +61,26 @@
       "3000-c1-debate-001",
       "3000-c1-persuasion-001"
     ]
+  },
+  {
+    "id": "entertainment",
+    "blocks": [
+      "4000"
+    ],
+    "productId": "pack_entertainment",
+    "nameKey": "pack_entertainment_name",
+    "descriptionKey": "pack_entertainment_description",
+    "sampleIds": [
+      "4000-a1-cine-001",
+      "4000-a1-musica-001",
+      "4000-a2-cine-001",
+      "4000-a2-series-001",
+      "4000-b1-series-001",
+      "4000-b1-videojuegos-001",
+      "4000-b2-cine-001",
+      "4000-b2-videojuegos-001",
+      "4000-c1-critica_de_cine-001",
+      "4000-c1-musica-001"
+    ]
   }
 ]

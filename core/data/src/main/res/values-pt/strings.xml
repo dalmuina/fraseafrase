@@ -6,4 +6,6 @@
     <string name="pack_business_description">Frases para o trabalho: escritório, reuniões, entrevistas, clientes e negociações.</string>
     <string name="pack_communication_name">Comunicação</string>
     <string name="pack_communication_description">Frases para te relacionares: cumprimentos, mensagens, convites, opiniões e mal-entendidos.</string>
+    <string name="pack_entertainment_name">Entretenimento</string>
+    <string name="pack_entertainment_description">Frases para o teu tempo livre: cinema, música, desporto, videojogos e festas.</string>
 </resources>

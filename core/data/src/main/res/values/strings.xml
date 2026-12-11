@@ -6,4 +6,6 @@
     <string name="pack_business_description">Phrases for work: the office, meetings, interviews, clients and negotiations.</string>
     <string name="pack_communication_name">Communication</string>
     <string name="pack_communication_description">Phrases for connecting with people: greetings, messages, invitations, opinions and misunderstandings.</string>
+    <string name="pack_entertainment_name">Entertainment</string>
+    <string name="pack_entertainment_description">Phrases for your free time: films, music, sport, video games and parties.</string>
 </resources>

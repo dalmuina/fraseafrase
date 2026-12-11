@@ -1,5 +1,6 @@
 acuerdos
 aeropuerto
+aficiones
 alimentacion_saludable
 animales
 antropologia
@@ -18,10 +19,12 @@ colores
 comida
 companeros
 compras
+conciertos
 correos
 correos_de_trabajo
 cortesia
 crisis_economica
+critica_de_cine
 critica_literaria
 cuerpo
 cultura
@@ -52,6 +55,7 @@ etica_empresarial
 facturas_y_pagos
 familia
 familia_moderna
+festivales
 fiestas
 filosofia
 filosofia_moral
@@ -66,6 +70,7 @@ horario_laboral
 hoteles
 igualdad
 imprevistos
+industria_cultural
 inmigracion
 innovacion
 inteligencia_artificial
@@ -101,6 +106,7 @@ ocio_cultural
 oficina
 opiniones
 persuasion
+planes
 planes_futuro
 politica
 politica_internacional
@@ -123,10 +129,12 @@ salud
 saludos
 sanidad_publica
 seguridad_informatica
+series
 sociedad
 sociologia
 sostenibilidad
 supermercado
+teatro_y_espectaculos
 tecnologia
 telefono
 teoria_economica
@@ -143,5 +151,6 @@ vecinos
 ventas
 viajes
 vida_social
+videojuegos
 videollamadas
 voluntariado
