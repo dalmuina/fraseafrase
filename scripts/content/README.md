@@ -54,6 +54,13 @@ frases registradas en `reviewed.jsonl` cuyos textos no hayan cambiado; registra 
 hallazgos, así que **los hallazgos solo quedan en el informe** (`work/review-<filas>/findings.jsonl`), que se va
 completando sin perder los anteriores. Si borras una fila que tiene hallazgos, quítalos del informe antes de aplicarlo.
 
+Cada hallazgo lleva la huella de los textos revisados. Si la frase cambió después (editada a mano, regenerada con el
+mismo id o ya corregida), `apply.py` lo omite y lo cuenta como obsoleto. Por eso, para aplicar también las mejoras,
+usa `--improvements` en la primera pasada. Si dos errores proponen textos distintos para lo mismo, avisa y la frase se
+vuelve a validar.
+
+`apply.py pack` no sobrescribe un paquete ya escrito: para escribirlo de nuevo, borra antes su carpeta.
+
 | Opción | Efecto |
 |---|---|
 | `--max-cost` | Tope de gasto en dólares. Sin él no se envía nada. |
@@ -85,7 +92,7 @@ No sube `revision`: solo vale mientras las frases no estén publicadas (ADR-0035
 | `briefs/<paquete>.json` | `{"pack": "business", "block": "2000", "relatedTopics": ["..."], "levels": {"A1": {"<tema>": 20}}}` |
 | Filas (`work/<paquete>.jsonl`) | `{"id", "level", "topic", "texts": {"es-ES": "...", ...}}` con los 7 idiomas. |
 | `calibration.jsonl` | Filas como las anteriores; las que tienen un error añaden `"expected": {"locale": "pt-PT", "type": "brasileñismo"}`. El id no debe delatar si la frase es correcta. |
-| Hallazgos | `{"id", "locale", "type", "severity": "error" o "mejora", "proposal", "reason"}` |
+| Hallazgos | `{"id", "locale", "type", "severity": "error" o "mejora", "proposal", "reason", "fingerprint"}` |
 | `reviewed.jsonl` | Versionado: id y huella de los 7 textos de cada frase revisada. |
 
 ## Tests

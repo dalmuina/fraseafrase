@@ -132,9 +132,24 @@ resultante como revisado. Un hallazgo cuyo id o idioma no exista MUST abortar si
 - **WHEN** se aplica el informe y se escribe el paquete completo
 - **THEN** el documento `pt-PT` contiene el texto propuesto con el mismo id, y una validación posterior no envía esa frase
 
+### Requirement: Hallazgos ligados al texto revisado
+Cada hallazgo SHALL llevar la huella de los textos revisados, y MUST omitirse, informando del recuento, si los textos
+actuales de la frase ya no tienen esa huella. Si dos hallazgos `error` proponen textos distintos para el mismo id e
+idioma, la herramienta SHALL avisar y MUST NOT registrar la frase como revisada.
+
+#### Scenario: Hallazgo de un texto que ya cambió
+- **GIVEN** un hallazgo sobre una frase que después se editó o se regeneró con el mismo id
+- **WHEN** se aplica el informe
+- **THEN** la frase no cambia, no se registra como revisada y el resultado cuenta el hallazgo como obsoleto
+
 ### Requirement: Un paquete se escribe completo
 La herramienta SHALL escribir los 7 documentos de un paquete solo cuando tenga las 500 frases de su guion, con ids
-`<bloque>-<nivel>-<tema>-<nnn>`.
+`<bloque>-<nivel>-<tema>-<nnn>`. MUST NOT sobrescribir un paquete ya escrito.
+
+#### Scenario: Paquete ya escrito
+- **GIVEN** un paquete cuyos documentos ya existen
+- **WHEN** se intenta escribir de nuevo
+- **THEN** termina con error y no cambia nada
 
 #### Scenario: Paquete incompleto
 - **WHEN** hay 480 de las 500 frases

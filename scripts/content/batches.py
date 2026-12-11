@@ -108,14 +108,6 @@ def create_client(env=None):
     return anthropic.Anthropic(api_key=key)
 
 
-def _replace_file(path, text):
-    """Writes through a temporary file, so that an interruption never leaves a half written file."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temporary = path.with_suffix(".tmp")
-    temporary.write_text(text, encoding="utf-8", newline="\n")
-    os.replace(temporary, path)
-
-
 class Run:
     """The saved state of one command over one target.
 
@@ -165,7 +157,7 @@ class Run:
                     for request in requests
                 },
             }
-            _replace_file(self._state, json.dumps(state, ensure_ascii=False))
+            catalog.replace_file(self._state, json.dumps(state, ensure_ascii=False).encode("utf-8"))
             print(f"Batch {batch.id} sent with {len(requests)} requests, waiting")
             self._collect(client, state, handle, outcome)
         _print_outcome(outcome)
@@ -210,8 +202,7 @@ class Run:
     def _save(self, custom_id, data):
         results = self.results()
         results[custom_id] = data
-        lines = [json.dumps({"custom_id": key, "data": value}, ensure_ascii=False) for key, value in results.items()]
-        _replace_file(self._results, "".join(line + "\n" for line in lines))
+        catalog.write_jsonl(self._results, [{"custom_id": key, "data": value} for key, value in results.items()])
 
 
 def _print_outcome(outcome):

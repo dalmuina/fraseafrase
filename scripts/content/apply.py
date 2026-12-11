@@ -1,7 +1,10 @@
 """Applies review findings to rows or to the catalog, and writes the documents of a complete pack.
 
 A findings report has one JSON object per line:
-`{"id", "locale", "type", "severity": "error"|"mejora", "proposal", "reason"}`.
+`{"id", "locale", "type", "severity": "error"|"mejora", "proposal", "reason", "fingerprint"}`.
+
+A finding is applied only while the seven texts of its phrase are the reviewed ones (same fingerprint):
+otherwise the phrase was edited, or regenerated under the same id, and the finding is skipped as outdated.
 
 `revision` is never changed, which is only valid while the phrases are unpublished (ADR-0035).
 
@@ -16,6 +19,7 @@ import re
 import sys
 from collections import defaultdict
 from pathlib import Path
+from typing import NamedTuple
 
 import catalog
 
@@ -28,6 +32,13 @@ IMPROVEMENT = "mejora"
 
 class ApplyError(Exception):
     pass
+
+
+class Summary(NamedTuple):
+    applied: int
+    without_proposal: int
+    outdated: int
+    conflicts: list
 
 
 def _check_targets(findings, locales_by_id):
@@ -44,6 +55,22 @@ def _check_targets(findings, locales_by_id):
         raise ApplyError(f"Unknown severity, nothing applied: {', '.join(sorted(severities))}")
 
 
+def _split_outdated(findings, rows_by_id):
+    """The findings about the current texts, and the number of those about texts that changed since."""
+    prints = {key: catalog.fingerprint(row["texts"]) for key, row in rows_by_id.items()}
+    current = [finding for finding in findings if finding.get("fingerprint") == prints[finding["id"]]]
+    return current, len(findings) - len(current)
+
+
+def _conflicts(findings):
+    """`(id, locale)` with errors that propose different texts."""
+    proposals = defaultdict(set)
+    for finding in findings:
+        if finding["severity"] == ERROR and (finding.get("proposal") or "").strip():
+            proposals[finding["id"], finding["locale"]].add(finding["proposal"])
+    return sorted(key for key, texts in proposals.items() if len(texts) > 1)
+
+
 def _select(findings, include_improvements):
     """`{(id, locale): proposal}` to apply, and the selected findings that propose no text."""
     selected = [finding for finding in findings if include_improvements or finding["severity"] == ERROR]
@@ -58,24 +85,27 @@ def _select(findings, include_improvements):
     return proposals, empty
 
 
-def _resolved_ids(proposals, empty):
-    """Ids whose resulting text counts as reviewed: changed, and without an error left unfixed."""
+def _resolved_ids(proposals, empty, conflicts):
+    """Ids whose resulting text counts as reviewed: changed, and without an error left unfixed or in doubt."""
     unfixed = {finding["id"] for finding in empty if finding["severity"] == ERROR}
-    return {phrase_id for phrase_id, _ in proposals} - unfixed
+    doubtful = {phrase_id for phrase_id, _ in conflicts}
+    return {phrase_id for phrase_id, _ in proposals} - unfixed - doubtful
 
 
 def apply_to_rows(findings, rows_path, include_improvements, reviewed_path):
     rows = catalog.read_jsonl(rows_path)
     rows_by_id = {row["id"]: row for row in rows}
     _check_targets(findings, {key: row["texts"] for key, row in rows_by_id.items()})
-    proposals, empty = _select(findings, include_improvements)
+    current, outdated = _split_outdated(findings, rows_by_id)
+    proposals, empty = _select(current, include_improvements)
+    conflicts = _conflicts(current)
     if proposals:
         for (phrase_id, locale), proposal in proposals.items():
             rows_by_id[phrase_id]["texts"][locale] = proposal
         catalog.write_jsonl(rows_path, rows)
-        resolved = _resolved_ids(proposals, empty)
+        resolved = _resolved_ids(proposals, empty, conflicts)
         catalog.mark_reviewed(reviewed_path, [row for row in rows if row["id"] in resolved])
-    return len(proposals), len(empty)
+    return Summary(len(proposals), len(empty), outdated, conflicts)
 
 
 def apply_to_catalog(findings, root, include_improvements, reviewed_path):
@@ -93,7 +123,9 @@ def apply_to_catalog(findings, root, include_improvements, reviewed_path):
                 locales_by_id[phrase["id"]].add(locale)
 
     _check_targets(findings, locales_by_id)
-    proposals, empty = _select(findings, include_improvements)
+    current, outdated = _split_outdated(findings, {row["id"]: row for row in catalog.load_rows(root)})
+    proposals, empty = _select(current, include_improvements)
+    conflicts = _conflicts(current)
     changed = set()
     for key, proposal in proposals.items():
         path, index = places[key]
@@ -106,9 +138,9 @@ def apply_to_catalog(findings, root, include_improvements, reviewed_path):
         catalog.write_document(path, documents[path])
 
     if proposals:
-        resolved = _resolved_ids(proposals, empty)
+        resolved = _resolved_ids(proposals, empty, conflicts)
         catalog.mark_reviewed(reviewed_path, [row for row in catalog.load_rows(root) if row["id"] in resolved])
-    return len(proposals), len(empty)
+    return Summary(len(proposals), len(empty), outdated, conflicts)
 
 
 def write_pack(brief_path, rows_path, root):
@@ -117,6 +149,9 @@ def write_pack(brief_path, rows_path, root):
         brief = json.load(file)
     ordered = _pack_rows(brief, catalog.read_jsonl(rows_path))
     directory = Path(root) / "packs" / brief["pack"]
+    if any(catalog.document_path(directory, locale).exists() for locale in catalog.LOCALES):
+        # Writing again would undo the corrections made in the catalog since.
+        raise ApplyError(f"Pack already written in {directory}, nothing written: delete it to write it again")
     for locale in catalog.LOCALES:
         phrases = []
         for row in ordered:
@@ -186,12 +221,15 @@ def main(argv=None):
         else:
             report = catalog.read_jsonl(arguments.report)
             if arguments.rows:
-                applied, empty = apply_to_rows(report, arguments.rows, arguments.improvements, arguments.reviewed)
+                summary = apply_to_rows(report, arguments.rows, arguments.improvements, arguments.reviewed)
             else:
-                applied, empty = apply_to_catalog(
-                    report, arguments.catalog, arguments.improvements, arguments.reviewed
-                )
-            print(f"{len(report)} findings read, {applied} texts changed, {empty} without proposal")
+                summary = apply_to_catalog(report, arguments.catalog, arguments.improvements, arguments.reviewed)
+            print(
+                f"{len(report)} findings read, {summary.applied} texts changed, "
+                f"{summary.without_proposal} without proposal, {summary.outdated} outdated and skipped"
+            )
+            for phrase_id, locale in summary.conflicts:
+                print(f"Different proposals for {phrase_id} {locale}: one applied, the phrase will be reviewed again")
     except ApplyError as error:
         print(error, file=sys.stderr)
         return 1

@@ -64,12 +64,14 @@ class ReviewTestCase(unittest.TestCase):
 class ReviewTest(ReviewTestCase):
     def test_given_a_phrase_with_an_error_when_reviewing_then_the_report_has_the_finding(self):
         # Scenario: Frase con un error
-        self.write_rows(make_row("2000-a1-viajes-001"), make_row("2000-a1-viajes-002"))
+        row = make_row("2000-a1-viajes-001")
+        self.write_rows(row, make_row("2000-a1-viajes-002"))
 
         code = self.review(FakeClient(answering(finding("2000-a1-viajes-001"))))
 
         self.assertEqual(0, code)
-        self.assertEqual([finding("2000-a1-viajes-001")], self.read_report())
+        expected = {**finding("2000-a1-viajes-001"), "fingerprint": catalog.fingerprint(row["texts"])}
+        self.assertEqual([expected], self.read_report())
 
     def test_given_a_correct_phrase_when_reviewing_then_it_is_not_reported_and_is_recorded(self):
         # Scenario: Frase correcta

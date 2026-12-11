@@ -5,6 +5,7 @@ A row is `{"id", "level", "topic", "texts": {locale: text}}`, one JSON object pe
 
 import hashlib
 import json
+import os
 import unicodedata
 from pathlib import Path
 
@@ -29,11 +30,18 @@ def read_jsonl(path):
         return [json.loads(line) for line in file if line.strip()]
 
 
+def replace_file(path, data):
+    """Writes through a temporary file, so that an interruption never leaves a half written file."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name(path.name + ".tmp")
+    temporary.write_bytes(data)
+    os.replace(temporary, path)
+
+
 def write_jsonl(path, entries):
-    Path(path).parent.mkdir(parents=True, exist_ok=True)
-    with open(path, "w", encoding="utf-8", newline="\n") as file:
-        for entry in entries:
-            file.write(json.dumps(entry, ensure_ascii=False) + "\n")
+    text = "".join(json.dumps(entry, ensure_ascii=False) + "\n" for entry in entries)
+    replace_file(path, text.encode("utf-8"))
 
 
 def fingerprint(texts):
@@ -81,8 +89,7 @@ def write_document(path, document):
     path = Path(path)
     newline = "\r\n" if path.exists() and b"\r\n" in path.read_bytes() else "\n"
     text = json.dumps(document, ensure_ascii=False, indent=2) + "\n"
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_bytes(text.replace("\n", newline).encode("utf-8"))
+    replace_file(path, text.replace("\n", newline).encode("utf-8"))
 
 
 def load_rows(root):

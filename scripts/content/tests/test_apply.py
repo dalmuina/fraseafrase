@@ -4,6 +4,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from support import LOCALES, make_row, snapshot, write_catalog
 
@@ -63,6 +64,10 @@ class ContentTestCase(unittest.TestCase):
         return code, output.getvalue()
 
     def apply_findings(self, findings, *extra):
+        """Findings without a fingerprint get the one of the current texts, as if just reviewed."""
+        rows = catalog.read_jsonl(self.rows) if "--rows" in extra else catalog.load_rows(self.catalog)
+        current = {row["id"]: catalog.fingerprint(row["texts"]) for row in rows}
+        findings = [{"fingerprint": current.get(entry["id"], ""), **entry} for entry in findings]
         catalog.write_jsonl(self.report, findings)
         return self.run_apply(
             "findings", self.report, "--catalog", self.catalog, "--reviewed", self.reviewed, *extra
@@ -108,6 +113,28 @@ class ReviewedRegistryTest(ContentTestCase):
 
         self.assertEqual(1, len(catalog.read_jsonl(self.reviewed)))
         self.assertEqual([], catalog.pending_review([row], self.reviewed))
+
+
+class InterruptedWriteTest(ContentTestCase):
+
+    def test_given_an_interrupted_write_when_reading_again_then_the_previous_content_is_intact(self):
+        row = make_row("2000-a1-correo-001")
+        catalog.write_jsonl(self.rows, [row])
+        document = self.catalog / "phrases-it-IT.json"
+        catalog.write_document(document, {"phrases": []})
+        writes = {
+            "rows": lambda: catalog.write_jsonl(self.rows, [row, row]),
+            "document": lambda: catalog.write_document(document, {"phrases": [1]}),
+        }
+        before = snapshot(self.root)
+        for name, write in writes.items():
+            with self.subTest(name):
+                with mock.patch("os.replace", side_effect=KeyboardInterrupt):
+                    with self.assertRaises(KeyboardInterrupt):
+                        write()
+
+                after = snapshot(self.root)
+                self.assertEqual(before, {key: after[key] for key in before})
 
 
 class ApplyToCatalogTest(ContentTestCase):
@@ -192,6 +219,39 @@ class ApplyToCatalogTest(ContentTestCase):
         self.assertIn("1 without proposal", output)
         self.assertFalse(self.reviewed.exists())
 
+    def test_given_a_text_edited_by_hand_after_the_review_when_applying_again_then_the_edit_is_kept(self):
+        # Scenario: Hallazgo de un texto que ya cambió
+        self.apply_findings([finding("1000-a1-viajes-001", "it-IT", "Ciao.")])
+        report = catalog.read_jsonl(self.report)
+        path = self.catalog / "packs" / "travel" / "phrases-it-IT.json"
+        document = catalog.read_document(path)
+        document["phrases"][0]["target"] = "Salve."
+        catalog.write_document(path, document)
+        before = snapshot(self.catalog)
+
+        code, output = self.apply_findings(report)
+
+        self.assertEqual(0, code)
+        self.assertEqual(before, snapshot(self.catalog))
+        self.assertIn("1 outdated", output)
+
+    def test_given_two_different_errors_on_the_same_text_when_applying_then_it_is_reported_and_not_reviewed(self):
+        # Requirement: Hallazgos ligados al texto revisado (conflicting proposals are reviewed again)
+        findings = [
+            finding("1000-a1-viajes-001", "it-IT", "Ciao."),
+            finding("1000-a1-viajes-001", "it-IT", "Salve."),
+        ]
+
+        code, output = self.apply_findings(findings)
+
+        self.assertEqual(0, code)
+        self.assertIn("1000-a1-viajes-001 it-IT", output)
+        rows = {row["id"]: row for row in catalog.load_rows(self.catalog)}
+        self.assertEqual(
+            [rows["1000-a1-viajes-001"]],
+            catalog.pending_review([rows["1000-a1-viajes-001"]], self.reviewed),
+        )
+
     def test_given_an_unknown_id_when_applying_then_it_fails_and_nothing_changes(self):
         # Scenario: Id inexistente
         before = snapshot(self.catalog)
@@ -238,6 +298,20 @@ class ApplyToRowsTest(ContentTestCase):
         self.assertNotEqual(0, code)
         self.assertEqual(before["rows.jsonl"], self.rows.read_bytes())
         self.assertFalse(self.reviewed.exists())
+
+    def test_given_a_row_regenerated_with_the_same_id_when_applying_the_old_finding_then_it_is_skipped(self):
+        # Scenario: Hallazgo de un texto que ya cambió
+        old = make_row("2000-a1-correo-001")
+        stale = {**finding(old["id"], "pt-PT", "Texto antigo."), "fingerprint": catalog.fingerprint(old["texts"])}
+        regenerated = make_row(old["id"], texts={"es-ES": "Otra frase distinta."})
+        catalog.write_jsonl(self.rows, [regenerated])
+
+        code, output = self.apply_findings([stale], "--rows", self.rows)
+
+        self.assertEqual(0, code)
+        self.assertEqual([regenerated], catalog.read_jsonl(self.rows))
+        self.assertFalse(self.reviewed.exists())
+        self.assertIn("1 outdated", output)
 
     def test_given_a_reviewed_row_with_an_error_when_applying_and_writing_the_pack_then_it_is_not_sent_again(self):
         # Scenario: Corrección de una fila aún no escrita
@@ -303,6 +377,19 @@ class WritePackTest(ContentTestCase):
                 self.assertNotEqual(0, code)
                 self.assertIn(extra["id"][:12], output)
                 self.assertEqual({}, snapshot(self.catalog))
+
+    def test_given_a_pack_already_written_when_writing_it_again_then_it_fails_and_nothing_changes(self):
+        # Scenario: Paquete ya escrito
+        catalog.write_jsonl(self.rows, pack_rows())
+        self.write_pack()
+        before = snapshot(self.catalog)
+        catalog.write_jsonl(self.rows, [{**row, "texts": {**row["texts"], "it-IT": "Altro."}} for row in pack_rows()])
+
+        code, output = self.write_pack()
+
+        self.assertNotEqual(0, code)
+        self.assertEqual(before, snapshot(self.catalog))
+        self.assertIn("already written", output)
 
     def test_given_the_500_rows_when_writing_the_pack_then_seven_documents_share_the_ids(self):
         # Scenario: Paquete completo

@@ -1,6 +1,7 @@
 """Reviews rows, or the catalog, with the Message Batches API, and reports only the problems found.
 
-Each line of the report is `{"id", "locale", "type", "severity": "error"|"mejora", "proposal", "reason"}`.
+Each line of the report is `{"id", "locale", "type", "severity": "error"|"mejora", "proposal", "reason",
+"fingerprint"}`, where the fingerprint identifies the texts that were reviewed.
 Every phrase of a correct answer is recorded in `reviewed.jsonl`, with or without findings, and is not sent
 again until one of its texts changes. New findings are added to the report without losing earlier ones.
 
@@ -129,10 +130,11 @@ def _review(arguments, run, guide, connect):
     def handle(meta, data):
         if not _is_usable(meta, data):
             return False
-        ids = {row["id"] for row in meta["rows"]}
-        kept = [finding for finding in _read_report(report_path) if finding["id"] not in ids]
+        prints = {row["id"]: catalog.fingerprint(row["texts"]) for row in meta["rows"]}
+        kept = [finding for finding in _read_report(report_path) if finding["id"] not in prints]
+        found = [{**finding, "fingerprint": prints[finding["id"]]} for finding in data["findings"]]
         # The report is written first: a phrase must never be recorded while its findings are not saved.
-        catalog.write_jsonl(report_path, sorted(kept + data["findings"], key=lambda finding: finding["id"]))
+        catalog.write_jsonl(report_path, sorted(kept + found, key=lambda finding: finding["id"]))
         catalog.mark_reviewed(arguments.reviewed, meta["rows"])
         return True
 
