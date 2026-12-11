@@ -273,6 +273,7 @@ internal class RealCatalogContractTest {
             listOf(
                 Triple("travel", listOf("1000"), "pack_travel"),
                 Triple("business", listOf("2000"), "pack_business"),
+                Triple("communication", listOf("3000"), "pack_communication"),
             )
     }
 

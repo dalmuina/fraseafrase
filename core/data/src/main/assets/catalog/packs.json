@@ -40,5 +40,26 @@
       "2000-c1-negociacion-001",
       "2000-c1-estrategia-001"
     ]
+  },
+  {
+    "id": "communication",
+    "blocks": [
+      "3000"
+    ],
+    "productId": "pack_communication",
+    "nameKey": "pack_communication_name",
+    "descriptionKey": "pack_communication_description",
+    "sampleIds": [
+      "3000-a1-saludos-001",
+      "3000-a1-presentaciones-001",
+      "3000-a2-telefono-001",
+      "3000-a2-mensajes-001",
+      "3000-b1-correos-001",
+      "3000-b1-redes_sociales-001",
+      "3000-b2-opiniones-001",
+      "3000-b2-acuerdos-001",
+      "3000-c1-debate-001",
+      "3000-c1-persuasion-001"
+    ]
   }
 ]

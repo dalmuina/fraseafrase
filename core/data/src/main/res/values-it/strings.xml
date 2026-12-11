@@ -4,4 +4,6 @@
     <string name="pack_travel_description">Frasi per ogni momento del viaggio: trasporti, alloggio, visite, imprevisti e reclami.</string>
     <string name="pack_business_name">Lavoro</string>
     <string name="pack_business_description">Frasi per il lavoro: ufficio, riunioni, colloqui, clienti e trattative.</string>
+    <string name="pack_communication_name">Comunicazione</string>
+    <string name="pack_communication_description">Frasi per relazionarti: saluti, messaggi, inviti, opinioni e malintesi.</string>
 </resources>

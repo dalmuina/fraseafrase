@@ -4,4 +4,6 @@
     <string name="pack_travel_description">Sätze für jede Etappe der Reise: Verkehrsmittel, Unterkunft, Besichtigungen, Zwischenfälle und Beschwerden.</string>
     <string name="pack_business_name">Beruf</string>
     <string name="pack_business_description">Sätze für die Arbeit: Büro, Besprechungen, Vorstellungsgespräche, Kunden und Verhandlungen.</string>
+    <string name="pack_communication_name">Kommunikation</string>
+    <string name="pack_communication_description">Sätze für den Umgang mit anderen: Begrüßungen, Nachrichten, Einladungen, Meinungen und Missverständnisse.</string>
 </resources>
