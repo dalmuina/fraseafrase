@@ -568,7 +568,8 @@ En una frase destino cuyo `id` no figura en el fichero de ids publicados de su (
 
 El catálogo MUST incluir un registro ordenado de paquetes, cada uno con id, bloques, `productId`, clave de nombre y
 clave de descripción, todos no vacíos. Un registro de depuración, si existe, MUST añadirse detrás del principal. Un
-registro ilegible MUST tratarse como vacío, sin error, y la base MUST cargarse igualmente.
+registro ilegible MUST tratarse como vacío, sin error, y la base MUST cargarse igualmente. El registro de publicación MUST contener los paquetes `travel`,
+`business`, `communication`, `entertainment` y `food`, en ese orden y ninguno más.
 
 #### Scenario: Un registro vacío deja solo la base
 
@@ -613,7 +614,15 @@ registro ilegible MUST tratarse como vacío, sin error, y la base MUST cargarse 
 
 - **GIVEN** los assets de catálogo empaquetados con la app en la build de publicación
 - **WHEN** se lee el registro de paquetes
-- **THEN** contiene exactamente un paquete, de id `travel`, con los bloques `["1000"]` y el `productId` `pack_travel`
+- **THEN** el primer paquete es `travel`, con los bloques `["1000"]` y el `productId` `pack_travel`
+
+#### Scenario: El registro de publicación contiene los cinco paquetes en orden
+
+- **GIVEN** los assets de catálogo empaquetados con la app en la build de publicación
+- **WHEN** se lee el registro de paquetes
+- **THEN** contiene exactamente estos paquetes, en este orden: `travel` (bloques `["1000"]`, `productId` `pack_travel`),
+  `business` (`["2000"]`, `pack_business`), `communication` (`["3000"]`, `pack_communication`), `entertainment`
+  (`["4000"]`, `pack_entertainment`) y `food` (`["5000"]`, `pack_food`)
 
 ### Requirement: Contrato del registro de paquetes
 
