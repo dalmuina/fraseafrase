@@ -6,7 +6,7 @@ el contrato de `:core:data` obliga a commitear juntos los documentos y el regist
 
 ## 1. Test de la tienda independiente del número de paquetes (`:app`)
 
-- [ ] 1.1 `StoreNavigationTest`: usar `store-pack-travel` (y su casilla y sus muestras) y reembolsar `travel` en
+- [x] 1.1 `StoreNavigationTest`: usar `store-pack-travel` (y su casilla y sus muestras) y reembolsar `travel` en
   `setUp`, con el KDoc actualizado (escenarios de `pack-store` que ya referencia). Verificar: la clase pasa en el
   emulador, filtrada por clase, y `./gradlew :app:check`
 
