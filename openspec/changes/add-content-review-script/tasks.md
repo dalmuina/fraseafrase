@@ -4,16 +4,16 @@ Tests: `python -m unittest discover -s scripts/content/tests`. Escenarios: `spec
 
 ## 1. Lógica local (`scripts/content/`)
 
-- [ ] 1.1 Tests de las comprobaciones: repetida, casi repetida, frases distintas, signo de apertura, longitud por nivel,
+- [x] 1.1 Tests de las comprobaciones: repetida, casi repetida, frases distintas, signo de apertura, longitud por nivel,
   puntuación francesa, signo final y cirílico ("Detección local de repeticiones", "Comprobación local de forma").
   Verificar que fallan
-- [ ] 1.2 `catalog.py`, `checks.py` y `check.py` hasta que pasen; `check.py` sobre el catálogo actual termina e imprime
+- [x] 1.2 `catalog.py`, `checks.py` y `check.py` hasta que pasen; `check.py` sobre el catálogo actual termina e imprime
   un resumen
-- [ ] 1.3 Tests de aplicación y escritura: corrección en ruso, id inexistente, corrección de una fila aún no escrita,
+- [x] 1.3 Tests de aplicación y escritura: corrección en ruso, id inexistente, corrección de una fila aún no escrita,
   paquete incompleto, paquete completo con
   ids correctos, memoria de lo revisado ("Aplicación de correcciones", "Un paquete se escribe completo", "Memoria de lo
   revisado"). Verificar que fallan
-- [ ] 1.4 `apply.py` y el registro `reviewed.jsonl` hasta que pasen, reutilizando `scripts/romanize_ru.py`
+- [x] 1.4 `apply.py` y el registro `reviewed.jsonl` hasta que pasen, reutilizando `scripts/romanize_ru.py`
 
 ## 2. API (`scripts/content/`)
 
