@@ -41,9 +41,14 @@ Tests: `python -m unittest discover -s scripts/content/tests`. Escenarios: `spec
 
 ## 4. Verificación final (sesión principal)
 
-- [ ] 4.1 Tests de Python en verde, `./gradlew check` y `./gradlew koverVerify`
-- [ ] 4.2 **Con permiso del usuario (gasto):** calibración; detección ≥ 85 % y falsas alarmas ≤ 15 %. Anotar aquí el
+- [x] 4.1 Tests de Python en verde, `./gradlew check` y `./gradlew koverVerify`
+- [x] 4.2 **Con permiso del usuario (gasto):** calibración; detección ≥ 85 % y falsas alarmas ≤ 15 %. Anotar aquí el
   resultado y el coste real
-- [ ] 4.3 **Con permiso del usuario (gasto):** piloto de 40 frases (2 peticiones), `check.py`, validación y revisión del
+  - 2026-12-11: detección 26/26 (100 %), falsas alarmas 0/20 (0 %). 3 peticiones, 18 218 tokens de entrada y 4 359 de
+    salida, 0,08 $ (estimado 0,20 $)
+- [x] 4.3 **Con permiso del usuario (gasto):** piloto de 40 frases (2 peticiones), `check.py`, validación y revisión del
   usuario en `es-ES`. Anotar el coste real y la estimación corregida de la fase 1
-- [ ] 4.4 `docs/plan-mvp.md`: fila C3 con el alcance real y la 1.0.0 con 5 paquetes
+  - 2026-12-11: 40 frases generadas, `check.py` sin fallos, 6 hallazgos (todos "mejora", ningún error). Coste real
+    0,09 $ (generar 0,035 $, validar 0,052 $). Fase 1 corregida: unos 6–7 $ (antes 9–12 $). Revisado por el usuario:
+    frases aceptadas y las 6 mejoras aplicadas (las traducciones de comida-009 y 016 se rehicieron a mano)
+- [x] 4.4 `docs/plan-mvp.md`: fila C3 con el alcance real y la 1.0.0 con 5 paquetes
