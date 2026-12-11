@@ -12,7 +12,7 @@ detekt = "1.23.8"
 kover = "0.9.11"
 
 # --- Inyección de dependencias ---
-hilt = "2.60.1"
+hilt = "2.61"
 androidxHilt = "1.4.0"
 javaxInject = "1"
 
