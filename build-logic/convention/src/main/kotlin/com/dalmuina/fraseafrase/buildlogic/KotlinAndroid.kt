@@ -59,7 +59,7 @@ internal fun Project.configureKotlinAndroid(commonExtension: CommonExtension) {
  * runner o la dependencia.
  */
 private fun Project.disableDeviceTestsWithoutAndroidTestSources() {
-    if (layout.projectDirectory.dir("src/androidTest").asFile.exists()) return
+    if (hasAndroidTestSources) return
     extensions.getByType(AndroidComponentsExtension::class.java).beforeVariants { variantBuilder ->
         (variantBuilder as? HasDeviceTestsBuilder)
             ?.deviceTests
@@ -67,6 +67,10 @@ private fun Project.disableDeviceTestsWithoutAndroidTestSources() {
             ?.enable = false
     }
 }
+
+/** Indica si el módulo tiene tests instrumentados; si no, su componente `androidTest` está desactivado. */
+internal val Project.hasAndroidTestSources: Boolean
+    get() = layout.projectDirectory.dir("src/androidTest").asFile.exists()
 
 /** Configuración común a módulos Kotlin puros (sin Android). */
 internal fun Project.configureKotlinJvm() {
@@ -97,6 +101,8 @@ private fun Project.configureKotlinCompilerOptions() {
  * el módulo no tenga tests instrumentados.
  */
 private fun Project.addInstrumentationRunnerDependency() {
+    // Sin `src/androidTest` el componente está desactivado y AGP avisa de que la dependencia se ignora.
+    if (!hasAndroidTestSources) return
     dependencies {
         add("androidTestImplementation", libs.library("androidx-test-runner"))
     }

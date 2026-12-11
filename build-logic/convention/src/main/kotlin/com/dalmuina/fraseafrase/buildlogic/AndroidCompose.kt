@@ -17,7 +17,7 @@ internal fun Project.configureAndroidCompose(commonExtension: CommonExtension) {
     dependencies {
         val bom = platform(libs.library("androidx-compose-bom"))
         add("implementation", bom)
-        add("androidTestImplementation", bom)
+        if (hasAndroidTestSources) add("androidTestImplementation", bom)
 
         add("implementation", libs.library("androidx-compose-ui"))
         add("implementation", libs.library("androidx-compose-material3"))
@@ -25,8 +25,10 @@ internal fun Project.configureAndroidCompose(commonExtension: CommonExtension) {
         add("implementation", libs.library("androidx-compose-ui-tooling-preview"))
         add("debugImplementation", libs.library("androidx-compose-ui-tooling"))
 
-        add("androidTestImplementation", libs.library("androidx-compose-ui-test-junit4"))
-        add("androidTestImplementation", libs.library("androidx-test-ext-junit"))
+        if (hasAndroidTestSources) {
+            add("androidTestImplementation", libs.library("androidx-compose-ui-test-junit4"))
+            add("androidTestImplementation", libs.library("androidx-test-ext-junit"))
+        }
         add("debugImplementation", libs.library("androidx-compose-ui-test-manifest"))
     }
 }
