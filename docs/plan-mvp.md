@@ -152,6 +152,30 @@ calidad, con una revisión automática cuya memoria vive en el repositorio y una
 | C3 | `add-content-review-script` | ligero | Herramienta fuera de la app (`scripts/content/`) que **genera y revisa** frases con la API de Claude (Batch): Sonnet genera y traduce los paquetes nuevos a partir de un guion; Opus valida los 7 idiomas (naturalidad, equivalencia, nivel CEFR, casi duplicados), también de la base y de Viajes. Comprobaciones locales de repeticiones y forma, y transliteración del ruso al escribir los documentos. Memoria versionada: guía de estilo y registro de lo revisado (id + huella). Calibrada el 2026-12-11 (26/26 errores, 0 falsas alarmas). La revisión de la base y de Viajes, incluido `1000-b2-turismo-012` en de-DE, y los 4 paquetes nuevos son cambios posteriores |
 | C4 | Muestra nativa | revisión | Sin código. Un nativo por idioma revisa una muestra aleatoria y lo marcado por C3, para medir la tasa de errores que se escapan |
 
+### Método de creación de paquetes con la Batch API (hecho el 2026-12-11)
+
+Los 4 paquetes nuevos (`business`, `communication`, `entertainment`, `food`; 500 frases × 7 idiomas cada uno) y la
+revisión de la base y de Viajes se hicieron con este sistema. **Gasto total: 9,85 $** (estimado 9–12 $), sin gastar
+cuota de la suscripción: las frases nunca entraron en la conversación. **Es el método a reutilizar en los paquetes
+futuros** (documentación operativa en `scripts/content/README.md`).
+
+- **Reparto de modelos:** Sonnet 5.5 genera y traduce los 7 idiomas; Opus 5.5 valida (solo devuelve fallos). Todo por
+  Message Batches (mitad de precio), con clave propia `FRASEAFRASE_REVIEW_API_KEY` y workspace con tope de saldo.
+- **Pipeline:** guion `briefs/<paquete>.json` → `generate.py` (lotes de 20 por nivel y tema, con frases existentes de
+  temas parecidos como contexto) → `check.py` (local y gratis: repetidas, casi repetidas, forma, alfabeto) →
+  `review.py` (Opus) → `apply.py findings` → `apply.py pack` (escribe los 7 documentos y translitera el ruso).
+- **Control de gasto:** cada script estima y no envía nada sin `--max-cost`; ninguna llamada de pago sin permiso del
+  usuario. Es reanudable: el id del lote se guarda antes de esperar y solo se reenvía lo que falta.
+- **Antes del gasto grande:** calibración de Opus (26/26 errores, 0 falsas alarmas) y un piloto de 40 frases revisado
+  por el usuario (0,17 $). Después: base + Viajes (2,76 $) y los 4 paquetes.
+- **Lecciones:** las `repeated` y casi repetidas se regeneran tras `check.py` y, si el modelo insiste, se sustituyen a
+  mano; las mejoras de Opus pueden cambiar es-ES sin actualizar las traducciones (comprobar los hallazgos de es-ES tras
+  `apply.py findings`); hay cortes de red (WinError 10013), relanzar recupera el lote; `review.py` puede pasar de
+  10 min (lanzarlo en segundo plano); `check.py` no compara con el paquete de depuración (comprobarlo antes de
+  `apply.py pack`).
+- **Siguiente paquete:** mismo flujo, un guion nuevo y un bloque libre en `blocks.txt`; `apply.py` no toca `packs.json`,
+  `blocks.txt` ni `topics.txt`.
+
 ### Por qué el esquema de la primera publicación aguanta la MVP2
 
 - El paquete sale del id, y el progreso ya se guarda por (id, idioma): los paquetes no exigen cambios en `practice.db`.
