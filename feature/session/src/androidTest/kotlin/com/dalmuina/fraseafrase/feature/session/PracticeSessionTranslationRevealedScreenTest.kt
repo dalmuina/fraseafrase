@@ -169,20 +169,19 @@ class PracticeSessionTranslationRevealedScreenTest {
         assertEquals(expectedBackground, backgroundColor)
     }
 
-    // Scenario: Botón de escuchar tras revelar (spec: phrase-audio); el control vive dentro del panel de
-    // traducción, junto al texto que lee, no en la cabecera de la tarjeta (hallazgo 7 de la revisión B6b)
+    // Scenario: Botón de escuchar tras revelar (spec: phrase-audio); el control vive en la cabecera de la
+    // tarjeta de la frase, por encima del panel de traducción, que queda solo con el texto y "Ocultar"
     @Test
-    fun givenRevealedPhraseWhenShowingTheScreenThenListenButtonIsInsideTheTranslationCard() {
+    fun givenRevealedPhraseWhenShowingTheScreenThenListenButtonIsAboveTheTranslationCard() {
         // Given: la pantalla muestra una frase revelada
         composeTestRule.setScreen(practicing(current = item(), revealed = true))
 
         // When: la pantalla se muestra (estado dado)
 
-        // Then: los límites del botón Escuchar quedan dentro de los del panel de traducción
+        // Then: el botón Escuchar queda entero por encima del panel de traducción
         val card = composeTestRule.onNodeWithTag(TRANSLATION_CARD_TAG).getUnclippedBoundsInRoot()
         val button = composeTestRule.onNodeWithTag(LISTEN_BUTTON_TAG).getUnclippedBoundsInRoot()
-        assertTrue(button.left >= card.left && button.right <= card.right)
-        assertTrue(button.top >= card.top && button.bottom <= card.bottom)
+        assertTrue(button.bottom <= card.top)
     }
 
     // Scenario: Revelar una frase rusa muestra la transliteración (spec: practice-session)
