@@ -124,20 +124,19 @@ class PracticeSessionCompletedScreenTest {
         assertTrue(heights.all { it == heights.first() })
     }
 
-    // Scenario: Mensaje de tanda completada (spec: practice-session), con la insignia compuesta de
-    // 4 capas del mock (adopt-reference-mock-ui, design - decisión 6): no solo un icono simple de
-    // acierto, sino también su mini-hexágono decorativo y el check centrado sobre ambos hexágonos.
+    // Scenario: Mensaje de tanda completada (spec: practice-session), con el loro feliz del icono como
+    // insignia (new-logo, vía rápida), que sustituye a la insignia compuesta de hexágonos y check.
     @Test
-    fun givenCompletedBatch_whenShowingTheScreen_thenTheCompositeBadgeWithMiniHexAndCenteredCheckIsDisplayed() {
+    fun givenCompletedBatch_whenShowingTheScreen_thenTheHappyParrotBadgeIsDisplayed() {
         // Given: la tanda activa está completa
         composeTestRule.setScreen(practicing(current = item(), completed = true))
 
         // When: la pantalla se muestra (estado dado)
 
-        // Then: se muestran el check centrado y el mini-hexágono decorativo de la insignia compuesta
+        // Then: se muestra el loro feliz y ya no el mini-hexágono decorativo de la insignia anterior
         composeTestRule.onNodeWithTag("practice_completed_success_icon", useUnmergedTree = true).assertIsDisplayed()
         composeTestRule.onNodeWithTag("practice_completed_badge_mini_hex", useUnmergedTree = true)
-            .assertIsDisplayed()
+            .assertDoesNotExist()
     }
 
     // Scenario: El mensaje ofrece ir a Progreso sin generar sesión (spec: practice-session)

@@ -16,14 +16,14 @@ class AppThemeTest {
     // (redesign-app-ui, design - Tokens de :core:designsystem), con contraste 4.5:1 verificado
     @Test
     fun `given light color scheme when reading roles then they match the redesign mock`() {
-        LightColors.primary shouldBe Color(0xFF5B3DF5)
+        LightColors.primary shouldBe Color(0xFF1F4FE0)
         LightColors.onPrimary shouldBe Color(0xFFFFFFFF)
-        LightColors.primaryContainer shouldBe Color(0xFFECE7FF)
-        LightColors.onPrimaryContainer shouldBe Color(0xFF1B2559)
-        LightColors.secondary shouldBe Color(0xFFFF7A50)
-        LightColors.onSecondary shouldBe Color(0xFF5C2A12)
-        LightColors.secondaryContainer shouldBe Color(0xFFFFF1EA)
-        LightColors.onSecondaryContainer shouldBe Color(0xFF9A3412)
+        LightColors.primaryContainer shouldBe Color(0xFFE4EBFF)
+        LightColors.onPrimaryContainer shouldBe Color(0xFF0E2A8A)
+        LightColors.secondary shouldBe Color(0xFFFFC928)
+        LightColors.onSecondary shouldBe Color(0xFF5A4300)
+        LightColors.secondaryContainer shouldBe Color(0xFFFFF6D6)
+        LightColors.onSecondaryContainer shouldBe Color(0xFF6B4E00)
         LightColors.tertiary shouldBe Color(0xFF087F45)
         LightColors.onTertiary shouldBe Color(0xFFFFFFFF)
         LightColors.tertiaryContainer shouldBe Color(0xFFE3F6EC)
@@ -33,7 +33,7 @@ class AppThemeTest {
         LightColors.errorContainer shouldBe Color(0xFFFFECEE)
         LightColors.onErrorContainer shouldBe Color(0xFFB4232F)
         // background corregido a #F7F5FF por adopt-reference-mock-ui (design - decisión 2)
-        LightColors.background shouldBe Color(0xFFF7F5FF)
+        LightColors.background shouldBe Color(0xFFF5F8FF)
         LightColors.surface shouldBe Color(0xFFFFFFFF)
         LightColors.onSurface shouldBe Color(0xFF14171F)
     }
@@ -45,14 +45,14 @@ class AppThemeTest {
         // Material 3 por defecto en oscuro usa primary = #D0BCFF (morado) y background = #1C1B1F:
         // la paleta oscura definitiva debe derivar del índigo/verde/naranja fijado en claro, no del
         // morado por defecto.
-        DarkColors.primary shouldBe Color(0xFF9886F9)
-        DarkColors.onPrimary shouldBe Color(0xFF1B2559)
-        DarkColors.primaryContainer shouldBe Color(0xFF32248D)
-        DarkColors.onPrimaryContainer shouldBe Color(0xFFECE7FF)
-        DarkColors.secondary shouldBe Color(0xFFFFA98A)
-        DarkColors.onSecondary shouldBe Color(0xFF2B1206)
-        DarkColors.secondaryContainer shouldBe Color(0xFF5C2A12)
-        DarkColors.onSecondaryContainer shouldBe Color(0xFFFFF1EA)
+        DarkColors.primary shouldBe Color(0xFF8FA8FF)
+        DarkColors.onPrimary shouldBe Color(0xFF0E2470)
+        DarkColors.primaryContainer shouldBe Color(0xFF23388F)
+        DarkColors.onPrimaryContainer shouldBe Color(0xFFE4EBFF)
+        DarkColors.secondary shouldBe Color(0xFFFFD45C)
+        DarkColors.onSecondary shouldBe Color(0xFF2B2000)
+        DarkColors.secondaryContainer shouldBe Color(0xFF5A4300)
+        DarkColors.onSecondaryContainer shouldBe Color(0xFFFFF6D6)
         DarkColors.tertiary shouldBe Color(0xFF7FCBA0)
         DarkColors.onTertiary shouldBe Color(0xFF0B2E1A)
         DarkColors.tertiaryContainer shouldBe Color(0xFF0C4D27)

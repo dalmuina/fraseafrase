@@ -10,22 +10,22 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.ColorFilter
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.dalmuina.fraseafrase.core.designsystem.component.DsHeroStat
 import com.dalmuina.fraseafrase.core.designsystem.component.DsLanguageBadge
@@ -182,52 +182,27 @@ private fun ProgressHeader(languageCode: String, onNavigateToSettings: () -> Uni
 // mismo slot (adopt-reference-mock-ui, tasks 8.2).
 private val RankRowCountFontSize = 18.sp
 
-// Opacidad de los hexágonos decorativos de la tarjeta destacada, igual que el mock
-// (design/mock/screens/04-progreso.html).
-private const val HERO_DECORATION_LARGE_HEX_ALPHA = 0.18f
-private const val HERO_DECORATION_SMALL_HEX_ALPHA = 0.9f
-
 /**
- * Hexágonos decorativos de fondo de la tarjeta destacada de Progreso (adopt-reference-mock-ui,
- * tasks 8.1): uno grande semitransparente que desborda la esquina superior derecha y uno pequeño
- * con el color de acento que desborda la esquina inferior derecha, igual que
- * `design/mock/screens/04-progreso.html`. `Modifier.matchParentSize()` evita que su propio
- * tamaño, mayor que la tarjeta, la agrande: [DsHeroStat] recorta el contenido a su forma, igual
- * que el `overflow: hidden` del mock.
+ * Decoración de la tarjeta destacada de Progreso: el loro feliz del icono (`ic_loro_feliz`) a la derecha,
+ * centrado en vertical y con las esquinas redondeadas (new-logo, vía rápida; sustituye a los hexágonos
+ * decorativos de adopt-reference-mock-ui, tasks 8.1). `Modifier.matchParentSize()` evita que la
+ * decoración agrande la tarjeta; [DsHeroStat] recorta lo que sobresalga con su forma.
  */
 @Composable
 private fun BoxScope.HeroDecoration() {
-    // El Box interno usa matchParentSize() (tamaño igual al de DsHeroStat, sin verse afectado por
-    // sus propios hijos) para que los hexágonos, con tamaño propio mayor que la tarjeta, no la
-    // agranden; DsHeroStat recorta lo que sobresalga con la forma de la tarjeta.
+    val parrotSize = 104.dp
+    val parrotCornerRadius = 26.dp
+    val parrotInsetEnd = 18.dp
     Box(modifier = Modifier.matchParentSize()) {
         Image(
-            painter = painterResource(DsR.drawable.ic_hex_solid),
+            painter = painterResource(DsR.drawable.ic_loro_feliz),
             contentDescription = null,
-            colorFilter = ColorFilter.tint(Color.White.copy(alpha = HERO_DECORATION_LARGE_HEX_ALPHA)),
             modifier = Modifier
-                .align(Alignment.TopEnd)
-                .offset(
-                    x = AppTheme.dimensions.heroDecorationLargeHexOverflowX,
-                    y = -AppTheme.dimensions.heroDecorationLargeHexOverflowY,
-                )
-                .size(AppTheme.dimensions.heroDecorationLargeHexSize)
-                .testTag("progress_hero_decoration_large_hex"),
-        )
-        Image(
-            painter = painterResource(DsR.drawable.ic_hex_solid),
-            contentDescription = null,
-            colorFilter = ColorFilter.tint(
-                MaterialTheme.colorScheme.secondary.copy(alpha = HERO_DECORATION_SMALL_HEX_ALPHA),
-            ),
-            modifier = Modifier
-                .align(Alignment.BottomEnd)
-                .offset(
-                    x = -AppTheme.dimensions.heroDecorationSmallHexInsetX,
-                    y = AppTheme.dimensions.heroDecorationSmallHexOverflowY,
-                )
-                .size(AppTheme.dimensions.heroDecorationSmallHexSize)
-                .testTag("progress_hero_decoration_small_hex"),
+                .align(Alignment.CenterEnd)
+                .padding(end = parrotInsetEnd)
+                .size(parrotSize)
+                .clip(RoundedCornerShape(parrotCornerRadius))
+                .testTag("progress_hero_parrot"),
         )
     }
 }

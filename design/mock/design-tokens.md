@@ -4,27 +4,29 @@ Fuente: mock «App de frases – Mock» (5 pantallas de 390×844). **1 px del mo
 
 ## Colores
 
+Paleta azul jacinto y amarillo del icono (cambio new-logo), sustituye al índigo y naranja del primer mock.
+
 | Token | Hex | Uso |
 |---|---|---|
-| `accent` | `#5B3DF5` | Botón primario, chip de nivel, barra de progreso, botón Escuchar, icono activo del nav, tarjeta de Progreso |
-| `accentStrong` | `#3A1FC2` | Texto sobre `accentSoft` (contador, etiqueta TRADUCCIÓN, +/−), hover de enlaces |
-| `accentSoft` | `#ECE7FF` | Pastilla del contador, indicador del tab activo, panel de traducción, botones +/−, textos claros sobre `accent` |
-| `background` | `#F7F5FF` | Fondo de pantalla y del campo numérico |
+| `accent` | `#1F4FE0` | Botón primario, chip de nivel, barra de progreso, botón Escuchar, icono activo del nav, tarjeta de Progreso |
+| `accentStrong` | `#1534A8` | Texto sobre `accentSoft` (contador, etiqueta TRADUCCIÓN, +/−), hover de enlaces |
+| `accentSoft` | `#E4EBFF` | Pastilla del contador, indicador del tab activo, panel de traducción, botones +/−, textos claros sobre `accent` |
+| `background` | `#F5F8FF` | Fondo de pantalla y del campo numérico |
 | `surface` | `#FFFFFF` | Tarjetas y barra de navegación |
 | `textPrimary` | `#14171F` | Texto principal, `<strong>`, etiqueta del tab activo |
-| `textSecondary` | `#5A5670` | Texto de ayuda y etiquetas inactivas del nav en Practicar/Sesión |
-| `textSecondaryAlt` | `#5A6070` | Igual que el anterior, pero en Progreso y Ajustes (el mock no es coherente aquí: **unificar en `#5A5670`** salvo que se decida lo contrario) |
+| `textSecondary` | `#55607A` | Texto de ayuda y etiquetas inactivas del nav en Practicar/Sesión |
+| `textSecondaryAlt` | `#5A6070` | Igual que el anterior, pero en Progreso y Ajustes (el mock no es coherente aquí: **unificar en `#55607A`** salvo que se decida lo contrario) |
 | `textOnLevel` | `#3A404D` | Botón de nivel no seleccionado |
-| `track` | `#E4DFF5` | Fondo de la barra de progreso, borde del nav, bordes de botones de nivel y del campo |
-| `trackSoft` | `#EFECF8` | Barras de rango, separadores de lista, botón − deshabilitado |
-| `dashedBorder` | `#D3CCF0` | Borde discontinuo de la zona «Traduce la frase…» |
+| `track` | `#DCE4F7` | Fondo de la barra de progreso, borde del nav, bordes de botones de nivel y del campo |
+| `trackSoft` | `#ECF0FA` | Barras de rango, separadores de lista, botón − deshabilitado |
+| `dashedBorder` | `#C7D3F2` | Borde discontinuo de la zona «Traduce la frase…» |
 | `disabled` | `#8A909C` | Icono deshabilitado, «Sin rango» |
-| `fab` / `fabContent` | `#FF7A50` / `#2B0E02` | Botón flotante de volver a la frase anterior |
-| `hintBg` / `hintText` | `#FFF1EA` / `#5C2A12` | Mensaje «Te faltan N aciertos…» |
+| `fab` / `fabContent` | `#FFC928` / `#3A2A00` | Botón flotante de volver a la frase anterior |
+| `hintBg` / `hintText` | `#FFF6D6` / `#5A4300` | Mensaje «Te faltan N aciertos…» |
 | `success` / `successBg` / `successText` | `#0B8A4A` / `#E3F6EC` / `#08693A` | Botón Acierto, estadística Aciertos. En la app, `success` es `#0B7A42` (contraste 4.5:1 con texto blanco) |
 | `successStatus` | `#1B6B44` | «Ajustes guardados» |
 | `error` / `errorBg` / `errorText` | `#D92D3F` / `#FFECEE` / `#B4232F` | Botón Fallo (borde, fondo, texto), estadística Fallos |
-| `rankUpText` | `#9A3412` | Estadística «Suben de rango» (fondo `hintBg`) |
+| `rankUpText` | `#6B4E00` | Estadística «Suben de rango» (fondo `hintBg`) |
 
 ### Rangos (insignia hexagonal de dos tonos: exterior / interior)
 

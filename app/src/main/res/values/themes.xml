@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Tema de ventana mínimo. El aspecto visual real lo define AppTheme en :core:designsystem. -->
     <style name="Theme.FraseAFrase" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Splash: logo sobre amarillo. MainActivity vuelve a Theme.FraseAFrase en onCreate. -->
+    <style name="Theme.FraseAFrase.Splash">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:statusBarColor">@color/ic_launcher_background</item>
+        <item name="android:navigationBarColor">@color/ic_launcher_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    </style>
 </resources>

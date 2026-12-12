@@ -2,6 +2,7 @@ package com.dalmuina.fraseafrase.feature.session
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -18,6 +19,7 @@ import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -33,6 +35,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.graphics.Color
@@ -40,6 +43,7 @@ import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.text.style.TextAlign
@@ -366,64 +370,26 @@ private fun TranslateMentallyHint() {
 }
 
 /**
- * Insignia compuesta de felicitación de [CompletedMessage] (`design/mock/design-tokens.md`, "Sesión
- * completada"; adopt-reference-mock-ui, design - decisión 6): hexágono exterior en `accentSoft`,
- * hexágono interior en `accent` centrado dentro de él, check blanco centrado sobre ambos
- * (`ic_check_complete`) y un mini-hexágono decorativo en la esquina superior derecha con el color del
- * FAB (`ic_hex_solid`, también usado para los dos hexágonos: el mismo vector monocromo tintable,
- * variando solo tamaño, color y posición).
+ * Insignia de felicitación de [CompletedMessage]: el loro feliz del icono (`ic_loro_feliz`), con las
+ * esquinas redondeadas (new-logo, vía rápida; sustituye a la insignia compuesta de hexágonos y check de
+ * adopt-reference-mock-ui, design - decisión 6).
  *
- * Los tamaños y el desplazamiento viven como variables locales, en vez de constantes de nivel de
- * archivo, para que Kover los excluya junto con el resto del cuerpo de este composable (ADR-0007: la
- * UI se verifica con tests de UI, no con cobertura de líneas); una constante de nivel de archivo
- * acaba en el inicializador estático de la clase, que no está anotado con `@Composable` y sí cuenta
- * para la cobertura de líneas de `:feature:session`.
+ * El tamaño y el radio viven como variables locales, en vez de constantes de nivel de archivo, para que
+ * Kover los excluya junto con el resto del cuerpo de este composable (ADR-0007: la UI se verifica con
+ * tests de UI, no con cobertura de líneas).
  */
 @Composable
 private fun CompletedBadge() {
-    val outerHexSize = 128.dp
-    val innerHexSize = 92.dp
-    val checkSize = 44.dp
-    val miniHexSize = 28.dp
-    // Desplazamiento del mini-hexágono decorativo desde la esquina superior derecha del hexágono
-    // exterior (mock: `right: -6px; top: 4px`), hacia fuera y hacia abajo.
-    val miniHexOffsetX = 6.dp
-    val miniHexOffsetY = 4.dp
-    Box(
-        modifier = Modifier.size(outerHexSize),
-        contentAlignment = Alignment.Center,
-    ) {
-        Icon(
-            imageVector = ImageVector.vectorResource(id = DesignSystemR.drawable.ic_hex_solid),
-            contentDescription = null,
-            tint = AppColors.AccentSoft,
-            modifier = Modifier.size(outerHexSize),
-        )
-        Icon(
-            imageVector = ImageVector.vectorResource(id = DesignSystemR.drawable.ic_hex_solid),
-            contentDescription = null,
-            tint = MaterialTheme.colorScheme.primary,
-            modifier = Modifier.size(innerHexSize),
-        )
-        Icon(
-            imageVector = ImageVector.vectorResource(id = DesignSystemR.drawable.ic_check_complete),
-            contentDescription = null,
-            tint = Color.White,
-            modifier = Modifier
-                .size(checkSize)
-                .testTag("practice_completed_success_icon"),
-        )
-        Icon(
-            imageVector = ImageVector.vectorResource(id = DesignSystemR.drawable.ic_hex_solid),
-            contentDescription = null,
-            tint = MaterialTheme.colorScheme.secondary,
-            modifier = Modifier
-                .size(miniHexSize)
-                .align(Alignment.TopEnd)
-                .offset(x = miniHexOffsetX, y = miniHexOffsetY)
-                .testTag("practice_completed_badge_mini_hex"),
-        )
-    }
+    val badgeSize = 136.dp
+    val badgeCornerRadius = 32.dp
+    Image(
+        painter = painterResource(DesignSystemR.drawable.ic_loro_feliz),
+        contentDescription = null,
+        modifier = Modifier
+            .size(badgeSize)
+            .clip(RoundedCornerShape(badgeCornerRadius))
+            .testTag("practice_completed_success_icon"),
+    )
 }
 
 /**

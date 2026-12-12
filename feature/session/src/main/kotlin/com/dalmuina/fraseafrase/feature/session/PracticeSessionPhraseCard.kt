@@ -1,18 +1,19 @@
 package com.dalmuina.fraseafrase.feature.session
 
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.FilledIconButton
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -20,13 +21,15 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.dalmuina.fraseafrase.core.designsystem.component.DsInfoBanner
 import com.dalmuina.fraseafrase.core.designsystem.component.DsLevelBadge
@@ -170,45 +173,44 @@ private fun CefrLevelPill(cefrLevel: CefrLevel) {
     }
 }
 
+private const val DISABLED_CONTENT_ALPHA = 0.38f
+
 /**
- * Control de escuchar como icono simple, sin texto visible junto a él en ningún estado en el que es
- * visible, incluido deshabilitado, con una descripción accesible equivalente al texto que ya no se
- * muestra (spec: phrase-audio, "Botón de escuchar tras revelar"; design D5, fix-redesign-ui-mismatches).
+ * Control de escuchar como imagen, sin texto visible junto a él en ningún estado en el que es visible,
+ * incluido deshabilitado, con una descripción accesible equivalente al texto que ya no se muestra (spec:
+ * phrase-audio, "Botón de escuchar tras revelar"; design D5, fix-redesign-ui-mismatches).
  *
- * Círculo de 44dp con el icono `ic_volume` del mock de referencia sobre fondo `accent` (primary), con la
- * sombra de color del mock (`box-shadow: 0 4px 12px rgba(91,61,245,.3)` en
- * `design/mock/screens/02-practicar-traduccion.html`), según `design/mock/design-tokens.md`, "Tamaños y
- * espaciado" (adopt-reference-mock-ui, design - decisión 2 y 3, tarea 5.3). Sustituye a
- * [Icons.Default.PlayArrow], elegido en su momento como aproximación provisional del altavoz porque
- * `Icons.Default.VolumeUp` solo estaba en `material-icons-extended`, sin declarar entonces por
- * `:feature:session`; `ic_volume` ya está empaquetado en `:core:designsystem` sin esa dependencia.
+ * Cuadrado redondeado de 44dp con fondo `secondary` (amarillo del icono) que muestra un recorte de
+ * `ic_loro_audio`: el pico abierto del loro con las ondas de sonido (new-logo, vía rápida). La imagen se
+ * dibuja mayor que el botón y desplazada para encuadrar el pico; [Surface] la recorta con su forma.
+ * Deshabilitado, la imagen se atenúa al 38 %, la opacidad de contenido deshabilitado de Material 3.
  */
 @Composable
 private fun ListenButton(enabled: Boolean, onAction: (PracticeSessionAction) -> Unit) {
-    FilledIconButton(
+    val cornerRadius = 14.dp
+    val parrotSize = 75.dp
+    val parrotShiftLeft = 15.dp
+    val parrotShiftUp = 6.5.dp
+    Surface(
         onClick = { onAction(PracticeSessionAction.PlayAudio) },
         enabled = enabled,
+        shape = RoundedCornerShape(cornerRadius),
+        color = MaterialTheme.colorScheme.secondary,
         modifier = Modifier
             .size(AppTheme.dimensions.listenButtonSize)
-            .shadow(
-                elevation = AppTheme.spacing.xs,
-                shape = CircleShape,
-                ambientColor = MaterialTheme.colorScheme.primary,
-                spotColor = MaterialTheme.colorScheme.primary,
-            )
             .testTag("practice_listen_button"),
-        colors = IconButtonDefaults.filledIconButtonColors(
-            containerColor = MaterialTheme.colorScheme.primary,
-            contentColor = MaterialTheme.colorScheme.onPrimary,
-        ),
     ) {
-        Icon(
-            imageVector = ImageVector.vectorResource(id = DesignSystemR.drawable.ic_volume),
-            contentDescription = stringResource(R.string.practice_listen),
-            modifier = Modifier
-                .size(AppTheme.dimensions.listenButtonIconSize)
-                .testTag("listen_icon"),
-        )
+        Box(contentAlignment = Alignment.Center) {
+            Image(
+                painter = painterResource(DesignSystemR.drawable.ic_loro_audio),
+                contentDescription = stringResource(R.string.practice_listen),
+                modifier = Modifier
+                    .requiredSize(parrotSize)
+                    .offset(x = -parrotShiftLeft, y = -parrotShiftUp)
+                    .alpha(if (enabled) 1f else DISABLED_CONTENT_ALPHA)
+                    .testTag("listen_icon"),
+            )
+        }
     }
 }
 
