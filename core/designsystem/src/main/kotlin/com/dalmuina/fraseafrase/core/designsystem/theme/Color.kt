@@ -10,19 +10,20 @@ import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 
 // Paleta definitiva fijada en el cambio de OpenSpec new-style (design D1), actualizada por
-// redesign-app-ui al índigo del mock visual (primary #5B3DF5), con roles dedicados de éxito
+// redesign-app-ui al índigo del mock visual y por new-logo al azul (#1F4FE0) y amarillo (#FFC928)
+// del guacamayo jacinto del icono, con roles dedicados de éxito
 // (tertiary), fallo (error) y aviso (secondary, banda "te faltan N aciertos" / botón de
 // revertir). Fondo gris muy claro sin cambios. Contraste 4.5:1 verificado para cada combinación
 // texto/fondo tocada (ver AppThemeTest).
 internal val LightColors: ColorScheme = lightColorScheme(
-    primary = Color(0xFF5B3DF5),
+    primary = Color(0xFF1F4FE0),
     onPrimary = Color(0xFFFFFFFF),
-    primaryContainer = Color(0xFFECE7FF),
-    onPrimaryContainer = Color(0xFF1B2559),
-    secondary = Color(0xFFFF7A50),
-    onSecondary = Color(0xFF5C2A12),
-    secondaryContainer = Color(0xFFFFF1EA),
-    onSecondaryContainer = Color(0xFF9A3412),
+    primaryContainer = Color(0xFFE4EBFF),
+    onPrimaryContainer = Color(0xFF0E2A8A),
+    secondary = Color(0xFFFFC928),
+    onSecondary = Color(0xFF5A4300),
+    secondaryContainer = Color(0xFFFFF6D6),
+    onSecondaryContainer = Color(0xFF6B4E00),
     tertiary = Color(0xFF087F45),
     onTertiary = Color(0xFFFFFFFF),
     tertiaryContainer = Color(0xFFE3F6EC),
@@ -31,9 +32,9 @@ internal val LightColors: ColorScheme = lightColorScheme(
     onError = Color(0xFFFFFFFF),
     errorContainer = Color(0xFFFFECEE),
     onErrorContainer = Color(0xFFB4232F),
-    // background corregido por adopt-reference-mock-ui (design - decisión 2) a #F7F5FF, el fondo
+    // background corregido por adopt-reference-mock-ui (design - decisión 2) y por new-logo a #F5F8FF, el fondo
     // de pantalla y de campo numérico de design/mock/design-tokens.md.
-    background = Color(0xFFF7F5FF),
+    background = Color(0xFFF5F8FF),
     surface = Color(0xFFFFFFFF),
     onSurface = Color(0xFF14171F)
 )
@@ -43,14 +44,14 @@ internal val LightColors: ColorScheme = lightColorScheme(
 // derivada por criterio de implementación, igual que ya hacía design D1 con el primario anterior
 // (redesign-app-ui, design - Risks: contraste 4.5:1 revisado para cada combinación tocada).
 internal val DarkColors: ColorScheme = darkColorScheme(
-    primary = Color(0xFF9886F9),
-    onPrimary = Color(0xFF1B2559),
-    primaryContainer = Color(0xFF32248D),
-    onPrimaryContainer = Color(0xFFECE7FF),
-    secondary = Color(0xFFFFA98A),
-    onSecondary = Color(0xFF2B1206),
-    secondaryContainer = Color(0xFF5C2A12),
-    onSecondaryContainer = Color(0xFFFFF1EA),
+    primary = Color(0xFF8FA8FF),
+    onPrimary = Color(0xFF0E2470),
+    primaryContainer = Color(0xFF23388F),
+    onPrimaryContainer = Color(0xFFE4EBFF),
+    secondary = Color(0xFFFFD45C),
+    onSecondary = Color(0xFF2B2000),
+    secondaryContainer = Color(0xFF5A4300),
+    onSecondaryContainer = Color(0xFFFFF6D6),
     tertiary = Color(0xFF7FCBA0),
     onTertiary = Color(0xFF0B2E1A),
     tertiaryContainer = Color(0xFF0C4D27),
@@ -95,23 +96,23 @@ data class AppColorTokens(
 
 /**
  * Valores literales de `design/mock/design-tokens.md`; `textSecondary` unifica la inconsistencia del propio mock
- * entre `#5A5670` y `#5A6070` en el primero. `accent` (`#5B3DF5`) y `fab` (`#FF7A50`) ya existen como
+ * entre `#5A5670` y `#5A6070` en el primero. `accent` (`#1F4FE0`) y `fab` (`#FFC928`) ya existen como
  * [LightColors.primary]/[LightColors.secondary]: no se duplican aquí. Pública para que los tests instrumentados de
  * otros módulos, que se ejecutan en tema claro, comparen colores fuera de la composición.
  */
 val LightAppColors: AppColorTokens = AppColorTokens(
-    accentStrong = Color(0xFF3A1FC2),
-    accentSoft = Color(0xFFECE7FF),
-    textSecondary = Color(0xFF5A5670),
+    accentStrong = Color(0xFF1534A8),
+    accentSoft = Color(0xFFE4EBFF),
+    textSecondary = Color(0xFF55607A),
     textOnLevel = Color(0xFF3A404D),
-    track = Color(0xFFE4DFF5),
-    trackSoft = Color(0xFFEFECF8),
-    dashedBorder = Color(0xFFD3CCF0),
+    track = Color(0xFFDCE4F7),
+    trackSoft = Color(0xFFECF0FA),
+    dashedBorder = Color(0xFFC7D3F2),
     disabled = Color(0xFF8A909C),
-    hintBg = Color(0xFFFFF1EA),
-    hintText = Color(0xFF5C2A12),
-    rankUpText = Color(0xFF9A3412),
-    fabContent = Color(0xFF2B0E02),
+    hintBg = Color(0xFFFFF6D6),
+    hintText = Color(0xFF5A4300),
+    rankUpText = Color(0xFF6B4E00),
+    fabContent = Color(0xFF3A2A00),
     // #0B8A4A en el mock; oscurecido para que el texto blanco del botón "Acierto" llegue a 4.5:1.
     success = Color(0xFF0B7A42),
     successBg = Color(0xFFE3F6EC),
@@ -129,18 +130,18 @@ val LightAppColors: AppColorTokens = AppColorTokens(
  * `secondary` oscuro del botón de revertir.
  */
 internal val DarkAppColors: AppColorTokens = AppColorTokens(
-    accentStrong = Color(0xFFCFC6FF),
-    accentSoft = Color(0xFF2C2566),
-    textSecondary = Color(0xFFA3A0B8),
+    accentStrong = Color(0xFFC9D6FF),
+    accentSoft = Color(0xFF1E2A5E),
+    textSecondary = Color(0xFFA0A8C0),
     textOnLevel = Color(0xFFD0D3DE),
-    track = Color(0xFF6E7390),
-    trackSoft = Color(0xFF2B2F42),
-    dashedBorder = Color(0xFF6E68A8),
+    track = Color(0xFF6A7AB8),
+    trackSoft = Color(0xFF2B3148),
+    dashedBorder = Color(0xFF5E70B8),
     disabled = Color(0xFF8A909C),
-    hintBg = Color(0xFF5C2A12),
-    hintText = Color(0xFFFFF1EA),
-    rankUpText = Color(0xFFFFB899),
-    fabContent = Color(0xFF2B0E02),
+    hintBg = Color(0xFF5A4300),
+    hintText = Color(0xFFFFF6D6),
+    rankUpText = Color(0xFFFFD45C),
+    fabContent = Color(0xFF3A2A00),
     success = Color(0xFF0B7A42),
     successBg = Color(0xFF0C4D27),
     successText = Color(0xFFE3F6EC),

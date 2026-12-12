@@ -147,12 +147,12 @@ class PracticeSessionTranslationRevealedScreenTest {
     // decisión 2 y `design/mock/design-tokens.md` "Tamaños y espaciado": botón Escuchar 44x44
     // circular con fondo `accent`; tarea 5.3)
     @Test
-    fun givenRevealedPhraseWhenShowingTheScreenThenListenButtonIsCircular44dpWithAccentBackground() {
+    fun givenRevealedPhraseWhenShowingTheScreenThenListenButtonIs44dpWithSecondaryBackground() {
         // Given: la pantalla muestra una frase revelada; se captura el color primario del tema actual
         var expectedBackground = Color.Unspecified
         composeTestRule.setLocalizedContent {
             AppTheme {
-                expectedBackground = MaterialTheme.colorScheme.primary
+                expectedBackground = MaterialTheme.colorScheme.secondary
                 PracticeSessionScreen(uiState = practicing(current = item(), revealed = true), onAction = {})
             }
         }
@@ -160,9 +160,10 @@ class PracticeSessionTranslationRevealedScreenTest {
         // When: la pantalla se muestra (estado dado)
 
         // Then: el botón Escuchar mide 44x44 (con el margen de redondeo de densidad de la pantalla de
-        // prueba) y usa el color de fondo `accent` (primary)
+        // prueba) y usa el fondo amarillo `secondary` del icono (new-logo): el centro lo ocupa el pico del
+        // loro, así que el fondo se lee junto al borde superior
         val bounds = composeTestRule.onNodeWithTag(LISTEN_BUTTON_TAG).getUnclippedBoundsInRoot()
-        val backgroundColor = centerPixelColor(LISTEN_BUTTON_TAG)
+        val backgroundColor = topEdgeBackgroundPixelColor(LISTEN_BUTTON_TAG)
         assertTrue(abs((bounds.right - bounds.left - LISTEN_BUTTON_SIZE).value) <= SIZE_TOLERANCE_DP.value)
         assertTrue(abs((bounds.bottom - bounds.top - LISTEN_BUTTON_SIZE).value) <= SIZE_TOLERANCE_DP.value)
         assertEquals(expectedBackground, backgroundColor)

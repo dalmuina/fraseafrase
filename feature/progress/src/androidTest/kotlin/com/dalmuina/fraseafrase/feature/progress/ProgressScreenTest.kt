@@ -380,9 +380,8 @@ class ProgressScreenTest {
             ),
         )
 
-        // Then: ambos hexágonos decorativos se pintan dentro de la tarjeta destacada
-        composeTestRule.onNodeWithTag("progress_hero_decoration_large_hex").assertIsDisplayed()
-        composeTestRule.onNodeWithTag("progress_hero_decoration_small_hex").assertIsDisplayed()
+        // Then: el loro feliz se pinta dentro de la tarjeta destacada (new-logo)
+        composeTestRule.onNodeWithTag("progress_hero_parrot").assertIsDisplayed()
     }
 
     // Scenario: El icono muestra el idioma activo en Progreso (spec: language-indicator)

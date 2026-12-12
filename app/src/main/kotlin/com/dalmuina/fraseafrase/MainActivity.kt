@@ -20,6 +20,8 @@ class MainActivity : ComponentActivity() {
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        // Drops the splash window background declared for this activity in the manifest.
+        setTheme(R.style.Theme_FraseAFrase)
         super.onCreate(savedInstanceState)
         lifecycle.addObserver(refreshEntitlementsOnStart)
         enableEdgeToEdge()

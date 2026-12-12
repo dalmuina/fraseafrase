@@ -15,21 +15,21 @@ import org.junit.jupiter.api.Test
 class AppColorsTest {
 
     // Scenario: cada token de la paleta clara existe con el valor hexadecimal exacto de design-tokens.md,
-    // incluido textSecondary unificado a #5A5670 (no #5A6070) y success oscurecido a #0B7A42 por contraste
+    // incluido textSecondary (#55607A) y success oscurecido a #0B7A42 por contraste
     @Test
     fun `given light app colors when reading tokens then they match the mock hex values`() {
-        LightAppColors.accentStrong shouldBe Color(0xFF3A1FC2)
-        LightAppColors.accentSoft shouldBe Color(0xFFECE7FF)
-        LightAppColors.textSecondary shouldBe Color(0xFF5A5670)
+        LightAppColors.accentStrong shouldBe Color(0xFF1534A8)
+        LightAppColors.accentSoft shouldBe Color(0xFFE4EBFF)
+        LightAppColors.textSecondary shouldBe Color(0xFF55607A)
         LightAppColors.textOnLevel shouldBe Color(0xFF3A404D)
-        LightAppColors.track shouldBe Color(0xFFE4DFF5)
-        LightAppColors.trackSoft shouldBe Color(0xFFEFECF8)
-        LightAppColors.dashedBorder shouldBe Color(0xFFD3CCF0)
+        LightAppColors.track shouldBe Color(0xFFDCE4F7)
+        LightAppColors.trackSoft shouldBe Color(0xFFECF0FA)
+        LightAppColors.dashedBorder shouldBe Color(0xFFC7D3F2)
         LightAppColors.disabled shouldBe Color(0xFF8A909C)
-        LightAppColors.hintBg shouldBe Color(0xFFFFF1EA)
-        LightAppColors.hintText shouldBe Color(0xFF5C2A12)
-        LightAppColors.rankUpText shouldBe Color(0xFF9A3412)
-        LightAppColors.fabContent shouldBe Color(0xFF2B0E02)
+        LightAppColors.hintBg shouldBe Color(0xFFFFF6D6)
+        LightAppColors.hintText shouldBe Color(0xFF5A4300)
+        LightAppColors.rankUpText shouldBe Color(0xFF6B4E00)
+        LightAppColors.fabContent shouldBe Color(0xFF3A2A00)
         LightAppColors.success shouldBe Color(0xFF0B7A42)
         LightAppColors.successBg shouldBe Color(0xFFE3F6EC)
         LightAppColors.successText shouldBe Color(0xFF08693A)
