@@ -39,7 +39,7 @@ necesitan un emulador y se ejecutan filtrados por clase.
 
 ## 4. Verificación (sesión principal)
 
-- [ ] 4.1 `./gradlew koverVerify -q --console=plain` en verde (tests, ktlint, detekt y lint los ejecuta `check` en el hook
+- [x] 4.1 `./gradlew koverVerify -q --console=plain` en verde (tests, ktlint, detekt y lint los ejecuta `check` en el hook
   de cada commit).
-- [ ] 4.2 El manifiesto fusionado de `release` (`./gradlew :app:processReleaseManifest`) sigue sin `INTERNET`.
-- [ ] 4.3 En el emulador, tocar la fila abre la página publicada y "atrás" vuelve a Ajustes.
+- [x] 4.2 El manifiesto fusionado de `release` (`./gradlew :app:processReleaseManifest`) sigue sin `INTERNET`.
+- [x] 4.3 En el emulador, tocar la fila abre la página publicada y "atrás" vuelve a Ajustes.
