@@ -696,11 +696,12 @@ class SettingsScreenTest {
         setScreen(loaded().copy(showPackStore = true))
 
         // Then: la política queda debajo de la tienda
-        val storeBottom = composeTestRule.onNodeWithTag("settings-pack-store")
-            .performScrollTo().getUnclippedBoundsInRoot().bottom
-        val policyTop = composeTestRule.onNodeWithTag("settings-privacy-policy")
-            .performScrollTo().getUnclippedBoundsInRoot().top
-        assertTrue(policyTop >= storeBottom)
+        // (both bounds are read after the last scroll, so they share one scroll offset)
+        val store = composeTestRule.onNodeWithTag("settings-pack-store")
+        val policy = composeTestRule.onNodeWithTag("settings-privacy-policy")
+        store.performScrollTo()
+        policy.performScrollTo()
+        assertTrue(policy.getUnclippedBoundsInRoot().top >= store.getUnclippedBoundsInRoot().bottom)
     }
 
     // Scenario: Tocar la fila abre la política (spec: settings-screen)
