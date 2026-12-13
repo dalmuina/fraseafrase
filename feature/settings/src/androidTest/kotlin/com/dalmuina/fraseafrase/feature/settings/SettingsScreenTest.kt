@@ -676,6 +676,56 @@ class SettingsScreenTest {
         assertEquals(1, openRequests)
     }
 
+    // Scenario: La fila aparece sin paquetes (spec: settings-screen)
+    @Test
+    fun givenNoRegisteredPacks_whenShowingTheScreen_thenThePrivacyPolicyRowAppears() {
+        // Given/When: la pantalla con el registro de paquetes vacío
+        setScreen(loaded())
+
+        // Then: aparece la fila "Política de privacidad"
+        composeTestRule.onNodeWithTag("settings-privacy-policy")
+            .performScrollTo()
+            .assertIsDisplayed()
+            .assertTextContains("Política de privacidad")
+    }
+
+    // Scenario: La fila es la última (spec: settings-screen)
+    @Test
+    fun givenRegisteredPacks_whenShowingTheScreen_thenThePrivacyPolicyRowIsBelowThePackStoreRow() {
+        // Given/When: la pantalla con paquetes en el registro
+        setScreen(loaded().copy(showPackStore = true))
+
+        // Then: la política queda debajo de la tienda
+        // (both bounds are read after the last scroll, so they share one scroll offset)
+        val store = composeTestRule.onNodeWithTag("settings-pack-store")
+        val policy = composeTestRule.onNodeWithTag("settings-privacy-policy")
+        store.performScrollTo()
+        policy.performScrollTo()
+        assertTrue(policy.getUnclippedBoundsInRoot().top >= store.getUnclippedBoundsInRoot().bottom)
+    }
+
+    // Scenario: Tocar la fila abre la política (spec: settings-screen)
+    @Test
+    fun givenThePrivacyPolicyRow_whenClickingIt_thenOpeningThePolicyIsRequestedOnce() {
+        // Given: la pantalla con la fila de la política
+        var openRequests = 0
+        composeTestRule.setLocalizedContent {
+            AppTheme {
+                SettingsScreen(
+                    uiState = loaded(),
+                    onAction = {},
+                    onOpenPrivacyPolicy = { openRequests++ },
+                )
+            }
+        }
+
+        // When: el usuario toca la fila
+        composeTestRule.onNodeWithTag("settings-privacy-policy").performScrollTo().performClick()
+
+        // Then: se pide abrir la política una sola vez
+        assertEquals(1, openRequests)
+    }
+
     private fun baseOption(isActive: Boolean = true) =
         SourceFilterOption(PhraseSource.Base, packName = null, isActive = isActive, canDeactivate = true)
 

@@ -13,4 +13,5 @@
     <string name="settings_sources_base">Frasi di base</string>
     <string name="settings_sources_last_active">Almeno una fonte deve restare attiva</string>
     <string name="settings_pack_store">Pacchetti di frasi</string>
+    <string name="settings_privacy_policy">Informativa sulla privacy</string>
 </resources>

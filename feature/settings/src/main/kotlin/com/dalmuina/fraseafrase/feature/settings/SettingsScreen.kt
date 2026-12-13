@@ -37,7 +37,6 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
-import com.dalmuina.fraseafrase.core.designsystem.component.DsLanguageOptions
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppColors
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppCornerShapes
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
@@ -59,6 +58,7 @@ internal fun SettingsScreen(
     modifier: Modifier = Modifier,
     onNavigateToSettings: () -> Unit = {},
     onOpenPackStore: () -> Unit = {},
+    onOpenPrivacyPolicy: () -> Unit = {},
 ) {
     when (uiState) {
         SettingsUiState.Loading -> Box(
@@ -73,6 +73,7 @@ internal fun SettingsScreen(
             modifier = modifier,
             onNavigateToSettings = onNavigateToSettings,
             onOpenPackStore = onOpenPackStore,
+            onOpenPrivacyPolicy = onOpenPrivacyPolicy,
         )
     }
 }
@@ -84,6 +85,7 @@ private fun LoadedContent(
     modifier: Modifier = Modifier,
     onNavigateToSettings: () -> Unit = {},
     onOpenPackStore: () -> Unit = {},
+    onOpenPrivacyPolicy: () -> Unit = {},
 ) {
     Column(
         modifier = modifier
@@ -96,29 +98,10 @@ private fun LoadedContent(
             activeLanguageCode = state.activeTargetLocale.value,
             onNavigateToSettings = onNavigateToSettings,
         )
-        Card(
-            modifier = Modifier
-                .fillMaxWidth()
-                .testTag("settings_language_card"),
-            shape = MaterialTheme.shapes.large,
-            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-        ) {
-            Column(
-                modifier = Modifier.padding(AppTheme.spacing.l),
-                verticalArrangement = Arrangement.spacedBy(AppTheme.spacing.m),
-            ) {
-                Text(
-                    text = stringResource(R.string.settings_language_label),
-                    style = MaterialTheme.typography.titleMedium,
-                )
-                DsLanguageOptions(
-                    options = state.availableTargetLocales.map { it.toDsLanguageOption() },
-                    selectedCode = state.activeTargetLocale.value,
-                    onSelect = { code -> onAction(SettingsAction.SelectLanguage(LanguageTag(code))) },
-                    modifier = Modifier.fillMaxWidth(),
-                )
-            }
-        }
+        LanguageCard(
+            state = state,
+            onSelect = { code -> onAction(SettingsAction.SelectLanguage(LanguageTag(code))) },
+        )
         CefrLevelCard(
             selectedLevel = state.cefrLevel,
             onSelectLevel = { onAction(SettingsAction.SelectCefrLevel(it)) },
@@ -136,22 +119,32 @@ private fun LoadedContent(
             )
         }
         if (state.showPackStore) {
-            PackStoreCard(onClick = onOpenPackStore)
+            NavigationRowCard(
+                text = stringResource(R.string.settings_pack_store),
+                testTag = "settings-pack-store",
+                onClick = onOpenPackStore,
+            )
         }
+        NavigationRowCard(
+            text = stringResource(R.string.settings_privacy_policy),
+            testTag = "settings-privacy-policy",
+            onClick = onOpenPrivacyPolicy,
+        )
     }
 }
 
 /**
- * Row that opens the phrase pack store; the whole card is the clickable control. The trailing chevron marks it as a
- * navigation row, which a plain title card did not convey.
+ * Row that leaves the screen (pack store, privacy policy); the whole card is the clickable
+ * control. The trailing chevron marks it as a navigation row, which a plain title card did
+ * not convey.
  */
 @Composable
-private fun PackStoreCard(onClick: () -> Unit) {
+private fun NavigationRowCard(text: String, testTag: String, onClick: () -> Unit) {
     Card(
         onClick = onClick,
         modifier = Modifier
             .fillMaxWidth()
-            .testTag("settings-pack-store"),
+            .testTag(testTag),
         shape = MaterialTheme.shapes.large,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
     ) {
@@ -160,7 +153,7 @@ private fun PackStoreCard(onClick: () -> Unit) {
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Text(
-                text = stringResource(R.string.settings_pack_store),
+                text = text,
                 style = MaterialTheme.typography.titleMedium,
                 modifier = Modifier.weight(1f),
             )

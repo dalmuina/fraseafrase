@@ -13,4 +13,5 @@
     <string name="settings_sources_base">Базовые фразы</string>
     <string name="settings_sources_last_active">Хотя бы один источник должен оставаться активным</string>
     <string name="settings_pack_store">Наборы фраз</string>
+    <string name="settings_privacy_policy">Политика конфиденциальности</string>
 </resources>
