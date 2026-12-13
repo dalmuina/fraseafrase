@@ -33,7 +33,7 @@ necesitan un emulador y se ejecutan filtrados por clase.
 
 ## 3. Documentación (sesión principal)
 
-- [ ] 3.1 `docs/release.md`: sección "Política de privacidad" con la URL, el repo `fraseafrase-web` y el aviso de revisar el
+- [x] 3.1 `docs/release.md`: sección "Política de privacidad" con la URL, el repo `fraseafrase-web` y el aviso de revisar el
   texto si cambian los permisos, los datos guardados o las librerías, y de mantener igual la URL en la app y en Play
   Console. Verificar que coincide con `PRIVACY_POLICY_URL`.
 

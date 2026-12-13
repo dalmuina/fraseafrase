@@ -79,3 +79,11 @@ export RELEASE_KEY_PASSWORD=...
 ```
 
 El fichero tiene prioridad sobre las variables de entorno si ambos están presentes.
+
+## Política de privacidad
+
+- URL publicada: `https://dalmuina.github.io/fraseafrase-web/privacy/` (español e inglés).
+- Fuente: repositorio público `dalmuina/fraseafrase-web`, rama `main`.
+- La misma URL debe estar en la app (`PRIVACY_POLICY_URL` en `:app`, fila de Ajustes) y en Play Console. Si cambia en un
+  sitio, cámbiala en los dos.
+- Revisa el texto de la política si cambian los permisos de la app, los datos que guarda o las librerías que usa.
