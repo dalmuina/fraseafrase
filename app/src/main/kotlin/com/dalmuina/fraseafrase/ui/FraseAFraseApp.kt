@@ -33,6 +33,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
@@ -68,6 +69,7 @@ fun FraseAFraseApp(modifier: Modifier = Modifier) {
         isStoreOpen = false
         selectedDestination = it
     }
+    val uriHandler = LocalUriHandler.current
     BackHandler(enabled = isStoreOpen) { isStoreOpen = false }
     // La barra flotante ya no es el `bottomBar` del `Scaffold` (design D2, bottom-bar-navigation):
     // vive como overlay hermano del contenido, igual que `RevertLastAnswerButton` en
@@ -98,7 +100,11 @@ fun FraseAFraseApp(modifier: Modifier = Modifier) {
                 BottomDestination.Settings -> if (isStoreOpen) {
                     StoreWithOwnViewModel(onBack = { isStoreOpen = false }, modifier = contentModifier)
                 } else {
-                    SettingsRoute(modifier = contentModifier, onOpenPackStore = { isStoreOpen = true })
+                    SettingsRoute(
+                        modifier = contentModifier,
+                        onOpenPackStore = { isStoreOpen = true },
+                        onOpenPrivacyPolicy = uriHandler::openPrivacyPolicy,
+                    )
                 }
             }
         }

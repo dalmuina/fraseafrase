@@ -18,18 +18,18 @@ necesitan un emulador y se ejecutan filtrados por clase.
 
 ## 2. :app: apertura de la URL (tdd-implementer)
 
-- [ ] 2.1 Test rojo `app/src/test/kotlin/com/dalmuina/fraseafrase/ui/PrivacyPolicyTest.kt` con un `UriHandler` falso: se
+- [x] 2.1 Test rojo `app/src/test/kotlin/com/dalmuina/fraseafrase/ui/PrivacyPolicyTest.kt` con un `UriHandler` falso: se
   abre exactamente la URL de la spec una vez; si `openUri` lanza `IllegalArgumentException`, no se propaga. Escenarios:
   "Tocar la fila abre la política" y "Ninguna app puede abrir la política". Para que el rojo sea de comportamiento y no
   de compilación, crear `ui/PrivacyPolicy.kt` con la función llamando a `openUri("")` y sin captura.
-- [ ] 2.2 Completar `openPrivacyPolicy()` y `PRIVACY_POLICY_URL` (design D2). `PrivacyPolicyTest` en verde.
-- [ ] 2.3 Test rojo `app/src/androidTest/kotlin/com/dalmuina/fraseafrase/ui/PrivacyPolicyNavigationTest.kt`
+- [x] 2.2 Completar `openPrivacyPolicy()` y `PRIVACY_POLICY_URL` (design D2). `PrivacyPolicyTest` en verde.
+- [x] 2.3 Test rojo `app/src/androidTest/kotlin/com/dalmuina/fraseafrase/ui/PrivacyPolicyNavigationTest.kt`
   (`@HiltAndroidTest`, `MainActivity`, `ActivityMonitor` de design D5, retirado en `@After`): abrir Ajustes, tocar la fila y
   comprobar una apertura y que la fila sigue en pantalla. Escenario: "Tocar la fila abre la política". Comprobar que
   falla con 0 aperturas.
-- [ ] 2.4 Conectar `onOpenPrivacyPolicy` en `FraseAFraseApp` con `LocalUriHandler.current`. `PrivacyPolicyNavigationTest` y
+- [x] 2.4 Conectar `onOpenPrivacyPolicy` en `FraseAFraseApp` con `LocalUriHandler.current`. `PrivacyPolicyNavigationTest` y
   `StoreNavigationTest` en verde.
-- [ ] 2.5 `./gradlew :app:check -q --console=plain` en verde.
+- [x] 2.5 `./gradlew :app:check -q --console=plain` en verde.
 
 ## 3. Documentación (sesión principal)
 
