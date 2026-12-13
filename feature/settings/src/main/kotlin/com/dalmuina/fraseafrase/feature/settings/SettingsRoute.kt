@@ -17,6 +17,8 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
  * efecto por defecto. Cada vez que la ruta entra en composición envía [SettingsAction.Resume] para releer las
  * fuentes vigentes (design D8 de `add-pack-composition`). [onOpenPackStore] reenvía la petición de abrir la tienda
  * de paquetes: la navegación es de `:app`, no una acción del ViewModel (design D7 de `add-pack-store`).
+ * [onOpenPrivacyPolicy] reenvía la petición de abrir la política de privacidad; `:app` decide la URL y cómo abrirla
+ * (design D1 de `add-privacy-policy-link`).
  */
 @Composable
 fun SettingsRoute(
@@ -24,6 +26,7 @@ fun SettingsRoute(
     viewModel: SettingsViewModel = hiltViewModel(),
     onNavigateToSettings: () -> Unit = {},
     onOpenPackStore: () -> Unit = {},
+    onOpenPrivacyPolicy: () -> Unit = {},
 ) {
     LaunchedEffect(Unit) { viewModel.onAction(SettingsAction.Resume) }
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
@@ -34,5 +37,6 @@ fun SettingsRoute(
         modifier = modifier,
         onNavigateToSettings = onNavigateToSettings,
         onOpenPackStore = onOpenPackStore,
+        onOpenPrivacyPolicy = onOpenPrivacyPolicy,
     )
 }

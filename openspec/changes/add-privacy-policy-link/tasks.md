@@ -5,16 +5,16 @@ necesitan un emulador y se ejecutan filtrados por clase.
 
 ## 1. :feature:settings: fila de la política (tdd-implementer)
 
-- [ ] 1.1 Para poder compilar el test: añadir `onOpenPrivacyPolicy: () -> Unit = {}` a `SettingsScreen` (sin usarlo
+- [x] 1.1 Para poder compilar el test: añadir `onOpenPrivacyPolicy: () -> Unit = {}` a `SettingsScreen` (sin usarlo
   todavía) y `settings_privacy_policy` en los 7 `strings.xml` (textos en design D4). Verificar:
   `./gradlew :feature:settings:assembleDebug -q --console=plain`.
-- [ ] 1.2 Tests rojos en `SettingsScreenTest.kt`, con el tag `settings-privacy-policy`: aparece sin paquetes; está debajo de
+- [x] 1.2 Tests rojos en `SettingsScreenTest.kt`, con el tag `settings-privacy-policy`: aparece sin paquetes; está debajo de
   `settings-pack-store` con `showPackStore = true`; al tocarla se llama una vez al callback. Escenarios: "La fila aparece
   sin paquetes", "La fila es la última" y "Tocar la fila abre la política". Comprobar que fallan porque no existe el nodo.
-- [ ] 1.3 Extraer `NavigationRowCard` de `PackStoreCard` y añadir la fila al final de `LoadedContent` (design D3); pasar
+- [x] 1.3 Extraer `NavigationRowCard` de `PackStoreCard` y añadir la fila al final de `LoadedContent` (design D3); pasar
   el callback desde `SettingsRoute` y actualizar su KDoc. `SettingsScreenTest` completo en verde, incluidos los tests de
   la tienda.
-- [ ] 1.4 `./gradlew :feature:settings:check -q --console=plain` en verde, sin traducciones ausentes en lint.
+- [x] 1.4 `./gradlew :feature:settings:check -q --console=plain` en verde, sin traducciones ausentes en lint.
 
 ## 2. :app: apertura de la URL (tdd-implementer)
 

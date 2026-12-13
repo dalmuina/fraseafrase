@@ -13,4 +13,5 @@
     <string name="settings_sources_base">Basissätze</string>
     <string name="settings_sources_last_active">Mindestens eine Quelle muss aktiv bleiben</string>
     <string name="settings_pack_store">Satzpakete</string>
+    <string name="settings_privacy_policy">Datenschutzerklärung</string>
 </resources>
