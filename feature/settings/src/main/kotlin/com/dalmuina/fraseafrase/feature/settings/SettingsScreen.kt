@@ -134,9 +134,9 @@ private fun LoadedContent(
 }
 
 /**
- * Row that leaves the screen (pack store, privacy policy); the whole card
- * is the clickable control. The trailing
- * chevron marks it as a navigation row, which a plain title card did not convey.
+ * Row that leaves the screen (pack store, privacy policy); the whole card is the clickable
+ * control. The trailing chevron marks it as a navigation row, which a plain title card did
+ * not convey.
  */
 @Composable
 private fun NavigationRowCard(text: String, testTag: String, onClick: () -> Unit) {
