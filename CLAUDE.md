@@ -1,6 +1,12 @@
-# Frase a Frase
+# Like a parrot
 
-App Android para aprender portugués europeo (`pt-PT`) desde español. El usuario practica **tandas**
+Nombre comercial: **Like a parrot** (Play Store). El repositorio, los módulos y el paquete siguen llamándose
+`fraseafrase` y no se renombran sin un cambio propio.
+
+App Android para aprender idiomas con frases, repitiéndolas hasta que suenen naturales. El catálogo tiene 7 idiomas (`es-ES`, `en-GB`, `pt-PT`, `fr-FR`,
+`de-DE`, `it-IT`, `ru-RU`) con ids paralelos: cualquiera puede ser el destino y el origen es el idioma del dispositivo
+(ADR-0032), distinto del destino. El portugués europeo fue el punto de partida (ADR-0003), no el alcance actual.
+La interfaz está traducida a los mismos 7 idiomas. El usuario practica **tandas**
 de 10 a 30 frases en una lista circular, revela la traducción y se autoevalúa. Con 3 aciertos una frase
 queda certificada y sube de nivel (0 a 5); un fallo le resta un solo acierto. El repaso se mide en sesiones
 generadas, no en días, y el usuario decide cuándo generar la siguiente. Reglas: ADR-0012 con las

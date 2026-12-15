@@ -76,7 +76,7 @@ android {
             // Identificador propio para instalar junto a la build de publicación (design.md D1).
             applicationIdSuffix = ".debug"
             // Nombre visible distinto al de release, para distinguir ambas variantes instaladas (design.md - Decisions).
-            resValue("string", "app_name", "Frase a Frase (Debug)")
+            resValue("string", "app_name", "Like a parrot (Debug)")
         }
         release {
             isMinifyEnabled = true
@@ -86,7 +86,7 @@ android {
                 "proguard-rules.pro",
             )
             // Nombre de publicación (design.md - Decisions).
-            resValue("string", "app_name", "Frase a Frase")
+            resValue("string", "app_name", "Like a parrot")
             if (hasReleaseSigningCredentials) {
                 signingConfig = signingConfigs.getByName("release")
             }
@@ -134,7 +134,7 @@ androidComponents {
     // está listo, momento en el que la configuración de todos los proyectos ya ha terminado.
     onVariants { variant ->
         project.gradle.taskGraph.whenReady {
-            val expected = if (variant.buildType == "debug") "Frase a Frase (Debug)" else "Frase a Frase"
+            val expected = if (variant.buildType == "debug") "Like a parrot (Debug)" else "Like a parrot"
             val actual = variant.resValues.get()[variant.makeResValueKey("string", "app_name")]?.value
             if (actual != expected) {
                 throw GradleException(
