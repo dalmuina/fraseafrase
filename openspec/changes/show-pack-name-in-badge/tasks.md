@@ -66,7 +66,7 @@ un campo de `:core:domain` que hasta entonces usa la tarjeta.
 
 ## 4. Documentación (sesión principal)
 
-- [ ] 4.1 `docs/plan-mvp.md`, punto 9 ("Menores, solo anotados"): marcar como hecho que la etiqueta no decía qué paquete
+- [x] 4.1 `docs/plan-mvp.md`, punto 9 ("Menores, solo anotados"): marcar como hecho que la etiqueta no decía qué paquete
   era. Verificar que el resto del punto no cambia.
 
 ## 5. Verificación (sesión principal)

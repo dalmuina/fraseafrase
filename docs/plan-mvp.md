@@ -221,6 +221,8 @@ pantalla.
 9. **Menores, solo anotados:** el arranque en frío muestra el indicador de carga varios segundos; la etiqueta "Paquete"
    de la tarjeta no dice cuál. **Hecho (`fix-success-button-contrast`):** en claro, el texto blanco del botón
    "Acierto" sobre `#0B8A4A` daba 4.42:1; ahora `success` es `#0B7A42` en los dos temas.
+   **Hecho (`show-pack-name-in-badge`):** la insignia de la tarjeta muestra el nombre del paquete (Viajes, Negocios…)
+   en el idioma de la interfaz.
 
 ## Pendientes anotados al cerrar B3 (2026-12-01)
 
