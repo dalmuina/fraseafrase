@@ -89,7 +89,8 @@ class PracticeSessionIndicatorsScreenTest {
         composeTestRule.onNodeWithTag("practice_pack_badge").assertDoesNotExist()
     }
 
-    // Scenario: Marca "Nueva" y nombre del paquete en el idioma de la interfaz (spec: phrase-indicators)
+    // Scenario: Una frase de paquete nunca autoevaluada muestra "Nueva" y el nombre del paquete
+    // Scenario: Nombre del paquete en el idioma de la interfaz (spec: phrase-indicators)
     @Test
     fun givenEnglishInterface_whenShowingNewPackPhrase_thenBadgesAreInEnglish() {
         // Given / When
