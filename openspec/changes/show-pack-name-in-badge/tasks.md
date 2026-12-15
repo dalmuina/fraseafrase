@@ -41,11 +41,11 @@ un campo de `:core:domain` que hasta entonces usa la tarjeta.
 - [x] 2.3 Pintar `name` y la descripción del icono en `DsPackBadge` (design D3); la tarjeta muestra la marca si
   `packName != null`. Actualizar los KDoc y las dos previews (`DsPhraseTag.kt`, `PracticeSessionScreenPreviews.kt`). Las
   dos clases de 2.2 en verde.
-- [ ] 2.4 Test rojo en `PracticeSessionIndicatorsTest.kt`, con `FakePackRepository` en `SessionEnvironment`: tras cambiar
+- [x] 2.4 Test rojo en `PracticeSessionIndicatorsTest.kt`, con `FakePackRepository` en `SessionEnvironment`: tras cambiar
   el nombre registrado de "Viajes" a "Travel" con el mismo texto de origen, `Resume` deja `packName` en "Travel".
   Escenario: "El nombre se actualiza al cambiar el idioma del dispositivo". Comprobar que falla porque sigue en
   "Viajes" y después añadir `packName` a `LoadedItem` (design D4).
-- [ ] 2.5 Retirar `catalogSource` de `PracticeItem` (design D2) y sus usos en `PracticeSessionScreenPreviews.kt`,
+- [x] 2.5 Retirar `catalogSource` de `PracticeItem` (design D2) y sus usos en `PracticeSessionScreenPreviews.kt`,
   `PracticeSessionScreenFixtures.kt` (`packSource` e `indicatorItem`) y `PracticeSessionIndicatorsScreenTest`. En
   `PracticeSessionIndicatorsTest`, el test de cambio de frase pasa a tres frases (A "Viajes", B "Negocios", C base) y
   comprueba `packName`; nace en verde, porque el comportamiento lo introdujo 1.3. En `ObtainPracticeSessionTest`, quitar

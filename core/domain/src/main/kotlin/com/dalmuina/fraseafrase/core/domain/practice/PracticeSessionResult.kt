@@ -3,7 +3,6 @@ package com.dalmuina.fraseafrase.core.domain.practice
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadError
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
-import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
@@ -50,7 +49,6 @@ data class PracticeItem(
     val cefrLevel: CefrLevel,
     val streak: Streak,
     val level: Level,
-    val catalogSource: PhraseSource = PhraseSource.Base,
     val isNew: Boolean = false,
     val romanization: String? = null,
     val packName: String? = null,

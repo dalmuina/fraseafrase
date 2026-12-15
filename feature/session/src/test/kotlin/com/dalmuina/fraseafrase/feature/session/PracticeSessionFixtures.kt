@@ -118,6 +118,7 @@ internal class SwitchableCatalogRepository(var result: CatalogLoadResult) : Cata
 internal data class SessionEnvironment(
     val deviceLocaleProvider: FakeDeviceLocaleProvider = FakeDeviceLocaleProvider(LanguageTag("es-ES")),
     val entitlementRepository: FakeEntitlementRepository = FakeEntitlementRepository(),
+    val packRepository: FakePackRepository = FakePackRepository(),
 )
 
 /** Igual que [sessionViewModel], pero con un catálogo cualquiera, por ejemplo uno que cambia durante el test. */
@@ -144,7 +145,7 @@ internal fun sessionViewModelWith(
             obtainActiveBatch,
             obtainCatalogPhrases,
             practice,
-            FakePackRepository(),
+            environment.packRepository,
         ),
         answerPhrase = AnswerPhrase(practice),
         generateSession = aGenerateSession(practice, catalogRepository, settingsRepository, entitlements),

@@ -124,16 +124,6 @@ class ObtainPracticeSessionTest {
         items.single().isNew shouldBe false
     }
 
-    // Scenario: Una frase de paquete muestra "Paquete" (spec: phrase-indicators)
-    @Test
-    fun `given a pack phrase when opening the session then the item carries the pack source`() = runTest {
-        val pack = PhraseSource.Pack(PackId("p1"))
-
-        val items = itemsOf(listOf(aPhraseProgress(id = "A")), aCatalogPhrase(id = "A", catalogSource = pack))
-
-        items.single().catalogSource shouldBe pack
-    }
-
     // Scenario: Una frase de paquete muestra el nombre de su paquete (spec: phrase-indicators)
     @Test
     fun `given a phrase from a registered pack when opening the session then the item carries the pack name`() =
@@ -167,14 +157,6 @@ class ObtainPracticeSessionTest {
 
             items.single().packName shouldBe null
         }
-
-    // Scenario: Una frase de la base no muestra marca de origen (spec: phrase-indicators)
-    @Test
-    fun `given a base phrase when opening the session then the item carries the base source`() = runTest {
-        val items = itemsOf(listOf(aPhraseProgress(id = "A")), aCatalogPhrase(id = "A"))
-
-        items.single().catalogSource shouldBe PhraseSource.Base
-    }
 
     // Scenario: Al abrir la práctica se muestra la primera frase en español (spec: practice-session)
     @Test

@@ -43,7 +43,7 @@ class PracticeSessionIndicatorsScreenTest {
     fun givenPackPhraseOfLevelTwo_whenShowingTheScreen_thenSilverAndPackNameAreShown() {
         // Given / When
         composeTestRule.setScreen(
-            practicing(current = indicatorItem(level = 2, catalogSource = packSource, packName = "Viajes")),
+            practicing(current = indicatorItem(level = 2, packName = "Viajes")),
         )
 
         // Then
@@ -58,7 +58,7 @@ class PracticeSessionIndicatorsScreenTest {
     fun givenPackPhrase_whenRevealed_thenPackNameIsStillShown() {
         // Given / When
         composeTestRule.setScreen(
-            practicing(current = indicatorItem(catalogSource = packSource, packName = "Viajes"), revealed = true),
+            practicing(current = indicatorItem(packName = "Viajes"), revealed = true),
         )
 
         // Then
@@ -70,7 +70,7 @@ class PracticeSessionIndicatorsScreenTest {
     fun givenNewPackPhrase_whenShowingTheScreen_thenNewAndPackNameAreShown() {
         // Given / When
         composeTestRule.setScreen(
-            practicing(current = indicatorItem(isNew = true, catalogSource = packSource, packName = "Viajes")),
+            practicing(current = indicatorItem(isNew = true, packName = "Viajes")),
         )
 
         // Then
@@ -97,7 +97,7 @@ class PracticeSessionIndicatorsScreenTest {
             AppTheme {
                 PracticeSessionScreen(
                     uiState = practicing(
-                        current = indicatorItem(isNew = true, catalogSource = packSource, packName = "Travel"),
+                        current = indicatorItem(isNew = true, packName = "Travel"),
                     ),
                     onAction = {},
                 )

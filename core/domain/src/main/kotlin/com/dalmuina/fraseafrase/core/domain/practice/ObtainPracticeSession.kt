@@ -84,7 +84,6 @@ class ObtainPracticeSession @Inject constructor(
                 cefrLevel = phrase.level,
                 streak = entry.streak,
                 level = entry.level,
-                catalogSource = phrase.catalogSource,
                 isNew = entry.answerHistory == null,
                 romanization = phrase.romanization,
                 packName = (phrase.catalogSource as? PhraseSource.Pack)?.let { packNames[it.id] ?: it.id.value },
