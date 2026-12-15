@@ -52,7 +52,7 @@ un campo de `:core:domain` que hasta entonces usa la tarjeta.
   las aserciones de `catalogSource` que ya cubre 1.2. Escenario: "La marca de paquete cambia con la frase mostrada".
   Verificar con Grep que nadie usa ya `PracticeItem.catalogSource` (`CatalogPhrase.catalogSource` se mantiene) y que
   ambas clases están en verde.
-- [ ] 2.6 `./gradlew :core:domain:check :core:designsystem:check :feature:session:check -q --console=plain` en verde, y
+- [x] 2.6 `./gradlew :core:domain:check :core:designsystem:check :feature:session:check -q --console=plain` en verde, y
   `PracticeSessionIndicatorsScreenTest` y `PracticeSessionRouteTest` en verde en el emulador (`check` no compila
   `androidTest`).
 
