@@ -73,5 +73,5 @@ un campo de `:core:domain` que hasta entonces usa la tarjeta.
 
 - [x] 5.1 `./gradlew koverVerify -q --console=plain` en verde (tests, ktlint, detekt y lint los ejecuta `check` en el hook
   de cada commit).
-- [ ] 5.2 En el emulador, en alemán y con la letra al máximo, una frase de "Essen und Trinken" muestra el nombre completo,
+- [x] 5.2 En el emulador, en alemán y con la letra al máximo, una frase de "Essen und Trinken" muestra el nombre completo,
   sin solaparse con la insignia ni con el botón de escuchar.
