@@ -58,10 +58,11 @@ un campo de `:core:domain` que hasta entonces usa la tarjeta.
 
 ## 3. :app: nombre en el idioma de la interfaz (tdd-implementer)
 
-- [ ] 3.1 Test en `InterfaceLocaleInstrumentedTest.kt`: `AssetPackDataSource` con el contexto `en-US` da "Travel" al paquete
+- [x] 3.1 Test en `InterfaceLocaleInstrumentedTest.kt`: `AssetPackDataSource` con el contexto `en-US` da "Travel" al paquete
   de viajes. Escenario: "Nombre del paquete en el idioma de la interfaz". Nace en verde (design D5): comprobar que
   falla con el contexto `es-ES` y anotar aquí el resultado.
-- [ ] 3.2 `./gradlew :app:check -q --console=plain` en verde.
+  Evidencia: con `en-US` pasa; con `es-ES` falla con `expected:<[Travel]> but was:<[Viajes]>`.
+- [x] 3.2 `./gradlew :app:check -q --console=plain` en verde.
 
 ## 4. Documentación (sesión principal)
 

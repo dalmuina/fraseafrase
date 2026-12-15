@@ -3,6 +3,9 @@ package com.dalmuina.fraseafrase
 import android.content.Context
 import android.content.res.Configuration
 import androidx.test.platform.app.InstrumentationRegistry
+import com.dalmuina.fraseafrase.core.data.catalog.AssetPackDataSource
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Test
 import java.util.Locale
@@ -42,6 +45,19 @@ class InterfaceLocaleInstrumentedTest {
         assertEquals(device.uiMode, result.uiMode)
         assertEquals("en-GB", result.locales.toLanguageTags())
         assertEquals(android.view.View.LAYOUT_DIRECTION_LTR, result.layoutDirection)
+    }
+
+    // Scenario: Nombre del paquete en el idioma de la interfaz
+    @Test
+    fun givenEnglishInterface_whenReadingPacks_thenTravelPackIsNamedTravel() {
+        // Given
+        val source = AssetPackDataSource(contextWithLocale("en-US"), Dispatchers.Unconfined)
+
+        // When
+        val names = runBlocking { source.packs() }.associate { it.id.value to it.name }
+
+        // Then
+        assertEquals("Travel", names["travel"])
     }
 
     private fun contextWithLocale(languageTag: String): Context {
