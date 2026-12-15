@@ -29,13 +29,13 @@ Incluye un fake en `:core:testing`, que los tests del grupo necesitan para compi
 
 ## 3. :core:designsystem: componentes promocionados (tdd-implementer)
 
-- [ ] 3.1 Rojo → verde en `DsLanguageOptionsTest`: con `selectedCode = null` se ve el `placeholder` y ninguna opción está
+- [x] 3.1 Rojo → verde en `DsLanguageOptionsTest`: con `selectedCode = null` se ve el `placeholder` y ninguna opción está
   seleccionada (W "Sin idioma preseleccionado"; design D3).
-- [ ] 3.2 Rojo → verde de `dsLanguageOption` con los siete códigos y uno desconocido (spec vigente `interface-localization`,
+- [x] 3.2 Rojo → verde de `dsLanguageOption` con los siete códigos y uno desconocido (spec vigente `interface-localization`,
   "Los nombres de los idiomas no se traducen").
-- [ ] 3.3 Rojo → verde de `DsSegmentedOptions`: marca la opción elegida y notifica la pulsada (W "Cambiar el nivel"), con el
+- [x] 3.3 Rojo → verde de `DsSegmentedOptions`: marca la opción elegida y notifica la pulsada (W "Cambiar el nivel"), con el
   aspecto de `CefrLevelButton` y `@PreviewLightDark`.
-- [ ] 3.4 `./gradlew :core:designsystem:check -q --console=plain` en verde.
+- [x] 3.4 `./gradlew :core:designsystem:check -q --console=plain` en verde.
 
 ## 4. Módulo y textos (sesión principal)
 

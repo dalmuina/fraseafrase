@@ -25,17 +25,18 @@ import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 
 /**
  * Desplegable de idiomas destino disponibles (`settings-screen`, requisito "Selección del idioma
- * destino"). Muestra el idioma activo preseleccionado y notifica el código elegido por
- * [onSelect]. Implementado sobre `ExposedDropdownMenuBox`/`DropdownMenu` de Material 3, sin añadir
- * ninguna dependencia nueva.
+ * destino"). Muestra el idioma activo preseleccionado, o [placeholder] si [selectedCode] es
+ * `null`, y notifica el código elegido por [onSelect]. Implementado sobre
+ * `ExposedDropdownMenuBox`/`DropdownMenu` de Material 3, sin añadir ninguna dependencia nueva.
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DsLanguageOptions(
     options: List<DsLanguageOption>,
-    selectedCode: String,
+    selectedCode: String?,
     onSelect: (String) -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    placeholder: String? = null
 ) {
     var expanded by remember { mutableStateOf(false) }
     val selectedOption = options.firstOrNull { it.code == selectedCode }
@@ -52,6 +53,7 @@ fun DsLanguageOptions(
             readOnly = true,
             value = selectedOption?.displayName.orEmpty(),
             onValueChange = {},
+            placeholder = placeholder?.let { text -> { Text(text = text) } },
             trailingIcon = { ExposedDropdownMenuDefaults.TrailingIcon(expanded = expanded) }
         )
         ExposedDropdownMenu(
@@ -79,10 +81,3 @@ fun DsLanguageOptions(
         }
     }
 }
-
-/**
- * Opción propia del design system para [DsLanguageOptions]: código corto y nombre a mostrar. No
- * es el tipo `LanguageTag` del dominio (ADR-0010): el mapeo lo hace la feature que llama a este
- * componente (igual que [DsLanguageBadge] recibe `languageCode: String`).
- */
-data class DsLanguageOption(val code: String, val displayName: String)
