@@ -7,7 +7,6 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.size
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -29,6 +28,7 @@ import androidx.compose.ui.unit.dp
 import com.dalmuina.fraseafrase.core.designsystem.motion.LocalMotion
 import com.dalmuina.fraseafrase.core.designsystem.motion.Motion
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
+import kotlinx.coroutines.delay
 
 private const val HALO_TEST_TAG = "ds-level-badge-change-halo"
 private val HALO_SIZE = 56.dp
@@ -53,9 +53,10 @@ private const val POP_END_SCALE = 1f
 fun DsLevelBadgeChange(fromLevel: Int, toLevel: Int, emphasized: Boolean, modifier: Modifier = Modifier) {
     val motion = LocalMotion.current
     var animateIn by remember { mutableStateOf(false) }
+    var haloVisible by remember { mutableStateOf(false) }
     var displayedLevel by remember { mutableStateOf(fromLevel) }
     val haloAlpha by animateFloatAsState(
-        targetValue = if (animateIn) HALO_ALPHA else 0f,
+        targetValue = if (haloVisible) HALO_ALPHA else 0f,
         animationSpec = tween(
             durationMillis = motion.durationMediumMillis,
             easing = motion.emphasizedEasing
@@ -72,7 +73,11 @@ fun DsLevelBadgeChange(fromLevel: Int, toLevel: Int, emphasized: Boolean, modifi
     )
     LaunchedEffect(Unit) {
         animateIn = true
+        haloVisible = emphasized
         displayedLevel = toLevel
+        // The halo fades out before the indicator is removed, so it never vanishes abruptly.
+        delay(motion.durationLongMillis.toLong())
+        haloVisible = false
     }
 
     Row(
@@ -99,14 +104,16 @@ private fun BadgeIconWithHalo(displayedLevel: Int, emphasized: Boolean, haloAlph
     Box(contentAlignment = Alignment.Center) {
         if (emphasized) {
             val haloColor = MaterialTheme.colorScheme.tertiary
+            // The halo is sized to the icon (matchParentSize) and draws beyond its bounds, so it never
+            // changes the layout height of the card header while it appears or disappears.
             Canvas(
                 modifier = Modifier
-                    .size(HALO_SIZE)
+                    .matchParentSize()
                     .testTag(HALO_TEST_TAG)
             ) {
                 drawCircle(
                     color = haloColor.copy(alpha = haloAlpha),
-                    radius = size.minDimension / 2f
+                    radius = HALO_SIZE.toPx() / 2f
                 )
             }
         }
