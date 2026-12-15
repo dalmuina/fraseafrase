@@ -20,12 +20,12 @@ Incluye un fake en `:core:testing`, que los tests del grupo necesitan para compi
 
 ## 2. :core:data: persistencia (tdd-implementer)
 
-- [ ] 2.1 Tests rojos en `DataStoreWelcomeDataSourceTest`: sin dato → `false` (W "Primer arranque"); marcada y releída con
+- [x] 2.1 Tests rojos en `DataStoreWelcomeDataSourceTest`: sin dato → `false` (W "Primer arranque"); marcada y releída con
   otra instancia de la fuente → `true` (W "Arranque con la bienvenida completada"); clave de otro tipo → `false`; lectura
   con `IOException` → `true` (W "Almacén ilegible"); marcar no cambia los ajustes guardados (W "Usuario que ya practicaba
   antes de existir la bienvenida").
-- [ ] 2.2 Implementar `DataStoreWelcomeDataSource` y pasar `settingsDataStore` a `internal` (design D2). 2.1 en verde.
-- [ ] 2.3 `./gradlew :core:data:check -q --console=plain` en verde.
+- [x] 2.2 Implementar `DataStoreWelcomeDataSource` y pasar `settingsDataStore` a `internal` (design D2). 2.1 en verde.
+- [x] 2.3 `./gradlew :core:data:check -q --console=plain` en verde.
 
 ## 3. :core:designsystem: componentes promocionados (tdd-implementer)
 
