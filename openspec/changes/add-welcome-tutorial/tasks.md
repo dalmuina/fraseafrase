@@ -8,15 +8,15 @@ ver que falla por el motivo esperado y solo entonces implementar.
 
 Incluye un fake en `:core:testing`, que los tests del grupo necesitan para compilar.
 
-- [ ] 1.1 Crear el puerto `WelcomeRepository` (design D1) y `FakeWelcomeRepository(completed: Boolean = false)` en
+- [x] 1.1 Crear el puerto `WelcomeRepository` (design D1) y `FakeWelcomeRepository(completed: Boolean = false)` en
   `:core:testing`. Verificar: ambos módulos compilan.
-- [ ] 1.2 Tests rojos de `CompleteWelcome`: activa el idioma, guarda el nivel y marca como completada (W "La primera tanda
+- [x] 1.2 Tests rojos de `CompleteWelcome`: activa el idioma, guarda el nivel y marca como completada (W "La primera tanda
   usa lo elegido"); conserva N (W "Se conserva el tamaño de tanda"); con el idioma de origen no guarda nada (W "El idioma
   del dispositivo cambia durante la bienvenida"); si falla el guardado de ajustes, no marca como completada (design D1).
-- [ ] 1.3 Implementar `CompleteWelcome` hasta poner 1.2 en verde.
-- [ ] 1.4 Rojo → verde de `ObserveWelcomeCompleted`: emite `false` y, tras completar, `true` (W "Primer arranque" y
+- [x] 1.3 Implementar `CompleteWelcome` hasta poner 1.2 en verde.
+- [x] 1.4 Rojo → verde de `ObserveWelcomeCompleted`: emite `false` y, tras completar, `true` (W "Primer arranque" y
   "Arranque con la bienvenida completada").
-- [ ] 1.5 `./gradlew :core:domain:check :core:testing:check -q --console=plain` en verde.
+- [x] 1.5 `./gradlew :core:domain:check :core:testing:check -q --console=plain` en verde.
 
 ## 2. :core:data: persistencia (tdd-implementer)
 
