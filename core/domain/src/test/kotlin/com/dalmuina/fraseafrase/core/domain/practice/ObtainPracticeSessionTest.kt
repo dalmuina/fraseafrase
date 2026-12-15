@@ -6,7 +6,9 @@ import com.dalmuina.fraseafrase.core.domain.catalog.CatalogPhrase
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.purchases.Pack
 import com.dalmuina.fraseafrase.core.domain.purchases.PackId
+import com.dalmuina.fraseafrase.core.domain.purchases.PackRepository
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
@@ -14,6 +16,7 @@ import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseProgress
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
 import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
+import com.dalmuina.fraseafrase.core.testing.FakePackRepository
 import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
 import com.dalmuina.fraseafrase.core.testing.aCatalogPhrase
@@ -39,6 +42,7 @@ class ObtainPracticeSessionTest {
         practice: FakePracticeRepository,
         catalog: CatalogLoadResult,
         settings: UserSettings = UserSettings.DEFAULT,
+        packRepository: PackRepository = FakePackRepository(),
     ) = ObtainPracticeSession(
         obtainActiveBatch = anObtainActiveBatch(
             practiceRepository = practice,
@@ -47,6 +51,7 @@ class ObtainPracticeSessionTest {
         ),
         obtainCatalogPhrases = obtainCatalogPhrases(catalog),
         practiceRepository = practice,
+        packRepository = packRepository,
     )
 
     private fun activeBatch(
@@ -65,9 +70,16 @@ class ObtainPracticeSessionTest {
         practice.transact { snapshot -> PracticeChange(snapshot.copy(activeBatch = null), Unit) }
     }
 
-    private suspend fun itemsOf(progress: List<PhraseProgress>, vararg phrases: CatalogPhrase): List<PracticeItem> {
+    private suspend fun itemsOf(progress: List<PhraseProgress>, vararg phrases: CatalogPhrase): List<PracticeItem> =
+        itemsWithPacks(FakePackRepository(), progress, *phrases)
+
+    private suspend fun itemsWithPacks(
+        packRepository: PackRepository,
+        progress: List<PhraseProgress>,
+        vararg phrases: CatalogPhrase,
+    ): List<PracticeItem> {
         val practice = FakePracticeRepository(activeBatch(progress.map { it.id.value }, progress))
-        val result = useCase(practice, loaded(*phrases)).invoke(targetLocale)
+        val result = useCase(practice, loaded(*phrases), packRepository = packRepository).invoke(targetLocale)
         return result.shouldBeInstanceOf<PracticeSessionResult.Ready>().items
     }
 
@@ -121,6 +133,40 @@ class ObtainPracticeSessionTest {
 
         items.single().catalogSource shouldBe pack
     }
+
+    // Scenario: Una frase de paquete muestra el nombre de su paquete (spec: phrase-indicators)
+    @Test
+    fun `given a phrase from a registered pack when opening the session then the item carries the pack name`() =
+        runTest {
+            val packs = FakePackRepository(listOf(Pack(id = PackId("p1"), name = "Viajes")))
+            val phrase = aCatalogPhrase(id = "A", catalogSource = PhraseSource.Pack(PackId("p1")))
+
+            val items = itemsWithPacks(packs, listOf(aPhraseProgress(id = "A")), phrase)
+
+            items.single().packName shouldBe "Viajes"
+        }
+
+    // Scenario: Paquete sin nombre disponible (spec: phrase-indicators)
+    @Test
+    fun `given a phrase from an unregistered pack when opening the session then the item carries the pack id`() =
+        runTest {
+            val phrase = aCatalogPhrase(id = "A", catalogSource = PhraseSource.Pack(PackId("p1")))
+
+            val items = itemsWithPacks(FakePackRepository(), listOf(aPhraseProgress(id = "A")), phrase)
+
+            items.single().packName shouldBe "p1"
+        }
+
+    // Scenario: Una frase de la base no muestra marca de origen (spec: phrase-indicators)
+    @Test
+    fun `given a base phrase and registered packs when opening the session then the item has no pack name`() =
+        runTest {
+            val packs = FakePackRepository(listOf(Pack(id = PackId("p1"), name = "Viajes")))
+
+            val items = itemsWithPacks(packs, listOf(aPhraseProgress(id = "A")), aCatalogPhrase(id = "A"))
+
+            items.single().packName shouldBe null
+        }
 
     // Scenario: Una frase de la base no muestra marca de origen (spec: phrase-indicators)
     @Test

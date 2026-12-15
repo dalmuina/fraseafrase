@@ -23,6 +23,7 @@ import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
 import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
 import com.dalmuina.fraseafrase.core.testing.FakeDeviceLocaleProvider
 import com.dalmuina.fraseafrase.core.testing.FakeEntitlementRepository
+import com.dalmuina.fraseafrase.core.testing.FakePackRepository
 import com.dalmuina.fraseafrase.core.testing.FakePhrasePlayer
 import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
@@ -139,7 +140,12 @@ internal fun sessionViewModelWith(
     val entitlements = environment.entitlementRepository
     val obtainActiveBatch = anObtainActiveBatch(practice, catalogRepository, settingsRepository, entitlements)
     return PracticeSessionViewModel(
-        obtainPracticeSession = ObtainPracticeSession(obtainActiveBatch, obtainCatalogPhrases, practice),
+        obtainPracticeSession = ObtainPracticeSession(
+            obtainActiveBatch,
+            obtainCatalogPhrases,
+            practice,
+            FakePackRepository(),
+        ),
         answerPhrase = AnswerPhrase(practice),
         generateSession = aGenerateSession(practice, catalogRepository, settingsRepository, entitlements),
         playPhraseAudio = PlayPhraseAudio(phrasePlayer),

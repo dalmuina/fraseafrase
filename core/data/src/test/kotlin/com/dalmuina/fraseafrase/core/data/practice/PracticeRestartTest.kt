@@ -16,6 +16,7 @@ import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
 import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
+import com.dalmuina.fraseafrase.core.testing.FakePackRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
 import com.dalmuina.fraseafrase.core.testing.aCatalogPhrase
 import com.dalmuina.fraseafrase.core.testing.aPhraseProgress
@@ -188,6 +189,7 @@ class PracticeRestartTest {
             ),
             obtainCatalogPhrases = anObtainCatalogPhrases(catalogRepository),
             practiceRepository = repository,
+            packRepository = FakePackRepository(),
         )
     }
 

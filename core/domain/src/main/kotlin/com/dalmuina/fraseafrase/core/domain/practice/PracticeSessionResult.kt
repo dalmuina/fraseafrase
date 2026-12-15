@@ -40,6 +40,7 @@ sealed interface PracticeSessionResult {
 /**
  * Frase de la tanda lista para mostrar: textos en el idioma de origen y de destino, racha dentro de la tanda y
  * nivel de consolidación. [displayedTarget] es el texto que se muestra y [target] el que lee el TTS (ADR-0036).
+ * [packName] es el nombre del paquete del que viene la frase (su id si no está registrado) y `null` si es de la base.
  */
 data class PracticeItem(
     val id: PhraseId,
@@ -52,6 +53,7 @@ data class PracticeItem(
     val catalogSource: PhraseSource = PhraseSource.Base,
     val isNew: Boolean = false,
     val romanization: String? = null,
+    val packName: String? = null,
 ) {
 
     val displayedTarget: String

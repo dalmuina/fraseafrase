@@ -8,19 +8,19 @@ clase.
 Nota: el constructor de `ObtainPracticeSession` cambia, así que 1.1 toca también los tests de `:core:data` y
 `:feature:session` que lo construyen. Solo se les añade el argumento.
 
-- [ ] 1.1 Para poder compilar los tests: añadir `packName: String? = null` a `PracticeItem` (sin rellenarlo todavía) y el
+- [x] 1.1 Para poder compilar los tests: añadir `packName: String? = null` a `PracticeItem` (sin rellenarlo todavía) y el
   parámetro `packRepository: PackRepository` a `ObtainPracticeSession`. Ajustar las llamadas con `FakePackRepository()`
   en `ObtainPracticeSessionTest`, `ConcurrentObtainPracticeSessionTest`, `PracticeRestartTest` y
   `PracticeSessionFixtures.kt`, y con un doble local como los demás en `PracticeSessionRouteTest` (androidTest).
   Verificar: `./gradlew :core:data:compileDebugUnitTestKotlin :feature:session:compileDebugUnitTestKotlin
   :feature:session:compileDebugAndroidTestKotlin -q --console=plain`.
-- [ ] 1.2 Tests rojos en `ObtainPracticeSessionTest.kt`: una frase de paquete registrado lleva su nombre; una de un paquete
+- [x] 1.2 Tests rojos en `ObtainPracticeSessionTest.kt`: una frase de paquete registrado lleva su nombre; una de un paquete
   sin registrar lleva su id; una de la base lleva `null` aunque haya paquetes registrados (este nace en verde).
   Escenarios: "Una frase de paquete muestra el nombre de su paquete", "Paquete sin nombre disponible" y "Una frase de la
   base no muestra marca de origen". Comprobar que los dos primeros fallan porque `packName` es `null`.
-- [ ] 1.3 Rellenar `packName` en `ObtainPracticeSession` (design D1) y actualizar su KDoc y el de `PracticeItem`.
+- [x] 1.3 Rellenar `packName` en `ObtainPracticeSession` (design D1) y actualizar su KDoc y el de `PracticeItem`.
   `ObtainPracticeSessionTest` en verde.
-- [ ] 1.4 `./gradlew :core:domain:check :core:data:check :feature:session:check -q --console=plain` en verde.
+- [x] 1.4 `./gradlew :core:domain:check :core:data:check :feature:session:check -q --console=plain` en verde.
 
 ## 2. :core:designsystem y :feature:session: marca con el nombre (tdd-implementer)
 
