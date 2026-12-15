@@ -41,10 +41,10 @@ Incluye un fake en `:core:testing`, que los tests del grupo necesitan para compi
 
 Contenido, sin TDD. Toca varios módulos porque el módulo vacío y los textos deben existir para compilar los grupos 5 a 8.
 
-- [ ] 4.1 Crear `:feature:welcome` (`build.gradle.kts` como el de `:feature:store`) e incluirlo en `settings.gradle.kts` y
+- [x] 4.1 Crear `:feature:welcome` (`build.gradle.kts` como el de `:feature:store`) e incluirlo en `settings.gradle.kts` y
   en el `kover` del `build.gradle.kts` raíz. La dependencia de `:app` llega en 8.1, con el enlace de Hilt: antes, el
   grafo de `:app` no compilaría. Verificar: `./gradlew :feature:welcome:assembleDebug`.
-- [ ] 4.2 Añadir los textos de design D7 en los 7 idiomas: `welcome_*` en `:feature:welcome` y `settings_how_it_works` en
+- [x] 4.2 Añadir los textos de design D7 en los 7 idiomas: `welcome_*` en `:feature:welcome` y `settings_how_it_works` en
   `:feature:settings`. Verificar: el lint de ambos módulos no informa de traducciones ausentes.
 
 ## 5. :feature:settings: componentes promocionados y fila (tdd-implementer)

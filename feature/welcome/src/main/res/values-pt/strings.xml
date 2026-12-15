@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_translate_title">Traduz e confirma</string>
+    <string name="welcome_translate_body">Lê a frase e traduz mentalmente. Depois mostra a tradução e marca se foi acerto ou falha.</string>
+    <string name="welcome_level_title">Sobe de nível</string>
+    <string name="welcome_level_body">Com 3 acertos, uma frase sobe de nível. Uma falha retira apenas um acerto. Não há prazos diários: tu decides quando gerar a sessão seguinte.</string>
+    <string name="welcome_choose_title">O que queres aprender?</string>
+    <string name="welcome_choose_body">Podes alterar isto quando quiseres em Definições.</string>
+    <string name="welcome_language_label">Língua a aprender</string>
+    <string name="welcome_language_placeholder">Escolhe uma língua</string>
+    <string name="welcome_cefr_level_label">Nível QECR</string>
+    <string name="welcome_next">Seguinte</string>
+    <string name="welcome_skip">Saltar</string>
+    <string name="welcome_start">Começar</string>
+    <string name="welcome_done">Entendido</string>
+</resources>
