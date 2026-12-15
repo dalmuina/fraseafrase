@@ -27,18 +27,18 @@ Nota: el constructor de `ObtainPracticeSession` cambia, así que 1.1 toca tambi�
 Nota: se unen dos módulos porque cambiar la firma de `DsPackBadge` rompe la tarjeta, su única usuaria. 2.5 retira además
 un campo de `:core:domain` que hasta entonces usa la tarjeta.
 
-- [ ] 2.1 Para poder compilar los tests: `DsPackBadge(name: String, modifier: Modifier = Modifier)` sin usar `name`
+- [x] 2.1 Para poder compilar los tests: `DsPackBadge(name: String, modifier: Modifier = Modifier)` sin usar `name`
   todavía; la tarjeta le pasa `item.packName.orEmpty()` y la preview de `DsPhraseTag.kt`, un nombre de ejemplo.
   `indicatorItem` (`PracticeSessionScreenFixtures.kt`) acepta `packName` además de `catalogSource`; hasta 2.5 los tests
   de paquete pasan los dos, porque la tarjeta aún decide por `catalogSource`. Verificar:
   `./gradlew :core:designsystem:assembleDebug :feature:session:assembleDebug -q --console=plain`.
-- [ ] 2.2 Tests rojos. `DsPhraseTagTest`: la marca muestra "Viajes" y su icono tiene la descripción "Paquete"; ajustar también
+- [x] 2.2 Tests rojos. `DsPhraseTagTest`: la marca muestra "Viajes" y su icono tiene la descripción "Paquete"; ajustar también
   la llamada del test de iconos distintos. `PracticeSessionIndicatorsScreenTest`: "Plata" y "Viajes" sin el texto
   "Paquete"; "Viajes" también con la frase revelada; "Nueva" y "Viajes" en una frase nueva; sin marca en la base (nace
   en verde); sustituir la aserción de "Pack" en inglés por la descripción accesible "Pack" del icono. Escenarios: los
   tres primeros y "Una frase de la base no muestra marca de origen" de "Marca con el nombre del paquete", y los de
   "Marcas distinguibles sin depender del color". Comprobar que fallan porque se pinta el texto genérico.
-- [ ] 2.3 Pintar `name` y la descripción del icono en `DsPackBadge` (design D3); la tarjeta muestra la marca si
+- [x] 2.3 Pintar `name` y la descripción del icono en `DsPackBadge` (design D3); la tarjeta muestra la marca si
   `packName != null`. Actualizar los KDoc y las dos previews (`DsPhraseTag.kt`, `PracticeSessionScreenPreviews.kt`). Las
   dos clases de 2.2 en verde.
 - [ ] 2.4 Test rojo en `PracticeSessionIndicatorsTest.kt`, con `FakePackRepository` en `SessionEnvironment`: tras cambiar

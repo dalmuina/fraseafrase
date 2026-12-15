@@ -72,6 +72,7 @@ private fun PracticeSessionScreenNewPackPhrasePreview() {
                 current = newItem.copy(
                     isNew = true,
                     catalogSource = PhraseSource.Pack(PackId("preview-pack")),
+                    packName = "Viajes",
                 ),
                 revealed = false,
                 busy = false,

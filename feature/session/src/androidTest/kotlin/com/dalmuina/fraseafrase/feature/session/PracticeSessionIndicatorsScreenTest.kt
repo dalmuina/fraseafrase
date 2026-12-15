@@ -2,6 +2,7 @@ package com.dalmuina.fraseafrase.feature.session
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.v2.createComposeRule
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
@@ -37,27 +38,45 @@ class PracticeSessionIndicatorsScreenTest {
         composeTestRule.onNodeWithTag("practice_new_phrase_badge").assertIsDisplayed()
     }
 
-    // Scenario: Una frase de paquete muestra "Paquete" (spec: phrase-indicators)
+    // Scenario: Una frase de paquete muestra el nombre de su paquete (spec: phrase-indicators)
     @Test
-    fun givenPackPhraseOfLevelTwo_whenShowingTheScreen_thenSilverAndPackBadgesAreShown() {
+    fun givenPackPhraseOfLevelTwo_whenShowingTheScreen_thenSilverAndPackNameAreShown() {
         // Given / When
-        composeTestRule.setScreen(practicing(current = indicatorItem(level = 2, catalogSource = packSource)))
+        composeTestRule.setScreen(
+            practicing(current = indicatorItem(level = 2, catalogSource = packSource, packName = "Viajes")),
+        )
 
         // Then
         composeTestRule.onNodeWithText("Plata").assertIsDisplayed()
         composeTestRule.onNodeWithTag("practice_pack_badge").assertIsDisplayed()
-        composeTestRule.onNodeWithText("Paquete").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Viajes").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Paquete").assertDoesNotExist()
     }
 
-    // Scenario: Una frase de paquete nunca autoevaluada muestra "Nueva" y "Paquete" (spec: phrase-indicators)
+    // Scenario: La marca de paquete se mantiene al revelar (spec: phrase-indicators)
     @Test
-    fun givenNewPackPhrase_whenShowingTheScreen_thenBothBadgesAreShown() {
+    fun givenPackPhrase_whenRevealed_thenPackNameIsStillShown() {
         // Given / When
-        composeTestRule.setScreen(practicing(current = indicatorItem(isNew = true, catalogSource = packSource)))
+        composeTestRule.setScreen(
+            practicing(current = indicatorItem(catalogSource = packSource, packName = "Viajes"), revealed = true),
+        )
+
+        // Then
+        composeTestRule.onNodeWithText("Viajes").assertIsDisplayed()
+    }
+
+    // Scenario: Una frase de paquete nunca autoevaluada muestra "Nueva" y el nombre (spec: phrase-indicators)
+    @Test
+    fun givenNewPackPhrase_whenShowingTheScreen_thenNewAndPackNameAreShown() {
+        // Given / When
+        composeTestRule.setScreen(
+            practicing(current = indicatorItem(isNew = true, catalogSource = packSource, packName = "Viajes")),
+        )
 
         // Then
         composeTestRule.onNodeWithTag("practice_new_phrase_badge").assertIsDisplayed()
         composeTestRule.onNodeWithTag("practice_pack_badge").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Viajes").assertIsDisplayed()
     }
 
     // Scenario: Una frase de la base no muestra marca de origen (spec: phrase-indicators)
@@ -70,14 +89,16 @@ class PracticeSessionIndicatorsScreenTest {
         composeTestRule.onNodeWithTag("practice_pack_badge").assertDoesNotExist()
     }
 
-    // Scenario: Marca "Nueva" / "Paquete" en el idioma de la interfaz (spec: phrase-indicators)
+    // Scenario: Marca "Nueva" y nombre del paquete en el idioma de la interfaz (spec: phrase-indicators)
     @Test
     fun givenEnglishInterface_whenShowingNewPackPhrase_thenBadgesAreInEnglish() {
         // Given / When
         composeTestRule.setLocalizedContent(languageTag = "en-US") {
             AppTheme {
                 PracticeSessionScreen(
-                    uiState = practicing(current = indicatorItem(isNew = true, catalogSource = packSource)),
+                    uiState = practicing(
+                        current = indicatorItem(isNew = true, catalogSource = packSource, packName = "Travel"),
+                    ),
                     onAction = {},
                 )
             }
@@ -85,6 +106,7 @@ class PracticeSessionIndicatorsScreenTest {
 
         // Then
         composeTestRule.onNodeWithText("New").assertIsDisplayed()
-        composeTestRule.onNodeWithText("Pack").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Travel").assertIsDisplayed()
+        composeTestRule.onNodeWithContentDescription("Pack", useUnmergedTree = true).assertIsDisplayed()
     }
 }

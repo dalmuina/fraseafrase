@@ -70,4 +70,10 @@ internal fun indicatorItem(
     level: Int = 0,
     isNew: Boolean = false,
     catalogSource: PhraseSource = PhraseSource.Base,
-): PracticeItem = item().copy(level = Level(level), isNew = isNew, catalogSource = catalogSource)
+    packName: String? = null,
+): PracticeItem = item().copy(
+    level = Level(level),
+    isNew = isNew,
+    catalogSource = catalogSource,
+    packName = packName,
+)

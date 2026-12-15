@@ -43,7 +43,6 @@ import com.dalmuina.fraseafrase.core.designsystem.theme.AppColors
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppCornerShapes
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
-import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeItem
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import kotlinx.coroutines.delay
@@ -79,7 +78,7 @@ internal fun PhraseCard(
                     cefrLevel = item.cefrLevel,
                     level = item.level.value,
                     isNew = item.isNew,
-                    fromPack = item.catalogSource is PhraseSource.Pack,
+                    packName = item.packName,
                     badgeChange = badgeChange,
                     revealed = revealed,
                     enabled = enabled,
@@ -136,7 +135,7 @@ private fun PhraseCardHeader(
     cefrLevel: CefrLevel,
     level: Int,
     isNew: Boolean,
-    fromPack: Boolean,
+    packName: String?,
     badgeChange: BadgeChange?,
     revealed: Boolean,
     enabled: Boolean,
@@ -158,8 +157,8 @@ private fun PhraseCardHeader(
                 isNew -> DsNewPhraseBadge(Modifier.testTag("practice_new_phrase_badge"))
                 else -> DsLevelBadge(level = level)
             }
-            if (fromPack) {
-                DsPackBadge(Modifier.testTag("practice_pack_badge"))
+            if (packName != null) {
+                DsPackBadge(name = packName, modifier = Modifier.testTag("practice_pack_badge"))
             }
         }
         Box(modifier = Modifier.size(AppTheme.dimensions.listenButtonSize)) {
