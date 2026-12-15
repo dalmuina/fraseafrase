@@ -5,9 +5,7 @@ import androidx.compose.ui.tooling.preview.PreviewLightDark
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
-import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeItem
-import com.dalmuina.fraseafrase.core.domain.purchases.PackId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
@@ -71,7 +69,7 @@ private fun PracticeSessionScreenNewPackPhrasePreview() {
             uiState = PracticeSessionUiState.Practicing(
                 current = newItem.copy(
                     isNew = true,
-                    catalogSource = PhraseSource.Pack(PackId("preview-pack")),
+                    packName = "Viajes",
                 ),
                 revealed = false,
                 busy = false,

@@ -1,8 +1,11 @@
 package com.dalmuina.fraseafrase.feature.session
 
 import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.purchases.Pack
 import com.dalmuina.fraseafrase.core.domain.purchases.PackId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.SelfAssessment
+import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
+import com.dalmuina.fraseafrase.core.testing.FakePackRepository
 import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.MainDispatcherExtension
 import com.dalmuina.fraseafrase.core.testing.aCatalogPhrase
@@ -80,24 +83,62 @@ class PracticeSessionIndicatorsTest {
 
     // Scenario: La marca de paquete cambia con la frase mostrada (spec: phrase-indicators)
     @Test
-    fun `given a pack phrase followed by a base phrase when answering the first then the pack source is gone`() =
+    fun `given phrases of two packs and the base when answering then the pack name follows the shown phrase`() =
         runTest {
-            // Given: A de paquete y B de la base
-            val practice = FakePracticeRepository(activeBatchSnapshot(order = listOf("A", "B")))
+            // Given: A de "Viajes", B de "Negocios" y C de la base
+            val practice = FakePracticeRepository(activeBatchSnapshot(order = listOf("A", "B", "C")))
             val catalog = loaded(
-                aCatalogPhrase(id = "A", catalogSource = PhraseSource.Pack(PackId("pack"))),
-                aCatalogPhrase(id = "B"),
+                aCatalogPhrase(id = "A", catalogSource = PhraseSource.Pack(PackId("travel"))),
+                aCatalogPhrase(id = "B", catalogSource = PhraseSource.Pack(PackId("business"))),
+                aCatalogPhrase(id = "C"),
             )
-            val viewModel = sessionViewModel(practice, catalog)
+            val packs = FakePackRepository(
+                listOf(Pack(PackId("travel"), "Viajes"), Pack(PackId("business"), "Negocios")),
+            )
+            val viewModel = sessionViewModelWith(
+                practice,
+                FakeCatalogRepository(catalog),
+                environment = SessionEnvironment(packRepository = packs),
+            )
             advanceUntilIdle()
-            viewModel.practicing().current.catalogSource shouldBe PhraseSource.Pack(PackId("pack"))
+            viewModel.practicing().current.packName shouldBe "Viajes"
 
-            // When
+            // When / Then
             viewModel.onAction(PracticeSessionAction.Reveal)
             viewModel.onAction(PracticeSessionAction.Answer(SelfAssessment.HIT))
             advanceUntilIdle()
+            viewModel.practicing().current.packName shouldBe "Negocios"
+            viewModel.onAction(PracticeSessionAction.Reveal)
+            viewModel.onAction(PracticeSessionAction.Answer(SelfAssessment.HIT))
+            advanceUntilIdle()
+            viewModel.practicing().current.packName shouldBe null
+        }
+
+    // Scenario: El nombre se actualiza al cambiar el idioma del dispositivo (spec: phrase-indicators)
+    @Test
+    fun `given a pack phrase shown when the registered pack name changes and resuming then the name is updated`() =
+        runTest {
+            // Given
+            val practice = FakePracticeRepository(activeBatchSnapshot(order = listOf("A", "B")))
+            val catalog = loaded(
+                aCatalogPhrase(id = "A", catalogSource = PhraseSource.Pack(PackId("travel"))),
+                aCatalogPhrase(id = "B"),
+            )
+            val packs = FakePackRepository(listOf(Pack(PackId("travel"), "Viajes")))
+            val viewModel = sessionViewModelWith(
+                practice,
+                FakeCatalogRepository(catalog),
+                environment = SessionEnvironment(packRepository = packs),
+            )
+            advanceUntilIdle()
+            viewModel.practicing().current.packName shouldBe "Viajes"
+
+            // When: el nombre registrado cambia con el mismo texto de origen
+            packs.registeredPacks = listOf(Pack(PackId("travel"), "Travel"))
+            viewModel.onAction(PracticeSessionAction.Resume)
+            advanceUntilIdle()
 
             // Then
-            viewModel.practicing().current.catalogSource shouldBe PhraseSource.Base
+            viewModel.practicing().current.packName shouldBe "Travel"
         }
 }

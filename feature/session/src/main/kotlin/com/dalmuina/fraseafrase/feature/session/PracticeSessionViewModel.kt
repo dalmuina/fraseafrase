@@ -251,9 +251,14 @@ private data class PendingUndo(val answer: UndoableAnswer, val indexBefore: Int)
  * Frase de la tanda cargada: id, texto de origen e idioma destino, para detectar también un cambio de idioma de
  * origen (D7 de `origin-language-selection`) o de idioma destino (D2 de `fix-concurrent-batch-composition`).
  */
-private data class LoadedItem(val id: PhraseId, val source: String, val targetLocale: LanguageTag)
+private data class LoadedItem(
+    val id: PhraseId,
+    val source: String,
+    val targetLocale: LanguageTag,
+    val packName: String?,
+)
 
-private fun PracticeItem.toLoadedItem(): LoadedItem = LoadedItem(id, source, targetLocale)
+private fun PracticeItem.toLoadedItem(): LoadedItem = LoadedItem(id, source, targetLocale, packName)
 
 /**
  * Compara [this] con [loaded], la tanda ya cargada: distinta si cambió resultado, frase, orden, tamaño, texto de

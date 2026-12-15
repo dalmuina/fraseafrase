@@ -4,6 +4,8 @@ import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogPhrase
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.catalog.ObtainCatalogPhrasesForActiveLanguage
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.purchases.PackRepository
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PracticeBatch
 import javax.inject.Inject
@@ -11,12 +13,14 @@ import javax.inject.Inject
 /**
  * Lee la sesión de práctica: la tanda activa con el texto de cada frase (ADR-0012). Compone la tanda si no existe,
  * a través de [ObtainActiveBatch], y une cada entrada con su frase del catálogo por id, en el orden de la tanda.
- * Antes de mostrarlas, reinicia y persiste las entradas cuya frase ha sido sustituida en el catálogo.
+ * Antes de mostrarlas, reinicia y persiste las entradas cuya frase ha sido sustituida en el catálogo. Rellena
+ * [PracticeItem.packName] con el nombre del paquete según el registro, o con su id si no está registrado.
  */
 class ObtainPracticeSession @Inject constructor(
     private val obtainActiveBatch: ObtainActiveBatch,
     private val obtainCatalogPhrases: ObtainCatalogPhrasesForActiveLanguage,
     private val practiceRepository: PracticeRepository,
+    private val packRepository: PackRepository,
 ) {
 
     suspend operator fun invoke(targetLocale: LanguageTag): PracticeSessionResult =
@@ -65,8 +69,9 @@ class ObtainPracticeSession @Inject constructor(
         }
     }
 
-    private fun items(batch: PracticeBatch, phrases: List<CatalogPhrase>): List<PracticeItem> {
+    private suspend fun items(batch: PracticeBatch, phrases: List<CatalogPhrase>): List<PracticeItem> {
         val byId = phrases.associateBy { it.id }
+        val packNames = packRepository.packs().associate { it.id to it.name }
         return batch.entries.map { entry ->
             val phrase = requireNotNull(byId[entry.id]) {
                 "Phrase ${entry.id.value} is in the batch but not in the catalog"
@@ -79,9 +84,9 @@ class ObtainPracticeSession @Inject constructor(
                 cefrLevel = phrase.level,
                 streak = entry.streak,
                 level = entry.level,
-                catalogSource = phrase.catalogSource,
                 isNew = entry.answerHistory == null,
                 romanization = phrase.romanization,
+                packName = (phrase.catalogSource as? PhraseSource.Pack)?.let { packNames[it.id] ?: it.id.value },
             )
         }
     }

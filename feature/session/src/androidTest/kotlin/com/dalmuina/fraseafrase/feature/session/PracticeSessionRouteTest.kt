@@ -36,6 +36,8 @@ import com.dalmuina.fraseafrase.core.domain.practice.RegenerateActiveBatchForLev
 import com.dalmuina.fraseafrase.core.domain.practice.RevertLastAnswer
 import com.dalmuina.fraseafrase.core.domain.purchases.EntitlementRepository
 import com.dalmuina.fraseafrase.core.domain.purchases.Entitlements
+import com.dalmuina.fraseafrase.core.domain.purchases.Pack
+import com.dalmuina.fraseafrase.core.domain.purchases.PackRepository
 import com.dalmuina.fraseafrase.core.domain.settings.AppliedSettings
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainEffectiveSources
@@ -232,7 +234,12 @@ class PracticeSessionRouteTest {
             obtainEffectiveSources = obtainEffectiveSources,
         )
         return PracticeSessionViewModel(
-            obtainPracticeSession = ObtainPracticeSession(obtainActiveBatch, obtainCatalogPhrases, practice),
+            obtainPracticeSession = ObtainPracticeSession(
+                obtainActiveBatch,
+                obtainCatalogPhrases,
+                practice,
+                TestPackRepository(),
+            ),
             answerPhrase = AnswerPhrase(practice),
             generateSession = GenerateSession(
                 practiceRepository = practice,
@@ -284,6 +291,10 @@ class PracticeSessionRouteTest {
     private class TestEntitlementRepository : EntitlementRepository {
         override val entitlements: StateFlow<Entitlements> = MutableStateFlow(Entitlements.NONE)
         override suspend fun refresh() = Unit
+    }
+
+    private class TestPackRepository : PackRepository {
+        override suspend fun packs(): List<Pack> = emptyList()
     }
 
     private class TestSourceFilterRepository : SourceFilterRepository {

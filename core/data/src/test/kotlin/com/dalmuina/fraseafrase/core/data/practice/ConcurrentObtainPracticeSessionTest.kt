@@ -12,6 +12,7 @@ import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
+import com.dalmuina.fraseafrase.core.testing.FakePackRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
 import com.dalmuina.fraseafrase.core.testing.aCatalogPhrase
 import com.dalmuina.fraseafrase.core.testing.aPhraseProgress
@@ -66,6 +67,7 @@ class ConcurrentObtainPracticeSessionTest {
             ),
             obtainCatalogPhrases = anObtainCatalogPhrases(catalogRepository),
             practiceRepository = repository,
+            packRepository = FakePackRepository(),
         )
     }
 

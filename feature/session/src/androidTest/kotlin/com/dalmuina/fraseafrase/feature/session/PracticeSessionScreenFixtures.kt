@@ -4,9 +4,7 @@ import androidx.compose.ui.test.junit4.ComposeContentTestRule
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
-import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeItem
-import com.dalmuina.fraseafrase.core.domain.purchases.PackId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
@@ -46,9 +44,6 @@ internal fun practicing(
     activeTargetLocale = LanguageTag("pt-PT"),
 )
 
-/** Origen de paquete para los tests de marcas. */
-internal val packSource: PhraseSource = PhraseSource.Pack(PackId("pack"))
-
 /** Frase de presentación. */
 internal fun item(
     source: String = "Buenos días",
@@ -69,5 +64,9 @@ internal fun item(
 internal fun indicatorItem(
     level: Int = 0,
     isNew: Boolean = false,
-    catalogSource: PhraseSource = PhraseSource.Base,
-): PracticeItem = item().copy(level = Level(level), isNew = isNew, catalogSource = catalogSource)
+    packName: String? = null,
+): PracticeItem = item().copy(
+    level = Level(level),
+    isNew = isNew,
+    packName = packName,
+)

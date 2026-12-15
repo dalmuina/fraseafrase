@@ -1,7 +1,6 @@
 package com.dalmuina.fraseafrase.core.designsystem.component
 
 import androidx.annotation.DrawableRes
-import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.padding
@@ -26,7 +25,7 @@ import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 fun DsNewPhraseBadge(modifier: Modifier = Modifier) {
     PhraseTag(
         iconRes = R.drawable.ic_new_phrase,
-        labelRes = R.string.ds_new_phrase_badge,
+        label = stringResource(R.string.ds_new_phrase_badge),
         container = MaterialTheme.colorScheme.tertiaryContainer,
         content = MaterialTheme.colorScheme.onTertiaryContainer,
         iconTestTag = "ds-new-phrase-badge-icon",
@@ -34,12 +33,16 @@ fun DsNewPhraseBadge(modifier: Modifier = Modifier) {
     )
 }
 
-/** Mark for a phrase that comes from a phrase pack (add-pack-indicators, design D2). */
+/**
+ * Mark for a phrase that comes from a phrase pack, showing the pack [name] already resolved in the interface
+ * language (show-pack-name-in-badge, design D3). The icon is described as "Pack" for screen readers.
+ */
 @Composable
-fun DsPackBadge(modifier: Modifier = Modifier) {
+fun DsPackBadge(name: String, modifier: Modifier = Modifier) {
     PhraseTag(
         iconRes = R.drawable.ic_pack,
-        labelRes = R.string.ds_pack_badge,
+        label = name,
+        iconDescription = stringResource(R.string.ds_pack_badge),
         container = MaterialTheme.colorScheme.secondaryContainer,
         content = MaterialTheme.colorScheme.onSecondaryContainer,
         iconTestTag = "ds-pack-badge-icon",
@@ -51,11 +54,12 @@ fun DsPackBadge(modifier: Modifier = Modifier) {
 @Composable
 private fun PhraseTag(
     @DrawableRes iconRes: Int,
-    @StringRes labelRes: Int,
+    label: String,
     container: Color,
     content: Color,
     iconTestTag: String,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    iconDescription: String? = null
 ) {
     Surface(modifier = modifier, shape = MaterialTheme.shapes.extraSmall, color = container, contentColor = content) {
         Row(
@@ -65,10 +69,10 @@ private fun PhraseTag(
         ) {
             Icon(
                 painter = painterResource(id = iconRes),
-                contentDescription = null,
+                contentDescription = iconDescription,
                 modifier = Modifier.size(AppTheme.spacing.m).testTag(iconTestTag)
             )
-            Text(text = stringResource(labelRes), style = MaterialTheme.typography.labelMedium)
+            Text(text = label, style = MaterialTheme.typography.labelMedium)
         }
     }
 }
@@ -79,7 +83,7 @@ private fun DsPhraseTagPreview() {
     AppTheme {
         Row(horizontalArrangement = Arrangement.spacedBy(AppTheme.spacing.xs)) {
             DsNewPhraseBadge()
-            DsPackBadge()
+            DsPackBadge(name = "Viajes")
         }
     }
 }
