@@ -84,22 +84,22 @@ Contenido, sin TDD. Toca varios módulos porque el módulo vacío y los textos d
 
 ## 8. :app: arranque y navegación (tdd-implementer)
 
-- [ ] 8.1 Rojo → verde en `PersistenceWiringTest`: `WelcomeRepository` se resuelve con el grafo real. Para el verde,
+- [x] 8.1 Rojo → verde en `PersistenceWiringTest`: `WelcomeRepository` se resuelve con el grafo real. Para el verde,
   crear `WelcomeModule` y añadir `implementation(projects.feature.welcome)` a `:app`, en el mismo paso.
   Pasar los tres tests que abren `MainActivity` a `InMemoryWelcomeRepository(completed = true)` (design D6); siguen en
   verde.
-- [ ] 8.2 Rojo → verde de `StartViewModel`: `Loading` antes del primer valor, `Welcome` con `false` y `Main` al pasar a `true`
+- [x] 8.2 Rojo → verde de `StartViewModel`: `Loading` antes del primer valor, `Welcome` con `false` y `Main` al pasar a `true`
   (W "Primer arranque"; N "Arranque muestra la práctica seleccionada").
-- [ ] 8.3 Tests rojos en `WelcomeNavigationTest`: primera página sin barra inferior (W "Primer arranque"); volver desde la
+- [x] 8.3 Tests rojos en `WelcomeNavigationTest`: primera página sin barra inferior (W "Primer arranque"); volver desde la
   primera no se intercepta (W "Volver desde la primera página"); tras "Saltar", `Espresso.pressBack()` muestra la segunda
   página y otro la primera (W "Volver desde la elección tras saltar" y "Volver desde la segunda página"); recrear
   la actividad conserva página y elección (W "Giro en la página de elección"); "Empezar" lleva a Practicar con una frase del idioma y nivel elegidos (N "Completar la bienvenida
   lleva a la práctica"; W "La primera tanda usa lo elegido").
-- [ ] 8.4 Implementar `FraseAFraseRoot` y usarlo en `MainActivity` (design D5). 8.3 en verde.
-- [ ] 8.5 Rojo → verde en `HowItWorksNavigationTest` (S "Tocar la fila abre la explicación" y "Cambiar de pestaña cierra la
+- [x] 8.4 Implementar `FraseAFraseRoot` y usarlo en `MainActivity` (design D5). 8.3 en verde.
+- [x] 8.5 Rojo → verde en `HowItWorksNavigationTest` (S "Tocar la fila abre la explicación" y "Cambiar de pestaña cierra la
   explicación"): sustituir `isStoreOpen` por `SettingsDestination` y conectar `HowItWorksRoute`. `StoreNavigationTest` sigue
   en verde.
-- [ ] 8.6 `./gradlew :app:check -q --console=plain` en verde.
+- [x] 8.6 `./gradlew :app:check -q --console=plain` en verde.
 
 ## 9. Documentación (sesión principal)
 

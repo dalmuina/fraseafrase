@@ -6,7 +6,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
-import com.dalmuina.fraseafrase.ui.FraseAFraseApp
+import com.dalmuina.fraseafrase.ui.FraseAFraseRoot
 import dagger.hilt.android.AndroidEntryPoint
 import javax.inject.Inject
 
@@ -27,7 +27,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             AppTheme {
-                FraseAFraseApp()
+                FraseAFraseRoot()
             }
         }
     }

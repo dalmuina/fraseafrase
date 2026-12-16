@@ -50,27 +50,28 @@ import com.dalmuina.fraseafrase.feature.progress.ProgressRoute
 import com.dalmuina.fraseafrase.feature.session.PracticeSessionRoute
 import com.dalmuina.fraseafrase.feature.settings.SettingsRoute
 import com.dalmuina.fraseafrase.feature.store.StoreRoute
+import com.dalmuina.fraseafrase.feature.welcome.HowItWorksRoute
 import com.dalmuina.fraseafrase.ui.navigation.BottomDestination
+import com.dalmuina.fraseafrase.ui.navigation.SettingsDestination
 import com.dalmuina.fraseafrase.core.designsystem.R as DesignSystemR
 
 /**
  * Barra de navegación inferior de tres destinos de igual nivel (design.md - Decisions, "Barra de
  * navegación inferior en `:app`"): práctica, progreso y ajustes. Cambiar de pestaña selecciona qué
  * `Route` se compone, sin pila de navegación (ADR-0010: solo `:app` conoce las features). La tienda de
- * paquetes se apila sobre Ajustes (add-pack-store design D8) sin cambiar la barra inferior. La pestaña
- * y la tienda abierta se guardan con `rememberSaveable` y sobreviven a la recreación de la actividad
- * (fix-navigation-saveable, design D1); la tienda restaurada empieza de cero por dentro (design D3).
+ * paquetes (add-pack-store design D8) y "Cómo funciona" (add-welcome-tutorial design D5) se apilan sobre Ajustes
+ * sin cambiar la barra inferior. La pestaña y lo abierto en Ajustes se guardan con `rememberSaveable` y sobreviven
+ * a la recreación de la actividad (fix-navigation-saveable, design D1); la tienda restaurada empieza de cero por
+ * dentro (design D3).
  */
 @Composable
 fun FraseAFraseApp(modifier: Modifier = Modifier) {
     var selectedDestination by rememberSaveable { mutableStateOf(BottomDestination.Practice) }
-    var isStoreOpen by rememberSaveable { mutableStateOf(false) }
+    var settingsDestination by rememberSaveable { mutableStateOf(SettingsDestination.Settings) }
     val selectDestination: (BottomDestination) -> Unit = {
-        isStoreOpen = false
+        settingsDestination = SettingsDestination.Settings
         selectedDestination = it
     }
-    val uriHandler = LocalUriHandler.current
-    BackHandler(enabled = isStoreOpen) { isStoreOpen = false }
     // La barra flotante ya no es el `bottomBar` del `Scaffold` (design D2, bottom-bar-navigation):
     // vive como overlay hermano del contenido, igual que `RevertLastAnswerButton` en
     // `:feature:session`, para poder controlar ella misma su `windowInsetsPadding` sin el recorte de
@@ -97,15 +98,11 @@ fun FraseAFraseApp(modifier: Modifier = Modifier) {
                     modifier = contentModifier,
                     onNavigateToSettings = { selectedDestination = BottomDestination.Settings },
                 )
-                BottomDestination.Settings -> if (isStoreOpen) {
-                    StoreWithOwnViewModel(onBack = { isStoreOpen = false }, modifier = contentModifier)
-                } else {
-                    SettingsRoute(
-                        modifier = contentModifier,
-                        onOpenPackStore = { isStoreOpen = true },
-                        onOpenPrivacyPolicy = uriHandler::openPrivacyPolicy,
-                    )
-                }
+                BottomDestination.Settings -> SettingsTab(
+                    destination = settingsDestination,
+                    onDestinationChange = { settingsDestination = it },
+                    modifier = contentModifier,
+                )
             }
         }
         FraseAFraseBottomBar(
@@ -113,6 +110,28 @@ fun FraseAFraseApp(modifier: Modifier = Modifier) {
             selectedDestination = selectedDestination,
             onDestinationSelected = selectDestination,
         )
+    }
+}
+
+/** The Settings tab: the screen and what opens over it. "How it works" handles back by itself. */
+@Composable
+private fun SettingsTab(
+    destination: SettingsDestination,
+    onDestinationChange: (SettingsDestination) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val uriHandler = LocalUriHandler.current
+    val close = { onDestinationChange(SettingsDestination.Settings) }
+    BackHandler(enabled = destination == SettingsDestination.Store, onBack = close)
+    when (destination) {
+        SettingsDestination.Settings -> SettingsRoute(
+            modifier = modifier,
+            onOpenPackStore = { onDestinationChange(SettingsDestination.Store) },
+            onOpenPrivacyPolicy = uriHandler::openPrivacyPolicy,
+            onOpenHowItWorks = { onDestinationChange(SettingsDestination.HowItWorks) },
+        )
+        SettingsDestination.Store -> StoreWithOwnViewModel(onBack = close, modifier = modifier)
+        SettingsDestination.HowItWorks -> HowItWorksRoute(onClose = close, modifier = modifier)
     }
 }
 

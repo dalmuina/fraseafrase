@@ -21,11 +21,16 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.dalmuina.fraseafrase.InMemoryWelcomeRepository
 import com.dalmuina.fraseafrase.MainActivity
 import com.dalmuina.fraseafrase.R
 import com.dalmuina.fraseafrase.core.designsystem.theme.LightAppColors
+import com.dalmuina.fraseafrase.core.domain.welcome.WelcomeRepository
+import com.dalmuina.fraseafrase.di.WelcomeModule
+import dagger.hilt.android.testing.BindValue
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
+import dagger.hilt.android.testing.UninstallModules
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Rule
@@ -39,11 +44,17 @@ import com.dalmuina.fraseafrase.feature.session.R as SessionR
  * real, sin módulos de prueba (patrón de `PersistenceWiringTest`), para verificar también el
  * cableado de Hilt de `ProgressRoute`.
  */
+@UninstallModules(WelcomeModule::class)
 @HiltAndroidTest
 class FraseAFraseAppTest {
 
     @get:Rule(order = 0)
     val hiltRule = HiltAndroidRule(this)
+
+    // The welcome is already completed: these tests start on the main screens.
+    @BindValue
+    @JvmField
+    val welcomeRepository: WelcomeRepository = InMemoryWelcomeRepository(completed = true)
 
     @get:Rule(order = 1)
     val composeTestRule = createAndroidComposeRule<MainActivity>()

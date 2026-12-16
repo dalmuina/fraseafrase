@@ -10,12 +10,17 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.test.espresso.Espresso
+import com.dalmuina.fraseafrase.InMemoryWelcomeRepository
 import com.dalmuina.fraseafrase.MainActivity
 import com.dalmuina.fraseafrase.core.data.purchases.SimulatedPurchaseControls
 import com.dalmuina.fraseafrase.core.domain.purchases.EntitlementRepository
 import com.dalmuina.fraseafrase.core.domain.purchases.PackId
+import com.dalmuina.fraseafrase.core.domain.welcome.WelcomeRepository
+import com.dalmuina.fraseafrase.di.WelcomeModule
+import dagger.hilt.android.testing.BindValue
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
+import dagger.hilt.android.testing.UninstallModules
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -30,11 +35,17 @@ import com.dalmuina.fraseafrase.feature.store.R as StoreR
  * the tests use the `travel` pack (its row, checkbox and samples) and purchases are simulated. They do not depend
  * on how many packs the registry holds.
  */
+@UninstallModules(WelcomeModule::class)
 @HiltAndroidTest
 class StoreNavigationTest {
 
     @get:Rule(order = 0)
     val hiltRule = HiltAndroidRule(this)
+
+    // The welcome is already completed: these tests start on the main screens.
+    @BindValue
+    @JvmField
+    val welcomeRepository: WelcomeRepository = InMemoryWelcomeRepository(completed = true)
 
     @get:Rule(order = 1)
     val composeTestRule = createAndroidComposeRule<MainActivity>()

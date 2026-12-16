@@ -10,9 +10,14 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.test.platform.app.InstrumentationRegistry
+import com.dalmuina.fraseafrase.InMemoryWelcomeRepository
 import com.dalmuina.fraseafrase.MainActivity
+import com.dalmuina.fraseafrase.core.domain.welcome.WelcomeRepository
+import com.dalmuina.fraseafrase.di.WelcomeModule
+import dagger.hilt.android.testing.BindValue
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
+import dagger.hilt.android.testing.UninstallModules
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Before
@@ -23,11 +28,17 @@ import org.junit.Test
  * Wiring of the privacy policy row on the real graph (spec `settings-screen`). A blocking [Instrumentation.ActivityMonitor]
  * counts the `ACTION_VIEW` without opening the browser (add-privacy-policy-link design D5).
  */
+@UninstallModules(WelcomeModule::class)
 @HiltAndroidTest
 class PrivacyPolicyNavigationTest {
 
     @get:Rule(order = 0)
     val hiltRule = HiltAndroidRule(this)
+
+    // The welcome is already completed: these tests start on the main screens.
+    @BindValue
+    @JvmField
+    val welcomeRepository: WelcomeRepository = InMemoryWelcomeRepository(completed = true)
 
     @get:Rule(order = 1)
     val composeTestRule = createAndroidComposeRule<MainActivity>()
