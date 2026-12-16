@@ -729,10 +729,10 @@ class SettingsScreenTest {
     // Scenario: Cómo funciona aparece sin paquetes (spec: settings-screen)
     @Test
     fun givenNoRegisteredPacks_whenShowingTheScreen_thenTheHowItWorksRowIsJustAboveThePrivacyPolicyRow() {
-        // Given/When: la pantalla con el registro de paquetes vacío
+        // Given/When: the screen with an empty pack registry
         setScreen(loaded())
 
-        // Then: "Cómo funciona" está encima de la política
+        // Then: "Cómo funciona" is above the privacy policy
         val howItWorks = composeTestRule.onNodeWithTag("settings-how-it-works")
         val policy = composeTestRule.onNodeWithTag("settings-privacy-policy")
         howItWorks.performScrollTo()
@@ -744,10 +744,10 @@ class SettingsScreenTest {
     // Scenario: Cómo funciona va debajo de la tienda (spec: settings-screen)
     @Test
     fun givenRegisteredPacks_whenShowingTheScreen_thenTheHowItWorksRowIsBetweenTheStoreAndThePolicyRows() {
-        // Given/When: la pantalla con paquetes en el registro
+        // Given/When: the screen with packs in the registry
         setScreen(loaded().copy(showPackStore = true))
 
-        // Then: la tienda, "Cómo funciona" y la política aparecen en ese orden
+        // Then: the store, "Cómo funciona" and the policy rows appear in that order
         // (all bounds are read after the last scroll, so they share one scroll offset)
         val store = composeTestRule.onNodeWithTag("settings-pack-store")
         val howItWorks = composeTestRule.onNodeWithTag("settings-how-it-works")
@@ -762,7 +762,7 @@ class SettingsScreenTest {
     // Scenario: Tocar la fila abre la explicación (spec: settings-screen)
     @Test
     fun givenTheHowItWorksRow_whenClickingIt_thenOpeningTheExplanationIsRequestedOnce() {
-        // Given: la pantalla de ajustes abierta
+        // Given: the settings screen is open
         var openRequests = 0
         composeTestRule.setLocalizedContent {
             AppTheme {
@@ -774,10 +774,10 @@ class SettingsScreenTest {
             }
         }
 
-        // When: el usuario toca la fila "Cómo funciona"
+        // When: the user taps the "Cómo funciona" row
         composeTestRule.onNodeWithTag("settings-how-it-works").performScrollTo().performClick()
 
-        // Then: se pide abrir la explicación una sola vez
+        // Then: opening the explanation is requested exactly once
         assertEquals(1, openRequests)
     }
 
