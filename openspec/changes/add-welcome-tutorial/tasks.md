@@ -72,15 +72,15 @@ Contenido, sin TDD. Toca varios módulos porque el módulo vacío y los textos d
 
 ## 7. :feature:welcome: pantallas (tdd-implementer)
 
-- [ ] 7.1 Tests rojos en `WelcomeScreenTest`: títulos, textos y acciones de las dos primeras páginas (W "Contenido de la
+- [x] 7.1 Tests rojos en `WelcomeScreenTest`: títulos, textos y acciones de las dos primeras páginas (W "Contenido de la
   primera página" y "Contenido de la segunda página"); en la elección sin idioma, nivel oculto y "Empezar" desactivado (W
   "Nivel oculto sin idioma" y "Sin idioma preseleccionado").
-- [ ] 7.2 Implementar `ExplanationPage`, `WelcomeScreen` y `WelcomeRoute` con `BackHandler` (design D4) y
+- [x] 7.2 Implementar `ExplanationPage`, `WelcomeScreen` y `WelcomeRoute` con `BackHandler` (design D4) y
   `@PreviewLightDark`. 7.1 en verde.
-- [ ] 7.3 Tests rojos en `HowItWorksRouteTest`, que comprueban también que no hay "Saltar" (W "Recorrido completo", "Cómo
+- [x] 7.3 Tests rojos en `HowItWorksRouteTest`, que comprueban también que no hay "Saltar" (W "Recorrido completo", "Cómo
   funciona vuelve a la primera página" y "Cómo funciona vuelve a Ajustes").
-- [ ] 7.4 Implementar `HowItWorksRoute`. 7.3 en verde.
-- [ ] 7.5 `./gradlew :feature:welcome:check -q --console=plain` en verde.
+- [x] 7.4 Implementar `HowItWorksRoute`. 7.3 en verde.
+- [x] 7.5 `./gradlew :feature:welcome:check -q --console=plain` en verde.
 
 ## 8. :app: arranque y navegación (tdd-implementer)
 
