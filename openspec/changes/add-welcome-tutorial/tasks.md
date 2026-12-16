@@ -103,7 +103,7 @@ Contenido, sin TDD. Toca varios módulos porque el módulo vacío y los textos d
 
 ## 9. Documentación (sesión principal)
 
-- [ ] 9.1 `docs/plan-mvp.md`: anotar la bienvenida como hecha y quitar el pendiente sobre el escenario "Registro vacío".
+- [x] 9.1 `docs/plan-mvp.md`: anotar la bienvenida como hecha y quitar el pendiente sobre el escenario "Registro vacío".
   `CLAUDE.md`: añadir `:feature:welcome` al mapa de módulos. Verificar con Grep.
 
 ## 10. Verificación (sesión principal)
