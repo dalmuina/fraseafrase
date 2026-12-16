@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_translate_title">Translate and check</string>
+    <string name="welcome_translate_body">Read the phrase and translate it in your head. Then show the translation and say whether you got it right or missed it.</string>
+    <string name="welcome_level_title">Rank up</string>
+    <string name="welcome_level_body">With 3 correct answers, a phrase ranks up. A miss takes away just one. There are no daily deadlines: you decide when to generate the next session.</string>
+    <string name="welcome_choose_title">What do you want to learn?</string>
+    <string name="welcome_choose_body">You can change this at any time in Settings.</string>
+    <string name="welcome_language_label">Language to learn</string>
+    <string name="welcome_language_placeholder">Choose a language</string>
+    <string name="welcome_cefr_level_label">CEFR level</string>
+    <string name="welcome_next">Next</string>
+    <string name="welcome_skip">Skip</string>
+    <string name="welcome_start">Start</string>
+    <string name="welcome_done">Got it</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_translate_title">Traduce y comprueba</string>
+    <string name="welcome_translate_body">Lee la frase y tradúcela mentalmente. Después muestra la traducción y marca si ha sido acierto o fallo.</string>
+    <string name="welcome_level_title">Sube de rango</string>
+    <string name="welcome_level_body">Con 3 aciertos, una frase sube de rango. Un fallo resta un solo acierto. No hay plazos diarios: tú decides cuándo generar la sesión siguiente.</string>
+    <string name="welcome_choose_title">¿Qué quieres aprender?</string>
+    <string name="welcome_choose_body">Puedes cambiarlo cuando quieras en Ajustes.</string>
+    <string name="welcome_language_label">Idioma que aprendes</string>
+    <string name="welcome_language_placeholder">Elige un idioma</string>
+    <string name="welcome_cefr_level_label">Nivel CEFR</string>
+    <string name="welcome_next">Siguiente</string>
+    <string name="welcome_skip">Saltar</string>
+    <string name="welcome_start">Empezar</string>
+    <string name="welcome_done">Entendido</string>
+</resources>

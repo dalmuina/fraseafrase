@@ -20,6 +20,7 @@ dependencies {
     kover(projects.feature.settings)
     kover(projects.feature.progress)
     kover(projects.feature.store)
+    kover(projects.feature.welcome)
     kover(projects.core.data)
     kover(projects.core.platform)
     kover(projects.core.domain)

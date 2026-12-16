@@ -136,6 +136,7 @@ Especificaciones vigentes: `openspec/specs/<dominio>/spec.md`. Contexto y reglas
 :app                → navegación y grafo de DI. Único módulo que conoce todas las implementaciones.
 :feature:session    → práctica de la tanda activa
 :feature:settings   → ajustes
+:feature:welcome    → bienvenida del primer arranque y "Cómo funciona"
 :core:designsystem  → AppTheme, tokens, motion, componentes Ds*. No depende de ningún módulo del proyecto.
 :core:data          → data sources y repositorios (Room, DataStore, assets)
 :core:platform      → TTS, reconocimiento de voz, reloj

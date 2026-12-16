@@ -72,6 +72,9 @@ Cuando el usuario indique la release (antiguo A10):
 - Productos de los 5 paquetes dados de alta en Play Console, testers de licencia y prueba de compra, reembolso y
   restauración desde la pista interna (Play Billing no se puede probar de verdad fuera de una pista).
 
+**Hecho (`add-welcome-tutorial`):** bienvenida en el primer arranque (dos páginas de explicación y una para elegir
+idioma destino y nivel) y fila "Cómo funciona" en Ajustes.
+
 Sin código:
 
 - Revisión lingüística de las traducciones, sobre todo `pt-PT`.
@@ -246,9 +249,6 @@ Ninguno bloqueó `add-pack-composition`. Los que tocan lógica necesitan su prop
 ### Antes de publicar
 
 - Revisar los textos `settings_sources_title` y `settings_sources_base` en los 7 idiomas (redactados por Claude).
-- `settings-screen`, escenario "Registro vacío": dice "como en la build de publicación actual", y desde B7 la build de
-  publicación tiene el paquete Viajes. El escenario sigue siendo válido (usa un fake); corregir la frase con un delta en
-  el próximo cambio que toque esa spec.
 - B7: `release` recorta recursos y los nombres de paquete se resuelven con `getIdentifier`; comprobar sobre un APK de
   `release` que no se eliminan (probable `keep.xml`).
 

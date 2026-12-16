@@ -14,4 +14,5 @@
     <string name="settings_sources_last_active">At least one source must stay active</string>
     <string name="settings_pack_store">Phrase packs</string>
     <string name="settings_privacy_policy">Privacy policy</string>
+    <string name="settings_how_it_works">How it works</string>
 </resources>

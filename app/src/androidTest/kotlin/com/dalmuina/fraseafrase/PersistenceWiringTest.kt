@@ -11,6 +11,7 @@ import com.dalmuina.fraseafrase.core.domain.catalog.ObtainSourceLanguage
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainAvailableLanguages
 import com.dalmuina.fraseafrase.core.domain.settings.SelectActiveLanguage
+import com.dalmuina.fraseafrase.core.domain.welcome.WelcomeRepository
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
 import org.junit.After
@@ -72,6 +73,9 @@ class PersistenceWiringTest {
     @Inject
     lateinit var defaultSourceLocale: DefaultSourceLocale
 
+    @Inject
+    lateinit var welcomeRepository: WelcomeRepository
+
     @Before
     fun setUp() {
         hiltRule.inject()
@@ -120,6 +124,12 @@ class PersistenceWiringTest {
         assertNotNull(obtainAvailableLanguages)
         assertNotNull(obtainActiveLanguage)
         assertNotNull(selectActiveLanguage)
+    }
+
+    // Scenario: Primer arranque (spec: welcome): the production graph resolves the welcome state.
+    @Test
+    fun givenProductionGraph_whenInjectingWelcomeRepository_thenItIsResolved() {
+        assertNotNull(welcomeRepository)
     }
 
     // Scenario: La app usa en-GB como idioma de origen por defecto (phrase-catalog): the production graph

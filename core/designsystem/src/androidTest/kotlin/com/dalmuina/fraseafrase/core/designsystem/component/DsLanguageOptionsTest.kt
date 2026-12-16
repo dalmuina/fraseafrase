@@ -1,5 +1,6 @@
 package com.dalmuina.fraseafrase.core.designsystem.component
 
+import androidx.compose.ui.test.assertIsNotSelected
 import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
@@ -47,6 +48,31 @@ class DsLanguageOptionsTest {
         // Then: ambas opciones aparecen listadas, y la activa está marcada como seleccionada
         composeTestRule.onNodeWithText("Inglés (Reino Unido)").assertExists()
         composeTestRule.onNodeWithContentDescription("pt-PT").assertIsSelected()
+    }
+
+    // Scenario: Sin idioma preseleccionado (spec: welcome)
+    @Test
+    fun givenNoSelectionWhenOpeningThenPlaceholderIsShownAndNoOptionIsSelected() {
+        composeTestRule.setContent {
+            AppTheme {
+                DsLanguageOptions(
+                    options = options,
+                    selectedCode = null,
+                    onSelect = {},
+                    placeholder = "Elige un idioma"
+                )
+            }
+        }
+
+        // Then: the closed field shows the placeholder
+        composeTestRule.onNodeWithText("Elige un idioma").assertExists()
+
+        // When: the dropdown is opened
+        composeTestRule.onNodeWithText("Elige un idioma").performClick()
+
+        // Then: no option is marked as selected
+        composeTestRule.onNodeWithContentDescription("pt-PT").assertIsNotSelected()
+        composeTestRule.onNodeWithContentDescription("en-GB").assertIsNotSelected()
     }
 
     // Scenario: Elegir un idioma destino de la lista (settings-screen)
