@@ -49,12 +49,12 @@ Contenido, sin TDD. Toca varios módulos porque el módulo vacío y los textos d
 
 ## 5. :feature:settings: componentes promocionados y fila (tdd-implementer)
 
-- [ ] 5.1 Usar `dsLanguageOption` y `DsSegmentedOptions` en Ajustes y borrar `LanguageTagDsLanguageOptionMapping.kt`, su test
+- [x] 5.1 Usar `dsLanguageOption` y `DsSegmentedOptions` en Ajustes y borrar `LanguageTagDsLanguageOptionMapping.kt`, su test
   y `CefrLevelButton`. Verificar: `SettingsScreenTest` y `SettingsRouteTest` siguen en verde.
-- [ ] 5.2 Tests rojos en `SettingsScreenTest`, con el tag `settings-how-it-works`: sin paquetes aparece encima de
+- [x] 5.2 Tests rojos en `SettingsScreenTest`, con el tag `settings-how-it-works`: sin paquetes aparece encima de
   `settings-privacy-policy`; con paquetes va entre las otras dos filas; al tocarla llama una vez a `onOpenHowItWorks` (S
   "Cómo funciona aparece sin paquetes", "Cómo funciona va debajo de la tienda" y "Tocar la fila abre la explicación").
-- [ ] 5.3 Añadir la fila con `NavigationRowCard` y el callback en `SettingsScreen` y `SettingsRoute`. 5.2 en verde.
+- [x] 5.3 Añadir la fila con `NavigationRowCard` y el callback en `SettingsScreen` y `SettingsRoute`. 5.2 en verde.
 - [x] 5.4 `./gradlew :feature:settings:check -q --console=plain` en verde.
 
 ## 6. :feature:welcome: ViewModel (tdd-implementer)
