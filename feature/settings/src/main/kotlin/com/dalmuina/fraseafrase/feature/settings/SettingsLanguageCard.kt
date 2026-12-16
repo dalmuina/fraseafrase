@@ -13,6 +13,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import com.dalmuina.fraseafrase.core.designsystem.component.DsLanguageOptions
+import com.dalmuina.fraseafrase.core.designsystem.component.dsLanguageOption
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 
 /** Card with the target-language selector of the settings screen. */
@@ -34,7 +35,7 @@ internal fun LanguageCard(state: SettingsUiState.Loaded, onSelect: (String) -> U
                 style = MaterialTheme.typography.titleMedium,
             )
             DsLanguageOptions(
-                options = state.availableTargetLocales.map { it.toDsLanguageOption() },
+                options = state.availableTargetLocales.map { dsLanguageOption(it.value) },
                 selectedCode = state.activeTargetLocale.value,
                 onSelect = onSelect,
                 modifier = Modifier.fillMaxWidth(),

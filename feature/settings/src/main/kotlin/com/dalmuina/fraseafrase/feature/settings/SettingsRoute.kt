@@ -18,7 +18,8 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
  * fuentes vigentes (design D8 de `add-pack-composition`). [onOpenPackStore] reenvía la petición de abrir la tienda
  * de paquetes: la navegación es de `:app`, no una acción del ViewModel (design D7 de `add-pack-store`).
  * [onOpenPrivacyPolicy] reenvía la petición de abrir la política de privacidad; `:app` decide la URL y cómo abrirla
- * (design D1 de `add-privacy-policy-link`).
+ * (design D1 de `add-privacy-policy-link`). [onOpenHowItWorks] reenvía la petición de abrir "Cómo funciona", que
+ * también resuelve `:app` (design D5 de `add-welcome-tutorial`).
  */
 @Composable
 fun SettingsRoute(
@@ -27,6 +28,7 @@ fun SettingsRoute(
     onNavigateToSettings: () -> Unit = {},
     onOpenPackStore: () -> Unit = {},
     onOpenPrivacyPolicy: () -> Unit = {},
+    onOpenHowItWorks: () -> Unit = {},
 ) {
     LaunchedEffect(Unit) { viewModel.onAction(SettingsAction.Resume) }
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
@@ -38,5 +40,6 @@ fun SettingsRoute(
         onNavigateToSettings = onNavigateToSettings,
         onOpenPackStore = onOpenPackStore,
         onOpenPrivacyPolicy = onOpenPrivacyPolicy,
+        onOpenHowItWorks = onOpenHowItWorks,
     )
 }

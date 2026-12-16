@@ -726,6 +726,61 @@ class SettingsScreenTest {
         assertEquals(1, openRequests)
     }
 
+    // Scenario: Cómo funciona aparece sin paquetes (spec: settings-screen)
+    @Test
+    fun givenNoRegisteredPacks_whenShowingTheScreen_thenTheHowItWorksRowIsJustAboveThePrivacyPolicyRow() {
+        // Given/When: la pantalla con el registro de paquetes vacío
+        setScreen(loaded())
+
+        // Then: "Cómo funciona" está encima de la política
+        val howItWorks = composeTestRule.onNodeWithTag("settings-how-it-works")
+        val policy = composeTestRule.onNodeWithTag("settings-privacy-policy")
+        howItWorks.performScrollTo()
+        policy.performScrollTo()
+        howItWorks.assertTextContains("Cómo funciona")
+        assertTrue(policy.getUnclippedBoundsInRoot().top >= howItWorks.getUnclippedBoundsInRoot().bottom)
+    }
+
+    // Scenario: Cómo funciona va debajo de la tienda (spec: settings-screen)
+    @Test
+    fun givenRegisteredPacks_whenShowingTheScreen_thenTheHowItWorksRowIsBetweenTheStoreAndThePolicyRows() {
+        // Given/When: la pantalla con paquetes en el registro
+        setScreen(loaded().copy(showPackStore = true))
+
+        // Then: la tienda, "Cómo funciona" y la política aparecen en ese orden
+        // (all bounds are read after the last scroll, so they share one scroll offset)
+        val store = composeTestRule.onNodeWithTag("settings-pack-store")
+        val howItWorks = composeTestRule.onNodeWithTag("settings-how-it-works")
+        val policy = composeTestRule.onNodeWithTag("settings-privacy-policy")
+        store.performScrollTo()
+        howItWorks.performScrollTo()
+        policy.performScrollTo()
+        assertTrue(howItWorks.getUnclippedBoundsInRoot().top >= store.getUnclippedBoundsInRoot().bottom)
+        assertTrue(policy.getUnclippedBoundsInRoot().top >= howItWorks.getUnclippedBoundsInRoot().bottom)
+    }
+
+    // Scenario: Tocar la fila abre la explicación (spec: settings-screen)
+    @Test
+    fun givenTheHowItWorksRow_whenClickingIt_thenOpeningTheExplanationIsRequestedOnce() {
+        // Given: la pantalla de ajustes abierta
+        var openRequests = 0
+        composeTestRule.setLocalizedContent {
+            AppTheme {
+                SettingsScreen(
+                    uiState = loaded(),
+                    onAction = {},
+                    onOpenHowItWorks = { openRequests++ },
+                )
+            }
+        }
+
+        // When: el usuario toca la fila "Cómo funciona"
+        composeTestRule.onNodeWithTag("settings-how-it-works").performScrollTo().performClick()
+
+        // Then: se pide abrir la explicación una sola vez
+        assertEquals(1, openRequests)
+    }
+
     private fun baseOption(isActive: Boolean = true) =
         SourceFilterOption(PhraseSource.Base, packName = null, isActive = isActive, canDeactivate = true)
 

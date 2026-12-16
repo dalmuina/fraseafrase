@@ -55,7 +55,7 @@ Contenido, sin TDD. Toca varios módulos porque el módulo vacío y los textos d
   `settings-privacy-policy`; con paquetes va entre las otras dos filas; al tocarla llama una vez a `onOpenHowItWorks` (S
   "Cómo funciona aparece sin paquetes", "Cómo funciona va debajo de la tienda" y "Tocar la fila abre la explicación").
 - [ ] 5.3 Añadir la fila con `NavigationRowCard` y el callback en `SettingsScreen` y `SettingsRoute`. 5.2 en verde.
-- [ ] 5.4 `./gradlew :feature:settings:check -q --console=plain` en verde.
+- [x] 5.4 `./gradlew :feature:settings:check -q --console=plain` en verde.
 
 ## 6. :feature:welcome: ViewModel (tdd-implementer)
 

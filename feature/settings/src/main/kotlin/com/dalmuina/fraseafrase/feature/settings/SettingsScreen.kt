@@ -1,20 +1,14 @@
 package com.dalmuina.fraseafrase.feature.settings
 
-import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.selection.selectable
-import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
@@ -30,13 +24,11 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.unit.dp
+import com.dalmuina.fraseafrase.core.designsystem.component.DsSegmentedOptions
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppColors
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppCornerShapes
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
@@ -59,6 +51,7 @@ internal fun SettingsScreen(
     onNavigateToSettings: () -> Unit = {},
     onOpenPackStore: () -> Unit = {},
     onOpenPrivacyPolicy: () -> Unit = {},
+    onOpenHowItWorks: () -> Unit = {},
 ) {
     when (uiState) {
         SettingsUiState.Loading -> Box(
@@ -74,6 +67,7 @@ internal fun SettingsScreen(
             onNavigateToSettings = onNavigateToSettings,
             onOpenPackStore = onOpenPackStore,
             onOpenPrivacyPolicy = onOpenPrivacyPolicy,
+            onOpenHowItWorks = onOpenHowItWorks,
         )
     }
 }
@@ -86,6 +80,7 @@ private fun LoadedContent(
     onNavigateToSettings: () -> Unit = {},
     onOpenPackStore: () -> Unit = {},
     onOpenPrivacyPolicy: () -> Unit = {},
+    onOpenHowItWorks: () -> Unit = {},
 ) {
     Column(
         modifier = modifier
@@ -126,6 +121,11 @@ private fun LoadedContent(
             )
         }
         NavigationRowCard(
+            text = stringResource(R.string.settings_how_it_works),
+            testTag = "settings-how-it-works",
+            onClick = onOpenHowItWorks,
+        )
+        NavigationRowCard(
             text = stringResource(R.string.settings_privacy_policy),
             testTag = "settings-privacy-policy",
             onClick = onOpenPrivacyPolicy,
@@ -134,7 +134,7 @@ private fun LoadedContent(
 }
 
 /**
- * Row that leaves the screen (pack store, privacy policy); the whole card is the clickable
+ * Row that leaves the screen (pack store, how it works, privacy policy); the whole card is the clickable
  * control. The trailing chevron marks it as a navigation row, which a plain title card did
  * not convey.
  */
@@ -166,14 +166,7 @@ private fun NavigationRowCard(text: String, testTag: String, onClick: () -> Unit
     }
 }
 
-/**
- * Tarjeta de selección del nivel CEFR con una rejilla de cinco botones propios (mock "Ajustes", 52dp de
- * alto, radio [AppCornerShapes.Hint]), en vez de `SingleChoiceSegmentedButtonRow`/`SegmentedButton` de
- * Material 3: su forma de píldora conectada no coincide con la rejilla de botones independientes del mock
- * (design.md decisión 4, adopt-reference-mock-ui). El contenedor aplica `Modifier.selectableGroup()` y
- * cada botón expone `role = Role.RadioButton` mediante `Modifier.selectable()`, para no perder la
- * semántica accesible de grupo de radio que `SegmentedButtonRow` ya daba (design.md - Risks/Trade-offs).
- */
+/** Tarjeta de selección del nivel CEFR, con la rejilla de botones de [DsSegmentedOptions] (mock "Ajustes"). */
 @Composable
 private fun CefrLevelCard(
     selectedLevel: CefrLevel,
@@ -199,51 +192,12 @@ private fun CefrLevelCard(
                 style = MaterialTheme.typography.bodyMedium,
                 color = AppColors.TextSecondary,
             )
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .selectableGroup(),
-                horizontalArrangement = Arrangement.spacedBy(AppTheme.spacing.s),
-            ) {
-                CefrLevel.entries.forEach { level ->
-                    CefrLevelButton(
-                        level = level,
-                        selected = level == selectedLevel,
-                        onClick = { onSelectLevel(level) },
-                        modifier = Modifier.weight(1f),
-                    )
-                }
-            }
+            DsSegmentedOptions(
+                options = CefrLevel.entries.map { it.name },
+                selected = selectedLevel.name,
+                onSelect = { onSelectLevel(CefrLevel.valueOf(it)) },
+            )
         }
-    }
-}
-
-/** Un botón de la rejilla de nivel CEFR (mock "Ajustes"): 52dp de alto, borde 2dp, fondo/borde/texto en
- * `accent`/blanco cuando está seleccionado, y `track`/`textOnLevel` cuando no lo está. */
-@Composable
-private fun CefrLevelButton(
-    level: CefrLevel,
-    selected: Boolean,
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier,
-) {
-    val containerColor = if (selected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.surface
-    val borderColor = if (selected) MaterialTheme.colorScheme.primary else AppColors.Track
-    val contentColor = if (selected) MaterialTheme.colorScheme.onPrimary else AppColors.TextOnLevel
-    Box(
-        modifier = modifier
-            .height(AppTheme.dimensions.settingsControlHeight)
-            .clip(AppCornerShapes.Hint)
-            .background(containerColor)
-            .border(BorderStroke(CEFR_LEVEL_BORDER_WIDTH, borderColor), AppCornerShapes.Hint)
-            .selectable(selected = selected, onClick = onClick, role = Role.RadioButton),
-        contentAlignment = Alignment.Center,
-    ) {
-        Text(
-            text = level.name,
-            style = MaterialTheme.typography.labelMedium,
-            color = contentColor,
-        )
     }
 }
 
@@ -370,6 +324,3 @@ private fun steppedBatchSizeText(batchSizeText: String, delta: Int): String =
 // Signo menos tipográfico (no el guion ASCII) para el botón de decremento, como en el mock "Ajustes"; no hay
 // icono de "quitar" en material-icons-core (solo en la versión extended, no disponible en esta feature).
 private const val MINUS_SIGN = "−"
-
-// Borde de los botones de nivel CEFR: 2dp, como en `design/mock/screens/05-ajustes.html`.
-private val CEFR_LEVEL_BORDER_WIDTH = 2.dp
