@@ -59,16 +59,16 @@ Contenido, sin TDD. Toca varios módulos porque el módulo vacío y los textos d
 
 ## 6. :feature:welcome: ViewModel (tdd-implementer)
 
-- [ ] 6.1 Rojo → verde de las páginas: avanzar, saltar y volver (W "Avanzar", "Saltar la explicación", "Volver desde la
+- [x] 6.1 Rojo → verde de las páginas: avanzar, saltar y volver (W "Avanzar", "Saltar la explicación", "Volver desde la
   segunda página" y "Volver desde la elección tras saltar"). Un `WelcomeViewModel` nuevo con el mismo repositorio, tras
   elegir idioma sin pulsar "Empezar", empieza en `Translate` con la bienvenida sin completar (W "Cerrar la app a medias").
-- [ ] 6.2 Rojo → verde de la elección de idioma (W "Sin idioma preseleccionado", "Usuario con un idioma destino guardado" y
+- [x] 6.2 Rojo → verde de la elección de idioma (W "Sin idioma preseleccionado", "Usuario con un idioma destino guardado" y
   "Elegir un idioma activa Empezar").
-- [ ] 6.3 Rojo → verde del nivel (W "Nivel inicial de un idioma sin ajustes", "Nivel guardado de un idioma" y "Cambiar el
+- [x] 6.3 Rojo → verde del nivel (W "Nivel inicial de un idioma sin ajustes", "Nivel guardado de un idioma" y "Cambiar el
   nivel").
-- [ ] 6.4 Rojo → verde de `Start` (W "La primera tanda usa lo elegido", "Nada se guarda antes de Empezar", "Pulsar Empezar dos
+- [x] 6.4 Rojo → verde de `Start` (W "La primera tanda usa lo elegido", "Nada se guarda antes de Empezar", "Pulsar Empezar dos
   veces" y "El idioma del dispositivo cambia durante la bienvenida").
-- [ ] 6.5 `./gradlew :feature:welcome:check -q --console=plain` en verde.
+- [x] 6.5 `./gradlew :feature:welcome:check -q --console=plain` en verde.
 
 ## 7. :feature:welcome: pantallas (tdd-implementer)
 
