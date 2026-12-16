@@ -108,9 +108,9 @@ Contenido, sin TDD. Toca varios módulos porque el módulo vacío y los textos d
 
 ## 10. Verificación (sesión principal)
 
-- [ ] 10.1 `./gradlew koverVerify -q --console=plain` en verde (tests, ktlint, detekt y lint los ejecuta `check` en el hook
+- [x] 10.1 `./gradlew koverVerify -q --console=plain` en verde (tests, ktlint, detekt y lint los ejecuta `check` en el hook
   de cada commit).
-- [ ] 10.2 En el emulador, con los datos de la app borrados: completar la bienvenida, cerrar y reabrir (W "Arranque con la
+- [x] 10.2 En el emulador, con los datos de la app borrados: completar la bienvenida, cerrar y reabrir (W "Arranque con la
   bienvenida completada"), y repetir cerrando a medias (W "Cerrar la app a medias").
-- [ ] 10.3 En el emulador, con letra grande y en alemán y ruso: los textos no se cortan y los botones siguen visibles; en
+- [x] 10.3 En el emulador, con letra grande y en alemán y ruso: los textos no se cortan y los botones siguen visibles; en
   claro y en oscuro, nada queda bajo las barras del sistema y el texto se lee bien.
