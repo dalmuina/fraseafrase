@@ -18,9 +18,9 @@ class DsSegmentedOptionsTest {
 
     private val options = listOf("A1", "A2", "B1")
 
-    // Scenario: Cambiar el nivel (welcome-tutorial)
+    // Scenario: Cambiar el nivel (spec: welcome)
     @Test
-    fun givenASelectedOptionWhenShowingThenOnlyThatOneIsSelected() {
+    fun givenASelectedOption_whenShowing_thenOnlyThatOneIsSelected() {
         composeTestRule.setContent {
             AppTheme {
                 DsSegmentedOptions(options = options, selected = "A2", onSelect = {})
@@ -32,9 +32,9 @@ class DsSegmentedOptionsTest {
         composeTestRule.onNodeWithText("B1").assertIsNotSelected()
     }
 
-    // Scenario: Cambiar el nivel (welcome-tutorial)
+    // Scenario: Cambiar el nivel (spec: welcome)
     @Test
-    fun givenOptionsWhenTappingOneThenOnSelectReceivesIt() {
+    fun givenOptions_whenTappingOne_thenOnSelectReceivesIt() {
         var selected: String? = null
         composeTestRule.setContent {
             AppTheme {

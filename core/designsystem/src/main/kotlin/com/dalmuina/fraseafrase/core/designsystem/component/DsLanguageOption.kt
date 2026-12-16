@@ -1,16 +1,16 @@
 package com.dalmuina.fraseafrase.core.designsystem.component
 
 /**
- * Opción propia del design system para [DsLanguageOptions]: código corto y nombre a mostrar. No
- * es el tipo `LanguageTag` del dominio (ADR-0010): la feature que llama pasa el código como `String`
- * (igual que [DsLanguageBadge] recibe `languageCode: String`).
+ * Design system option for [DsLanguageOptions]: short code and display name. It is not the domain
+ * `LanguageTag` (ADR-0010): the calling feature passes the code as a `String` (as [DsLanguageBadge]
+ * receives `languageCode: String`).
  */
 data class DsLanguageOption(val code: String, val displayName: String)
 
 /**
- * Opción de un idioma a partir de su código BCP-47, con su nombre nativo y la variante entre
- * paréntesis, que no se traduce (`interface-localization`). Un código no reconocido usa el propio
- * código como nombre, para no perder la opción.
+ * Option of a language from its BCP-47 code, with its native name and the variant in parentheses, which
+ * is not translated (`interface-localization`). An unknown code uses the code itself as name, so that
+ * the option is not lost.
  */
 fun dsLanguageOption(code: String): DsLanguageOption = DsLanguageOption(
     code = code,

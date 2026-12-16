@@ -50,7 +50,7 @@ class DsLanguageOptionsTest {
         composeTestRule.onNodeWithContentDescription("pt-PT").assertIsSelected()
     }
 
-    // Scenario: Sin idioma preseleccionado (welcome-tutorial)
+    // Scenario: Sin idioma preseleccionado (spec: welcome)
     @Test
     fun givenNoSelectionWhenOpeningThenPlaceholderIsShownAndNoOptionIsSelected() {
         composeTestRule.setContent {

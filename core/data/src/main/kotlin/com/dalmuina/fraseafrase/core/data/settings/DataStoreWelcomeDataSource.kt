@@ -14,8 +14,8 @@ import java.io.IOException
 import javax.inject.Inject
 
 /**
- * Estado de la bienvenida en el DataStore `settings` (clave `welcome_completed`). Clave ausente o de otro
- * tipo: no completada. Almacén ilegible: completada, para no repetir la bienvenida en cada arranque.
+ * Welcome state in the `settings` DataStore (key `welcome_completed`). Missing key or another type: not
+ * completed. Unreadable store: completed, so the welcome is not repeated on every launch.
  */
 class DataStoreWelcomeDataSource internal constructor(private val dataStore: DataStore<Preferences>) :
     WelcomeRepository {
@@ -23,7 +23,7 @@ class DataStoreWelcomeDataSource internal constructor(private val dataStore: Dat
     @Inject
     constructor(@ApplicationContext context: Context) : this(context.settingsDataStore)
 
-    // Se lee del mapa completo: una clave tipada lanzaría ClassCastException si se guardó con otro tipo.
+    // Read from the whole map: a typed key would throw ClassCastException if another type was stored.
     override val completed: Flow<Boolean> = dataStore.data
         .map { preferences ->
             preferences.asMap().entries.firstOrNull { it.key.name == COMPLETED }?.value == true

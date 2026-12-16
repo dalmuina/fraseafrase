@@ -1,5 +1,7 @@
 package com.dalmuina.fraseafrase.feature.welcome
 
+import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsEnabled
@@ -138,6 +140,18 @@ class WelcomeScreenTest {
 
         // Then
         assertEquals(listOf(WelcomeAction.SelectCefrLevel(CefrLevel.B1), WelcomeAction.Start), actions)
+    }
+
+    // Requirement: Elección del idioma destino, while the catalog is still loading (design.md, Risks)
+    @Test
+    fun givenLoadingChoice_whenShowingTheChoicePage_thenAProgressIndicatorIsShown() {
+        // Given/When
+        setScreen(WelcomeUiState(page = WelcomePage.Choose, choice = WelcomeChoiceUiState.Loading))
+
+        // Then
+        composeTestRule.onNode(SemanticsMatcher.keyIsDefined(SemanticsProperties.ProgressBarRangeInfo))
+            .assertIsDisplayed()
+        composeTestRule.onNodeWithText("Empezar").assertIsNotEnabled()
     }
 
     private fun choice(selectedTargetLocale: LanguageTag?) = WelcomeUiState(

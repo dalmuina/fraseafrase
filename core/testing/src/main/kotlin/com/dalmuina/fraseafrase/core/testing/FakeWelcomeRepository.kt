@@ -4,7 +4,7 @@ import com.dalmuina.fraseafrase.core.domain.welcome.WelcomeRepository
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 
-/** Fake de [WelcomeRepository] en memoria. */
+/** In-memory fake of [WelcomeRepository]. */
 class FakeWelcomeRepository(completed: Boolean = false) : WelcomeRepository {
 
     private val state = MutableStateFlow(completed)

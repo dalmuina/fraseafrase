@@ -1,6 +1,7 @@
 package com.dalmuina.fraseafrase.feature.welcome
 
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -51,7 +52,9 @@ private fun ChoosePage(choice: WelcomeChoiceUiState, onAction: (WelcomeAction) -
             title = stringResource(R.string.welcome_choose_title),
             body = stringResource(R.string.welcome_choose_body),
         )
-        if (ready != null) {
+        if (ready == null) {
+            CircularProgressIndicator()
+        } else {
             LanguageChoice(ready = ready, onAction = onAction)
             if (ready.selectedTargetLocale != null) {
                 CefrLevelChoice(selectedLevel = ready.cefrLevel, onAction = onAction)

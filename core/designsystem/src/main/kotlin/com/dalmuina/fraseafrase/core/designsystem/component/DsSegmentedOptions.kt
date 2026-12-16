@@ -25,8 +25,8 @@ import com.dalmuina.fraseafrase.core.designsystem.theme.AppCornerShapes
 import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 
 /**
- * Fila de botones de selección única, con el mismo ancho cada uno (rejilla de nivel del mock
- * "Ajustes"). Marca [selected] y notifica la opción pulsada por [onSelect].
+ * Row of single-choice buttons of equal width (level grid of the "Ajustes" mock). Marks [selected] and
+ * reports the tapped option through [onSelect].
  */
 @Composable
 fun DsSegmentedOptions(
@@ -52,7 +52,7 @@ fun DsSegmentedOptions(
     }
 }
 
-/** 52dp de alto y borde de 2dp: `primary` si está seleccionado; si no, `track`/`textOnLevel`. */
+/** 52dp high with a 2dp border: `primary` when selected, otherwise `track`/`textOnLevel`. */
 @Composable
 private fun SegmentedOption(text: String, selected: Boolean, onClick: () -> Unit, modifier: Modifier = Modifier) {
     val containerColor = if (selected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.surface

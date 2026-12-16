@@ -34,7 +34,7 @@ class DataStoreWelcomeDataSourceTest {
     private fun newStore(file: java.io.File, scope: CoroutineScope): DataStore<Preferences> =
         PreferenceDataStoreFactory.create(scope = scope, produceFile = { file })
 
-    // DataStore renombra un temporal sobre el fichero final; en Windows falla si el destino existe.
+    // DataStore renames a temporary file over the final one; on Windows that fails if the target exists.
     private fun freshFile(): java.io.File =
         Files.createTempDirectory("welcome").resolve("settings.preferences_pb").toFile()
 
@@ -109,7 +109,7 @@ class DataStoreWelcomeDataSourceTest {
         settings.settings(ptPt) shouldBe saved
     }
 
-    // En Windows la segunda escritura sobre un mismo fichero falla, así que este test usa un almacén en memoria.
+    // On Windows a second write to the same file fails, so this test uses an in-memory store.
     private class InMemoryPreferencesStore : DataStore<Preferences> {
         private val state = MutableStateFlow(emptyPreferences())
         override val data: Flow<Preferences> = state
