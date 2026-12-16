@@ -68,9 +68,10 @@ B7. A11 cierra el contenido, después de los 5 paquetes y de la revisión de cal
 
 Cuando el usuario indique la release (antiguo A10):
 
-- Icono de la app (el manifiesto no declara ninguno), `versionName = 1.0.0` y prueba de `release` con R8 en dispositivo.
+- Prueba de `release` con R8 en dispositivo (el icono y `versionName = 1.0.0` ya están).
 - Productos de los 5 paquetes dados de alta en Play Console, testers de licencia y prueba de compra, reembolso y
-  restauración desde la pista interna (Play Billing no se puede probar de verdad fuera de una pista).
+  restauración desde la pista interna (Play Billing no se puede probar de verdad fuera de una pista). Estado de las pruebas en
+  `docs/release.md`.
 
 **Hecho (`add-welcome-tutorial`):** bienvenida en el primer arranque (dos páginas de explicación y una para elegir
 idioma destino y nivel) y fila "Cómo funciona" en Ajustes.
@@ -104,7 +105,7 @@ están en el catálogo, con sus 500 frases × 7 idiomas, y la tienda muestra los
 | D4 | **Entrega en el APK y desbloqueo por compra.** El formato queda preparado para una futura descarga: un documento por (paquete, idioma), sembrado por la misma vía que la base, y derechos detrás de un puerto que no sabe de dónde llega el contenido. Motivo: 1000 frases × 7 idiomas ocupan unos 200 KB comprimidas; descargar no ahorra peso y obligaría a alojamiento, verificación de integridad, permiso de INTERNET y a rehacer el ADR-0031 |
 | D9 | Un paquete incluye los **7 idiomas**: se compra una vez y vale para cualquier idioma destino |
 | D10 | Cada paquete muestra en la tienda una **descripción de sus temas** y **varias frases de muestra de cada nivel CEFR** |
-| D11 | **Selector de paquetes con precio fijo** (2026-11-29): el usuario marca los paquetes que quiere (o "seleccionar todo lo no desbloqueado"), ve el precio total y los paga en **una sola compra**. Cada paquete cuesta **0,99 €**, sin descuentos por cantidad y sin tener en cuenta compras anteriores. Play convierte automáticamente los 0,99 € a la moneda de cada país. El descuento por cantidad se revisará cuando la compra funcione |
+| D11 | **Selector de paquetes con precio fijo** (2026-11-29): el usuario marca los paquetes que quiere (o "seleccionar todo lo no desbloqueado"), ve el precio total y los paga en **una sola compra**. Cada paquete cuesta **0,99 €**, sin descuentos por cantidad y sin tener en cuenta compras anteriores. Play convierte automáticamente los 0,99 € a la moneda de cada país. El descuento por cantidad se revisará cuando la compra funcione. **Precio final (2026-12-16):** 0,99 € es el precio base sin impuestos; se deja así y en España se paga 1,19 € |
 | D13 | **Sistema de compras simulado** (2026-11-29): una implementación falsa del puerto de compras permite probar la tienda y el desbloqueo sin Play (en tests y en la build de depuración), antes de integrar Play Billing |
 | D12 | **Sin publicidad** en la 1.0.0. Exigiría permiso de INTERNET, el SDK de anuncios, consentimiento GDPR y un ADR que sustituya el "sin analítica remota" |
 | D5 | **Identificación** (2026-11-29): el paquete es el bloque del id (ADR-0029) más un registro de paquetes con sus bloques, `productId` de Play, nombre y descripción en `strings.xml` y frases de muestra. Borrador en ADR-0033 |
@@ -116,8 +117,8 @@ están en el catálogo, con sus 500 frases × 7 idiomas, y la tienda muestra los
   comprar varios productos de pago único en un solo flujo: la compra es una única `Purchase` asociada a todos los
   paquetes elegidos, y se confirma una sola vez. No hacen falta ofertas.
 - **Precio en la tienda.** El precio de cada paquete y el total se muestran con el precio localizado que devuelve Play
-  (`ProductDetails`), nunca con un importe fijo en la app. En Play Console se fija 0,99 € como precio base y Play
-  genera el de cada país, redondeado a su moneda.
+  (`ProductDetails`), nunca con un importe fijo en la app. En Play Console se fija 0,99 € como precio base (sin
+  impuestos; 1,19 € finales en España) y Play genera el de cada país, redondeado a su moneda.
 - **Pendiente de revisar con la compra funcionando:** descuento por cantidad (idea inicial: 0,10 € menos por cada
   paquete extra, con un mínimo) y si cuentan los paquetes ya comprados. Con un descuento, la app elegiría la oferta
   de cada producto, y habría que comprobar que Play permite combinar ofertas en una compra de varios productos.

@@ -65,6 +65,34 @@ apksigner verify --print-certs app/build/outputs/apk/release/app-release.apk
 Comprueba que el firmante mostrado corresponde al alias configurado en `keystore.properties`
 (`keyAlias`), no a la clave de depuración de Android.
 
+## Versión
+
+`versionCode` y `versionName` están en `app/build.gradle.kts`. Play rechaza un AAB con un `versionCode` ya subido: súbelo
+en uno antes de generar cada AAB nuevo. El `1` (`0.1.0`) ya se usó en la primera subida a prueba interna.
+
+## Productos y precio
+
+Cinco productos de pago único (no consumibles) en Play Console, con los ids del registro
+(`core/data/src/main/assets/catalog/packs.json`): `pack_travel`, `pack_business`, `pack_communication`,
+`pack_entertainment` y `pack_food`. El id de un producto es permanente.
+
+Precio: el precio base de Play Console es sin impuestos (0,99 €), y el comprador ve el final, 1,19 € en España. Play
+calcula el de cada país. La app muestra siempre el precio que devuelve Play; si cambia, rehaz las capturas de la tienda.
+
+## Pruebas de compra
+
+Desde la pista de prueba interna y con un tester de licencia (Play Billing no se puede probar fuera de una pista):
+
+- [x] Compra de un paquete (Viajes).
+- [ ] Compra de varios paquetes en un solo pago.
+- [ ] Cancelación y pago rechazado.
+- [ ] Compra pendiente, hasta completarse.
+- [ ] La compra sigue activa pasados 3 minutos (confirmada; sin confirmar, Play la reembolsa a los testers).
+- [ ] Precio en la moneda de otro país.
+- [ ] Sin red.
+- [ ] Restauración tras reinstalar.
+- [ ] Reembolso.
+
 ## Alternativa: variables de entorno (CI)
 
 Si no hay fichero `keystore.properties` disponible (por ejemplo, en un futuro pipeline de CI), las
