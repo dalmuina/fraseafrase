@@ -239,7 +239,7 @@ MUST NOT mostrarla si está vacío. Tocar la fila MUST abrir la tienda de paquet
 
 #### Scenario: Registro vacío
 
-- **GIVEN** un registro de paquetes vacío, como en la build de publicación actual
+- **GIVEN** un registro de paquetes vacío
 - **WHEN** el usuario abre la pantalla de ajustes
 - **THEN** la fila "Paquetes de frases" no aparece
 
@@ -285,3 +285,32 @@ de ajustes.
 - **GIVEN** un dispositivo sin ninguna app que pueda abrir páginas web
 - **WHEN** el usuario toca la fila "Política de privacidad"
 - **THEN** la app no se cierra y sigue en la pantalla de ajustes
+
+### Requirement: Acceso a Cómo funciona
+
+La pantalla de ajustes MUST mostrar siempre la fila "Cómo funciona", justo encima de "Política de privacidad". Tocarla
+MUST abrir "Cómo funciona" (`welcome`) con el destino de ajustes seleccionado en la barra de navegación inferior.
+
+#### Scenario: Cómo funciona aparece sin paquetes
+
+- **GIVEN** un registro de paquetes vacío
+- **WHEN** el usuario abre la pantalla de ajustes
+- **THEN** la fila "Cómo funciona" aparece justo encima de la fila "Política de privacidad"
+
+#### Scenario: Cómo funciona va debajo de la tienda
+
+- **GIVEN** el registro con el paquete `p1`
+- **WHEN** el usuario abre la pantalla de ajustes
+- **THEN** la fila "Cómo funciona" aparece entre "Paquetes de frases" y "Política de privacidad"
+
+#### Scenario: Tocar la fila abre la explicación
+
+- **GIVEN** la pantalla de ajustes abierta
+- **WHEN** el usuario toca la fila "Cómo funciona"
+- **THEN** se muestra la primera página de "Cómo funciona" y el destino de ajustes sigue seleccionado
+
+#### Scenario: Cambiar de pestaña cierra la explicación
+
+- **GIVEN** "Cómo funciona" abierto desde Ajustes
+- **WHEN** el usuario selecciona Progreso y después Ajustes
+- **THEN** se muestra la pantalla de ajustes
