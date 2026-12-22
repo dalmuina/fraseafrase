@@ -1,7 +1,6 @@
 package com.dalmuina.fraseafrase.feature.session
 
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
-import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.purchases.Entitlements
 import com.dalmuina.fraseafrase.core.domain.purchases.PackId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.SelfAssessment
@@ -9,7 +8,6 @@ import com.dalmuina.fraseafrase.core.testing.FakeCatalogRepository
 import com.dalmuina.fraseafrase.core.testing.FakeEntitlementRepository
 import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.MainDispatcherExtension
-import com.dalmuina.fraseafrase.core.testing.aCatalogPhrase
 import io.kotest.matchers.shouldBe
 import io.kotest.matchers.shouldNotBe
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -32,12 +30,6 @@ class PracticeSessionRecompositionTest {
     val mainDispatcher = MainDispatcherExtension(StandardTestDispatcher())
 
     private val entitlements = FakeEntitlementRepository()
-
-    private val catalogWithPack = loaded(
-        aCatalogPhrase(id = "A"),
-        aCatalogPhrase(id = "B"),
-        aCatalogPhrase(id = "P", catalogSource = PhraseSource.Pack(PackId("travel"))),
-    )
 
     // Scenario: Cambian los derechos y el usuario autoevalúa (spec: practice-session)
     @Test
