@@ -21,9 +21,9 @@ Producción: `PracticeSessionViewModel.kt`. Tests: `PracticeSessionResumeTest.kt
 
 ## 2. Documentación (sesión principal)
 
-- [ ] 2.1 `docs/plan-mvp.md`, "Posibles fallos": marcar como hechos los dos puntos de `loadedBatch` y anotar el caso de la
+- [x] 2.1 `docs/plan-mvp.md`, "Posibles fallos": marcar como hechos los dos puntos de `loadedBatch` y anotar el caso de la
   tanda recompuesta al revertir (proposal, "Fuera de alcance").
-- [ ] 2.2 `docs/release.md`, "Pruebas de compra": marcar las ocho casillas pendientes, confirmadas por el usuario el
+- [x] 2.2 `docs/release.md`, "Pruebas de compra": marcar las ocho casillas pendientes, confirmadas por el usuario el
   2026-12-16: varios paquetes en un solo pago, cancelación y pago rechazado, compra pendiente, activa pasados 3 minutos,
   precio en otro país, sin red, restauración y reembolso. En "Sin red", anotar que la hoja de Google se queda cargando y
   se sale con atrás.
