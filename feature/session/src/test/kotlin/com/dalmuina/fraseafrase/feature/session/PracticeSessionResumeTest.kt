@@ -12,6 +12,7 @@ import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
 import com.dalmuina.fraseafrase.core.testing.MainDispatcherExtension
 import io.kotest.matchers.shouldBe
+import io.kotest.matchers.shouldNotBe
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.StandardTestDispatcher
 import kotlinx.coroutines.test.TestScope
@@ -71,7 +72,7 @@ class PracticeSessionResumeTest {
 
         // Then
         val next = viewModel.practicing()
-        (next.current.id != shown) shouldBe true
+        next.current.id shouldNotBe shown
         next.canRevertLastAnswer shouldBe true
     }
 
