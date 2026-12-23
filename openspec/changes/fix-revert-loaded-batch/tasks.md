@@ -30,5 +30,5 @@ Producción: `PracticeSessionViewModel.kt`. Tests: `PracticeSessionResumeTest.kt
 
 ## 3. Verificación (sesión principal)
 
-- [ ] 3.1 `./gradlew koverVerify -q --console=plain` en verde (tests, ktlint, detekt y lint los ejecuta `check` en el hook
+- [x] 3.1 `./gradlew koverVerify -q --console=plain` en verde (tests, ktlint, detekt y lint los ejecuta `check` en el hook
   de cada commit).
