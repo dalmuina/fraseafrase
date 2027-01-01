@@ -21,18 +21,18 @@ Nota: las 7 cadenas de `settings_rate_app` van en este grupo, y no en uno de con
 
 ## 2. :app: apertura de la ficha (tdd-implementer)
 
-- [ ] 2.1 Refactor con `PrivacyPolicyTest` en verde antes y después: extraer `openUriOrIgnore` a `ui/ExternalLinks.kt`
+- [x] 2.1 Refactor con `PrivacyPolicyTest` en verde antes y después: extraer `openUriOrIgnore` a `ui/ExternalLinks.kt`
   (design D3).
-- [ ] 2.2 Test rojo `app/src/test/kotlin/com/dalmuina/fraseafrase/ui/AppRatingTest.kt` con un `UriHandler` falso: se abre
+- [x] 2.2 Test rojo `app/src/test/kotlin/com/dalmuina/fraseafrase/ui/AppRatingTest.kt` con un `UriHandler` falso: se abre
   exactamente la URL de la spec una vez; si `openUri` lanza `IllegalArgumentException`, no se propaga. Escenarios: "Tocar
   la fila abre la ficha de Google Play" y "Ninguna app puede abrir la ficha". Para que el rojo sea de comportamiento,
   crear `ui/AppRating.kt` con la función llamando a `openUri("")` y sin captura.
-- [ ] 2.3 Completar `APP_RATING_URL` y `openAppRating()` (design D2). `AppRatingTest` en verde.
-- [ ] 2.4 Test rojo `app/src/androidTest/kotlin/com/dalmuina/fraseafrase/ui/AppRatingNavigationTest.kt` (design D5): abrir
+- [x] 2.3 Completar `APP_RATING_URL` y `openAppRating()` (design D2). `AppRatingTest` en verde.
+- [x] 2.4 Test rojo `app/src/androidTest/kotlin/com/dalmuina/fraseafrase/ui/AppRatingNavigationTest.kt` (design D5): abrir
   Ajustes, tocar la fila y comprobar una apertura y que la fila sigue en pantalla. Escenario: "Tocar la fila abre la ficha
   de Google Play". Comprobar que falla con 0 aperturas.
-- [ ] 2.5 Conectar `onOpenAppRating` en `FraseAFraseApp`. `AppRatingNavigationTest` y `PrivacyPolicyNavigationTest` en verde.
-- [ ] 2.6 `./gradlew :app:check -q --console=plain` en verde.
+- [x] 2.5 Conectar `onOpenAppRating` en `FraseAFraseApp`. `AppRatingNavigationTest` y `PrivacyPolicyNavigationTest` en verde.
+- [x] 2.6 `./gradlew :app:check -q --console=plain` en verde.
 
 ## 3. Verificación (sesión principal)
 

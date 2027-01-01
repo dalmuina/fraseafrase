@@ -127,6 +127,7 @@ private fun SettingsTab(
         SettingsDestination.Settings -> SettingsRoute(
             modifier = modifier,
             onOpenPackStore = { onDestinationChange(SettingsDestination.Store) },
+            onOpenAppRating = uriHandler::openAppRating,
             onOpenPrivacyPolicy = uriHandler::openPrivacyPolicy,
             onOpenHowItWorks = { onDestinationChange(SettingsDestination.HowItWorks) },
         )
