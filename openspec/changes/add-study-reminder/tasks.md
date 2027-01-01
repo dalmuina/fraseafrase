@@ -102,14 +102,14 @@ Nota: los textos van en este grupo porque la tarjeta no compila sin ellos.
 
 ## 8. Verificación (sesión principal)
 
-- [ ] 8.1 `./gradlew koverVerify -q --console=plain` en verde (tests, ktlint, detekt y lint los ejecuta `check` en el hook de cada
+- [x] 8.1 `./gradlew koverVerify -q --console=plain` en verde (tests, ktlint, detekt y lint los ejecuta `check` en el hook de cada
   commit).
-- [ ] 8.2 En el emulador, con la alarma comprobada en `adb shell dumpsys alarm`: llega la notificación sin haber practicado, no
+- [x] 8.2 En el emulador, con la alarma comprobada en `adb shell dumpsys alarm`: llega la notificación sin haber practicado, no
   llega tras practicar, y sigue programada tras reiniciar y tras cambiar la zona horaria.
-- [ ] 8.3 En el emulador, tocar la notificación. Escenarios SR: "App cerrada" y "App en segundo plano".
-- [ ] 8.4 El manifiesto combinado de `release` solo añade `POST_NOTIFICATIONS` y `RECEIVE_BOOT_COMPLETED`, sin `INTERNET` ni
+- [x] 8.3 En el emulador, tocar la notificación. Escenarios SR: "App cerrada" y "App en segundo plano".
+- [x] 8.4 El manifiesto combinado de `release` solo añade `POST_NOTIFICATIONS` y `RECEIVE_BOOT_COMPLETED`, sin `INTERNET` ni
   alarmas exactas (`:app:processReleaseMainManifest`).
-- [ ] 8.5 ADR-0038 a `Aceptado` en el propio ADR y en `docs/adr/README.md`, y citarlo en la regla 4 de `CLAUDE.md`.
+- [x] 8.5 ADR-0038 a `Aceptado` en el propio ADR y en `docs/adr/README.md`, y citarlo en la regla 4 de `CLAUDE.md`.
 
 ## Workflow follow-up
 

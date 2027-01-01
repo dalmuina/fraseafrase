@@ -1,6 +1,6 @@
 # ADR-0038: Recordatorio de estudio local
 
-- **Estado:** Propuesto
+- **Estado:** Aceptado
 - **Fecha:** 2027-01-01
 
 ## Contexto
