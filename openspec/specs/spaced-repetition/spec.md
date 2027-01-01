@@ -65,9 +65,12 @@ fallo, en cualquier caso, MUST fijar su `dueAtSession` en la sesión siguiente.
 
 #### Scenario: Fallo con racha 0 en nivel 5 baja a nivel 4 con racha 2
 
-- **GIVEN** una frase de nivel 5 con racha 0, sesión actual 10
+> El título es el heredado (OpenSpec no permite renombrar un escenario dentro de MODIFIED). Desde
+> ADR-0037 el nivel máximo es 4 y baja a 3.
+
+- **GIVEN** una frase de nivel 4 con racha 0, sesión actual 10
 - **WHEN** el usuario se autoevalúa con fallo
-- **THEN** la frase queda en nivel 4, racha 2, y `dueAtSession` igual a 11
+- **THEN** la frase queda en nivel 3, racha 2, y `dueAtSession` igual a 11
 
 #### Scenario: Fallo con racha mayor que 0 no baja de nivel
 
@@ -109,9 +112,12 @@ fallo, en cualquier caso, MUST fijar su `dueAtSession` en la sesión siguiente.
 
 #### Scenario: Acierto que no certifica en nivel 5 espera ocho sesiones
 
-- **GIVEN** una frase de nivel 5 con racha 0, sesión actual 10
+> El título es el heredado (OpenSpec no permite renombrar un escenario dentro de MODIFIED). Desde
+> ADR-0037 el nivel máximo es 4 y espera cuatro sesiones.
+
+- **GIVEN** una frase de nivel 4 con racha 0, sesión actual 10
 - **WHEN** el usuario se autoevalúa con acierto
-- **THEN** la frase permanece en nivel 5, racha 1, y `dueAtSession` igual a 18
+- **THEN** la frase permanece en nivel 4, racha 1, y `dueAtSession` igual a 14
 
 #### Scenario: Una frase nueva certificada por primera vez pasa a nivel 1
 
@@ -140,7 +146,7 @@ respondida.
 
 ### Requirement: Niveles de consolidación
 
-El nivel de una frase MUST ser un entero entre 0 y 5 inclusive. Un nivel 0 MUST significar que la frase es nueva o está en aprendizaje.
+El nivel de una frase MUST ser un entero entre 0 y 4 inclusive (ADR-0037). Un nivel 0 MUST significar que la frase es nueva o está en aprendizaje.
 
 #### Scenario: Nivel nunca baja de 0
 
@@ -151,13 +157,20 @@ El nivel de una frase MUST ser un entero entre 0 y 5 inclusive. Un nivel 0 MUST 
 ### Requirement: Enfriamiento en sesiones tras certificar
 
 La función que calcula el enfriamiento tras certificar MUST devolver, para el nivel alcanzado: 1 sesión para
-nivel 1, 2 sesiones para nivel 2, 4 sesiones para nivel 3, 8 sesiones para nivel 4 y 16 sesiones para nivel 5.
+nivel 1, 2 sesiones para nivel 2, 4 sesiones para nivel 3 y 8 sesiones para nivel 4 (ADR-0037). Una frase de nivel 4
+que se vuelve a certificar MUST permanecer en nivel 4 con ese mismo enfriamiento.
 
 #### Scenario: Enfriamiento de cada nivel
 
-- **GIVEN** los niveles 1, 2, 3, 4 y 5
+- **GIVEN** los niveles 1, 2, 3 y 4
 - **WHEN** se calcula su enfriamiento en sesiones
-- **THEN** los resultados son 1, 2, 4, 8 y 16 respectivamente
+- **THEN** los resultados son 1, 2, 4 y 8 respectivamente
+
+#### Scenario: Certificar de nuevo en el nivel máximo lo mantiene
+
+- **GIVEN** una frase de nivel 4 con racha 2, sesión actual 10
+- **WHEN** el usuario se autoevalúa con acierto
+- **THEN** la frase queda en nivel 4, racha 0, y `dueAtSession` igual a 18
 
 ### Requirement: Frase pendiente de repaso por sesión
 
@@ -185,18 +198,18 @@ fallada recientemente.
 
 ### Requirement: Invariantes de PhraseProgress con sesión de vencimiento
 
-Una frase MUST NOT poder construirse en un estado incoherente: el nivel MUST estar entre 0 y 5, la racha
+Una frase MUST NOT poder construirse en un estado incoherente: el nivel MUST estar entre 0 y 4, la racha
 MUST NOT ser negativa, y `dueAtSession` MUST NOT ser negativo.
 
 #### Scenario: Nivel fuera de rango se rechaza
 
-- **GIVEN** un nivel -1 o un nivel 6
+- **GIVEN** un nivel -1 o un nivel 5
 - **WHEN** se construye un `Level` con ese valor
 - **THEN** se lanza `IllegalArgumentException`
 
 #### Scenario: Niveles límite se aceptan
 
-- **GIVEN** un nivel 0 o un nivel 5
+- **GIVEN** un nivel 0 o un nivel 4
 - **WHEN** se construye un `Level` con ese valor
 - **THEN** se acepta el valor sin error
 
@@ -258,14 +271,14 @@ concreta MUST desaparecer.
 ### Requirement: Espera intra-nivel tras un acierto que no certifica
 
 La función que calcula la espera tras un acierto que no certifica MUST devolver, según el nivel actual de la
-frase: 1 sesión para los niveles 0, 1 y 2; 2 sesiones para el nivel 3; 4 sesiones para el nivel 4; y 8
-sesiones para el nivel 5. Es la mitad del enfriamiento de ese nivel, con un mínimo de 1 sesión (ADR-0025).
+frase: 1 sesión para los niveles 0, 1 y 2; 2 sesiones para el nivel 3; y 4 sesiones para el nivel 4. Es la mitad del enfriamiento de ese nivel, con un mínimo de 1 sesión (ADR-0025,
+ADR-0037).
 
 #### Scenario: Espera intra-nivel de cada nivel
 
-- **GIVEN** los niveles 0, 1, 2, 3, 4 y 5
+- **GIVEN** los niveles 0, 1, 2, 3 y 4
 - **WHEN** se calcula su espera intra-nivel en sesiones
-- **THEN** los resultados son 1, 1, 1, 2, 4 y 8 respectivamente
+- **THEN** los resultados son 1, 1, 1, 2 y 4 respectivamente
 
 ### Requirement: Acierto sobre una frase aún no pendiente
 

@@ -62,19 +62,19 @@ class ObtainProgressOverviewTest {
     // Scenario: Catálogo con frases en varios niveles (spec: progress-overview)
     @Test
     fun `given phrases at several levels when opening progress then byLevel counts each level`() = runTest {
-        // Given: catálogo de diez frases donde tres tienen progreso de nivel 2, una de nivel 5 y las
+        // Given: catálogo de diez frases donde tres tienen progreso de nivel 2, una de nivel 4 y las
         // seis restantes no tienen progreso
         val levelTwoIds = listOf("A", "B", "C")
-        val levelFiveId = "D"
+        val levelFourId = "D"
         val withoutProgressIds = listOf("E", "F", "G", "H", "I", "J")
         val progress = levelTwoIds.map {
             aPhraseProgress(id = it, level = Level(2), dueAtSession = 5)
-        } + aPhraseProgress(id = levelFiveId, level = Level(5), dueAtSession = 5)
+        } + aPhraseProgress(id = levelFourId, level = Level(4), dueAtSession = 5)
         val practice = FakePracticeRepository(
             PracticeSnapshot(progress = progress, activeBatch = null, sessionCount = 0),
         )
         val catalog = loaded(
-            *(levelTwoIds + levelFiveId + withoutProgressIds)
+            *(levelTwoIds + levelFourId + withoutProgressIds)
                 .map { aCatalogPhrase(id = it, level = CefrLevel.A1) }.toTypedArray(),
         )
 
@@ -88,8 +88,7 @@ class ObtainProgressOverviewTest {
             Level(1) to 0,
             Level(2) to 3,
             Level(3) to 0,
-            Level(4) to 0,
-            Level(5) to 1,
+            Level(4) to 1,
         )
     }
 
@@ -114,7 +113,6 @@ class ObtainProgressOverviewTest {
                 Level(2) to 0,
                 Level(3) to 0,
                 Level(4) to 0,
-                Level(5) to 0,
             )
         }
 

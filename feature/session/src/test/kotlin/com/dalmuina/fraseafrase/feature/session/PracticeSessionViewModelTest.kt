@@ -475,15 +475,15 @@ class PracticeSessionViewModelTest {
 
     // Scenario: Nivel máximo sigue mostrando el contador (spec: practice-session)
     @Test
-    fun `given a level 5 phrase with streak 3 when shown then it shows 0 remaining hits for Diamante`() = runTest {
-        // Given: tanda con una frase de nivel 5 y racha 3
+    fun `given a level 4 phrase with streak 3 when shown then it shows 0 remaining hits for Diamante`() = runTest {
+        // Given: tanda con una frase de nivel 4 y racha 3
         val practice = FakePracticeRepository(
             activeBatchSnapshot(
                 order = listOf("A"),
                 progress = listOf(
                     aPhraseProgress(
                         id = "A",
-                        level = Level(5),
+                        level = Level(4),
                         streak = Streak(3),
                         answeredInBatch = true,
                         dueAtSession = 1,
@@ -498,7 +498,7 @@ class PracticeSessionViewModelTest {
 
         // Then
         viewModel.practicing().remainingHitsForNextLevel shouldBe 0
-        viewModel.practicing().nextLevel shouldBe 5
+        viewModel.practicing().nextLevel shouldBe 4
     }
 
     // Scenario: El contador cambia con la frase mostrada (spec: practice-session)
@@ -765,13 +765,13 @@ class PracticeSessionViewModelTest {
 
     // Scenario: Certificar de nuevo en nivel máximo no muestra el indicador (spec: add-level-change-animation)
     @Test
-    fun `given a level 5 phrase with streak 2 when answering with a hit then badgeChange is null`() = runTest {
-        // Given: tanda A (nivel 5, racha 2) y B, con A revelada
+    fun `given a level 4 phrase with streak 2 when answering with a hit then badgeChange is null`() = runTest {
+        // Given: tanda A (nivel 4, racha 2) y B, con A revelada
         val practice = FakePracticeRepository(
             activeBatchSnapshot(
                 order = listOf("A", "B"),
                 progress = listOf(
-                    aPhraseProgress(id = "A", level = Level(5), streak = Streak(2), answeredInBatch = true),
+                    aPhraseProgress(id = "A", level = Level(4), streak = Streak(2), answeredInBatch = true),
                     aPhraseProgress(id = "B"),
                 ),
             ),

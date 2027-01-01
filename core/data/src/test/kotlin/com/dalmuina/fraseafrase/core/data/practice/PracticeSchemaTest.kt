@@ -119,13 +119,13 @@ class PracticeSchemaTest {
     // Cada guarda también se dispara en UPDATE (design D5, revisión de triggers). Se inserta una fila válida y se
     // actualiza a una inválida con SQL directo, porque un UPDATE de Room va por clave primaria.
     @Test
-    fun `given a valid phrase when updating its level to 6 then throws SQLiteException`() = runTest {
+    fun `given a valid phrase when updating its level to 5 then throws SQLiteException`() = runTest {
         // Given
         database.phraseProgressDao().insert(progress(id = "A", level = 1))
 
         // When / Then
         shouldThrow<SQLiteException> {
-            executeSql("UPDATE phrase_progress SET level = 6 WHERE phrase_id = 'A'")
+            executeSql("UPDATE phrase_progress SET level = 5 WHERE phrase_id = 'A'")
         }
     }
 

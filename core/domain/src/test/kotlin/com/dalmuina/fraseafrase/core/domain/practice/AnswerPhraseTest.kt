@@ -194,11 +194,11 @@ class AnswerPhraseTest {
         result.resultingLevel shouldBe Level(0)
     }
 
-    // Scenario: Certificar de nuevo en nivel máximo se mantiene en 5 (ADR-0015)
+    // Scenario: Certificar de nuevo en nivel máximo se mantiene en 4 (ADR-0037)
     @Test
-    fun `given a hit that certifies the phrase at max level when answering then it returns level 5`() = runTest {
+    fun `given a hit that certifies the phrase at max level when answering then it returns level 4`() = runTest {
         // Given: nivel máximo, streak a una de certificar de nuevo
-        val progress = aPhraseProgress(id = "A", level = Level(5), streak = Streak(2))
+        val progress = aPhraseProgress(id = "A", level = Level(4), streak = Streak(2))
         val practice = FakePracticeRepository(
             PracticeSnapshot(
                 progress = listOf(progress, aPhraseProgress(id = "B")),
@@ -211,7 +211,7 @@ class AnswerPhraseTest {
         val result = AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
 
         // Then
-        result.resultingLevel shouldBe Level(5)
+        result.resultingLevel shouldBe Level(4)
     }
 
     // Scenario: El mensaje muestra el desglose de aciertos, fallos y subidas de nivel (spec: practice-session)

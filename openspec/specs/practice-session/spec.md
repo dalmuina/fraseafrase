@@ -144,8 +144,8 @@ compone `practice-batch`: las no nuevas en el orden de sus tramos y las nuevas r
 
 La pantalla MUST mostrar, para la frase revelada o sin revelar, cuántos aciertos consecutivos le faltan para
 alcanzar la insignia del siguiente nivel de consolidación: `max(0, 3 - racha)` aciertos para la insignia de
-`min(nivel + 1, 5)`. El contador MUST mostrarse de forma literal, sin texto alternativo cuando ya llegó a 3
-aciertos en la tanda activa ni cuando el nivel de consolidación ya es el máximo (5).
+`min(nivel + 1, 4)`. El contador MUST mostrarse de forma literal, sin texto alternativo cuando ya llegó a 3
+aciertos en la tanda activa ni cuando el nivel de consolidación ya es el máximo (4, ADR-0037).
 
 #### Scenario: Contador visible tras un acierto
 
@@ -182,7 +182,7 @@ aciertos en la tanda activa ni cuando el nivel de consolidación ya es el máxim
 
 #### Scenario: Nivel máximo sigue mostrando el contador
 
-- **GIVEN** una frase de nivel 5 con racha 3 en la tanda activa
+- **GIVEN** una frase de nivel 4 con racha 3 en la tanda activa
 - **WHEN** la pantalla la muestra
 - **THEN** la pantalla muestra que le faltan 0 aciertos para la insignia "Diamante"
 
@@ -350,7 +350,7 @@ sin ninguna autoevaluación registrada muestra en su lugar la marca "Nueva" (`ph
 
 - **GIVEN** una frase de nivel de consolidación 4 sin revelar
 - **WHEN** el usuario la revela
-- **THEN** la pantalla sigue mostrando la insignia "Platino"
+- **THEN** la pantalla sigue mostrando la insignia "Diamante"
 
 #### Scenario: Insignia sin rango en nivel 0
 
@@ -361,7 +361,7 @@ sin ninguna autoevaluación registrada muestra en su lugar la marca "Nueva" (`ph
 #### Scenario: La insignia cambia con la frase mostrada
 
 - **GIVEN** una tanda con la frase A de nivel de consolidación 1 y la frase B de nivel de
-  consolidación 5, mostrando A
+  consolidación 4, mostrando A
 - **WHEN** el usuario autoevalúa A y la pantalla pasa a mostrar B
 - **THEN** la pantalla muestra la insignia "Diamante"
 
@@ -449,10 +449,10 @@ anterior, la pantalla MUST avanzar a la frase siguiente sin esperar ninguna tran
 
 #### Scenario: Certificar de nuevo en nivel máximo no muestra el indicador
 
-- **GIVEN** una frase de nivel 5 (insignia "Diamante") con racha 2
+- **GIVEN** una frase de nivel 4 (insignia "Diamante") con racha 2
 - **WHEN** el usuario la revela y se autoevalúa con acierto
 - **THEN** la pantalla no muestra ninguna transición de insignia y avanza de inmediato a la frase
-  siguiente, porque el nivel se mantiene en 5 (ADR-0015)
+  siguiente, porque el nivel se mantiene en 4 (ADR-0037)
 
 #### Scenario: Un fallo en nivel 0 no muestra el indicador
 

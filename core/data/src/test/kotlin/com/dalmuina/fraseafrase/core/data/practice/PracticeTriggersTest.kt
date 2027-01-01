@@ -59,8 +59,7 @@ class PracticeTriggersTest {
 
     private fun fileDatabase(path: String): PracticeDatabase =
         Room.databaseBuilder<PracticeDatabase>(path) { PracticeDatabase_Impl() }
-            .setDriver(BundledSQLiteDriver())
-            .addCallback(PracticeSchema.callback)
+            .withPracticeSetup()
             .build()
 
     private suspend fun triggerNames(transactor: Transactor): List<String> =

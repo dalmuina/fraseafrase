@@ -1,7 +1,7 @@
 package com.dalmuina.fraseafrase.core.domain.spacedrepetition
 
 /**
- * Nivel de consolidación de una frase, entero entre 0 y [MAX_LEVEL] inclusive (ADR-0012).
+ * Nivel de consolidación de una frase, entero entre 0 y [MAX_LEVEL] inclusive (ADR-0012, ADR-0037).
  * El nivel 0 significa frase nueva o en aprendizaje. Fuera de rango es un error de programación,
  * por eso se lanza [IllegalArgumentException] y no se modela como fallo esperable.
  */
@@ -13,6 +13,6 @@ value class Level(val value: Int) {
     }
 
     companion object {
-        const val MAX_LEVEL = 5
+        const val MAX_LEVEL = 4
     }
 }

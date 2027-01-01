@@ -71,8 +71,8 @@ class ComposeNextBatchTest {
         // Given
         val pending = pendingPhrases(count = 8, level = 1)
         val progress = pending +
-            aPhraseProgress(id = "H5", level = Level(5), dueAtSession = 30) +
-            aPhraseProgress(id = "H4", level = Level(4), dueAtSession = 25)
+            aPhraseProgress(id = "H4", level = Level(4), dueAtSession = 30) +
+            aPhraseProgress(id = "H3", level = Level(3), dueAtSession = 25)
 
         // When
         val result = composeAtSession20(progress, size = 10)

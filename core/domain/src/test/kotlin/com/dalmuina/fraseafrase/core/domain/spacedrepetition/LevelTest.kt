@@ -10,7 +10,7 @@ class LevelTest {
 
     // Scenario: Nivel fuera de rango se rechaza (spec: Invariantes de PhraseProgress)
     @ParameterizedTest
-    @ValueSource(ints = [-1, 6])
+    @ValueSource(ints = [-1, 5])
     fun `given a level outside the range when building it then throws IllegalArgumentException`(value: Int) {
         // When / Then
         shouldThrow<IllegalArgumentException> {
@@ -20,7 +20,7 @@ class LevelTest {
 
     // Scenario: Niveles límite se aceptan (spec: Invariantes de PhraseProgress)
     @ParameterizedTest
-    @ValueSource(ints = [0, 5])
+    @ValueSource(ints = [0, 4])
     fun `given a level at a boundary when building it then keeps its value`(value: Int) {
         // When
         val level = Level(value)

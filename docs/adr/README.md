@@ -22,15 +22,15 @@ Un ADR `Propuesto` puede editarse. La única edición permitida a un ADR `Acepta
 | [0014](0014-estrategia-de-testing-junit-6-y-junit-4-instrumentado.md) | Estrategia de testing con JUnit 6 y JUnit 4 en instrumentados | Aceptado |
 | [0015](0015-bajada-instantanea-de-nivel-ante-un-fallo.md) | Bajada instantánea de nivel de consolidación ante un fallo | Sustituido por 0016 |
 | [0016](0016-generar-sesion-por-cuotas.md) | Generar sesión por cuotas en vez de cerrar tanda con aviso | Sustituido por 0017 |
-| [0017](0017-repeticion-por-contador-de-sesiones.md) | Repetición por contador de sesiones, sin cola de arrastradas | Sustituido por 0018, 0021, 0024 y 0025 |
-| [0018](0018-progreso-basico-sin-certificadas-de-la-tanda-activa.md) | Progreso básico sin certificadas de la tanda activa | Aceptado |
+| [0017](0017-repeticion-por-contador-de-sesiones.md) | Repetición por contador de sesiones, sin cola de arrastradas | Sustituido por 0018, 0021, 0024, 0025 y 0037 (solo nivel máximo y enfriamiento de 4 y 5) |
+| [0018](0018-progreso-basico-sin-certificadas-de-la-tanda-activa.md) | Progreso básico sin certificadas de la tanda activa | Sustituido por 0037 (solo el rango "0 a 5" del desglose) |
 | [0019](0019-catalogo-en-room-y-seleccion-de-idioma-destino.md) | Catálogo en Room, selección de idioma destino y origen derivado del dispositivo | Sustituido por 0022, 0023 y 0028 |
 | [0020](0020-respaldo-de-origen-sin-coincidir-con-el-destino.md) | El respaldo del idioma de origen nunca coincide con el idioma destino | Sustituido por 0023 |
 | [0021](0021-filtro-cefr-exacto-en-reforzar-y-dominadas.md) | Filtro CEFR exacto en "a reforzar" y "dominadas" | Aceptado |
 | [0022](0022-separar-frases-destino-de-sus-traducciones.md) | Separar las frases destino de sus traducciones en documentos y tablas independientes | Sustituido por 0023 |
 | [0023](0023-origen-del-dispositivo-y-texto-de-origen-desde-frases.md) | Origen del dispositivo y texto de origen desde las frases | Sustituido por 0032 (solo la regla "Idioma de origen") |
 | [0024](0024-un-fallo-resta-un-acierto.md) | Un fallo resta un acierto, no un nivel | Aceptado |
-| [0025](0025-rotacion-de-tanda-por-prioridad-y-aprendizaje.md) | Rotación de la tanda por prioridad y aprendizaje | Sustituido por 0026 y 0027 |
+| [0025](0025-rotacion-de-tanda-por-prioridad-y-aprendizaje.md) | Rotación de la tanda por prioridad y aprendizaje | Sustituido por 0026, 0027 y 0037 (solo espera intra-nivel de 4 y 5) |
 | [0026](0026-tanda-llena-hasta-n-con-repaso-adelantado.md) | Tanda llena hasta N con repaso adelantado | Sustituido por 0027 |
 | [0027](0027-rotacion-anti-bloqueo-de-la-tanda.md) | Rotación anti-bloqueo de la tanda | Sustituido por 0033 (solo candidatas y orden de catálogo) |
 | [0028](0028-resembrado-del-catalogo-por-huella-de-contenido.md) | Resembrado del catálogo por huella de contenido | Sustituido por 0033 (solo siembra y huella por documento) |
@@ -42,6 +42,7 @@ Un ADR `Propuesto` puede editarse. La única edición permitida a un ADR `Acepta
 | [0034](0034-compras-de-paquetes-con-play-billing.md) | Compras de paquetes con Play Billing | Aceptado |
 | [0035](0035-sustitucion-de-frases-con-revision.md) | Sustitución de frases con revisión | Aceptado |
 | [0036](0036-transliteracion-opcional-del-texto-destino.md) | Transliteración opcional del texto destino | Aceptado |
+| [0037](0037-cinco-niveles-de-consolidacion.md) | Cinco niveles de consolidación, sin Platino | Aceptado |
 
 ## Plantilla
 

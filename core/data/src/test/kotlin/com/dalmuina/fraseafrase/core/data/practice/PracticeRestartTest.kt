@@ -1,7 +1,6 @@
 package com.dalmuina.fraseafrase.core.data.practice
 
 import androidx.room3.Room
-import androidx.sqlite.driver.bundled.BundledSQLiteDriver
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
@@ -195,7 +194,6 @@ class PracticeRestartTest {
 
     private fun fileDatabase(path: String): PracticeDatabase =
         Room.databaseBuilder<PracticeDatabase>(path) { PracticeDatabase_Impl() }
-            .setDriver(BundledSQLiteDriver())
-            .addCallback(PracticeSchema.callback)
+            .withPracticeSetup()
             .build()
 }

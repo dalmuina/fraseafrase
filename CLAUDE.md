@@ -8,7 +8,7 @@ App Android para aprender idiomas con frases, repitiéndolas hasta que suenen na
 (ADR-0032), distinto del destino. El portugués europeo fue el punto de partida (ADR-0003), no el alcance actual.
 La interfaz está traducida a los mismos 7 idiomas. El usuario practica **tandas**
 de 10 a 30 frases en una lista circular, revela la traducción y se autoevalúa. Con 3 aciertos una frase
-queda certificada y sube de nivel (0 a 5); un fallo le resta un solo acierto. El repaso se mide en sesiones
+queda certificada y sube de nivel (0 a 4); un fallo le resta un solo acierto. El repaso se mide en sesiones
 generadas, no en días, y el usuario decide cuándo generar la siguiente. Reglas: ADR-0012 con las
 sustituciones posteriores (ver regla de oro 4).
 Offline-first, sin backend ni IA en tiempo de ejecución.
@@ -32,7 +32,8 @@ Offline-first, sin backend ni IA en tiempo de ejecución.
    N con repaso adelantado del ADR-0026. Terminología: tanda, sesión generada, nivel, racha, certificada, pendiente
    (ya no hay frases arrastradas). Ids de frases: ADR-0029. Migraciones de Room: ADR-0030. Copia de seguridad: ADR-0031. Paquetes de frases
    (fuentes, candidatas, orden de catálogo y siembra por documento): ADR-0033. Compras y derechos: ADR-0034. Sustitución de frases
-   con revisión: ADR-0035. Transliteración del texto destino: ADR-0036. Lo que esté fuera es un cambio
+   con revisión: ADR-0035. Transliteración del texto destino: ADR-0036.
+   Niveles de consolidación (0 a 4): ADR-0037. Lo que esté fuera es un cambio
    posterior, no una mejora "de paso".
 5. **No amplíes el alcance.** Implementa exactamente lo que dice la tarea. Si ves algo mejorable, anótalo y avisa.
 

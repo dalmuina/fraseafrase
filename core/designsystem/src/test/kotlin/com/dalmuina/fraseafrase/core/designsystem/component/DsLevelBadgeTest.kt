@@ -37,23 +37,17 @@ class DsLevelBadgeTest {
         levelBadgeLabelRes(3) shouldBe R.string.ds_level_badge_3
     }
 
-    // Scenario: Nivel 4 muestra Platino (spec: level-badges)
+    // Scenario: Nivel 4 muestra Diamante (spec: level-badges)
     @Test
-    fun `given level 4 when getting label resource then returns platinum string`() {
+    fun `given level 4 when getting label resource then returns diamond string`() {
         levelBadgeLabelRes(4) shouldBe R.string.ds_level_badge_4
-    }
-
-    // Scenario: Nivel 5 muestra Diamante (spec: level-badges)
-    @Test
-    fun `given level 5 when getting label resource then returns diamond string`() {
-        levelBadgeLabelRes(5) shouldBe R.string.ds_level_badge_5
     }
 
     // Scenario: nivel fuera de rango no tiene insignia (design D2)
     @Test
     fun `given level out of range when getting label resource then returns null`() {
         levelBadgeLabelRes(-1) shouldBe null
-        levelBadgeLabelRes(6) shouldBe null
+        levelBadgeLabelRes(5) shouldBe null
     }
 
     // Scenario: "Sin rango" no tiene interior, solo el color de su trazo discontinuo, exacto a la
@@ -93,20 +87,11 @@ class DsLevelBadgeTest {
         colors?.interior shouldBe Color(0xFFF4CF6B)
     }
 
-    // Scenario: Platino usa el exterior/interior exacto de la tabla "Rangos" (spec: level-badges)
-    @Test
-    fun `given level 4 when getting colors then they match design tokens exactly`() {
-        val colors = levelBadgeColors(4)
-
-        colors?.exterior shouldBe Color(0xFF3E9C9C)
-        colors?.interior shouldBe Color(0xFFA9DCDC)
-    }
-
     // Scenario: Diamante usa el color exterior y el de facetas exacto de la tabla "Rangos"
     // (spec: level-badges)
     @Test
-    fun `given level 5 when getting colors then they match design tokens exactly`() {
-        val colors = levelBadgeColors(5)
+    fun `given level 4 when getting colors then they match diamond design tokens exactly`() {
+        val colors = levelBadgeColors(4)
 
         colors?.exterior shouldBe Color(0xFF4F7DF0)
         colors?.interior shouldBe Color(0xFFC9D8FF)
@@ -116,6 +101,6 @@ class DsLevelBadgeTest {
     @Test
     fun `given level out of range when getting colors then returns null`() {
         levelBadgeColors(-1) shouldBe null
-        levelBadgeColors(6) shouldBe null
+        levelBadgeColors(5) shouldBe null
     }
 }

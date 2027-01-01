@@ -303,14 +303,11 @@ private fun PracticeSessionUiState.Practicing.isAnswerable(): Boolean =
 /** Aciertos de racha necesarios para certificar una frase (spec: practice-session). */
 private const val HITS_TO_CERTIFY = 3
 
-/** Nivel de consolidación máximo (spec: practice-session, ADR-0012/ADR-0015). */
-private const val MAX_CONSOLIDATION_LEVEL = 5
-
 /** Cuántos aciertos le faltan a esta frase para la insignia del siguiente nivel. */
 private fun PracticeItem.remainingHitsForNextLevel(): Int = (HITS_TO_CERTIFY - streak.value).coerceAtLeast(0)
 
 /** Siguiente nivel de consolidación de esta frase (ADR-0010: la UI usa `Int`, no `Level`). */
-private fun PracticeItem.nextLevel(): Int = (level.value + 1).coerceAtMost(MAX_CONSOLIDATION_LEVEL)
+private fun PracticeItem.nextLevel(): Int = (level.value + 1).coerceAtMost(Level.MAX_LEVEL)
 
 /**
  * Cambio de insignia a animar tras comparar el nivel [before] (antes de autoevaluar) con [after] (devuelto por
