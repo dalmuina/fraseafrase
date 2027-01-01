@@ -16,4 +16,11 @@
     <string name="settings_privacy_policy">Datenschutzerklärung</string>
     <string name="settings_how_it_works">So funktioniert\'s</string>
     <string name="settings_rate_app">App bewerten</string>
+    <string name="settings_reminder_title">Lernerinnerung</string>
+    <string name="settings_reminder_help">Einmal am Tag, nur wenn du noch nicht geübt hast.</string>
+    <string name="settings_reminder_time">Uhrzeit</string>
+    <string name="settings_reminder_blocked">Die Benachrichtigungen der App sind deaktiviert.</string>
+    <string name="settings_reminder_open_system">Einstellungen öffnen</string>
+    <string name="settings_reminder_accept">OK</string>
+    <string name="settings_reminder_cancel">Abbrechen</string>
 </resources>

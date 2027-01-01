@@ -16,4 +16,11 @@
     <string name="settings_privacy_policy">Política de privacidad</string>
     <string name="settings_how_it_works">Cómo funciona</string>
     <string name="settings_rate_app">Valorar la app</string>
+    <string name="settings_reminder_title">Recordatorio de estudio</string>
+    <string name="settings_reminder_help">Una vez al día, solo si aún no has practicado.</string>
+    <string name="settings_reminder_time">Hora</string>
+    <string name="settings_reminder_blocked">Las notificaciones de la app están desactivadas.</string>
+    <string name="settings_reminder_open_system">Abrir ajustes</string>
+    <string name="settings_reminder_accept">Aceptar</string>
+    <string name="settings_reminder_cancel">Cancelar</string>
 </resources>

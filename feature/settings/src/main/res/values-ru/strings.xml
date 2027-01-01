@@ -16,4 +16,11 @@
     <string name="settings_privacy_policy">Политика конфиденциальности</string>
     <string name="settings_how_it_works">Как это работает</string>
     <string name="settings_rate_app">Оценить приложение</string>
+    <string name="settings_reminder_title">Напоминание об учёбе</string>
+    <string name="settings_reminder_help">Раз в день, только если вы ещё не занимались.</string>
+    <string name="settings_reminder_time">Время</string>
+    <string name="settings_reminder_blocked">Уведомления приложения отключены.</string>
+    <string name="settings_reminder_open_system">Открыть настройки</string>
+    <string name="settings_reminder_accept">ОК</string>
+    <string name="settings_reminder_cancel">Отмена</string>
 </resources>

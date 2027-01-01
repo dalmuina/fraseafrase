@@ -78,21 +78,21 @@ fakes locales de `PracticeDayRepository` y `Clock` (design D2).
 
 Nota: los textos van en este grupo porque la tarjeta no compila sin ellos.
 
-- [ ] 6.1 Tests rojos en `SettingsViewModelTest` e implementación del estado, las acciones y los casos de uso (design D7).
+- [x] 6.1 Tests rojos en `SettingsViewModelTest` e implementación del estado, las acciones y los casos de uso (design D7).
   Incluir que, con el guardado suspendido, `ToggleReminder(true)` seguido de `Resume` mantiene el interruptor activado.
   Actualizar `SettingsRouteTest` con fakes locales para que compile. Escenarios SS: "Activar muestra la hora", "Aceptar una hora
   nueva", "Cambiar de idioma destino no cambia el recordatorio", "Recordatorio desactivado sin aviso" y "Volver con las
   notificaciones permitidas"; SR: "Desactivar conserva la hora".
-- [ ] 6.2 Añadir los textos en los 7 idiomas (design D7).
-- [ ] 6.3 Tests rojos en `SettingsScreenTest` y `StudyReminderCard` con interruptor, hora y posición. Escenarios SS:
+- [x] 6.2 Añadir los textos en los 7 idiomas (design D7).
+- [x] 6.3 Tests rojos en `SettingsScreenTest` y `StudyReminderCard` con interruptor, hora y posición. Escenarios SS:
   "Recordatorio desactivado", "Activar muestra la hora", "Formato de 12 horas" y "La tarjeta va encima de las filas de
   navegación".
-- [ ] 6.4 Tests rojos en `SettingsScreenTest` y el selector de hora y el aviso. Escenarios SS: "Aceptar una hora nueva",
+- [x] 6.4 Tests rojos en `SettingsScreenTest` y el selector de hora y el aviso. Escenarios SS: "Aceptar una hora nueva",
   "Cancelar", "Notificaciones bloqueadas", "Recordatorio desactivado sin aviso" y "Abrir los ajustes del sistema" (callback).
-- [ ] 6.5 Tests rojos en `SettingsRouteTest`, con un `ActivityResultRegistry` falso, y la petición del permiso con
+- [x] 6.5 Tests rojos en `SettingsRouteTest`, con un `ActivityResultRegistry` falso, y la petición del permiso con
   `LifecycleResumeEffect`. Escenarios SS: los tres de "Permiso de notificaciones al activar" y "Volver con las notificaciones
   permitidas".
-- [ ] 6.6 `./gradlew :feature:settings:check :feature:settings:compileDebugAndroidTestKotlin -q --console=plain` en verde, sin traducciones ausentes en lint.
+- [x] 6.6 `./gradlew :feature:settings:check :feature:settings:compileDebugAndroidTestKotlin -q --console=plain` en verde, sin traducciones ausentes en lint.
 
 ## 7. :app: ajustes de notificaciones del sistema (tdd-implementer)
 

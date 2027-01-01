@@ -16,4 +16,11 @@
     <string name="settings_privacy_policy">Privacy policy</string>
     <string name="settings_how_it_works">How it works</string>
     <string name="settings_rate_app">Rate the app</string>
+    <string name="settings_reminder_title">Study reminder</string>
+    <string name="settings_reminder_help">Once a day, only if you haven’t practised yet.</string>
+    <string name="settings_reminder_time">Time</string>
+    <string name="settings_reminder_blocked">Notifications for this app are turned off.</string>
+    <string name="settings_reminder_open_system">Open settings</string>
+    <string name="settings_reminder_accept">OK</string>
+    <string name="settings_reminder_cancel">Cancel</string>
 </resources>

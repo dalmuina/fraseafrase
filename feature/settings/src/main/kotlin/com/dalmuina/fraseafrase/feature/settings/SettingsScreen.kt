@@ -53,6 +53,8 @@ internal fun SettingsScreen(
     onOpenPrivacyPolicy: () -> Unit = {},
     onOpenHowItWorks: () -> Unit = {},
     onOpenAppRating: () -> Unit = {},
+    is24Hour: Boolean = true,
+    onOpenNotificationSettings: () -> Unit = {},
 ) {
     when (uiState) {
         SettingsUiState.Loading -> Box(
@@ -70,6 +72,8 @@ internal fun SettingsScreen(
             onOpenPrivacyPolicy = onOpenPrivacyPolicy,
             onOpenHowItWorks = onOpenHowItWorks,
             onOpenAppRating = onOpenAppRating,
+            is24Hour = is24Hour,
+            onOpenNotificationSettings = onOpenNotificationSettings,
         )
     }
 }
@@ -84,6 +88,8 @@ private fun LoadedContent(
     onOpenPrivacyPolicy: () -> Unit = {},
     onOpenHowItWorks: () -> Unit = {},
     onOpenAppRating: () -> Unit = {},
+    is24Hour: Boolean = true,
+    onOpenNotificationSettings: () -> Unit = {},
 ) {
     Column(
         modifier = modifier
@@ -116,29 +122,55 @@ private fun LoadedContent(
                 onToggleSource = { source, active -> onAction(SettingsAction.ToggleSource(source, active)) },
             )
         }
-        if (state.showPackStore) {
-            NavigationRowCard(
-                text = stringResource(R.string.settings_pack_store),
-                testTag = "settings-pack-store",
-                onClick = onOpenPackStore,
-            )
-        }
-        NavigationRowCard(
-            text = stringResource(R.string.settings_how_it_works),
-            testTag = "settings-how-it-works",
-            onClick = onOpenHowItWorks,
+        StudyReminderCard(
+            reminder = state.reminder,
+            notificationsBlocked = state.notificationsBlocked,
+            is24Hour = is24Hour,
+            onToggle = { onAction(SettingsAction.ToggleReminder(it)) },
+            onChangeTime = { onAction(SettingsAction.ChangeReminderTime(it)) },
+            onOpenNotificationSettings = onOpenNotificationSettings,
         )
-        NavigationRowCard(
-            text = stringResource(R.string.settings_rate_app),
-            testTag = "settings-rate-app",
-            onClick = onOpenAppRating,
-        )
-        NavigationRowCard(
-            text = stringResource(R.string.settings_privacy_policy),
-            testTag = "settings-privacy-policy",
-            onClick = onOpenPrivacyPolicy,
+        NavigationRows(
+            showPackStore = state.showPackStore,
+            onOpenPackStore = onOpenPackStore,
+            onOpenPrivacyPolicy = onOpenPrivacyPolicy,
+            onOpenHowItWorks = onOpenHowItWorks,
+            onOpenAppRating = onOpenAppRating,
         )
     }
+}
+
+/** The rows that leave the screen, laid out by the spacing of the enclosing column. */
+@Composable
+private fun NavigationRows(
+    showPackStore: Boolean,
+    onOpenPackStore: () -> Unit,
+    onOpenPrivacyPolicy: () -> Unit,
+    onOpenHowItWorks: () -> Unit,
+    onOpenAppRating: () -> Unit,
+) {
+    if (showPackStore) {
+        NavigationRowCard(
+            text = stringResource(R.string.settings_pack_store),
+            testTag = "settings-pack-store",
+            onClick = onOpenPackStore,
+        )
+    }
+    NavigationRowCard(
+        text = stringResource(R.string.settings_how_it_works),
+        testTag = "settings-how-it-works",
+        onClick = onOpenHowItWorks,
+    )
+    NavigationRowCard(
+        text = stringResource(R.string.settings_rate_app),
+        testTag = "settings-rate-app",
+        onClick = onOpenAppRating,
+    )
+    NavigationRowCard(
+        text = stringResource(R.string.settings_privacy_policy),
+        testTag = "settings-privacy-policy",
+        onClick = onOpenPrivacyPolicy,
+    )
 }
 
 /**

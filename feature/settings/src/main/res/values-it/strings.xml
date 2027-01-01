@@ -16,4 +16,11 @@
     <string name="settings_privacy_policy">Informativa sulla privacy</string>
     <string name="settings_how_it_works">Come funziona</string>
     <string name="settings_rate_app">Valuta l’app</string>
+    <string name="settings_reminder_title">Promemoria di studio</string>
+    <string name="settings_reminder_help">Una volta al giorno, solo se non hai ancora fatto pratica.</string>
+    <string name="settings_reminder_time">Ora</string>
+    <string name="settings_reminder_blocked">Le notifiche dell’app sono disattivate.</string>
+    <string name="settings_reminder_open_system">Apri impostazioni</string>
+    <string name="settings_reminder_accept">OK</string>
+    <string name="settings_reminder_cancel">Annulla</string>
 </resources>
