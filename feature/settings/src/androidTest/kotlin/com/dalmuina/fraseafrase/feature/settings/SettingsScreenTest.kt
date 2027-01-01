@@ -728,35 +728,76 @@ class SettingsScreenTest {
 
     // Scenario: Cómo funciona aparece sin paquetes (spec: settings-screen)
     @Test
-    fun givenNoRegisteredPacks_whenShowingTheScreen_thenTheHowItWorksRowIsJustAboveThePrivacyPolicyRow() {
+    fun givenNoRegisteredPacks_whenShowingTheScreen_thenTheHowItWorksRowIsJustAboveTheRateAppRow() {
         // Given/When: the screen with an empty pack registry
         setScreen(loaded())
 
-        // Then: "Cómo funciona" is above the privacy policy
+        // Then: "Cómo funciona" is above the rate app row
         val howItWorks = composeTestRule.onNodeWithTag("settings-how-it-works")
-        val policy = composeTestRule.onNodeWithTag("settings-privacy-policy")
+        val rateApp = composeTestRule.onNodeWithTag("settings-rate-app")
         howItWorks.performScrollTo()
-        policy.performScrollTo()
+        rateApp.performScrollTo()
         howItWorks.assertTextContains("Cómo funciona")
-        assertTrue(policy.getUnclippedBoundsInRoot().top >= howItWorks.getUnclippedBoundsInRoot().bottom)
+        assertTrue(rateApp.getUnclippedBoundsInRoot().top >= howItWorks.getUnclippedBoundsInRoot().bottom)
     }
 
     // Scenario: Cómo funciona va debajo de la tienda (spec: settings-screen)
     @Test
-    fun givenRegisteredPacks_whenShowingTheScreen_thenTheHowItWorksRowIsBetweenTheStoreAndThePolicyRows() {
+    fun givenRegisteredPacks_whenShowingTheScreen_thenTheHowItWorksRowIsBetweenTheStoreAndTheRateAppRows() {
         // Given/When: the screen with packs in the registry
         setScreen(loaded().copy(showPackStore = true))
 
-        // Then: the store, "Cómo funciona" and the policy rows appear in that order
+        // Then: the store, "Cómo funciona" and the rate app rows appear in that order
         // (all bounds are read after the last scroll, so they share one scroll offset)
         val store = composeTestRule.onNodeWithTag("settings-pack-store")
         val howItWorks = composeTestRule.onNodeWithTag("settings-how-it-works")
-        val policy = composeTestRule.onNodeWithTag("settings-privacy-policy")
+        val rateApp = composeTestRule.onNodeWithTag("settings-rate-app")
         store.performScrollTo()
         howItWorks.performScrollTo()
-        policy.performScrollTo()
+        rateApp.performScrollTo()
         assertTrue(howItWorks.getUnclippedBoundsInRoot().top >= store.getUnclippedBoundsInRoot().bottom)
-        assertTrue(policy.getUnclippedBoundsInRoot().top >= howItWorks.getUnclippedBoundsInRoot().bottom)
+        assertTrue(rateApp.getUnclippedBoundsInRoot().top >= howItWorks.getUnclippedBoundsInRoot().bottom)
+    }
+
+    // Scenario: Valorar la app aparece sin paquetes (spec: settings-screen)
+    @Test
+    fun givenNoRegisteredPacks_whenShowingTheScreen_thenTheRateAppRowIsBetweenHowItWorksAndThePolicy() {
+        // Given/When: the screen with an empty pack registry
+        setScreen(loaded())
+
+        // Then: "Valorar la app" is between "Cómo funciona" and the privacy policy
+        // (all bounds are read after the last scroll, so they share one scroll offset)
+        val howItWorks = composeTestRule.onNodeWithTag("settings-how-it-works")
+        val rateApp = composeTestRule.onNodeWithTag("settings-rate-app")
+        val policy = composeTestRule.onNodeWithTag("settings-privacy-policy")
+        howItWorks.performScrollTo()
+        rateApp.performScrollTo()
+        policy.performScrollTo()
+        rateApp.assertTextContains("Valorar la app")
+        assertTrue(rateApp.getUnclippedBoundsInRoot().top >= howItWorks.getUnclippedBoundsInRoot().bottom)
+        assertTrue(policy.getUnclippedBoundsInRoot().top >= rateApp.getUnclippedBoundsInRoot().bottom)
+    }
+
+    // Scenario: Tocar la fila abre la ficha de Google Play (spec: settings-screen)
+    @Test
+    fun givenTheRateAppRow_whenClickingIt_thenOpeningTheRatingIsRequestedOnce() {
+        // Given: the settings screen is open
+        var openRequests = 0
+        composeTestRule.setLocalizedContent {
+            AppTheme {
+                SettingsScreen(
+                    uiState = loaded(),
+                    onAction = {},
+                    onOpenAppRating = { openRequests++ },
+                )
+            }
+        }
+
+        // When: the user taps the "Valorar la app" row
+        composeTestRule.onNodeWithTag("settings-rate-app").performScrollTo().performClick()
+
+        // Then: opening the Google Play listing is requested exactly once
+        assertEquals(1, openRequests)
     }
 
     // Scenario: Tocar la fila abre la explicación (spec: settings-screen)

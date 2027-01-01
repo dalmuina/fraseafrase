@@ -52,6 +52,7 @@ internal fun SettingsScreen(
     onOpenPackStore: () -> Unit = {},
     onOpenPrivacyPolicy: () -> Unit = {},
     onOpenHowItWorks: () -> Unit = {},
+    onOpenAppRating: () -> Unit = {},
 ) {
     when (uiState) {
         SettingsUiState.Loading -> Box(
@@ -68,6 +69,7 @@ internal fun SettingsScreen(
             onOpenPackStore = onOpenPackStore,
             onOpenPrivacyPolicy = onOpenPrivacyPolicy,
             onOpenHowItWorks = onOpenHowItWorks,
+            onOpenAppRating = onOpenAppRating,
         )
     }
 }
@@ -81,6 +83,7 @@ private fun LoadedContent(
     onOpenPackStore: () -> Unit = {},
     onOpenPrivacyPolicy: () -> Unit = {},
     onOpenHowItWorks: () -> Unit = {},
+    onOpenAppRating: () -> Unit = {},
 ) {
     Column(
         modifier = modifier
@@ -126,6 +129,11 @@ private fun LoadedContent(
             onClick = onOpenHowItWorks,
         )
         NavigationRowCard(
+            text = stringResource(R.string.settings_rate_app),
+            testTag = "settings-rate-app",
+            onClick = onOpenAppRating,
+        )
+        NavigationRowCard(
             text = stringResource(R.string.settings_privacy_policy),
             testTag = "settings-privacy-policy",
             onClick = onOpenPrivacyPolicy,
@@ -134,8 +142,8 @@ private fun LoadedContent(
 }
 
 /**
- * Row that leaves the screen (pack store, how it works, privacy policy); the whole card is the clickable
- * control. The trailing chevron marks it as a navigation row, which a plain title card did
+ * Row that leaves the screen (pack store, how it works, rate the app, privacy policy); the whole card is the
+ * clickable control. The trailing chevron marks it as a navigation row, which a plain title card did
  * not convey.
  */
 @Composable

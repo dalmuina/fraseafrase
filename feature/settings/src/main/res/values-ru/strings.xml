@@ -15,4 +15,5 @@
     <string name="settings_pack_store">Наборы фраз</string>
     <string name="settings_privacy_policy">Политика конфиденциальности</string>
     <string name="settings_how_it_works">Как это работает</string>
+    <string name="settings_rate_app">Оценить приложение</string>
 </resources>

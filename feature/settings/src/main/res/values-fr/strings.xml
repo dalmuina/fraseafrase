@@ -15,4 +15,5 @@
     <string name="settings_pack_store">Packs de phrases</string>
     <string name="settings_privacy_policy">Politique de confidentialité</string>
     <string name="settings_how_it_works">Comment ça marche</string>
+    <string name="settings_rate_app">Noter l’application</string>
 </resources>

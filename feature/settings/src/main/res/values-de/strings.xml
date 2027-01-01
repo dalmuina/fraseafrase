@@ -15,4 +15,5 @@
     <string name="settings_pack_store">Satzpakete</string>
     <string name="settings_privacy_policy">Datenschutzerklärung</string>
     <string name="settings_how_it_works">So funktioniert\'s</string>
+    <string name="settings_rate_app">App bewerten</string>
 </resources>

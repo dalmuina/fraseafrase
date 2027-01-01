@@ -19,7 +19,8 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
  * de paquetes: la navegación es de `:app`, no una acción del ViewModel (design D7 de `add-pack-store`).
  * [onOpenPrivacyPolicy] reenvía la petición de abrir la política de privacidad; `:app` decide la URL y cómo abrirla
  * (design D1 de `add-privacy-policy-link`). [onOpenHowItWorks] reenvía la petición de abrir "Cómo funciona", que
- * también resuelve `:app` (design D5 de `add-welcome-tutorial`).
+ * también resuelve `:app` (design D5 de `add-welcome-tutorial`). [onOpenAppRating] reenvía la petición de valorar la
+ * app; `:app` decide la URL de la ficha y cómo abrirla (design D1 de `add-rate-app-link`).
  */
 @Composable
 fun SettingsRoute(
@@ -29,6 +30,7 @@ fun SettingsRoute(
     onOpenPackStore: () -> Unit = {},
     onOpenPrivacyPolicy: () -> Unit = {},
     onOpenHowItWorks: () -> Unit = {},
+    onOpenAppRating: () -> Unit = {},
 ) {
     LaunchedEffect(Unit) { viewModel.onAction(SettingsAction.Resume) }
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
@@ -41,5 +43,6 @@ fun SettingsRoute(
         onOpenPackStore = onOpenPackStore,
         onOpenPrivacyPolicy = onOpenPrivacyPolicy,
         onOpenHowItWorks = onOpenHowItWorks,
+        onOpenAppRating = onOpenAppRating,
     )
 }
