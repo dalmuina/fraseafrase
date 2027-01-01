@@ -1,6 +1,6 @@
 # ADR-0025: Rotación de la tanda por prioridad y aprendizaje
 
-- **Estado:** Sustituido por ADR-0026 y ADR-0027
+- **Estado:** Sustituido por ADR-0026, ADR-0027 y ADR-0037 (solo la espera intra-nivel de los niveles 4 y 5)
 - **Fecha:** 2026-11-24
 - **Sustituye a:** ADR-0017 (parcialmente, en dos reglas: el `dueAtSession` de un acierto que no certifica y la
   composición de la tanda nueva por cuotas con bloque de dominadas). El filtro CEFR exacto de ADR-0021 y la

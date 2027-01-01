@@ -1,6 +1,6 @@
 # ADR-0018: Progreso básico sin certificadas de la tanda activa
 
-- **Estado:** Aceptado
+- **Estado:** Sustituido por ADR-0037 (solo el rango "0 a 5" del desglose)
 - **Fecha:** 2026-11-07
 - **Sustituye a:** ADR-0017 (parcialmente, solo el punto 6 de "Alcance del MVP")
 

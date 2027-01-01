@@ -275,7 +275,7 @@ class ProgressScreenTest {
         )
 
         // Then: la fila de nivel 0 muestra su número de frases junto a la insignia "Sin rango" (su
-        // etiqueta de nivel visible; el nivel 1 a 5 siempre muestran su propia insignia, spec
+        // etiqueta de nivel visible; los niveles 1 a 4 siempre muestran su propia insignia, spec
         // `level-badges`)
         composeTestRule.onNodeWithText("Sin rango").assertIsDisplayed()
         composeTestRule.onNodeWithText("6 frases").assertIsDisplayed()

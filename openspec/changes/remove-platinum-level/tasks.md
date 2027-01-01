@@ -37,7 +37,7 @@
 
 ## 5. Documentación y verificación final (sesión principal)
 
-- [ ] 5.1 Cambiar "(0 a 5)" por "(0 a 4)" en `CLAUDE.md` y citar ADR-0037 en su regla 4; comprobar con Grep (`(?i)platin|платин|0 a 5|1 a\s+5|a 5 \(Diamante\)|6 niveles`) que no quedan menciones en código, recursos ni documentación vigente (se exceptúan `design/mock/`, ADR anteriores, ADR-0037, migración y archivo de OpenSpec)
-- [ ] 5.2 Aceptar ADR-0037 y actualizar la línea de estado de ADR-0017, ADR-0018 y ADR-0025 y el índice `docs/adr/README.md` con la forma "Sustituido por 0037 (solo …)", conservando las sustituciones previas de 0017 y 0025; comprobar que no cambia nada más en esos tres ADR
-- [ ] 5.3 Probar en el emulador la actualización sobre una instalación de la versión anterior con frases en los niveles 4 y 5: la app abre y ambas salen en Diamante
-- [ ] 5.4 Ejecutar `./gradlew check` (tests, ktlint, detekt y lint) y `./gradlew koverVerify` en verde
+- [x] 5.1 Cambiar "(0 a 5)" por "(0 a 4)" en `CLAUDE.md` y citar ADR-0037 en su regla 4; comprobar con Grep (`(?i)platin|платин|0 a 5|1 a\s+5|a 5 \(Diamante\)|6 niveles`) que no quedan menciones en código, recursos ni documentación vigente (se exceptúan `design/mock/`, ADR anteriores, ADR-0037, migración y archivo de OpenSpec)
+- [x] 5.2 Aceptar ADR-0037 y actualizar la línea de estado de ADR-0017, ADR-0018 y ADR-0025 y el índice `docs/adr/README.md` con la forma "Sustituido por 0037 (solo …)", conservando las sustituciones previas de 0017 y 0025; comprobar que no cambia nada más en esos tres ADR
+- [x] 5.3 Probar en el emulador la actualización sobre una instalación de la versión anterior con frases en los niveles 4 y 5: la app abre y ambas salen en Diamante. Hecho 2027-01-01 en emulador, de `develop` (9da86fc) a la rama, sembrando los niveles 4 y 5 en `practice.db`: práctica muestra Diamante y progreso cuenta 2 en Diamante, sin errores
+- [x] 5.4 Ejecutar `./gradlew check` (tests, ktlint, detekt y lint) y `./gradlew koverVerify` en verde

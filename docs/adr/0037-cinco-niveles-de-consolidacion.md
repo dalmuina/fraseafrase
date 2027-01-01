@@ -1,6 +1,6 @@
 # ADR-0037: Cinco niveles de consolidación, sin Platino
 
-- **Estado:** Propuesto
+- **Estado:** Aceptado
 - **Fecha:** 2027-01-01
 - **Sustituye a:** ADR-0017 (parcialmente, solo el nivel máximo y el enfriamiento de los niveles 4 y 5), ADR-0018
   (parcialmente, solo el rango "0 a 5" del desglose) y ADR-0025 (parcialmente, solo la espera intra-nivel de los
