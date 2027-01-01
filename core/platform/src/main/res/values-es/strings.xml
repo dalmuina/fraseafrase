@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_channel_name">Recordatorio de estudio</string>
+    <string name="reminder_title">Hora de practicar: %1$s</string>
+    <string name="reminder_text">Con unas pocas frases basta por hoy.</string>
+</resources>

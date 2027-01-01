@@ -35,12 +35,12 @@ Nota: los fakes de `:core:testing` van en este grupo porque los tests del domini
 Nota: los textos van en este grupo porque el notificador no compila sin ellos. Los adaptadores de Android se prueban en el
 grupo 4 (design D8).
 
-- [ ] 3.1 Test rojo `NativeLanguageNameTest` con los 7 idiomas del catálogo e implementación. Escenario SR: "Idioma destino e
+- [x] 3.1 Test rojo `NativeLanguageNameTest` con los 7 idiomas del catálogo e implementación. Escenario SR: "Idioma destino e
   idioma de la interfaz".
-- [ ] 3.2 Crear `SystemClock` y `AlarmReminderScheduler` (design D5). Verificar: compila; comportamiento en 4.3.
-- [ ] 3.3 Añadir los textos en los 7 idiomas, el icono monocromo, `LocalizedContext` y `NotificationReminderNotifier`
+- [x] 3.2 Crear `SystemClock` y `AlarmReminderScheduler` (design D5). Verificar: compila; comportamiento en 4.3.
+- [x] 3.3 Añadir los textos en los 7 idiomas, el icono monocromo, `LocalizedContext` y `NotificationReminderNotifier`
   (design D5). Verificar: compila; comportamiento en 4.4.
-- [ ] 3.4 `./gradlew :core:platform:check -q --console=plain` en verde, sin traducciones ausentes en lint.
+- [x] 3.4 `./gradlew :core:platform:check -q --console=plain` en verde, sin traducciones ausentes en lint.
 
 ## 4. :app: receptor y cableado (tdd-implementer)
 
