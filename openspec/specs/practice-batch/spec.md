@@ -311,10 +311,10 @@ solo MUST entrar en el último tramo.
 #### Scenario: Una frase de nivel alto sin vencer no entra
 
 - **GIVEN** N igual a 10, sesión actual 20, ocho pendientes de nivel 1, ninguna de nivel 0, veinte frases nuevas
-  disponibles, una frase de nivel 5 con `dueAtSession` igual a 30 y una frase de nivel 4 con `dueAtSession`
+  disponibles, una frase de nivel 4 con `dueAtSession` igual a 30 y una frase de nivel 3 con `dueAtSession`
   igual a 25
 - **WHEN** se compone la tanda
-- **THEN** la tanda contiene las ocho pendientes y 2 nuevas, y ninguna de las dos frases de nivel 4 y 5
+- **THEN** la tanda contiene las ocho pendientes y 2 nuevas, y ninguna de las dos frases de nivel 3 y 4
 
 #### Scenario: Una pendiente de nivel CEFR inferior o superior no entra
 
