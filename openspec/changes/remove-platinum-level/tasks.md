@@ -13,11 +13,11 @@
 
 ## 2. Migración de `practice.db` a la versión 3 (`:core:data`)
 
-- [ ] 2.1 Extraer `withPracticeSetup()` sin cambiar el comportamiento y usarla en `createPracticeDatabase` y en los builders de los tests (design D3); `:core:data:test` en verde
-- [ ] 2.2 Crear `PracticeMigrationTest` (JVM) con una base de la versión 2 y sus triggers antiguos (design, "Estrategia de test"), con los cinco escenarios de `practice-persistence` "Migración del estado de práctica a la versión 3"; comprobar que fallan "Una frase en Diamante sigue en Diamante" (el 5 no se convierte) y "Una base migrada rechaza un nivel 5" (el trigger antiguo lo admite); los otros tres son de caracterización y ya pasan
-- [ ] 2.3 Cambiar en `PracticeSchemaTest` el caso de actualizar a nivel 6 por nivel 5; comprobar que falla porque el trigger aún admite el 5 ("Una base migrada rechaza un nivel 5")
-- [ ] 2.4 Subir `PracticeDatabase` a la versión 3, añadir `MIGRATION_2_3` en `PracticeMigrations.kt`, registrarla en `withPracticeSetup()`, limitar los triggers a 4 y exportar `3.json` sin tocar `1.json` ni `2.json` (design D2), con los KDoc de `PracticeDatabase` (versión 3) y `PracticeSchema` (cambiar la condición de un trigger exige borrarlo en una migración) al día; 2.2 y 2.3 en verde
-- [ ] 2.5 Añadir a `PracticeDatabaseMigrationTest` la migración 2 → 3 validada contra `3.json` con `runMigrationsAndValidate(3, listOf(MIGRATION_2_3))`, porque el helper no usa `withPracticeSetup()` ("Una frase en Diamante sigue en Diamante", "La tanda activa y el contador se conservan al migrar a la versión 3"); ejecutar la clase en el emulador (`ANDROID_SERIAL=emulator-5554`) y `:core:data:check` en verde
+- [x] 2.1 Extraer `withPracticeSetup()` sin cambiar el comportamiento y usarla en `createPracticeDatabase` y en los builders de los tests (design D3); `:core:data:test` en verde
+- [x] 2.2 Crear `PracticeMigrationTest` (JVM) con una base de la versión 2 y sus triggers antiguos (design, "Estrategia de test"), con los cinco escenarios de `practice-persistence` "Migración del estado de práctica a la versión 3"; comprobar que fallan "Una frase en Diamante sigue en Diamante" (el 5 no se convierte) y "Una base migrada rechaza un nivel 5" (el trigger antiguo lo admite); los otros tres son de caracterización y ya pasan
+- [x] 2.3 Cambiar en `PracticeSchemaTest` el caso de actualizar a nivel 6 por nivel 5; comprobar que falla porque el trigger aún admite el 5 ("Una base migrada rechaza un nivel 5")
+- [x] 2.4 Subir `PracticeDatabase` a la versión 3, añadir `MIGRATION_2_3` en `PracticeMigrations.kt`, registrarla en `withPracticeSetup()`, limitar los triggers a 4 y exportar `3.json` sin tocar `1.json` ni `2.json` (design D2), con los KDoc de `PracticeDatabase` (versión 3) y `PracticeSchema` (cambiar la condición de un trigger exige borrarlo en una migración) al día; 2.2 y 2.3 en verde
+- [x] 2.5 Añadir a `PracticeDatabaseMigrationTest` la migración 2 → 3 validada contra `3.json` con `runMigrationsAndValidate(3, listOf(MIGRATION_2_3))`, porque el helper no usa `withPracticeSetup()` ("Una frase en Diamante sigue en Diamante", "La tanda activa y el contador se conservan al migrar a la versión 3"); ejecutar la clase en el emulador (`ANDROID_SERIAL=emulator-5554`) y `:core:data:check` en verde
 
 ## 3. Insignias (`:core:designsystem`)
 

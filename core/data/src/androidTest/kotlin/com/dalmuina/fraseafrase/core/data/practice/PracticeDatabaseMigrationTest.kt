@@ -12,7 +12,8 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 
-// Requisito "Migración del estado de práctica a la versión 2" de practice-persistence (ADR-0030, design D7).
+// Requisitos "Migración del estado de práctica a la versión 2" y "a la versión 3" de practice-persistence (ADR-0030).
+// La 2 -> 3 es manual (ADR-0037): el helper no usa withPracticeSetup(), así que se le pasa aquí.
 @RunWith(AndroidJUnit4::class)
 class PracticeDatabaseMigrationTest {
 
@@ -72,6 +73,66 @@ class PracticeDatabaseMigrationTest {
             assertEquals(
                 listOf(10L, 3L, 1L),
                 connection.singleRow("SELECT capacity, hits, misses FROM active_batch WHERE target_locale = 'pt-PT'"),
+            )
+            assertEquals(
+                listOf(7L),
+                connection.singleRow("SELECT session_count FROM session_counter WHERE target_locale = 'pt-PT'"),
+            )
+        }
+    }
+
+    // Scenario: Una frase en Diamante sigue en Diamante (spec: practice-persistence)
+    @Test
+    fun givenVersion2DiamondPhrase_whenMigrating_thenItStaysDiamond() = runTest {
+        // Given
+        helper.createDatabase(2).use { connection ->
+            connection.execSQL(
+                "INSERT INTO phrase_progress (phrase_id, target_locale, level, streak, answered_in_batch, " +
+                    "due_at_session, batch_position, consecutive_sessions, revision) " +
+                    "VALUES ('A', 'pt-PT', 5, 1, 0, 30, NULL, 0, 2)",
+            )
+        }
+
+        // When
+        helper.runMigrationsAndValidate(3, listOf(MIGRATION_2_3)).use { connection ->
+            // Then
+            assertEquals(
+                listOf(4L, 1L, 30L, 2L),
+                connection.singleRow(
+                    "SELECT level, streak, due_at_session, revision FROM phrase_progress " +
+                        "WHERE phrase_id = 'A' AND target_locale = 'pt-PT'",
+                ),
+            )
+        }
+    }
+
+    // Scenario: La tanda activa y el contador se conservan al migrar a la versión 3 (spec: practice-persistence)
+    @Test
+    fun givenVersion2ActiveBatchAndCounter_whenMigrating_thenTheyAreKept() = runTest {
+        // Given
+        helper.createDatabase(2).use { connection ->
+            connection.execSQL(
+                "INSERT INTO active_batch (target_locale, capacity, hits, misses, levelUps) " +
+                    "VALUES ('pt-PT', 10, 3, 1, 0)",
+            )
+            connection.execSQL(
+                "INSERT INTO phrase_progress (phrase_id, target_locale, level, streak, answered_in_batch, " +
+                    "due_at_session, batch_position, consecutive_sessions, revision) " +
+                    "VALUES ('A', 'pt-PT', 5, 0, 0, 0, 0, 0, 1)",
+            )
+            connection.execSQL("INSERT INTO session_counter (target_locale, session_count) VALUES ('pt-PT', 7)")
+        }
+
+        // When
+        helper.runMigrationsAndValidate(3, listOf(MIGRATION_2_3)).use { connection ->
+            // Then
+            assertEquals(
+                listOf(10L, 3L, 1L),
+                connection.singleRow("SELECT capacity, hits, misses FROM active_batch WHERE target_locale = 'pt-PT'"),
+            )
+            assertEquals(
+                listOf(0L),
+                connection.singleRow("SELECT batch_position FROM phrase_progress WHERE phrase_id = 'A'"),
             )
             assertEquals(
                 listOf(7L),

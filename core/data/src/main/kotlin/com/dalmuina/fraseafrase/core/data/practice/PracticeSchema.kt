@@ -13,18 +13,19 @@ import androidx.sqlite.execSQL
  * aborta la sentencia. Los triggers se crean en cada apertura con `IF NOT EXISTS`, no solo al crear la base: una
  * migración que recrea tablas los elimina sin aviso y Room no los conoce (design D5, revisión). Los UNIQUE de posición
  * sí son índices de Room. La PK `target_locale` de `active_batch` garantiza como máximo una fila por idioma destino,
- * sin trigger de singleton (design "PracticeDatabase v4" de `add-multi-language-catalog`).
+ * sin trigger de singleton (design "PracticeDatabase v4" de `add-multi-language-catalog`). Como `IF NOT EXISTS`
+ * conserva el trigger que ya exista, cambiar la condición de uno exige borrarlo en una migración ([MIGRATION_2_3]).
  */
 internal object PracticeSchema {
 
-    private const val LEVEL_RANGE_MESSAGE = "level must be 0..5"
+    private const val LEVEL_RANGE_MESSAGE = "level must be 0..4"
     private const val CAPACITY_MESSAGE = "capacity must be 10..30"
 
     val triggers: List<String> = listOf(
         guard(
             name = "phrase_progress_level_range",
             table = "phrase_progress",
-            condition = "NEW.level < 0 OR NEW.level > 5",
+            condition = "NEW.level < 0 OR NEW.level > 4",
             message = LEVEL_RANGE_MESSAGE,
         ),
         guard(
@@ -50,6 +51,12 @@ internal object PracticeSchema {
         }
 }
 
+/** Configuración común del builder, compartida por la base de producción y las de los tests. */
+internal fun RoomDatabase.Builder<PracticeDatabase>.withPracticeSetup(): RoomDatabase.Builder<PracticeDatabase> =
+    setDriver(BundledSQLiteDriver())
+        .addCallback(PracticeSchema.callback)
+        .addMigrations(MIGRATION_2_3)
+
 /**
  * Base de producción en el almacenamiento de la app. La crea `:app` mediante Hilt. Sin fallback destructivo de
  * migración (ADR-0030): una versión sin camino de migración hace fallar la apertura en vez de borrar el progreso
@@ -57,6 +64,5 @@ internal object PracticeSchema {
  */
 fun createPracticeDatabase(context: Context): PracticeDatabase =
     Room.databaseBuilder(context, PracticeDatabase::class.java, "practice.db")
-        .setDriver(BundledSQLiteDriver())
-        .addCallback(PracticeSchema.callback)
+        .withPracticeSetup()
         .build()
