@@ -45,7 +45,6 @@ class DsLevelBadgeTest {
         composeTestRule.onNodeWithText("Bronce").assertDoesNotExist()
         composeTestRule.onNodeWithText("Plata").assertDoesNotExist()
         composeTestRule.onNodeWithText("Oro").assertDoesNotExist()
-        composeTestRule.onNodeWithText("Platino").assertDoesNotExist()
         composeTestRule.onNodeWithText("Diamante").assertDoesNotExist()
     }
 
@@ -91,9 +90,9 @@ class DsLevelBadgeTest {
         composeTestRule.onNodeWithText("Oro").assertExists()
     }
 
-    // Scenario: Nivel 4 muestra Platino (spec: level-badges)
+    // Scenario: Nivel 4 muestra Diamante (spec: level-badges)
     @Test
-    fun givenLevel4WhenPaintingThenPlatinoIsShown() {
+    fun givenLevel4WhenPaintingThenDiamanteIsShown() {
         composeTestRule.setContent {
             LocalizedContent {
                 AppTheme {
@@ -102,21 +101,22 @@ class DsLevelBadgeTest {
             }
         }
 
-        composeTestRule.onNodeWithText("Platino").assertExists()
+        composeTestRule.onNodeWithTag("ds-level-badge-icon-diamante").assertExists()
+        composeTestRule.onNodeWithText("Diamante").assertExists()
     }
 
-    // Scenario: Nivel 5 muestra Diamante (spec: level-badges)
+    // Scenario: el nivel 5 ya no existe y no tiene insignia (ADR-0037)
     @Test
-    fun givenLevel5WhenPaintingThenDiamanteIsShown() {
+    fun givenLevel5WhenPaintingThenNoBadgeIsShown() {
         composeTestRule.setContent {
             LocalizedContent {
                 AppTheme {
-                    DsLevelBadge(level = 5)
+                    DsLevelBadge(level = 5, modifier = Modifier.testTag("level-5"))
                 }
             }
         }
 
-        composeTestRule.onNodeWithText("Diamante").assertExists()
+        composeTestRule.onNodeWithTag("level-5").assertDoesNotExist()
     }
 
     // Scenario: Insignia en el idioma de la interfaz (spec: level-badges)

@@ -25,7 +25,7 @@ import com.dalmuina.fraseafrase.core.designsystem.theme.AppTheme
 import com.dalmuina.fraseafrase.core.designsystem.theme.LightAppColors
 
 /**
- * Insignia visual de un nivel de consolidación (0 a 5, ADR-0012/ADR-0015). Recibe un [Int] en vez
+ * Insignia visual de un nivel de consolidación (0 a 4, ADR-0015/ADR-0037). Recibe un [Int] en vez
  * del tipo `Level` del dominio, ya que `:core:designsystem` no depende de ningún módulo del
  * proyecto (ADR-0010, design D1). El nivel 0 pinta la insignia "Sin rango" (design D3) como un
  * círculo discontinuo dibujado con [Canvas] (adopt-reference-mock-ui, design - decisión 2): un
@@ -85,7 +85,7 @@ private fun SinRangoBadgeIcon(modifier: Modifier = Modifier) {
 }
 
 /**
- * Icono y etiqueta de un nivel de consolidación de 0 a 5 (design D3). `internal`: lo reutiliza
+ * Icono y etiqueta de un nivel de consolidación de 0 a 4 (design D3). `internal`: lo reutiliza
  * [DsLevelBadgeChange] para reconstruir la misma estructura `Row(Icon, Text)` con un `Crossfade`
  * por elemento (design new-badge-animation D4), sin salir de `:core:designsystem` (ADR-0010).
  */
@@ -99,35 +99,33 @@ private const val LEVEL_SIN_RANGO = 0
 private const val LEVEL_BRONCE = 1
 private const val LEVEL_PLATA = 2
 private const val LEVEL_ORO = 3
-private const val LEVEL_PLATINO = 4
-private const val LEVEL_DIAMANTE = 5
+private const val LEVEL_DIAMANTE = 4
 
 /**
- * Color exterior exacto de la insignia de un nivel de consolidación de 0 a 5, o `null` fuera de
+ * Color exterior exacto de la insignia de un nivel de consolidación de 0 a 4, o `null` fuera de
  * rango (design - decisión 2). Lo usa la fila de rango de Progreso para pintar su
  * [DsProgressBar] con el color exacto de ese rango (adopt-reference-mock-ui, tasks 8.2).
  */
 fun levelBadgeAccentColor(level: Int): Color? = levelBadgeColors(level)?.exterior
 
-/** Recurso con el nombre de la insignia de un nivel de 0 a 5, o `null` fuera de rango. */
+/** Recurso con el nombre de la insignia de un nivel de 0 a 4, o `null` fuera de rango. */
 @StringRes
 fun levelBadgeLabelRes(level: Int): Int? = when (level) {
     LEVEL_SIN_RANGO -> R.string.ds_level_badge_0
     LEVEL_BRONCE -> R.string.ds_level_badge_1
     LEVEL_PLATA -> R.string.ds_level_badge_2
     LEVEL_ORO -> R.string.ds_level_badge_3
-    LEVEL_PLATINO -> R.string.ds_level_badge_4
-    LEVEL_DIAMANTE -> R.string.ds_level_badge_5
+    LEVEL_DIAMANTE -> R.string.ds_level_badge_4
     else -> null
 }
 
 /**
- * Colores exterior/interior exactos de la insignia de un nivel de consolidación de 0 a 5, según la
+ * Colores exterior/interior exactos de la insignia de un nivel de consolidación de 0 a 4, según la
  * tabla "Rangos" de `design/mock/design-tokens.md` (adopt-reference-mock-ui, design - decisión 2).
  * Para "Sin rango" [interior] es `null`: la insignia es un único trazo discontinuo, sin relleno.
  * Para "Diamante" [interior] es el color de las facetas (trazo interno), no un relleno como en el
  * resto de niveles. Es la fuente de verdad en Kotlin que usa [SinRangoBadgeIcon]; los niveles 1 a
- * 5 siguen pintándose con los `VectorDrawable` `ic_rango_*`, que ya embeben estos mismos valores.
+ * 4 siguen pintándose con los `VectorDrawable` `ic_rango_*`, que ya embeben estos mismos valores.
  */
 internal data class LevelBadgeColors(val exterior: Color, val interior: Color?)
 
@@ -139,8 +137,6 @@ private val PlataExterior = Color(0xFF8E98A5)
 private val PlataInterior = Color(0xFFD5DAE1)
 private val OroExterior = Color(0xFFD9A21B)
 private val OroInterior = Color(0xFFF4CF6B)
-private val PlatinoExterior = Color(0xFF3E9C9C)
-private val PlatinoInterior = Color(0xFFA9DCDC)
 private val DiamanteExterior = Color(0xFF4F7DF0)
 private val DiamanteFacetas = Color(0xFFC9D8FF)
 
@@ -150,7 +146,6 @@ internal fun levelBadgeColors(level: Int): LevelBadgeColors? = when (level) {
     LEVEL_BRONCE -> LevelBadgeColors(exterior = BronceExterior, interior = BronceInterior)
     LEVEL_PLATA -> LevelBadgeColors(exterior = PlataExterior, interior = PlataInterior)
     LEVEL_ORO -> LevelBadgeColors(exterior = OroExterior, interior = OroInterior)
-    LEVEL_PLATINO -> LevelBadgeColors(exterior = PlatinoExterior, interior = PlatinoInterior)
     LEVEL_DIAMANTE -> LevelBadgeColors(exterior = DiamanteExterior, interior = DiamanteFacetas)
     else -> null
 }
@@ -178,11 +173,6 @@ internal fun levelBadgeSpec(level: Int): LevelBadgeSpec? {
             iconTestTag = "ds-level-badge-icon-oro",
             labelRes = labelRes
         )
-        LEVEL_PLATINO -> LevelBadgeSpec(
-            drawableRes = R.drawable.ic_rango_platino,
-            iconTestTag = "ds-level-badge-icon-platino",
-            labelRes = labelRes
-        )
         LEVEL_DIAMANTE -> LevelBadgeSpec(
             drawableRes = R.drawable.ic_rango_diamante,
             iconTestTag = "ds-level-badge-icon-diamante",
@@ -192,9 +182,9 @@ internal fun levelBadgeSpec(level: Int): LevelBadgeSpec? {
     }
 }
 
-private val AllLevels = listOf(0, 1, 2, 3, 4, 5)
+private val AllLevels = listOf(0, 1, 2, 3, 4)
 
-// Un único preview con los 6 niveles en columna (en vez de uno por nivel) para no superar el
+// Un único preview con los 5 niveles en columna (en vez de uno por nivel) para no superar el
 // límite de funciones por archivo de detekt (TooManyFunctions) al añadir levelBadgeColors y
 // SinRangoBadgeIcon.
 @PreviewLightDark

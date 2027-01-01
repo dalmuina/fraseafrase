@@ -21,9 +21,9 @@
 
 ## 3. Insignias (`:core:designsystem`)
 
-- [ ] 3.1 Adaptar `DsLevelBadgeTest` (unitario e instrumentado): nivel 4 es Diamante con sus colores, y el 5 no tiene insignia; quitar los casos de Platino y comprobar que los unitarios fallan. Escenarios de `level-badges`: "Nivel 4 muestra Diamante", "Insignia en el idioma de la interfaz"
-- [ ] 3.2 Poner Diamante en el nivel 4 de `DsLevelBadge.kt`, eliminar Platino (constantes, colores, spec, preview y KDoc) y borrar `ic_rango_platino.xml` (design D5)
-- [ ] 3.3 En los 7 `strings.xml`, dar a `ds_level_badge_4` el texto de Diamante y eliminar `ds_level_badge_5`; `:core:designsystem:check` en verde y `DsLevelBadgeTest` instrumentado en verde en el emulador
+- [x] 3.1 Adaptar `DsLevelBadgeTest` (unitario e instrumentado): nivel 4 es Diamante con sus colores, y el 5 no tiene insignia; quitar los casos de Platino y comprobar que los unitarios fallan. Escenarios de `level-badges`: "Nivel 4 muestra Diamante", "Insignia en el idioma de la interfaz"
+- [x] 3.2 Poner Diamante en el nivel 4 de `DsLevelBadge.kt`, eliminar Platino (constantes, colores, spec, preview y KDoc) y borrar `ic_rango_platino.xml` (design D5)
+- [x] 3.3 En los 7 `strings.xml`, dar a `ds_level_badge_4` el texto de Diamante y eliminar `ds_level_badge_5`; `:core:designsystem:check` en verde y `DsLevelBadgeTest` instrumentado en verde en el emulador
 
 ## 4. Pantallas de práctica y progreso (`:feature:session`, `:feature:progress`)
 
