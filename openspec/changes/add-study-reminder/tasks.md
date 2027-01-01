@@ -44,20 +44,20 @@ grupo 4 (design D8).
 
 ## 4. :app: receptor y cableado (tdd-implementer)
 
-- [ ] 4.1 Tests rojos `StudyReminderBroadcastsTest` y `LaunchBroadcastTest` (JVM) e implementación (design D6): la acción propia
+- [x] 4.1 Tests rojos `StudyReminderBroadcastsTest` y `LaunchBroadcastTest` (JVM) e implementación (design D6): la acción propia
   entrega, las cuatro del sistema programan y una desconocida no hace nada; si la entrega lanza una excepción, no se propaga y la
   difusión termina una sola vez. Escenarios SR: "Reinicio del móvil" y "Cambio de zona
   horaria".
-- [ ] 4.2 Test rojo `ScheduleReminderOnStartTest` (JVM) e implementación del observador, sin registrarlo todavía. Escenario SR: "La app pasa a primer plano".
-- [ ] 4.3 Añadir `ReminderModule`, `StudyReminderReceiver` y el manifiesto (design D6), y registrar `ScheduleReminderOnStart` en
+- [x] 4.2 Test rojo `ScheduleReminderOnStartTest` (JVM) e implementación del observador, sin registrarlo todavía. Escenario SR: "La app pasa a primer plano".
+- [x] 4.3 Añadir `ReminderModule`, `StudyReminderReceiver` y el manifiesto (design D6), y registrar `ScheduleReminderOnStart` en
   `MainActivity`. Test instrumentado
   `AlarmReminderSchedulerTest`: tras programar dos veces hay un solo `PendingIntent`, y ninguno tras cancelar.
   Comprobar que falla al quitar temporalmente la cancelación. Escenarios SR: "Cambiar la hora sustituye al programado" y
   "Desactivar cancela".
-- [ ] 4.4 Test instrumentado `NotificationReminderNotifierTest`, con el permiso concedido: título en español con `de-DE`, título
+- [x] 4.4 Test instrumentado `NotificationReminderNotifierTest`, con el permiso concedido: título en español con `de-DE`, título
   en inglés con `ja-JP` y `fr-FR`, una sola notificación tras dos avisos y `canNotify` falso con el canal bloqueado. Comprobar
   que falla con un id de notificación variable. Escenarios SR: los tres de "Contenido de la notificación"; SS: "Notificaciones bloqueadas".
-- [ ] 4.5 `./gradlew :app:check :app:compileDebugAndroidTestKotlin -q --console=plain` en verde.
+- [x] 4.5 `./gradlew :app:check :app:compileDebugAndroidTestKotlin -q --console=plain` en verde.
 
 ## 5. :core:domain: fecha de la última práctica (tdd-implementer)
 
