@@ -8,11 +8,13 @@ import com.dalmuina.fraseafrase.core.domain.catalog.DefaultSourceLocale
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.catalog.ObtainCatalogPhrasesForActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.catalog.ObtainSourceLanguage
+import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.practice.ActiveBatch
 import com.dalmuina.fraseafrase.core.domain.practice.AnswerPhrase
 import com.dalmuina.fraseafrase.core.domain.practice.ObtainPracticeSession
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeSnapshot
 import com.dalmuina.fraseafrase.core.domain.practice.RevertLastAnswer
+import com.dalmuina.fraseafrase.core.domain.purchases.PackId
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
@@ -74,6 +76,13 @@ internal fun loaded(vararg phrases: CatalogPhrase): CatalogLoadResult.Loaded =
 /** Catálogo con una frase de prueba por cada id, en el orden dado. */
 internal fun catalogOf(vararg ids: String): CatalogLoadResult.Loaded =
     loaded(*ids.map { aCatalogPhrase(id = it) }.toTypedArray())
+
+/** A catalog with two phrases, A and B, plus one of the `travel` pack, only available once unlocked. */
+internal val catalogWithPack = loaded(
+    aCatalogPhrase(id = "A"),
+    aCatalogPhrase(id = "B"),
+    aCatalogPhrase(id = "P", catalogSource = PhraseSource.Pack(PackId("travel"))),
+)
 
 /** Orden de ids de la tanda activa guardada, para comprobar la persistencia tras una acción. */
 internal suspend fun FakePracticeRepository.activeOrder(): List<String> =

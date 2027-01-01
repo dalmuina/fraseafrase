@@ -174,7 +174,7 @@ class PracticeSessionViewModel @Inject constructor(
         // `add-pack-composition`). Sin `previous` (carga inicial, Resume tras un cambio externo de tanda o recarga
         // tras generar sesión) no hay ninguna que continuar. Se comprueba antes de sustituir `loadedBatch`.
         if (previous == null || !session.continues(previous, loadedBatch)) pendingUndo = null
-        if (session is PracticeSessionResult.Ready) loadedBatch = session.items.map { it.toLoadedItem() }
+        loadedBatch = session.loadedItems()
         _uiState.value = when (session) {
             is PracticeSessionResult.Ready -> {
                 val current = session.items.first()
@@ -217,24 +217,29 @@ class PracticeSessionViewModel @Inject constructor(
         viewModelScope.launch {
             revertLastAnswer(state.activeTargetLocale, undo.answer)
             val session = obtainPracticeSession(state.activeTargetLocale)
-            if (session is PracticeSessionResult.Ready) {
-                val current = session.items.first()
-                _uiState.value = PracticeSessionUiState.Practicing(
-                    current = current,
-                    revealed = true,
-                    busy = false,
-                    completed = session.isComplete,
-                    index = undo.indexBefore,
-                    total = session.items.size,
-                    remainingHitsForNextLevel = current.remainingHitsForNextLevel(),
-                    nextLevel = current.nextLevel(),
-                    badgeChange = null,
-                    canRevertLastAnswer = false,
-                    hits = session.batchOutcome.hits,
-                    misses = session.batchOutcome.misses,
-                    levelUps = session.batchOutcome.levelUps,
-                    activeTargetLocale = state.activeTargetLocale,
-                )
+            loadedBatch = session.loadedItems()
+            _uiState.value = when (session) {
+                is PracticeSessionResult.Ready -> {
+                    val current = session.items.first()
+                    PracticeSessionUiState.Practicing(
+                        current = current,
+                        revealed = true,
+                        busy = false,
+                        completed = session.isComplete,
+                        index = undo.indexBefore,
+                        total = session.items.size,
+                        remainingHitsForNextLevel = current.remainingHitsForNextLevel(),
+                        nextLevel = current.nextLevel(),
+                        badgeChange = null,
+                        canRevertLastAnswer = false,
+                        hits = session.batchOutcome.hits,
+                        misses = session.batchOutcome.misses,
+                        levelUps = session.batchOutcome.levelUps,
+                        activeTargetLocale = state.activeTargetLocale,
+                    )
+                }
+                PracticeSessionResult.NothingToPractice -> PracticeSessionUiState.NothingToPractice
+                is PracticeSessionResult.CatalogFailed -> PracticeSessionUiState.CatalogError
             }
         }
     }
@@ -259,6 +264,10 @@ private data class LoadedItem(
 )
 
 private fun PracticeItem.toLoadedItem(): LoadedItem = LoadedItem(id, source, targetLocale, packName)
+
+/** The batch the screen shows for this result: empty when there is none. */
+private fun PracticeSessionResult.loadedItems(): List<LoadedItem> =
+    if (this is PracticeSessionResult.Ready) items.map { it.toLoadedItem() } else emptyList()
 
 /**
  * Compara [this] con [loaded], la tanda ya cargada: distinta si cambió resultado, frase, orden, tamaño, texto de

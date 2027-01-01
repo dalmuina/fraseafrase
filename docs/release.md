@@ -84,14 +84,14 @@ calcula el de cada país. La app muestra siempre el precio que devuelve Play; si
 Desde la pista de prueba interna y con un tester de licencia (Play Billing no se puede probar fuera de una pista):
 
 - [x] Compra de un paquete (Viajes).
-- [ ] Compra de varios paquetes en un solo pago.
-- [ ] Cancelación y pago rechazado.
-- [ ] Compra pendiente, hasta completarse.
-- [ ] La compra sigue activa pasados 3 minutos (confirmada; sin confirmar, Play la reembolsa a los testers).
-- [ ] Precio en la moneda de otro país.
-- [ ] Sin red.
-- [ ] Restauración tras reinstalar.
-- [ ] Reembolso.
+- [x] Compra de varios paquetes en un solo pago.
+- [x] Cancelación y pago rechazado.
+- [x] Compra pendiente, hasta completarse.
+- [x] La compra sigue activa pasados 3 minutos (confirmada; sin confirmar, Play la reembolsa a los testers).
+- [x] Precio en la moneda de otro país.
+- [x] Sin red: la hoja de Google se queda cargando y se sale con atrás.
+- [x] Restauración tras reinstalar.
+- [x] Reembolso.
 
 ## Alternativa: variables de entorno (CI)
 

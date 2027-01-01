@@ -234,11 +234,12 @@ Ninguno bloqueó `add-pack-composition`. Los que tocan lógica necesitan su prop
 
 ### Posibles fallos (deducidos del código o vistos en revisión, sin test)
 
-- `PracticeSessionViewModel.revertLast()` no actualiza `loadedBatch`: un `Resume` justo después de revertir puede ocultar
-  la traducción y volver a la posición 1; si los derechos cambian entre autoevaluar y revertir, la siguiente
-  autoevaluación no ofrece revertir. Arreglo propuesto: asignarlo en la rama `Ready`, con su test. Candidato a cambio ligero.
-- `PracticeSessionViewModel` no limpia `loadedBatch` al pasar a `NothingToPractice`: una tanda idéntica recompuesta
-  después se ignora en `Resume` (solo posible con un paquete sin algún nivel CEFR).
+- Hecho (`fix-revert-loaded-batch`): `PracticeSessionViewModel.revertLast()` mantiene `loadedBatch` al día, así que un
+  `Resume` tras revertir conserva la traducción revelada y la posición.
+- Hecho (`fix-revert-loaded-batch`): `PracticeSessionViewModel` limpia `loadedBatch` cuando no hay tanda que mostrar
+  (`NothingToPractice` y `CatalogFailed`), así que una tanda idéntica recompuesta después se vuelve a mostrar.
+- Si la tanda se recompone al revertir, se muestra revelada la primera frase de la tanda nueva, con la posición anterior.
+  La spec no lo cubre.
 - Si la composición da `NothingAvailable` (p. ej. el filtro deja solo un paquete sin frases del nivel elegido), no se
   registran ajustes aplicados y cada obtención reintenta componer.
 - Tras recomponerse la tanda al autoevaluar, el indicador de posición sigue desde el anterior. La spec no lo cubre.
