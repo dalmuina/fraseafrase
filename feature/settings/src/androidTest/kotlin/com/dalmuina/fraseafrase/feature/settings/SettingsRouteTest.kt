@@ -1,7 +1,24 @@
 package com.dalmuina.fraseafrase.feature.settings
 
+import android.Manifest
+import android.os.Build
+import androidx.activity.compose.LocalActivityResultRegistryOwner
+import androidx.activity.result.ActivityResultRegistry
+import androidx.activity.result.ActivityResultRegistryOwner
+import androidx.activity.result.contract.ActivityResultContract
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.test.assertCountEquals
+import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.junit4.v2.createComposeRule
+import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
+import androidx.core.app.ActivityOptionsCompat
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleOwner
+import androidx.lifecycle.LifecycleRegistry
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogLoadResult
 import com.dalmuina.fraseafrase.core.domain.catalog.CatalogRepository
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
@@ -16,6 +33,13 @@ import com.dalmuina.fraseafrase.core.domain.purchases.Entitlements
 import com.dalmuina.fraseafrase.core.domain.purchases.Pack
 import com.dalmuina.fraseafrase.core.domain.purchases.PackId
 import com.dalmuina.fraseafrase.core.domain.purchases.PackRepository
+import com.dalmuina.fraseafrase.core.domain.reminder.ObtainStudyReminder
+import com.dalmuina.fraseafrase.core.domain.reminder.ReminderNotifier
+import com.dalmuina.fraseafrase.core.domain.reminder.ReminderScheduler
+import com.dalmuina.fraseafrase.core.domain.reminder.SaveStudyReminder
+import com.dalmuina.fraseafrase.core.domain.reminder.ScheduleStudyReminder
+import com.dalmuina.fraseafrase.core.domain.reminder.StudyReminder
+import com.dalmuina.fraseafrase.core.domain.reminder.StudyReminderRepository
 import com.dalmuina.fraseafrase.core.domain.settings.AppliedSettings
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainAvailableLanguages
@@ -30,11 +54,15 @@ import com.dalmuina.fraseafrase.core.domain.settings.SourceFilterRepository
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
 import com.dalmuina.fraseafrase.core.domain.store.HasRegisteredPacks
+import com.dalmuina.fraseafrase.core.domain.time.Clock
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
+import org.junit.Assume.assumeTrue
 import org.junit.Rule
 import org.junit.Test
+import java.time.LocalTime
+import java.time.ZonedDateTime
 
 /**
  * Tests instrumentados de [SettingsRoute] (ADR-0007). Construye un [SettingsViewModel] real sobre fakes locales
@@ -118,11 +146,136 @@ class SettingsRouteTest {
         composeTestRule.onNodeWithTag("source_switch_p1").assertExists()
     }
 
+    // Scenario: Activar pide el permiso (spec: settings-screen)
+    @Test
+    fun givenADisabledReminder_whenTurningItOn_thenTheNotificationPermissionIsRequestedOnce() {
+        // Given: Android 13 o superior y el recordatorio desactivado
+        assumeTrue(Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU)
+        val registry = TestActivityResultRegistry()
+        showRoute(reminderViewModel(StudyReminder.DEFAULT), registry)
+
+        // When: el usuario activa el interruptor
+        composeTestRule.onNodeWithTag("settings-reminder-switch").performScrollTo().performClick()
+        composeTestRule.waitForIdle()
+
+        // Then: se pide el permiso de notificaciones una sola vez
+        assertEquals(listOf<Any?>(Manifest.permission.POST_NOTIFICATIONS), registry.launches)
+    }
+
+    // Scenario: Abrir Ajustes no pide el permiso (spec: settings-screen)
+    @Test
+    fun givenAnEnabledReminder_whenOpeningTheScreen_thenThePermissionIsNotRequested() {
+        // Given: el recordatorio activado, sin permiso
+        val registry = TestActivityResultRegistry()
+
+        // When: el usuario abre la pantalla de ajustes
+        showRoute(reminderViewModel(ENABLED_REMINDER, TestReminderNotifier(allowed = false)), registry)
+
+        // Then: no se pide el permiso
+        composeTestRule.onNodeWithTag("settings-reminder-switch").assertIsOn()
+        assertEquals(emptyList<Any?>(), registry.launches)
+    }
+
+    // Scenario: Permiso denegado (spec: settings-screen)
+    @Test
+    fun givenThePermissionRequest_whenItIsDenied_thenTheReminderStaysOnAndTheWarningAppears() {
+        // Given: la petición del permiso abierta al activar el recordatorio
+        assumeTrue(Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU)
+        val registry = TestActivityResultRegistry()
+        showRoute(reminderViewModel(StudyReminder.DEFAULT, TestReminderNotifier(allowed = false)), registry)
+        composeTestRule.onNodeWithTag("settings-reminder-switch").performScrollTo().performClick()
+        composeTestRule.waitForIdle()
+
+        // When: el usuario lo deniega
+        composeTestRule.runOnUiThread { registry.answer(false) }
+        composeTestRule.waitForIdle()
+
+        // Then: el interruptor sigue activado y aparece el aviso
+        composeTestRule.onNodeWithTag("settings-reminder-switch").assertIsOn()
+        composeTestRule.onNodeWithTag("settings-reminder-blocked").assertExists()
+    }
+
+    // Scenario: Volver con las notificaciones permitidas (spec: settings-screen)
+    @Test
+    fun givenTheWarning_whenNotificationsAreAllowedAndTheUserReturns_thenItGoesAway() {
+        // Given: la tarjeta con el aviso
+        val notifier = TestReminderNotifier(allowed = false)
+        val lifecycleOwner = TestLifecycleOwner()
+        showRoute(reminderViewModel(ENABLED_REMINDER, notifier), TestActivityResultRegistry(), lifecycleOwner)
+        composeTestRule.onNodeWithTag("settings-reminder-blocked").assertExists()
+
+        // When: el usuario permite las notificaciones en los ajustes del sistema y vuelve a la app
+        composeTestRule.runOnUiThread { lifecycleOwner.handle(Lifecycle.Event.ON_PAUSE) }
+        notifier.allowed = true
+        composeTestRule.runOnUiThread { lifecycleOwner.handle(Lifecycle.Event.ON_RESUME) }
+        composeTestRule.waitForIdle()
+
+        // Then: el aviso desaparece y el recordatorio sigue activado
+        composeTestRule.onAllNodesWithTag("settings-reminder-blocked").assertCountEquals(0)
+        composeTestRule.onNodeWithTag("settings-reminder-switch").assertIsOn()
+    }
+
+    private fun reminderViewModel(
+        reminder: StudyReminder,
+        notifier: ReminderNotifier = TestReminderNotifier(),
+    ): SettingsViewModel = settingsViewModel(
+        TestSettingsRepository(UserSettings(CefrLevel.A1, BatchSize(20))),
+        reminders = TestReminders(TestStudyReminderRepository(reminder), notifier),
+    )
+
+    private fun showRoute(
+        viewModel: SettingsViewModel,
+        registry: ActivityResultRegistry,
+        lifecycleOwner: TestLifecycleOwner = TestLifecycleOwner(),
+    ) {
+        composeTestRule.runOnUiThread { lifecycleOwner.handle(Lifecycle.Event.ON_RESUME) }
+        val registryOwner = object : ActivityResultRegistryOwner {
+            override val activityResultRegistry = registry
+        }
+        composeTestRule.setLocalizedContent {
+            CompositionLocalProvider(
+                LocalActivityResultRegistryOwner provides registryOwner,
+                LocalLifecycleOwner provides lifecycleOwner,
+            ) {
+                SettingsRoute(viewModel = viewModel)
+            }
+        }
+        composeTestRule.waitForIdle()
+    }
+
+    /** Records the permission requests and lets the test answer the last one. */
+    private class TestActivityResultRegistry : ActivityResultRegistry() {
+        val launches = mutableListOf<Any?>()
+        private var lastRequestCode = 0
+
+        override fun <I, O> onLaunch(
+            requestCode: Int,
+            contract: ActivityResultContract<I, O>,
+            input: I,
+            options: ActivityOptionsCompat?,
+        ) {
+            lastRequestCode = requestCode
+            launches += input
+        }
+
+        fun answer(granted: Boolean) {
+            dispatchResult(lastRequestCode, granted)
+        }
+    }
+
+    private class TestLifecycleOwner : LifecycleOwner {
+        private val registry = LifecycleRegistry(this)
+        override val lifecycle: Lifecycle get() = registry
+
+        fun handle(event: Lifecycle.Event) = registry.handleLifecycleEvent(event)
+    }
+
     private fun settingsViewModel(
         repository: SettingsRepository,
         availableTargetLocales: List<LanguageTag> = listOf(LOCALE),
         entitlements: EntitlementRepository = TestEntitlementRepository(),
         packs: List<Pack> = emptyList(),
+        reminders: TestReminders = TestReminders(),
     ): SettingsViewModel {
         val catalogRepository = TestCatalogRepository(availableTargetLocales)
         val obtainAvailableLanguages = ObtainAvailableLanguages(catalogRepository)
@@ -137,7 +290,15 @@ class SettingsRouteTest {
         val sourceFilterRepository = TestSourceFilterRepository()
         val obtainEffectiveSources = ObtainEffectiveSources(obtainUnlockedSources, sourceFilterRepository)
         return SettingsViewModel(
-            userSettings = UserSettingsUseCases(ObtainUserSettings(repository), SaveUserSettings(repository)),
+            userSettings = UserSettingsUseCases(
+                ObtainUserSettings(repository),
+                SaveUserSettings(repository),
+                ObtainStudyReminder(reminders.repository, reminders.notifier),
+                SaveStudyReminder(
+                    reminders.repository,
+                    ScheduleStudyReminder(reminders.repository, TestReminderScheduler(), TestClock()),
+                ),
+            ),
             obtainActiveLanguage = ObtainActiveLanguage(repository, obtainSourceLanguage, catalogRepository),
             obtainAvailableLanguages = obtainAvailableLanguages,
             selectActiveLanguage = SelectActiveLanguage(obtainAvailableLanguages, obtainSourceLanguage, repository),
@@ -202,8 +363,41 @@ class SettingsRouteTest {
         override suspend fun saveExcludedSources(sources: Set<PhraseSource>) = Unit
     }
 
+    private class TestReminders(
+        val repository: StudyReminderRepository = TestStudyReminderRepository(),
+        val notifier: ReminderNotifier = TestReminderNotifier(),
+    )
+
+    private class TestStudyReminderRepository(initial: StudyReminder = StudyReminder.DEFAULT) :
+        StudyReminderRepository {
+        private var stored = initial
+
+        override suspend fun reminder(): StudyReminder = stored
+
+        override suspend fun save(reminder: StudyReminder) {
+            stored = reminder
+        }
+    }
+
+    private class TestReminderNotifier(var allowed: Boolean = true) : ReminderNotifier {
+        override fun canNotify(): Boolean = allowed
+
+        override fun notify(targetLocale: LanguageTag) = Unit
+    }
+
+    private class TestReminderScheduler : ReminderScheduler {
+        override fun schedule(at: ZonedDateTime) = Unit
+
+        override fun cancel() = Unit
+    }
+
+    private class TestClock : Clock {
+        override fun now(): ZonedDateTime = ZonedDateTime.parse("2027-01-01T10:00:00Z")
+    }
+
     private companion object {
         const val WAIT_TIMEOUT_MILLIS = 5_000L
+        val ENABLED_REMINDER = StudyReminder(enabled = true, time = LocalTime.of(20, 0))
         val LOCALE = LanguageTag("pt-PT")
         val OTHER_LOCALE = LanguageTag("en-GB")
     }

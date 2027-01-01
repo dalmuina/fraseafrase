@@ -7,6 +7,7 @@ android {
 }
 
 dependencies {
+    implementation(libs.androidx.activity.compose)
     // Espresso 3.7.0 en lugar del 3.5.0 del BOM de Compose, que falla en Android 17 (design.md D10
     // de add-practice-batch-indicator; mismo fix ya aplicado en :feature:session, :feature:progress
     // y :core:designsystem).

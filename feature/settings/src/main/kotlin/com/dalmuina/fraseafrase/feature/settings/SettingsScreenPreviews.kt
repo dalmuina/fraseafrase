@@ -7,7 +7,9 @@ import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.purchases.PackId
+import com.dalmuina.fraseafrase.core.domain.reminder.StudyReminder
 import com.dalmuina.fraseafrase.core.domain.settings.SourceFilterOption
+import java.time.LocalTime
 
 private val PtPt = LanguageTag("pt-PT")
 private val EnGb = LanguageTag("en-GB")
@@ -31,6 +33,25 @@ private fun SettingsScreenValidPreview() {
                 cefrLevel = CefrLevel.B1,
                 batchSizeText = "25",
                 isBatchSizeValid = true,
+            ),
+            onAction = {},
+        )
+    }
+}
+
+@PreviewLightDark
+@Composable
+private fun SettingsScreenBlockedReminderPreview() {
+    AppTheme {
+        SettingsScreen(
+            uiState = SettingsUiState.Loaded(
+                activeTargetLocale = PtPt,
+                availableTargetLocales = listOf(PtPt, EnGb),
+                cefrLevel = CefrLevel.B1,
+                batchSizeText = "25",
+                isBatchSizeValid = true,
+                reminder = StudyReminder(enabled = true, time = LocalTime.of(20, 0)),
+                notificationsBlocked = true,
             ),
             onAction = {},
         )

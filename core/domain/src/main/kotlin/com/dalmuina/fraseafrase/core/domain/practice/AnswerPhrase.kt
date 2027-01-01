@@ -1,10 +1,12 @@
 package com.dalmuina.fraseafrase.core.domain.practice
 
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
+import com.dalmuina.fraseafrase.core.domain.reminder.PracticeDayRepository
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseProgress
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.SelfAssessment
+import com.dalmuina.fraseafrase.core.domain.time.Clock
 import javax.inject.Inject
 
 /**
@@ -13,13 +15,17 @@ import javax.inject.Inject
  * [UndoableAnswer] necesario para revertirla con `RevertLastAnswer`. Responder sin tanda activa, o una
  * frase que no está en ella, es un error de programación: lanza [IllegalArgumentException] desde la
  * invariante de la tanda.
+ *
+ * A recorded self-assessment stores today's local date as the last practice day.
  */
 class AnswerPhrase @Inject constructor(
     private val practiceRepository: PracticeRepository,
+    private val practiceDayRepository: PracticeDayRepository,
+    private val clock: Clock,
 ) {
 
     suspend operator fun invoke(targetLocale: LanguageTag, id: PhraseId, assessment: SelfAssessment): AnswerOutcome {
-        return practiceRepository.transact(targetLocale) { snapshot ->
+        val answerOutcome = practiceRepository.transact(targetLocale) { snapshot ->
             val batch = requireNotNull(snapshot.batch()) { "There is no active batch to answer" }
             val answeredBatch = batch.answer(id, assessment, snapshot.sessionCount)
             val progressBefore = batch.entries.first { it.id == id }
@@ -33,6 +39,8 @@ class AnswerPhrase @Inject constructor(
                 .copy(batchOutcome = snapshot.batchOutcome.record(assessment, leveledUp))
             PracticeChange(updatedSnapshot, outcome)
         }
+        practiceDayRepository.record(clock.now().toLocalDate())
+        return answerOutcome
     }
 }
 

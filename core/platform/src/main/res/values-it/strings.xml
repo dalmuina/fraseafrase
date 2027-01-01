@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_channel_name">Promemoria di studio</string>
+    <string name="reminder_title">È ora di esercitarsi: %1$s</string>
+    <string name="reminder_text">Per oggi bastano poche frasi.</string>
+</resources>

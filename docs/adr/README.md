@@ -43,6 +43,7 @@ Un ADR `Propuesto` puede editarse. La única edición permitida a un ADR `Acepta
 | [0035](0035-sustitucion-de-frases-con-revision.md) | Sustitución de frases con revisión | Aceptado |
 | [0036](0036-transliteracion-opcional-del-texto-destino.md) | Transliteración opcional del texto destino | Aceptado |
 | [0037](0037-cinco-niveles-de-consolidacion.md) | Cinco niveles de consolidación, sin Platino | Aceptado |
+| [0038](0038-recordatorio-de-estudio-local.md) | Recordatorio de estudio local | Aceptado |
 
 ## Plantilla
 

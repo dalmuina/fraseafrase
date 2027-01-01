@@ -7,14 +7,18 @@ import com.dalmuina.fraseafrase.core.domain.purchases.Entitlements
 import com.dalmuina.fraseafrase.core.domain.purchases.Pack
 import com.dalmuina.fraseafrase.core.domain.purchases.PackId
 import com.dalmuina.fraseafrase.core.domain.purchases.PackRepository
+import com.dalmuina.fraseafrase.core.domain.reminder.StudyReminder
+import com.dalmuina.fraseafrase.core.domain.reminder.StudyReminderRepository
 import com.dalmuina.fraseafrase.core.domain.settings.SourceFilterOption
 import com.dalmuina.fraseafrase.core.domain.settings.UserSettings
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.BatchSize
 import com.dalmuina.fraseafrase.core.testing.FakeDeviceLocaleProvider
 import com.dalmuina.fraseafrase.core.testing.FakeEntitlementRepository
 import com.dalmuina.fraseafrase.core.testing.FakePackRepository
+import com.dalmuina.fraseafrase.core.testing.FakeReminderNotifier
 import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
 import com.dalmuina.fraseafrase.core.testing.FakeSourceFilterRepository
+import com.dalmuina.fraseafrase.core.testing.FakeStudyReminderRepository
 import com.dalmuina.fraseafrase.core.testing.MainDispatcherExtension
 import io.kotest.matchers.shouldBe
 import io.kotest.matchers.types.shouldBeInstanceOf
@@ -25,6 +29,7 @@ import kotlinx.coroutines.test.advanceUntilIdle
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.extension.RegisterExtension
+import java.time.LocalTime
 
 @OptIn(ExperimentalCoroutinesApi::class)
 class SettingsViewModelTest {
@@ -459,6 +464,165 @@ class SettingsViewModelTest {
         state.showPackStore shouldBe true
     }
 
+    // Scenario: Activar muestra la hora (spec: settings-screen)
+    @Test
+    fun `given a never configured reminder when it is enabled then it shows and stores 20 00`() = runTest {
+        // Given: la pantalla de ajustes con el recordatorio desactivado, nunca configurado
+        val reminders = FakeStudyReminderRepository()
+        val viewModel = reminderViewModel(reminders)
+        advanceUntilIdle()
+
+        // When: el usuario activa el interruptor
+        viewModel.onAction(SettingsAction.ToggleReminder(true))
+        advanceUntilIdle()
+
+        // Then: la pantalla muestra las 20:00 y queda guardado como activado a esa hora
+        val expected = StudyReminder(enabled = true, time = LocalTime.of(20, 0))
+        viewModel.loaded().reminder shouldBe expected
+        reminders.reminder() shouldBe expected
+    }
+
+    // Scenario: Aceptar una hora nueva (spec: settings-screen)
+    @Test
+    fun `given a reminder at 20 00 when a new time is chosen then it shows and stores the new time`() = runTest {
+        // Given: el recordatorio activado a las 20:00
+        val reminders = FakeStudyReminderRepository(StudyReminder(enabled = true, time = LocalTime.of(20, 0)))
+        val viewModel = reminderViewModel(reminders)
+        advanceUntilIdle()
+
+        // When: el usuario elige las 07:30
+        viewModel.onAction(SettingsAction.ChangeReminderTime(LocalTime.of(7, 30)))
+        advanceUntilIdle()
+
+        // Then: la pantalla muestra 07:30 y queda guardada esa hora
+        viewModel.loaded().reminder shouldBe MORNING_REMINDER
+        reminders.reminder() shouldBe MORNING_REMINDER
+    }
+
+    // Scenario: Cambiar de idioma destino no cambia el recordatorio (spec: settings-screen)
+    @Test
+    fun `given a reminder at 07 30 when another target language is selected then the reminder is kept`() = runTest {
+        // Given: el recordatorio activado a las 07:30 y dos idiomas destino disponibles
+        val viewModel = settingsViewModel(
+            FakeSettingsRepository(),
+            availableTargetLocales = listOf(LanguageTag("pt-PT"), LanguageTag("en-GB")),
+            reminders = ReminderFakes(FakeStudyReminderRepository(MORNING_REMINDER)),
+        )
+        advanceUntilIdle()
+
+        // When: el usuario elige otro idioma destino
+        viewModel.onAction(SettingsAction.SelectLanguage(LanguageTag("en-GB")))
+        advanceUntilIdle()
+
+        // Then: el recordatorio sigue activado a las 07:30
+        viewModel.loaded().reminder shouldBe MORNING_REMINDER
+    }
+
+    // Scenario: Desactivar conserva la hora (spec: study-reminder)
+    @Test
+    fun `given a reminder at 07 30 when it is disabled then a later read keeps the time`() = runTest {
+        // Given: el recordatorio activado a las 07:30
+        val reminders = FakeStudyReminderRepository(MORNING_REMINDER)
+        val viewModel = reminderViewModel(reminders)
+        advanceUntilIdle()
+
+        // When: el usuario lo desactiva
+        viewModel.onAction(SettingsAction.ToggleReminder(false))
+        advanceUntilIdle()
+
+        // Then: una lectura posterior devuelve desactivado y 07:30
+        val expected = StudyReminder(enabled = false, time = LocalTime.of(7, 30))
+        viewModel.loaded().reminder shouldBe expected
+        reminders.reminder() shouldBe expected
+    }
+
+    // Scenario: Recordatorio desactivado sin aviso (spec: settings-screen)
+    @Test
+    fun `given a disabled reminder and blocked notifications when the screen opens then there is no warning`() =
+        runTest {
+            // Given: el recordatorio desactivado y las notificaciones bloqueadas
+            // When: el usuario abre la pantalla de ajustes
+            val viewModel = reminderViewModel(
+                FakeStudyReminderRepository(),
+                FakeReminderNotifier(allowed = false),
+            )
+            advanceUntilIdle()
+
+            // Then: no hay aviso
+            viewModel.loaded().notificationsBlocked shouldBe false
+        }
+
+    // Scenario: Volver con las notificaciones permitidas (spec: settings-screen)
+    @Test
+    fun `given the blocked warning when notifications are allowed and it resumes then the warning goes away`() =
+        runTest {
+            // Given: el recordatorio activado con las notificaciones bloqueadas
+            val notifier = FakeReminderNotifier(allowed = false)
+            val viewModel = reminderViewModel(FakeStudyReminderRepository(MORNING_REMINDER), notifier)
+            advanceUntilIdle()
+            viewModel.loaded().notificationsBlocked shouldBe true
+
+            // When: el usuario las permite en los ajustes del sistema y vuelve a la app
+            notifier.allowed = true
+            viewModel.onAction(SettingsAction.Resume)
+            advanceUntilIdle()
+
+            // Then: el aviso desaparece y el recordatorio sigue activado
+            viewModel.loaded().notificationsBlocked shouldBe false
+            viewModel.loaded().reminder shouldBe MORNING_REMINDER
+        }
+
+    // Scenario: Permiso denegado (spec: settings-screen): activar con las notificaciones bloqueadas avisa
+    @Test
+    fun `given blocked notifications when the reminder is enabled then the warning appears`() = runTest {
+        // Given: el recordatorio desactivado y las notificaciones bloqueadas
+        val viewModel = reminderViewModel(FakeStudyReminderRepository(), FakeReminderNotifier(allowed = false))
+        advanceUntilIdle()
+
+        // When: el usuario activa el recordatorio
+        viewModel.onAction(SettingsAction.ToggleReminder(true))
+        advanceUntilIdle()
+
+        // Then: sigue activado y aparece el aviso
+        viewModel.loaded().reminder.enabled shouldBe true
+        viewModel.loaded().notificationsBlocked shouldBe true
+    }
+
+    // Scenario: Activar muestra la hora (spec: settings-screen), con el guardado todavía en curso (design D7)
+    @Test
+    fun `given a save in progress when the screen resumes then the reminder stays enabled`() = runTest {
+        // Given: un guardado que no termina
+        val gate = CompletableDeferred<Unit>()
+        val stored = FakeStudyReminderRepository()
+        val viewModel = reminderViewModel(
+            object : StudyReminderRepository by stored {
+                override suspend fun save(reminder: StudyReminder) {
+                    gate.await()
+                    stored.save(reminder)
+                }
+            },
+        )
+        advanceUntilIdle()
+
+        // When: el usuario activa el recordatorio y la pantalla envía Resume antes de que se guarde
+        viewModel.onAction(SettingsAction.ToggleReminder(true))
+        viewModel.onAction(SettingsAction.Resume)
+        advanceUntilIdle()
+
+        // Then: el interruptor sigue activado
+        viewModel.loaded().reminder.enabled shouldBe true
+        gate.complete(Unit)
+    }
+
+    private fun reminderViewModel(
+        reminders: StudyReminderRepository,
+        notifier: FakeReminderNotifier = FakeReminderNotifier(),
+    ): SettingsViewModel =
+        settingsViewModel(FakeSettingsRepository(), reminders = ReminderFakes(reminders, notifier))
+
+    private fun SettingsViewModel.loaded(): SettingsUiState.Loaded =
+        uiState.value.shouldBeInstanceOf<SettingsUiState.Loaded>()
+
     private fun sourceFakesWithPack(entitlements: Entitlements = Entitlements.NONE): SourceFakes = SourceFakes(
         packs = FakePackRepository(listOf(Pack(PackId("p1"), "Viajes"))),
         entitlements = FakeEntitlementRepository(entitlements),
@@ -475,6 +639,7 @@ class SettingsViewModelTest {
         )
 
     private companion object {
+        val MORNING_REMINDER = StudyReminder(enabled = true, time = LocalTime.of(7, 30))
         val P1 = PhraseSource.Pack(PackId("p1"))
         val P1_UNLOCKED = Entitlements(unlocked = setOf(PackId("p1")), pending = emptySet())
     }

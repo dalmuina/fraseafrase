@@ -33,6 +33,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -120,6 +121,7 @@ private fun SettingsTab(
     onDestinationChange: (SettingsDestination) -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    val context = LocalContext.current
     val uriHandler = LocalUriHandler.current
     val close = { onDestinationChange(SettingsDestination.Settings) }
     BackHandler(enabled = destination == SettingsDestination.Store, onBack = close)
@@ -130,6 +132,7 @@ private fun SettingsTab(
             onOpenAppRating = uriHandler::openAppRating,
             onOpenPrivacyPolicy = uriHandler::openPrivacyPolicy,
             onOpenHowItWorks = { onDestinationChange(SettingsDestination.HowItWorks) },
+            onOpenNotificationSettings = context::openNotificationSettings,
         )
         SettingsDestination.Store -> StoreWithOwnViewModel(onBack = close, modifier = modifier)
         SettingsDestination.HowItWorks -> HowItWorksRoute(onClose = close, modifier = modifier)

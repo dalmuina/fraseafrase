@@ -6,6 +6,7 @@ import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.catalog.ObtainSourceLanguage
 import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import com.dalmuina.fraseafrase.core.domain.reminder.StudyReminder
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainAvailableLanguages
 import com.dalmuina.fraseafrase.core.domain.settings.SelectActiveLanguage
@@ -42,11 +43,13 @@ class SettingsViewModel @Inject constructor(
 
     fun onAction(action: SettingsAction) {
         when (action) {
-            SettingsAction.Resume -> refreshSourceOptions()
+            SettingsAction.Resume -> resume()
             is SettingsAction.SelectLanguage -> selectLanguage(action.targetLocale)
             is SettingsAction.SelectCefrLevel -> selectCefrLevel(action.level)
             is SettingsAction.ChangeBatchSizeText -> changeBatchSizeText(action.text)
             is SettingsAction.ToggleSource -> toggleSource(action.source, action.active)
+            is SettingsAction.ToggleReminder -> changeReminder { it.copy(enabled = action.enabled) }
+            is SettingsAction.ChangeReminderTime -> changeReminder { it.copy(time = action.time) }
         }
     }
 
@@ -98,11 +101,26 @@ class SettingsViewModel @Inject constructor(
         }
     }
 
+    /** Shows the change at once, saves it and reads again whether the system allows notifications. */
+    private fun changeReminder(change: (StudyReminder) -> StudyReminder) {
+        val state = _uiState.value as? SettingsUiState.Loaded ?: return
+        val reminder = change(state.reminder)
+        _uiState.value = state.copy(
+            reminder = reminder,
+            notificationsBlocked = reminder.enabled && state.notificationsBlocked,
+        )
+        viewModelScope.launch {
+            userSettings.saveReminder(reminder)
+            _uiState.updateNotificationsBlocked(userSettings.obtainReminder().canNotify)
+        }
+    }
+
     /** Espera a la carga inicial: si no, esta podría publicar después unas fuentes leídas antes del cambio. */
-    private fun refreshSourceOptions() {
+    private fun resume() {
         viewModelScope.launch {
             initialLoad.join()
             readSourceOptions()
+            _uiState.updateNotificationsBlocked(userSettings.obtainReminder().canNotify)
         }
     }
 
@@ -121,14 +139,12 @@ class SettingsViewModel @Inject constructor(
         }
     }
 
-    private fun String.isValidBatchSize(): Boolean =
-        toIntOrNull()?.let { it in BatchSize.MIN..BatchSize.MAX } ?: false
-
     private suspend fun reload() {
         val activeTargetLocale = obtainActiveLanguage()
         val sourceLocale = obtainSourceLanguage()
         val availableTargetLocales = obtainAvailableLanguages().filter { it != sourceLocale }
         val settings = userSettings.obtain(activeTargetLocale)
+        val (reminder, canNotify) = userSettings.obtainReminder()
         _uiState.value = SettingsUiState.Loaded(
             activeTargetLocale = activeTargetLocale,
             availableTargetLocales = availableTargetLocales,
@@ -137,6 +153,20 @@ class SettingsViewModel @Inject constructor(
             isBatchSizeValid = true,
             sourceOptions = sourceFilter.obtainOptions(),
             showPackStore = sourceFilter.hasRegisteredPacks(),
+            reminder = reminder,
+            notificationsBlocked = reminder.enabled && !canNotify,
         )
     }
+}
+
+private fun String.isValidBatchSize(): Boolean =
+    toIntOrNull()?.let { it in BatchSize.MIN..BatchSize.MAX } ?: false
+
+/**
+ * Updates only the warning. The reminder is not replaced: it only changes on this screen, and the one read back could
+ * predate a save still in progress (design D7 of `add-study-reminder`).
+ */
+private fun MutableStateFlow<SettingsUiState>.updateNotificationsBlocked(canNotify: Boolean) {
+    val current = value as? SettingsUiState.Loaded ?: return
+    value = current.copy(notificationsBlocked = current.reminder.enabled && !canNotify)
 }

@@ -3,6 +3,7 @@ package com.dalmuina.fraseafrase.feature.settings
 import com.dalmuina.fraseafrase.core.domain.catalog.CefrLevel
 import com.dalmuina.fraseafrase.core.domain.catalog.LanguageTag
 import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
+import java.time.LocalTime
 
 /**
  * Acciones del usuario sobre la pantalla de ajustes. Llegan por un único `onAction()` (ADR-0006). Desde
@@ -11,7 +12,7 @@ import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
  */
 sealed interface SettingsAction {
 
-    /** La pantalla vuelve a entrar en composición: relee las fuentes, que pueden haber cambiado fuera de ella. */
+    /** La pantalla vuelve a primer plano: relee las fuentes y el permiso de notificar, que cambian fuera de ella. */
     data object Resume : SettingsAction
 
     /** Elige un idioma destino del desplegable: lo activa de inmediato (spec: "Elegir un idioma destino lo
@@ -26,4 +27,10 @@ sealed interface SettingsAction {
 
     /** Activa o desactiva una fuente de frases del filtro; se guarda de inmediato. */
     data class ToggleSource(val source: PhraseSource, val active: Boolean) : SettingsAction
+
+    /** Activa o desactiva el recordatorio de estudio; se guarda de inmediato. */
+    data class ToggleReminder(val enabled: Boolean) : SettingsAction
+
+    /** Cambia la hora del recordatorio de estudio; se guarda de inmediato. */
+    data class ChangeReminderTime(val time: LocalTime) : SettingsAction
 }

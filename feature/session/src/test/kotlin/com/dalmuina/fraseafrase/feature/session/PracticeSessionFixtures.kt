@@ -10,7 +10,6 @@ import com.dalmuina.fraseafrase.core.domain.catalog.ObtainCatalogPhrasesForActiv
 import com.dalmuina.fraseafrase.core.domain.catalog.ObtainSourceLanguage
 import com.dalmuina.fraseafrase.core.domain.catalog.PhraseSource
 import com.dalmuina.fraseafrase.core.domain.practice.ActiveBatch
-import com.dalmuina.fraseafrase.core.domain.practice.AnswerPhrase
 import com.dalmuina.fraseafrase.core.domain.practice.ObtainPracticeSession
 import com.dalmuina.fraseafrase.core.domain.practice.PracticeSnapshot
 import com.dalmuina.fraseafrase.core.domain.practice.RevertLastAnswer
@@ -32,6 +31,7 @@ import com.dalmuina.fraseafrase.core.testing.FakeSettingsRepository
 import com.dalmuina.fraseafrase.core.testing.aCatalogPhrase
 import com.dalmuina.fraseafrase.core.testing.aGenerateSession
 import com.dalmuina.fraseafrase.core.testing.aPhraseProgress
+import com.dalmuina.fraseafrase.core.testing.anAnswerPhrase
 import com.dalmuina.fraseafrase.core.testing.anObtainActiveBatch
 import io.kotest.matchers.types.shouldBeInstanceOf
 
@@ -156,7 +156,7 @@ internal fun sessionViewModelWith(
             practice,
             environment.packRepository,
         ),
-        answerPhrase = AnswerPhrase(practice),
+        answerPhrase = anAnswerPhrase(practice),
         generateSession = aGenerateSession(practice, catalogRepository, settingsRepository, entitlements),
         playPhraseAudio = PlayPhraseAudio(phrasePlayer),
         revertLastAnswer = RevertLastAnswer(practice),

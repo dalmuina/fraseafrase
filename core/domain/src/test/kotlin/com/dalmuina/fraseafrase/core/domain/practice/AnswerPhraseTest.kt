@@ -6,12 +6,18 @@ import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.SelfAssessment
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
+import com.dalmuina.fraseafrase.core.testing.FakeClock
+import com.dalmuina.fraseafrase.core.testing.FakePracticeDayRepository
 import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.aPhraseProgress
+import com.dalmuina.fraseafrase.core.testing.anAnswerPhrase
 import io.kotest.assertions.throwables.shouldThrow
 import io.kotest.matchers.shouldBe
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Test
+import java.time.LocalDate
+import java.time.ZoneOffset
+import java.time.ZonedDateTime
 
 class AnswerPhraseTest {
 
@@ -28,7 +34,7 @@ class AnswerPhraseTest {
         val practice = FakePracticeRepository(batchOf("A", "B", "C"))
 
         // When
-        AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
+        anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
 
         // Then
         practice.read().activeBatch?.order?.map { it.value } shouldBe listOf("B", "C", "A")
@@ -40,7 +46,7 @@ class AnswerPhraseTest {
         val practice = FakePracticeRepository(batchOf("A", "B"))
 
         // When
-        AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
+        anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
 
         // Then
         val answered = practice.read().progress.first { it.id.value == "A" }
@@ -64,7 +70,7 @@ class AnswerPhraseTest {
             )
 
             // When
-            AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.MISS)
+            anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.MISS)
 
             // Then
             val answered = practice.read().progress.first { it.id.value == "A" }
@@ -84,7 +90,7 @@ class AnswerPhraseTest {
         val practice = FakePracticeRepository(outdated.restartingReplaced(mapOf(PhraseId("B") to 2)))
 
         // When
-        AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("B"), SelfAssessment.HIT)
+        anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("B"), SelfAssessment.HIT)
 
         // Then
         val answered = practice.read().progress.single()
@@ -101,7 +107,7 @@ class AnswerPhraseTest {
 
         // When / Then
         shouldThrow<IllegalArgumentException> {
-            AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("C"), SelfAssessment.HIT)
+            anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("C"), SelfAssessment.HIT)
         }
     }
 
@@ -112,8 +118,39 @@ class AnswerPhraseTest {
 
         // When / Then
         shouldThrow<IllegalArgumentException> {
-            AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
+            anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
         }
+    }
+
+    // Scenario: Un fallo cuenta como práctica (spec: study-reminder)
+    @Test
+    fun `given no practice recorded when answering with a miss then today's local date is recorded`() = runTest {
+        // Given: 00:30 on 2027-01-10 at UTC+1, still 2027-01-09 in UTC
+        val practiceDays = FakePracticeDayRepository()
+        val clock = FakeClock(ZonedDateTime.of(2027, 1, 10, 0, 30, 0, 0, ZoneOffset.ofHours(1)))
+        val answerPhrase = anAnswerPhrase(FakePracticeRepository(batchOf("A", "B")), practiceDays, clock)
+
+        // When
+        answerPhrase.invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.MISS)
+
+        // Then
+        practiceDays.lastPracticeDay() shouldBe LocalDate.of(2027, 1, 10)
+    }
+
+    // Scenario: Autoevaluación rechazada (spec: study-reminder)
+    @Test
+    fun `given a phrase outside the active batch when answering it then no practice day is recorded`() = runTest {
+        // Given
+        val practiceDays = FakePracticeDayRepository()
+        val answerPhrase = anAnswerPhrase(FakePracticeRepository(batchOf("A", "B")), practiceDays)
+
+        // When
+        shouldThrow<IllegalArgumentException> {
+            answerPhrase.invoke(LanguageTag("pt-PT"), PhraseId("C"), SelfAssessment.HIT)
+        }
+
+        // Then
+        practiceDays.lastPracticeDay() shouldBe null
     }
 
     // Scenario: AnswerPhrase expone el nivel resultante (spec: practice-batch)
@@ -130,7 +167,7 @@ class AnswerPhraseTest {
         )
 
         // When
-        val result = AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
+        val result = anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
 
         // Then
         result.resultingLevel shouldBe Level(1)
@@ -149,7 +186,7 @@ class AnswerPhraseTest {
         )
 
         // When
-        val result = AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
+        val result = anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
 
         // Then
         result.resultingLevel shouldBe Level(2)
@@ -169,7 +206,7 @@ class AnswerPhraseTest {
             )
 
             // When
-            val result = AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.MISS)
+            val result = anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.MISS)
 
             // Then
             result.resultingLevel shouldBe Level(1)
@@ -188,7 +225,7 @@ class AnswerPhraseTest {
         )
 
         // When
-        val result = AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.MISS)
+        val result = anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.MISS)
 
         // Then
         result.resultingLevel shouldBe Level(0)
@@ -208,7 +245,7 @@ class AnswerPhraseTest {
         )
 
         // When
-        val result = AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
+        val result = anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
 
         // Then
         result.resultingLevel shouldBe Level(4)
@@ -232,7 +269,7 @@ class AnswerPhraseTest {
                     sessionCount = 5,
                 ),
             )
-            val answerPhrase = AnswerPhrase(practice)
+            val answerPhrase = anAnswerPhrase(practice)
 
             // When: A acierta sin subir de nivel, B falla, y C acierta certificando de nivel 2 a nivel 3
             answerPhrase.invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
@@ -259,7 +296,7 @@ class AnswerPhraseTest {
             )
 
             // When
-            val result = AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.MISS)
+            val result = anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.MISS)
 
             // Then
             result.undo.phraseId shouldBe PhraseId("A")
