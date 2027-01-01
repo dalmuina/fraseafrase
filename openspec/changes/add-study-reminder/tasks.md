@@ -23,12 +23,12 @@ Nota: los fakes de `:core:testing` van en este grupo porque los tests del domini
 
 ## 2. :core:data: persistencia (tdd-implementer)
 
-- [ ] 2.1 Test rojo `DataStoreStudyReminderDataSourceTest` (ajuste) e implementación de `reminder` y `save` (design D4).
+- [x] 2.1 Test rojo `DataStoreStudyReminderDataSourceTest` (ajuste) e implementación de `reminder` y `save` (design D4).
   Escenarios SR: "Valores por defecto", "Se conserva lo guardado", "Hora no válida", "Activación de otro tipo" y "Almacén
   ilegible".
-- [ ] 2.2 Test rojo de `lastPracticeDay` y `record` e implementación: ida y vuelta, fecha ausente o ilegible como `null`,
+- [x] 2.2 Test rojo de `lastPracticeDay` y `record` e implementación: ida y vuelta, fecha ausente o ilegible como `null`,
   `null` si la lectura produce un error de E/S, y `record` sin error cuando la escritura falla. Escenario SR: "No se puede guardar la fecha".
-- [ ] 2.3 `./gradlew :core:data:check -q --console=plain` en verde.
+- [x] 2.3 `./gradlew :core:data:check -q --console=plain` en verde.
 
 ## 3. :core:platform: reloj, alarma y notificación (tdd-implementer)
 

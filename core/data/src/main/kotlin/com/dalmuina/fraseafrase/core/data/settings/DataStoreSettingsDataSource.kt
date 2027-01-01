@@ -170,5 +170,5 @@ private fun sourcesOf(preferences: Preferences, key: String): Set<PhraseSource>?
         ?.toSet()
 }
 
-private fun valueOf(preferences: Preferences, key: String): Any? =
+internal fun valueOf(preferences: Preferences, key: String): Any? =
     preferences.asMap().entries.firstOrNull { it.key.name == key }?.value
