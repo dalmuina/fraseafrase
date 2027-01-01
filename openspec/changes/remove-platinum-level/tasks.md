@@ -5,11 +5,11 @@
 > Incluye `PracticeSessionViewModel` y dos tests unitarios de las features: fallan en cuanto cambia `Level.MAX_LEVEL`, y
 > el hook exige `./gradlew check` en verde en cada commit.
 
-- [ ] 1.1 Adaptar los tests de dominio (`LevelTest`, `ReviewScheduleTest`, `PhraseProgressTest`, `AnswerPhraseTest`, `ObtainProgressOverviewTest`, `ComposeNextBatchTest`) a los niveles 0 a 4 y añadir el de certificar de nuevo en nivel 4; comprobar que fallan por el máximo y el enfriamiento antiguos. Escenarios de `spaced-repetition`: "Nivel fuera de rango se rechaza", "Niveles límite se aceptan", "Enfriamiento de cada nivel", "Espera intra-nivel de cada nivel", "Certificar de nuevo en el nivel máximo lo mantiene", "Fallo con racha 0 en nivel 5…", "Acierto que no certifica en nivel 5…"; de `practice-batch`: "Una frase de nivel alto sin vencer no entra"; de `progress-overview`: "Catálogo con frases en varios niveles"
-- [ ] 1.2 Cambiar `Level.MAX_LEVEL` a 4 y `ReviewSchedule.COOLDOWN_SESSIONS` a 1, 2, 4 y 8, con sus KDoc y el de `CefrLevel` (design D1); `:core:domain:test` en verde
-- [ ] 1.3 Adaptar `PracticeSessionViewModelTest` a nivel máximo 4 (`practice-session`: "Nivel máximo sigue mostrando el contador", "Certificar de nuevo en nivel máximo no muestra el indicador"); comprobar que el del contador falla porque el ViewModel devuelve nivel 5
-- [ ] 1.4 Sustituir `MAX_CONSOLIDATION_LEVEL` por `Level.MAX_LEVEL` en `PracticeSessionViewModel` (design D4); `:feature:session:check` en verde
-- [ ] 1.5 Quitar la entrada de nivel 5 en `ProgressViewModelTest` y en `ProgressScreenPreviews`, con Diamante en el 4 (`progress-overview`: "Ninguna frase con progreso"); `:core:domain:check` y `:feature:progress:check` en verde
+- [x] 1.1 Adaptar los tests de dominio (`LevelTest`, `ReviewScheduleTest`, `PhraseProgressTest`, `AnswerPhraseTest`, `ObtainProgressOverviewTest`, `ComposeNextBatchTest`) a los niveles 0 a 4 y añadir el de certificar de nuevo en nivel 4; comprobar que fallan por el máximo y el enfriamiento antiguos. Escenarios de `spaced-repetition`: "Nivel fuera de rango se rechaza", "Niveles límite se aceptan", "Enfriamiento de cada nivel", "Espera intra-nivel de cada nivel", "Certificar de nuevo en el nivel máximo lo mantiene", "Fallo con racha 0 en nivel 5…", "Acierto que no certifica en nivel 5…"; de `practice-batch`: "Una frase de nivel alto sin vencer no entra"; de `progress-overview`: "Catálogo con frases en varios niveles"
+- [x] 1.2 Cambiar `Level.MAX_LEVEL` a 4 y `ReviewSchedule.COOLDOWN_SESSIONS` a 1, 2, 4 y 8, con sus KDoc y el de `CefrLevel` (design D1); `:core:domain:test` en verde
+- [x] 1.3 Adaptar `PracticeSessionViewModelTest` a nivel máximo 4 (`practice-session`: "Nivel máximo sigue mostrando el contador", "Certificar de nuevo en nivel máximo no muestra el indicador"); comprobar que el del contador falla porque el ViewModel devuelve nivel 5
+- [x] 1.4 Sustituir `MAX_CONSOLIDATION_LEVEL` por `Level.MAX_LEVEL` en `PracticeSessionViewModel` (design D4); `:feature:session:check` en verde
+- [x] 1.5 Quitar la entrada de nivel 5 en `ProgressViewModelTest` y en `ProgressScreenPreviews`, con Diamante en el 4 (`progress-overview`: "Ninguna frase con progreso"); `:core:domain:check` y `:feature:progress:check` en verde
 
 ## 2. Migración de `practice.db` a la versión 3 (`:core:data`)
 

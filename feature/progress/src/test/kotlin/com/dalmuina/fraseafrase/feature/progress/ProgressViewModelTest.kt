@@ -103,7 +103,6 @@ class ProgressViewModelTest {
                 Level(2) to 0,
                 Level(3) to 0,
                 Level(4) to 0,
-                Level(5) to 0,
             )
         }
 

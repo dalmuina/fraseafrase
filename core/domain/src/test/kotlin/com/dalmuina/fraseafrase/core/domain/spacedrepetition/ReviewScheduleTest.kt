@@ -13,7 +13,6 @@ class ReviewScheduleTest {
         "2,2",
         "3,4",
         "4,8",
-        "5,16",
     )
     fun `given a level when computing its cooldown then returns the expected sessions`(
         level: Int,
@@ -34,9 +33,8 @@ class ReviewScheduleTest {
         "2,1",
         "3,2",
         "4,4",
-        "5,8",
     )
-    fun `given levels 0 to 5 when computing the within level wait then it is 1 1 1 2 4 and 8`(
+    fun `given levels 0 to 4 when computing the within level wait then it is 1 1 1 2 and 4`(
         level: Int,
         expectedSessions: Int,
     ) {

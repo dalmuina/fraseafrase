@@ -133,8 +133,8 @@ class PhraseProgressTest {
 
     // Scenario: Fallo con racha 0 en nivel 5 baja a nivel 4 con racha 2 (spec: Resolución de la autoevaluación)
     @Test
-    fun `given a level 5 phrase with streak 0 when recording a miss then it is level 4 streak 2 due at 11`() {
-        missed(level = 5, streak = 0) shouldBe expected(level = 4, streak = 2)
+    fun `given a level 4 phrase with streak 0 when recording a miss then it is level 3 streak 2 due at 11`() {
+        missed(level = 4, streak = 0) shouldBe expected(level = 3, streak = 2)
     }
 
     // Scenario: Fallo con racha mayor que 0 no baja de nivel (spec: Resolución de la autoevaluación)
@@ -252,11 +252,11 @@ class PhraseProgressTest {
     // Scenario: Acierto que no certifica en nivel 5 espera ocho sesiones
     // (spec: Acierto que no certifica en nivel 5 espera ocho sesiones)
     @Test
-    fun `given a level 5 phrase with streak 0 when a hit is recorded at session 10 then dueAtSession is 18`() {
+    fun `given a level 4 phrase with streak 0 when a hit is recorded at session 10 then dueAtSession is 14`() {
         // Given
         val progress = PhraseProgress(
             id = PhraseId("p-1"),
-            level = Level(5),
+            level = Level(4),
             streak = Streak(0),
             answeredInBatch = false,
             dueAtSession = 10,
@@ -266,8 +266,29 @@ class PhraseProgressTest {
         val updated = progress.record(SelfAssessment.HIT, 10)
 
         // Then
-        updated.level shouldBe Level(5)
+        updated.level shouldBe Level(4)
         updated.streak shouldBe Streak(1)
+        updated.dueAtSession shouldBe 14
+    }
+
+    // Scenario: Certificar de nuevo en el nivel máximo lo mantiene (spec: Enfriamiento en sesiones tras certificar)
+    @Test
+    fun `given a level 4 phrase with streak 2 when recording a hit then it stays at level 4 due at session 18`() {
+        // Given
+        val progress = PhraseProgress(
+            id = PhraseId("p-1"),
+            level = Level(4),
+            streak = Streak(2),
+            answeredInBatch = true,
+            dueAtSession = 10,
+        )
+
+        // When
+        val updated = progress.record(SelfAssessment.HIT, 10)
+
+        // Then
+        updated.level shouldBe Level(4)
+        updated.streak shouldBe Streak(0)
         updated.dueAtSession shouldBe 18
     }
 
