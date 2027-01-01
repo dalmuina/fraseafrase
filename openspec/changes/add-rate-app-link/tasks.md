@@ -7,17 +7,17 @@ instrumentados necesitan un emulador y se ejecutan filtrados por clase, con `AND
 
 Nota: las 7 cadenas de `settings_rate_app` van en este grupo, y no en uno de contenido, porque la fila no compila sin ellas.
 
-- [ ] 1.1 Para poder compilar el test: añadir `onOpenAppRating: () -> Unit = {}` a `SettingsScreen` (sin usarlo todavía) y
+- [x] 1.1 Para poder compilar el test: añadir `onOpenAppRating: () -> Unit = {}` a `SettingsScreen` (sin usarlo todavía) y
   `settings_rate_app` en los 7 `strings.xml` (textos en design D4). Verificar:
   `./gradlew :feature:settings:assembleDebug -q --console=plain`.
-- [ ] 1.2 Tests rojos en `SettingsScreenTest.kt`, con el tag `settings-rate-app`: sin paquetes está entre
+- [x] 1.2 Tests rojos en `SettingsScreenTest.kt`, con el tag `settings-rate-app`: sin paquetes está entre
   `settings-how-it-works` y `settings-privacy-policy`; al tocarla se llama una vez al callback; los dos tests de posición de
   "Cómo funciona" comparan con la fila nueva. Escenarios: "Valorar la app aparece sin paquetes", "Tocar la fila abre la
   ficha de Google Play", "Cómo funciona aparece sin paquetes" y "Cómo funciona va debajo de la tienda". Comprobar que
   fallan porque no existe el nodo.
-- [ ] 1.3 Añadir la fila en `LoadedContent` (design D1), pasar el callback desde `SettingsRoute` y actualizar los KDoc.
+- [x] 1.3 Añadir la fila en `LoadedContent` (design D1), pasar el callback desde `SettingsRoute` y actualizar los KDoc.
   `SettingsScreenTest` completo en verde.
-- [ ] 1.4 `./gradlew :feature:settings:check -q --console=plain` en verde, sin traducciones ausentes en lint.
+- [x] 1.4 `./gradlew :feature:settings:check -q --console=plain` en verde, sin traducciones ausentes en lint.
 
 ## 2. :app: apertura de la ficha (tdd-implementer)
 

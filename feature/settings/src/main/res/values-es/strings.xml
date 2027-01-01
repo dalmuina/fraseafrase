@@ -15,4 +15,5 @@
     <string name="settings_pack_store">Paquetes de frases</string>
     <string name="settings_privacy_policy">Política de privacidad</string>
     <string name="settings_how_it_works">Cómo funciona</string>
+    <string name="settings_rate_app">Valorar la app</string>
 </resources>
