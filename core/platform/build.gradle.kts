@@ -11,7 +11,6 @@ android {
 // implementan los puertos de :core:domain.
 dependencies {
     implementation(projects.core.domain)
-    implementation(libs.kotlinx.coroutines.android)
 
     testImplementation(projects.core.testing)
 }

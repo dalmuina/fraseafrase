@@ -1,0 +1,3006 @@
+{
+  "schemaVersion": 1,
+  "targetLocale": "pt-PT",
+  "phrases": [
+    {
+      "id": "3000-a1-saludos-001",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Olá!"
+    },
+    {
+      "id": "3000-a1-saludos-002",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Boa tarde, senhora López."
+    },
+    {
+      "id": "3000-a1-saludos-003",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Como estás?"
+    },
+    {
+      "id": "3000-a1-saludos-004",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Boa noite."
+    },
+    {
+      "id": "3000-a1-saludos-005",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Bom dia a todos."
+    },
+    {
+      "id": "3000-a1-saludos-006",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Vemo-nos na segunda-feira!"
+    },
+    {
+      "id": "3000-a1-saludos-007",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Como está a tua mãe?"
+    },
+    {
+      "id": "3000-a1-saludos-008",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Até amanhã!"
+    },
+    {
+      "id": "3000-a1-saludos-009",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Chamo-me Ana."
+    },
+    {
+      "id": "3000-a1-saludos-010",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "E tu, como estás?"
+    },
+    {
+      "id": "3000-a1-saludos-011",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Sou o Pedro, e tu?"
+    },
+    {
+      "id": "3000-a1-saludos-012",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Bom dia, professor."
+    },
+    {
+      "id": "3000-a1-saludos-013",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Bem-vindos à minha casa."
+    },
+    {
+      "id": "3000-a1-saludos-014",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Bom fim de semana!"
+    },
+    {
+      "id": "3000-a1-saludos-015",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Obrigado, igualmente."
+    },
+    {
+      "id": "3000-a1-saludos-016",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Cumprimentos à tua família."
+    },
+    {
+      "id": "3000-a1-saludos-017",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Fico contente por te ver."
+    },
+    {
+      "id": "3000-a1-saludos-018",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Tem um bom dia!"
+    },
+    {
+      "id": "3000-a1-saludos-019",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Há quanto tempo não te via!"
+    },
+    {
+      "id": "3000-a1-saludos-020",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Até breve."
+    },
+    {
+      "id": "3000-a1-presentaciones-001",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "O meu apelido é García."
+    },
+    {
+      "id": "3000-a1-presentaciones-002",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Estes são os meus pais."
+    },
+    {
+      "id": "3000-a1-presentaciones-003",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Sou de Espanha."
+    },
+    {
+      "id": "3000-a1-presentaciones-004",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "De onde és?"
+    },
+    {
+      "id": "3000-a1-presentaciones-005",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Esta é a minha casa."
+    },
+    {
+      "id": "3000-a1-presentaciones-006",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Quantos anos tens?"
+    },
+    {
+      "id": "3000-a1-presentaciones-007",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Vivo em Madrid."
+    },
+    {
+      "id": "3000-a1-presentaciones-008",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Onde vives?"
+    },
+    {
+      "id": "3000-a1-presentaciones-009",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Este é o meu amigo Pablo."
+    },
+    {
+      "id": "3000-a1-presentaciones-010",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Ela é a minha irmã."
+    },
+    {
+      "id": "3000-a1-presentaciones-011",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Sou professor."
+    },
+    {
+      "id": "3000-a1-presentaciones-012",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "O que fazes na vida?"
+    },
+    {
+      "id": "3000-a1-presentaciones-013",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Falo um pouco de inglês."
+    },
+    {
+      "id": "3000-a1-presentaciones-014",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Muito prazer, senhora López."
+    },
+    {
+      "id": "3000-a1-presentaciones-015",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Como se chama o senhor?"
+    },
+    {
+      "id": "3000-a1-presentaciones-016",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Tenho uma filha pequena."
+    },
+    {
+      "id": "3000-a1-presentaciones-017",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "A minha família é pequena."
+    },
+    {
+      "id": "3000-a1-presentaciones-018",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Estudo espanhol."
+    },
+    {
+      "id": "3000-a1-presentaciones-019",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "E tu?"
+    },
+    {
+      "id": "3000-a1-presentaciones-020",
+      "level": "A1",
+      "topic": "presentaciones",
+      "target": "Até logo, foi um prazer."
+    },
+    {
+      "id": "3000-a1-telefono-001",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Tens o meu número?"
+    },
+    {
+      "id": "3000-a1-telefono-002",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Quem fala?"
+    },
+    {
+      "id": "3000-a1-telefono-003",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Sou a Ana."
+    },
+    {
+      "id": "3000-a1-telefono-004",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Posso falar com o Pedro?"
+    },
+    {
+      "id": "3000-a1-telefono-005",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "O teu irmão está em casa?"
+    },
+    {
+      "id": "3000-a1-telefono-006",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "O meu telemóvel é novo."
+    },
+    {
+      "id": "3000-a1-telefono-007",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Podes falar mais alto?"
+    },
+    {
+      "id": "3000-a1-telefono-008",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Espera, não desligues."
+    },
+    {
+      "id": "3000-a1-telefono-009",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Onde está o meu telemóvel?"
+    },
+    {
+      "id": "3000-a1-telefono-010",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Ninguém atende."
+    },
+    {
+      "id": "3000-a1-telefono-011",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "O meu telemóvel não tem rede."
+    },
+    {
+      "id": "3000-a1-telefono-012",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Liga à tua mãe, por favor."
+    },
+    {
+      "id": "3000-a1-telefono-013",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Não ouço nada."
+    },
+    {
+      "id": "3000-a1-telefono-014",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Tenho de carregar o telemóvel."
+    },
+    {
+      "id": "3000-a1-telefono-015",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "É uma chamada do meu pai."
+    },
+    {
+      "id": "3000-a1-telefono-016",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "O meu número é o seis, dois, quatro."
+    },
+    {
+      "id": "3000-a1-telefono-017",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "A minha mãe liga-me todos os dias."
+    },
+    {
+      "id": "3000-a1-telefono-018",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Deixo uma mensagem de voz."
+    },
+    {
+      "id": "3000-a1-telefono-019",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "Adeus, até logo."
+    },
+    {
+      "id": "3000-a1-telefono-020",
+      "level": "A1",
+      "topic": "telefono",
+      "target": "O meu telemóvel novo é muito bonito."
+    },
+    {
+      "id": "3000-a1-mensajes-001",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Escrevo-te depois."
+    },
+    {
+      "id": "3000-a1-mensajes-002",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Recebeste a minha mensagem?"
+    },
+    {
+      "id": "3000-a1-mensajes-003",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Manda-me a tua morada."
+    },
+    {
+      "id": "3000-a1-mensajes-004",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Tenho uma mensagem nova."
+    },
+    {
+      "id": "3000-a1-mensajes-005",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Podes ler esta mensagem?"
+    },
+    {
+      "id": "3000-a1-mensajes-006",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Obrigado pela tua mensagem."
+    },
+    {
+      "id": "3000-a1-mensajes-007",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Não percebo esta mensagem."
+    },
+    {
+      "id": "3000-a1-mensajes-008",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Escreve-me o teu nome, por favor."
+    },
+    {
+      "id": "3000-a1-mensajes-009",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Ela escreve-me todos os dias."
+    },
+    {
+      "id": "3000-a1-mensajes-010",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Onde está a minha mensagem?"
+    },
+    {
+      "id": "3000-a1-mensajes-011",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Quero enviar uma fotografia."
+    },
+    {
+      "id": "3000-a1-mensajes-012",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Responde, por favor."
+    },
+    {
+      "id": "3000-a1-mensajes-013",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "A minha mãe escreve-me muito."
+    },
+    {
+      "id": "3000-a1-mensajes-014",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Que mensagem tão bonita!"
+    },
+    {
+      "id": "3000-a1-mensajes-015",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Escrevo uma mensagem curta."
+    },
+    {
+      "id": "3000-a1-mensajes-016",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Tens o meu email?"
+    },
+    {
+      "id": "3000-a1-mensajes-017",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "O meu irmão não responde."
+    },
+    {
+      "id": "3000-a1-mensajes-018",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Estou a ler a tua mensagem agora."
+    },
+    {
+      "id": "3000-a1-mensajes-019",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Envia-me uma mensagem amanhã."
+    },
+    {
+      "id": "3000-a1-mensajes-020",
+      "level": "A1",
+      "topic": "mensajes",
+      "target": "Quem me escreve?"
+    },
+    {
+      "id": "3000-a1-cortesia-001",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Por favor."
+    },
+    {
+      "id": "3000-a1-cortesia-002",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Obrigado."
+    },
+    {
+      "id": "3000-a1-cortesia-003",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "De nada."
+    },
+    {
+      "id": "3000-a1-cortesia-004",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Desculpa."
+    },
+    {
+      "id": "3000-a1-cortesia-005",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "É muito amável da sua parte."
+    },
+    {
+      "id": "3000-a1-cortesia-006",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Olá! Como estás?"
+    },
+    {
+      "id": "3000-a1-cortesia-007",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Estou bem, obrigado."
+    },
+    {
+      "id": "3000-a1-cortesia-008",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Adeus!"
+    },
+    {
+      "id": "3000-a1-cortesia-009",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Até logo!"
+    },
+    {
+      "id": "3000-a1-cortesia-010",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Com licença."
+    },
+    {
+      "id": "3000-a1-cortesia-011",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Lamento muito."
+    },
+    {
+      "id": "3000-a1-cortesia-012",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Quer que lhe abra a porta?"
+    },
+    {
+      "id": "3000-a1-cortesia-013",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Muito obrigado pela sua ajuda."
+    },
+    {
+      "id": "3000-a1-cortesia-014",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Posso entrar?"
+    },
+    {
+      "id": "3000-a1-cortesia-015",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Sente-se, por favor."
+    },
+    {
+      "id": "3000-a1-cortesia-016",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Parabéns!"
+    },
+    {
+      "id": "3000-a1-cortesia-017",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Boa viagem!"
+    },
+    {
+      "id": "3000-a1-cortesia-018",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Bom apetite!"
+    },
+    {
+      "id": "3000-a1-cortesia-019",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Primeiro o senhor."
+    },
+    {
+      "id": "3000-a1-cortesia-020",
+      "level": "A1",
+      "topic": "cortesia",
+      "target": "Desculpe, onde fica a casa de banho?"
+    },
+    {
+      "id": "3000-a2-telefono-001",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Estou? Quem fala?"
+    },
+    {
+      "id": "3000-a2-telefono-002",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Agora não posso falar, ligo-te depois."
+    },
+    {
+      "id": "3000-a2-telefono-003",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Podes repetir, por favor? Não te ouço bem."
+    },
+    {
+      "id": "3000-a2-telefono-004",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Aqui há pouca rede."
+    },
+    {
+      "id": "3000-a2-telefono-005",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Posso falar com a senhora López, por favor?"
+    },
+    {
+      "id": "3000-a2-telefono-006",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Ouves-me? A linha está péssima."
+    },
+    {
+      "id": "3000-a2-telefono-007",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Está ocupado. Vou ligar mais tarde."
+    },
+    {
+      "id": "3000-a2-telefono-008",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Podes dar-me o teu número de telefone?"
+    },
+    {
+      "id": "3000-a2-telefono-009",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "O meu telemóvel não tem bateria."
+    },
+    {
+      "id": "3000-a2-telefono-010",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Amanhã mando-te uma mensagem de voz."
+    },
+    {
+      "id": "3000-a2-telefono-011",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Queres que te ligue esta noite?"
+    },
+    {
+      "id": "3000-a2-telefono-012",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Enganou-se no número."
+    },
+    {
+      "id": "3000-a2-telefono-013",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Deixa-me uma mensagem após o sinal."
+    },
+    {
+      "id": "3000-a2-telefono-014",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "A minha irmã liga-me todos os domingos."
+    },
+    {
+      "id": "3000-a2-telefono-015",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Amanhã ligo-te às oito."
+    },
+    {
+      "id": "3000-a2-telefono-016",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Não atendem o telefone."
+    },
+    {
+      "id": "3000-a2-telefono-017",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Podes ligar-me um pouco mais tarde?"
+    },
+    {
+      "id": "3000-a2-telefono-018",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Ligo-te do trabalho."
+    },
+    {
+      "id": "3000-a2-telefono-019",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "Desliga o telemóvel durante o filme, por favor."
+    },
+    {
+      "id": "3000-a2-telefono-020",
+      "level": "A2",
+      "topic": "telefono",
+      "target": "O meu avô não sabe enviar mensagens."
+    },
+    {
+      "id": "3000-a2-mensajes-001",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Viste a minha mensagem?"
+    },
+    {
+      "id": "3000-a2-mensajes-002",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Vou responder à tua mensagem esta noite."
+    },
+    {
+      "id": "3000-a2-mensajes-003",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Manda-me a morada, por favor."
+    },
+    {
+      "id": "3000-a2-mensajes-004",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Escreveste-me? Não vi nada."
+    },
+    {
+      "id": "3000-a2-mensajes-005",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Queres que te envie uma fotografia?"
+    },
+    {
+      "id": "3000-a2-mensajes-006",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Amanhã respondo-te, agora estou ocupado."
+    },
+    {
+      "id": "3000-a2-mensajes-007",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "A minha mensagem não chegou."
+    },
+    {
+      "id": "3000-a2-mensajes-008",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Podes enviar-me a ligação?"
+    },
+    {
+      "id": "3000-a2-mensajes-009",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Mando-te uma mensagem de voz, é mais fácil."
+    },
+    {
+      "id": "3000-a2-mensajes-010",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Tenho uma mensagem nova da minha mãe."
+    },
+    {
+      "id": "3000-a2-mensajes-011",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Escreve-me quando chegares a casa."
+    },
+    {
+      "id": "3000-a2-mensajes-012",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Desculpa, enganei-me na conversa."
+    },
+    {
+      "id": "3000-a2-mensajes-013",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Quem te escreveu?"
+    },
+    {
+      "id": "3000-a2-mensajes-014",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Recebi o teu e-mail esta manhã."
+    },
+    {
+      "id": "3000-a2-mensajes-015",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Escreve o teu nome na mensagem."
+    },
+    {
+      "id": "3000-a2-mensajes-016",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Obrigado pela tua mensagem tão simpática."
+    },
+    {
+      "id": "3000-a2-mensajes-017",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Podes repetir a mensagem, por favor?"
+    },
+    {
+      "id": "3000-a2-mensajes-018",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Mando-te a mensagem outra vez, não foi enviada."
+    },
+    {
+      "id": "3000-a2-mensajes-019",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Hoje não tenho nenhuma mensagem nova."
+    },
+    {
+      "id": "3000-a2-mensajes-020",
+      "level": "A2",
+      "topic": "mensajes",
+      "target": "Vou escrever a mensagem em espanhol."
+    },
+    {
+      "id": "3000-a2-redes_sociales-001",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Segues-me no Instagram?"
+    },
+    {
+      "id": "3000-a2-redes_sociales-002",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Gosto da tua fotografia."
+    },
+    {
+      "id": "3000-a2-redes_sociales-003",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Queres ser meu amigo nesta aplicação?"
+    },
+    {
+      "id": "3000-a2-redes_sociales-004",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "A minha irmã tem muitos seguidores."
+    },
+    {
+      "id": "3000-a2-redes_sociales-005",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Não quero publicar a minha fotografia."
+    },
+    {
+      "id": "3000-a2-redes_sociales-006",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Queres ver o meu perfil novo?"
+    },
+    {
+      "id": "3000-a2-redes_sociales-007",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Amanhã vou publicar um vídeo."
+    },
+    {
+      "id": "3000-a2-redes_sociales-008",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Ela partilha fotografias das suas férias."
+    },
+    {
+      "id": "3000-a2-redes_sociales-009",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "A minha conta é privada."
+    },
+    {
+      "id": "3000-a2-redes_sociales-010",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Ontem recebi muitos comentários na minha fotografia."
+    },
+    {
+      "id": "3000-a2-redes_sociales-011",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Podes marcar-me na fotografia?"
+    },
+    {
+      "id": "3000-a2-redes_sociales-012",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Não gosto desse comentário."
+    },
+    {
+      "id": "3000-a2-redes_sociales-013",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Quero mudar a minha fotografia de perfil."
+    },
+    {
+      "id": "3000-a2-redes_sociales-014",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Vemo-nos no chat do grupo."
+    },
+    {
+      "id": "3000-a2-redes_sociales-015",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "O meu amigo bloqueou-me ontem."
+    },
+    {
+      "id": "3000-a2-redes_sociales-016",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Viste a história da Marta?"
+    },
+    {
+      "id": "3000-a2-redes_sociales-017",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Esta fotografia tem muitos gostos."
+    },
+    {
+      "id": "3000-a2-redes_sociales-018",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Prefiro escrever mensagens a falar ao telefone."
+    },
+    {
+      "id": "3000-a2-redes_sociales-019",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "Os meus pais não usam as redes sociais."
+    },
+    {
+      "id": "3000-a2-redes_sociales-020",
+      "level": "A2",
+      "topic": "redes_sociales",
+      "target": "O meu irmão escreve mensagens todos os dias."
+    },
+    {
+      "id": "3000-a2-invitaciones-001",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Queres vir à minha festa no sábado?"
+    },
+    {
+      "id": "3000-a2-invitaciones-002",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Apetece-te tomar um café esta tarde?"
+    },
+    {
+      "id": "3000-a2-invitaciones-003",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Convido-te para jantar em minha casa."
+    },
+    {
+      "id": "3000-a2-invitaciones-004",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Obrigado pelo convite, mas não posso."
+    },
+    {
+      "id": "3000-a2-invitaciones-005",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Claro que sim! Vou adorar ir."
+    },
+    {
+      "id": "3000-a2-invitaciones-006",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Queres vir ao cinema connosco?"
+    },
+    {
+      "id": "3000-a2-invitaciones-007",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Amanhã celebro o meu aniversário. Estás convidado!"
+    },
+    {
+      "id": "3000-a2-invitaciones-008",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "A que horas começa a festa?"
+    },
+    {
+      "id": "3000-a2-invitaciones-009",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Posso levar um amigo?"
+    },
+    {
+      "id": "3000-a2-invitaciones-010",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Desculpa, já tenho outros planos."
+    },
+    {
+      "id": "3000-a2-invitaciones-011",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Vamos à praia no domingo?"
+    },
+    {
+      "id": "3000-a2-invitaciones-012",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Convidamo-vos para o nosso casamento em junho."
+    },
+    {
+      "id": "3000-a2-invitaciones-013",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Esta noite pago eu, não te preocupes."
+    },
+    {
+      "id": "3000-a2-invitaciones-014",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Queres almoçar connosco amanhã?"
+    },
+    {
+      "id": "3000-a2-invitaciones-015",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Gostaria de convidar a senhora para um concerto."
+    },
+    {
+      "id": "3000-a2-invitaciones-016",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Passa pela minha casa quando quiseres."
+    },
+    {
+      "id": "3000-a2-invitaciones-017",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Reunimo-nos na sexta-feira no meu apartamento. Vens?"
+    },
+    {
+      "id": "3000-a2-invitaciones-018",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Obrigado, mas hoje estou muito cansado."
+    },
+    {
+      "id": "3000-a2-invitaciones-019",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Encontramo-nos amanhã para passear no parque?"
+    },
+    {
+      "id": "3000-a2-invitaciones-020",
+      "level": "A2",
+      "topic": "invitaciones",
+      "target": "Estão todos convidados para a minha casa no sábado."
+    },
+    {
+      "id": "3000-a2-disculpas-001",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Desculpa por chegar tarde."
+    },
+    {
+      "id": "3000-a2-disculpas-002",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Desculpa, chego tarde porque perdi o autocarro."
+    },
+    {
+      "id": "3000-a2-disculpas-003",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Desculpe, pode repetir, por favor?"
+    },
+    {
+      "id": "3000-a2-disculpas-004",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Não foi minha intenção."
+    },
+    {
+      "id": "3000-a2-disculpas-005",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Desculpa, enganei-me no número."
+    },
+    {
+      "id": "3000-a2-disculpas-006",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Desculpa, não te ouvi."
+    },
+    {
+      "id": "3000-a2-disculpas-007",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Lamento não ter respondido antes."
+    },
+    {
+      "id": "3000-a2-disculpas-008",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Perdoas-me, por favor?"
+    },
+    {
+      "id": "3000-a2-disculpas-009",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Não faz mal, não te preocupes."
+    },
+    {
+      "id": "3000-a2-disculpas-010",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Desculpe o incómodo."
+    },
+    {
+      "id": "3000-a2-disculpas-011",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Lamento ter-me esquecido do teu aniversário."
+    },
+    {
+      "id": "3000-a2-disculpas-012",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Desculpe, este lugar está ocupado?"
+    },
+    {
+      "id": "3000-a2-disculpas-013",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Desculpa, parti o teu copo sem querer."
+    },
+    {
+      "id": "3000-a2-disculpas-014",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Tens razão, a culpa foi minha."
+    },
+    {
+      "id": "3000-a2-disculpas-015",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Lamento, não posso ir à festa."
+    },
+    {
+      "id": "3000-a2-disculpas-016",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Desculpa, não queria incomodar-te."
+    },
+    {
+      "id": "3000-a2-disculpas-017",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Peço desculpa pelo erro."
+    },
+    {
+      "id": "3000-a2-disculpas-018",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Lamento, amanhã não tenho tempo."
+    },
+    {
+      "id": "3000-a2-disculpas-019",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Desculpe o barulho de ontem à noite."
+    },
+    {
+      "id": "3000-a2-disculpas-020",
+      "level": "A2",
+      "topic": "disculpas",
+      "target": "Estás zangado comigo? Lamento."
+    },
+    {
+      "id": "3000-b1-correos-001",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Escrevo-te para confirmar a reunião de amanhã."
+    },
+    {
+      "id": "3000-b1-correos-002",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Recebeste o email que te enviei ontem?"
+    },
+    {
+      "id": "3000-b1-correos-003",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Desculpa, não consegui abrir o ficheiro que me mandaste."
+    },
+    {
+      "id": "3000-b1-correos-004",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Agradecia muito que me respondesse o mais depressa possível."
+    },
+    {
+      "id": "3000-b1-correos-005",
+      "level": "B1",
+      "topic": "correos",
+      "target": "O teu email foi parar à pasta de spam."
+    },
+    {
+      "id": "3000-b1-correos-006",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Vou reencaminhar-te a mensagem do chefe."
+    },
+    {
+      "id": "3000-b1-correos-007",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Podes pôr a Marta em cópia, por favor?"
+    },
+    {
+      "id": "3000-b1-correos-008",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Estarei fora do escritório até segunda-feira e responderei quando regressar."
+    },
+    {
+      "id": "3000-b1-correos-009",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Ainda não respondi ao seu email."
+    },
+    {
+      "id": "3000-b1-correos-010",
+      "level": "B1",
+      "topic": "correos",
+      "target": "A minha caixa de entrada está cheia de emails por ler."
+    },
+    {
+      "id": "3000-b1-correos-011",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Se tiveres alguma dúvida, escreve-me sem problema."
+    },
+    {
+      "id": "3000-b1-correos-012",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Como devo começar um email a um cliente?"
+    },
+    {
+      "id": "3000-b1-correos-013",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Envio em anexo o orçamento que me pediu."
+    },
+    {
+      "id": "3000-b1-correos-014",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Incomoda-me que mandes tantos emails desnecessários."
+    },
+    {
+      "id": "3000-b1-correos-015",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Enganei-me no destinatário, desculpa."
+    },
+    {
+      "id": "3000-b1-correos-016",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Proponho que falemos disso por email antes da reunião."
+    },
+    {
+      "id": "3000-b1-correos-017",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Chegou-me um email estranho do meu banco."
+    },
+    {
+      "id": "3000-b1-correos-018",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Quando receberes o meu email, avisa-me, por favor."
+    },
+    {
+      "id": "3000-b1-correos-019",
+      "level": "B1",
+      "topic": "correos",
+      "target": "O meu chefe assina todos os emails com cumprimentos cordiais."
+    },
+    {
+      "id": "3000-b1-correos-020",
+      "level": "B1",
+      "topic": "correos",
+      "target": "Escrevo-lhe para apresentar uma reclamação sobre a minha encomenda."
+    },
+    {
+      "id": "3000-b1-redes_sociales-001",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Porque é que não respondes às minhas mensagens privadas?"
+    },
+    {
+      "id": "3000-b1-redes_sociales-002",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Se publicares isso, muita gente vai ver."
+    },
+    {
+      "id": "3000-b1-redes_sociales-003",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Tenho de mudar a minha palavra-passe porque alguém entrou na minha conta."
+    },
+    {
+      "id": "3000-b1-redes_sociales-004",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Parece-me que publicas demasiadas fotografias da tua comida."
+    },
+    {
+      "id": "3000-b1-redes_sociales-005",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Viste a mensagem que escreveram no grupo?"
+    },
+    {
+      "id": "3000-b1-redes_sociales-006",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Tenho vergonha que vejam as minhas fotografias antigas."
+    },
+    {
+      "id": "3000-b1-redes_sociales-007",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Mando-te uma captura de ecrã para veres."
+    },
+    {
+      "id": "3000-b1-redes_sociales-008",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Podes tirar o meu nome dessa publicação, por favor?"
+    },
+    {
+      "id": "3000-b1-redes_sociales-009",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Quando era jovem, não existiam as redes sociais."
+    },
+    {
+      "id": "3000-b1-redes_sociales-010",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Este vídeo tem mil visualizações, é incrível!"
+    },
+    {
+      "id": "3000-b1-redes_sociales-011",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Vou criar um grupo para organizar a festa."
+    },
+    {
+      "id": "3000-b1-redes_sociales-012",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Não gosto que os meus amigos publiquem fotografias minhas sem perguntar."
+    },
+    {
+      "id": "3000-b1-redes_sociales-013",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Conheces alguma conta boa para aprender línguas?"
+    },
+    {
+      "id": "3000-b1-redes_sociales-014",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Olho sempre para o telemóvel antes de dormir e durmo mal."
+    },
+    {
+      "id": "3000-b1-redes_sociales-015",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Ontem uma desconhecida escreveu-me e não sei quem é."
+    },
+    {
+      "id": "3000-b1-redes_sociales-016",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Se tiveres tempo, vê o vídeo que te enviei."
+    },
+    {
+      "id": "3000-b1-redes_sociales-017",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "A minha prima abriu um canal para ensinar a cozinhar."
+    },
+    {
+      "id": "3000-b1-redes_sociales-018",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Não acredites em tudo o que vês nas redes."
+    },
+    {
+      "id": "3000-b1-redes_sociales-019",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Enviou-me um pedido de amizade, mas não o aceitei."
+    },
+    {
+      "id": "3000-b1-redes_sociales-020",
+      "level": "B1",
+      "topic": "redes_sociales",
+      "target": "Quero apagar esta publicação porque já não me representa."
+    },
+    {
+      "id": "3000-b1-opiniones-001",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Acho que a reunião de hoje não serviu para nada."
+    },
+    {
+      "id": "3000-b1-opiniones-002",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Parece-me que falas depressa demais e não se percebe bem o que dizes."
+    },
+    {
+      "id": "3000-b1-opiniones-003",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Para mim, viver no centro é mais cómodo do que viver nos arredores."
+    },
+    {
+      "id": "3000-b1-opiniones-004",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Não concordo contigo, mas entendo o teu ponto de vista."
+    },
+    {
+      "id": "3000-b1-opiniones-005",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Parece-me uma ideia excelente."
+    },
+    {
+      "id": "3000-b1-opiniones-006",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Na minha opinião, devíamos falar com o chefe antes de decidir."
+    },
+    {
+      "id": "3000-b1-opiniones-007",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Tu o que farias no meu lugar?"
+    },
+    {
+      "id": "3000-b1-opiniones-008",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Parece-me injusto que cobrem tanto por tão pouco serviço."
+    },
+    {
+      "id": "3000-b1-opiniones-009",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Tens razão, não tinha pensado assim."
+    },
+    {
+      "id": "3000-b1-opiniones-010",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Pessoalmente, prefiro trabalhar em casa porque me concentro melhor."
+    },
+    {
+      "id": "3000-b1-opiniones-011",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Aquela comida pareceu-me demasiado cara para o que era."
+    },
+    {
+      "id": "3000-b1-opiniones-012",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Acho que estudar línguas é o melhor investimento que se pode fazer."
+    },
+    {
+      "id": "3000-b1-opiniones-013",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "O plano não me convence, parece muito arriscado."
+    },
+    {
+      "id": "3000-b1-opiniones-014",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Tenho a mesma opinião que tu sobre este tema."
+    },
+    {
+      "id": "3000-b1-opiniones-015",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Gostaria de saber o que o senhor pensa desta proposta."
+    },
+    {
+      "id": "3000-b1-opiniones-016",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Eu diria que é melhor telefonar do que escrever um e-mail."
+    },
+    {
+      "id": "3000-b1-opiniones-017",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Aquele livro desiludiu-me, esperava muito mais."
+    },
+    {
+      "id": "3000-b1-opiniones-018",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Se queres a minha opinião sincera, não devias aceitar esse trabalho."
+    },
+    {
+      "id": "3000-b1-opiniones-019",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Cada pessoa tem direito a pensar de forma diferente."
+    },
+    {
+      "id": "3000-b1-opiniones-020",
+      "level": "B1",
+      "topic": "opiniones",
+      "target": "Não me parece bem que nos fale desse modo."
+    },
+    {
+      "id": "3000-b1-acuerdos-001",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Está bem, estamos de acordo."
+    },
+    {
+      "id": "3000-b1-acuerdos-002",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Parece-te bem se nos encontrarmos na sexta-feira?"
+    },
+    {
+      "id": "3000-b1-acuerdos-003",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Se me avisares com tempo, posso trocar o meu turno para te ajudar."
+    },
+    {
+      "id": "3000-b1-acuerdos-004",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Aceito se me derem mais tempo."
+    },
+    {
+      "id": "3000-b1-acuerdos-005",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Chegámos a um acordo com o vendedor."
+    },
+    {
+      "id": "3000-b1-acuerdos-006",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Proponho que dividamos as despesas em partes iguais."
+    },
+    {
+      "id": "3000-b1-acuerdos-007",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Podemos mudar a hora da reunião?"
+    },
+    {
+      "id": "3000-b1-acuerdos-008",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Se tu cozinhares, eu lavo a loiça."
+    },
+    {
+      "id": "3000-b1-acuerdos-009",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Prometo, vou chegar a tempo."
+    },
+    {
+      "id": "3000-b1-acuerdos-010",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Esse negócio não me parece justo."
+    },
+    {
+      "id": "3000-b1-acuerdos-011",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Antes de assinar, quero ler bem o contrato."
+    },
+    {
+      "id": "3000-b1-acuerdos-012",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Podemos chegar a um meio-termo."
+    },
+    {
+      "id": "3000-b1-acuerdos-013",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Combinámos encontrar-nos às oito, não foi?"
+    },
+    {
+      "id": "3000-b1-acuerdos-014",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Desculpe, mas não posso aceitar essas condições."
+    },
+    {
+      "id": "3000-b1-acuerdos-015",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Parece-me uma boa ideia, façamos assim."
+    },
+    {
+      "id": "3000-b1-acuerdos-016",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "O meu chefe ainda não confirmou o acordo."
+    },
+    {
+      "id": "3000-b1-acuerdos-017",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Cumpriram o que tinham prometido."
+    },
+    {
+      "id": "3000-b1-acuerdos-018",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Fechamos o negócio com um aperto de mão?"
+    },
+    {
+      "id": "3000-b1-acuerdos-019",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Se não se importam, prefiro esperar um pouco."
+    },
+    {
+      "id": "3000-b1-acuerdos-020",
+      "level": "B1",
+      "topic": "acuerdos",
+      "target": "Temos de nos pôr de acordo antes de segunda-feira."
+    },
+    {
+      "id": "3000-b1-disculpas-001",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Lamento muito ter-te feito esperar tanto."
+    },
+    {
+      "id": "3000-b1-disculpas-002",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Desculpe, enganei-me na porta."
+    },
+    {
+      "id": "3000-b1-disculpas-003",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Se te ofendi, peço-te desculpa."
+    },
+    {
+      "id": "3000-b1-disculpas-004",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Desculpa, não pretendia parecer mal-educado."
+    },
+    {
+      "id": "3000-b1-disculpas-005",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Lamento que tenhas tido de esperar por minha culpa."
+    },
+    {
+      "id": "3000-b1-disculpas-006",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Desculpa, não me apercebi de que estavas a falar."
+    },
+    {
+      "id": "3000-b1-disculpas-007",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Podias desculpar-me pelo que aconteceu ontem?"
+    },
+    {
+      "id": "3000-b1-disculpas-008",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Gostaria de pedir desculpa pelo meu comportamento."
+    },
+    {
+      "id": "3000-b1-disculpas-009",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Desculpa, passei dos limites."
+    },
+    {
+      "id": "3000-b1-disculpas-010",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Não queria magoar-te, a sério."
+    },
+    {
+      "id": "3000-b1-disculpas-011",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Desculpa ligar-te tão tarde."
+    },
+    {
+      "id": "3000-b1-disculpas-012",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Lamento não poder ajudar-te com a mudança."
+    },
+    {
+      "id": "3000-b1-disculpas-013",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Tens de me perdoar, estava muito nervoso."
+    },
+    {
+      "id": "3000-b1-disculpas-014",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Desculpe, acho que passei à frente na fila."
+    },
+    {
+      "id": "3000-b1-disculpas-015",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Arrependo-me do que disse. Perdoa-me."
+    },
+    {
+      "id": "3000-b1-disculpas-016",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Lamento o atraso da encomenda, vamos resolvê-lo hoje."
+    },
+    {
+      "id": "3000-b1-disculpas-017",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Desculpa não te ter escrito antes, estive ocupado."
+    },
+    {
+      "id": "3000-b1-disculpas-018",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Importas-te que te peça desculpa pessoalmente?"
+    },
+    {
+      "id": "3000-b1-disculpas-019",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Foi um mal-entendido, desculpa a confusão."
+    },
+    {
+      "id": "3000-b1-disculpas-020",
+      "level": "B1",
+      "topic": "disculpas",
+      "target": "Aceito as tuas desculpas, mas magoou-me muito."
+    },
+    {
+      "id": "3000-b2-opiniones-001",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Eu acho que deveríamos ouvir todas as partes antes de decidir."
+    },
+    {
+      "id": "3000-b2-opiniones-002",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Por mais que tentes, não me vais convencer de que essa medida seja mesmo necessária."
+    },
+    {
+      "id": "3000-b2-opiniones-003",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Na minha opinião, esse filme está bastante sobrevalorizado."
+    },
+    {
+      "id": "3000-b2-opiniones-004",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "O que achas da nova proposta do chefe?"
+    },
+    {
+      "id": "3000-b2-opiniones-005",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "O que mais me incomoda é que ninguém assuma a responsabilidade pelo que aconteceu."
+    },
+    {
+      "id": "3000-b2-opiniones-006",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Para ser sincero contigo, esse plano não me convence nada."
+    },
+    {
+      "id": "3000-b2-opiniones-007",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Tens razão em parte, mas falta um detalhe importante."
+    },
+    {
+      "id": "3000-b2-opiniones-008",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Sou de opinião que a educação deveria ser uma prioridade para o governo."
+    },
+    {
+      "id": "3000-b2-opiniones-009",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Não te parece injusto que paguemos mais pelo mesmo serviço?"
+    },
+    {
+      "id": "3000-b2-opiniones-010",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Mudei de opinião depois de ler o relatório completo."
+    },
+    {
+      "id": "3000-b2-opiniones-011",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Para mim, o mais importante é que todos se sintam ouvidos."
+    },
+    {
+      "id": "3000-b2-opiniones-012",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Não creio que seja boa ideia mudar as regras agora."
+    },
+    {
+      "id": "3000-b2-opiniones-013",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "O argumento dele parece-me fraco e pouco convincente."
+    },
+    {
+      "id": "3000-b2-opiniones-014",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Mesmo sendo impopular, acho que é a decisão certa."
+    },
+    {
+      "id": "3000-b2-opiniones-015",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Seria preciso pensar com mais calma antes de opinar."
+    },
+    {
+      "id": "3000-b2-opiniones-016",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Cada um tem direito a exprimir a sua opinião, mesmo que não a partilhemos."
+    },
+    {
+      "id": "3000-b2-opiniones-017",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Na minha perspetiva, o problema não é o orçamento, mas sim a falta de organização."
+    },
+    {
+      "id": "3000-b2-opiniones-018",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Achas mesmo que o trabalho em equipa dá sempre melhores resultados?"
+    },
+    {
+      "id": "3000-b2-opiniones-019",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Surpreende-me que haja tanta gente a defender essa posição sem conhecer os dados."
+    },
+    {
+      "id": "3000-b2-opiniones-020",
+      "level": "B2",
+      "topic": "opiniones",
+      "target": "Penso que a crítica dele foi dura, mas bastante justa."
+    },
+    {
+      "id": "3000-b2-acuerdos-001",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Concordo contigo no essencial, mas não nos prazos."
+    },
+    {
+      "id": "3000-b2-acuerdos-002",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Se vos parecer bem, fechamos o negócio esta mesma semana."
+    },
+    {
+      "id": "3000-b2-acuerdos-003",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Chegámos a um acordo depois de uma longa negociação."
+    },
+    {
+      "id": "3000-b2-acuerdos-004",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Será que podíamos chegar a um meio-termo quanto ao preço?"
+    },
+    {
+      "id": "3000-b2-acuerdos-005",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Receio não poder aceitar essas condições."
+    },
+    {
+      "id": "3000-b2-acuerdos-006",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "O que acordámos ontem não coincide com o que diz o contrato."
+    },
+    {
+      "id": "3000-b2-acuerdos-007",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Se ambos cedermos um pouco, poderemos fechar o acordo sem que ninguém saia a perder."
+    },
+    {
+      "id": "3000-b2-acuerdos-008",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Só assinarei se incluírem a cláusula de cancelamento."
+    },
+    {
+      "id": "3000-b2-acuerdos-009",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Pusemo-nos de acordo em dividir as despesas em partes iguais."
+    },
+    {
+      "id": "3000-b2-acuerdos-010",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Então ficamos combinados que me envias o rascunho na segunda-feira?"
+    },
+    {
+      "id": "3000-b2-acuerdos-011",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Não estou totalmente convencido, mas estou disposto a experimentar."
+    },
+    {
+      "id": "3000-b2-acuerdos-012",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Aceitaríamos a proposta se melhorassem a data de entrega."
+    },
+    {
+      "id": "3000-b2-acuerdos-013",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Ambas as partes devem ceder um pouco para que isto funcione."
+    },
+    {
+      "id": "3000-b2-acuerdos-014",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Esse ponto não é negociável, lamento."
+    },
+    {
+      "id": "3000-b2-acuerdos-015",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Tínhamos combinado que pagavas tu metade, não te lembras?"
+    },
+    {
+      "id": "3000-b2-acuerdos-016",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Antes de decidir, preciso de consultar o meu sócio."
+    },
+    {
+      "id": "3000-b2-acuerdos-017",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Respeito a tua posição, embora eu veja a questão de outra maneira."
+    },
+    {
+      "id": "3000-b2-acuerdos-018",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Se não cumprirem o pactuado, rescindiremos o contrato."
+    },
+    {
+      "id": "3000-b2-acuerdos-019",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Parece-me uma solução justa para todos."
+    },
+    {
+      "id": "3000-b2-acuerdos-020",
+      "level": "B2",
+      "topic": "acuerdos",
+      "target": "Dá-me mais um dia e confirmo-te se aceitamos."
+    },
+    {
+      "id": "3000-b2-malentendidos-001",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Acho que me percebeste mal; não queria dizer isso."
+    },
+    {
+      "id": "3000-b2-malentendidos-002",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Desculpa, podias repetir? Não percebi bem o que disseste."
+    },
+    {
+      "id": "3000-b2-malentendidos-003",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Foi tudo um mal-entendido, não tinha qualquer intenção de te ofender."
+    },
+    {
+      "id": "3000-b2-malentendidos-004",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Pensei que a reunião era na terça-feira, mas enganei-me no dia."
+    },
+    {
+      "id": "3000-b2-malentendidos-005",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Queres dizer que não vens, ou que ainda não sabes?"
+    },
+    {
+      "id": "3000-b2-malentendidos-006",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "A mensagem dele era tão ambígua que cada um a interpretou à sua maneira."
+    },
+    {
+      "id": "3000-b2-malentendidos-007",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Se tivesses sido mais claro, não teríamos tido este problema."
+    },
+    {
+      "id": "3000-b2-malentendidos-008",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Levei a mal o comentário dele, mas agora percebo que era uma brincadeira."
+    },
+    {
+      "id": "3000-b2-malentendidos-009",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "O que quis dizer é que preciso de mais tempo, não que não queira ajudar-te."
+    },
+    {
+      "id": "3000-b2-malentendidos-010",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Ao telefone é fácil haver confusões, porque não vês os gestos da outra pessoa."
+    },
+    {
+      "id": "3000-b2-malentendidos-011",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Podemos esclarecer isto antes que a situação piore?"
+    },
+    {
+      "id": "3000-b2-malentendidos-012",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Zangou-se comigo por causa de um simples erro de interpretação."
+    },
+    {
+      "id": "3000-b2-malentendidos-013",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Não me interpretes mal: não estou a criticar o teu trabalho, só sugiro outra maneira de o fazer."
+    },
+    {
+      "id": "3000-b2-malentendidos-014",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Percebi «cinco» em vez de «quinze», e por isso cheguei atrasado."
+    },
+    {
+      "id": "3000-b2-malentendidos-015",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Desculpa ter-te confundido com as minhas explicações tão compridas."
+    },
+    {
+      "id": "3000-b2-malentendidos-016",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Às vezes as piadas não são bem entendidas entre pessoas de culturas diferentes."
+    },
+    {
+      "id": "3000-b2-malentendidos-017",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Será possível que tenhamos falado de coisas diferentes sem nos darmos conta?"
+    },
+    {
+      "id": "3000-b2-malentendidos-018",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Disseste-me para vir às oito, não às nove; por isso esperei tanto por ti."
+    },
+    {
+      "id": "3000-b2-malentendidos-019",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "Prefiro perguntar agora a supor algo e enganar-me depois."
+    },
+    {
+      "id": "3000-b2-malentendidos-020",
+      "level": "B2",
+      "topic": "malentendidos",
+      "target": "O teu email soava muito seco, e pensei que estavas chateado comigo."
+    },
+    {
+      "id": "3000-b2-videollamadas-001",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Ouvem-me bem ou tenho o microfone silenciado?"
+    },
+    {
+      "id": "3000-b2-videollamadas-002",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Podias partilhar o ecrã para vermos a apresentação?"
+    },
+    {
+      "id": "3000-b2-videollamadas-003",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "A tua imagem congelou; acho que perdeste a ligação."
+    },
+    {
+      "id": "3000-b2-videollamadas-004",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Desculpa, estavas em silêncio e não te ouvimos."
+    },
+    {
+      "id": "3000-b2-videollamadas-005",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Importas-te que liguemos as câmaras? Assim é mais fácil falar."
+    },
+    {
+      "id": "3000-b2-videollamadas-006",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Tenho de sair para outra reunião, mas posso ligar-me mais tarde."
+    },
+    {
+      "id": "3000-b2-videollamadas-007",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Se não te importas, vou gravar a reunião para quem não pôde vir."
+    },
+    {
+      "id": "3000-b2-videollamadas-008",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Há muito eco; podem usar auscultadores, por favor?"
+    },
+    {
+      "id": "3000-b2-videollamadas-009",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Envio-te agora o link da reunião por email."
+    },
+    {
+      "id": "3000-b2-videollamadas-010",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Não consigo entrar na sala; pede-me uma palavra-passe."
+    },
+    {
+      "id": "3000-b2-videollamadas-011",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Podes repetir a última parte? O áudio falhou."
+    },
+    {
+      "id": "3000-b2-videollamadas-012",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "O melhor seria desativares o fundo virtual, porque te corta o cabelo."
+    },
+    {
+      "id": "3000-b2-videollamadas-013",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Prefiro que falemos por videochamada; por escrito é fácil haver mal-entendidos."
+    },
+    {
+      "id": "3000-b2-videollamadas-014",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Tivemos três videochamadas hoje e estou esgotado."
+    },
+    {
+      "id": "3000-b2-videollamadas-015",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Se soubesse que era uma videochamada, ter-me-ia penteado."
+    },
+    {
+      "id": "3000-b2-videollamadas-016",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "A minha ligação é instável; se sair, volto a entrar logo."
+    },
+    {
+      "id": "3000-b2-videollamadas-017",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Levantem a mão se quiserem intervir, para não falarmos todos ao mesmo tempo."
+    },
+    {
+      "id": "3000-b2-videollamadas-018",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Não se vê nada; acho que a câmara está tapada."
+    },
+    {
+      "id": "3000-b2-videollamadas-019",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Peço desculpa pelo atraso; tive problemas para me ligar."
+    },
+    {
+      "id": "3000-b2-videollamadas-020",
+      "level": "B2",
+      "topic": "videollamadas",
+      "target": "Vou pôr o chat no ecrã para poderem deixar as vossas perguntas."
+    },
+    {
+      "id": "3000-b2-noticias-001",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Se os títulos não me convencem, não abro o artigo."
+    },
+    {
+      "id": "3000-b2-noticias-002",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Viste as notícias desta manhã?"
+    },
+    {
+      "id": "3000-b2-noticias-003",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "O presidente demite-se amanhã, segundo fontes próximas do partido."
+    },
+    {
+      "id": "3000-b2-noticias-004",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Não confio em títulos tão sensacionalistas."
+    },
+    {
+      "id": "3000-b2-noticias-005",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Podias explicar-me por que razão essa notícia é tão importante?"
+    },
+    {
+      "id": "3000-b2-noticias-006",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Quando leio as notícias de manhã, sinto-me sobrecarregado."
+    },
+    {
+      "id": "3000-b2-noticias-007",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "O jornal teve de retificar a informação publicada ontem."
+    },
+    {
+      "id": "3000-b2-noticias-008",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Parece-me incrível que ninguém tenha falado deste assunto antes."
+    },
+    {
+      "id": "3000-b2-noticias-009",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Oxalá dessem mais notícias positivas no telejornal."
+    },
+    {
+      "id": "3000-b2-noticias-010",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "A notícia causou grande alvoroço entre os vizinhos do bairro."
+    },
+    {
+      "id": "3000-b2-noticias-011",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Prefiro esperar que confirmem a notícia antes de opinar."
+    },
+    {
+      "id": "3000-b2-noticias-012",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Foi publicado um comunicado de imprensa com os últimos dados do acidente."
+    },
+    {
+      "id": "3000-b2-noticias-013",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Porque é que aquele canal nunca informa sobre o que se passa no estrangeiro?"
+    },
+    {
+      "id": "3000-b2-noticias-014",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "É preciso confrontar a informação antes de a dar como certa."
+    },
+    {
+      "id": "3000-b2-noticias-015",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Subscrevi a newsletter para receber as notícias mais importantes."
+    },
+    {
+      "id": "3000-b2-noticias-016",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Se tivesse lido a notícia completa, não teria opinado assim."
+    },
+    {
+      "id": "3000-b2-noticias-017",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "O apresentador deu a notícia num tom muito sério."
+    },
+    {
+      "id": "3000-b2-noticias-018",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Aquela agência desmentiu o rumor pouco depois de ele surgir."
+    },
+    {
+      "id": "3000-b2-noticias-019",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Embora a notícia pareça verdadeira, convém verificar quem a assina."
+    },
+    {
+      "id": "3000-b2-noticias-020",
+      "level": "B2",
+      "topic": "noticias",
+      "target": "Os media não deram importância aos protestos, e isso indigna-me."
+    },
+    {
+      "id": "3000-c1-debate-001",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Com todo o respeito, acho que estás a confundir a causa com o efeito."
+    },
+    {
+      "id": "3000-c1-debate-002",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Não concordo, mas reconheço que o teu argumento tem fundamento."
+    },
+    {
+      "id": "3000-c1-debate-003",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Podias apresentar dados que sustentem o que acabaste de afirmar?"
+    },
+    {
+      "id": "3000-c1-debate-004",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Isso é exagerar; ninguém disse que vai ser proibido."
+    },
+    {
+      "id": "3000-c1-debate-005",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Se me deixares terminar, já te dou a palavra."
+    },
+    {
+      "id": "3000-c1-debate-006",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Esse argumento não se sustenta, porque contradiz a tua posição anterior."
+    },
+    {
+      "id": "3000-c1-debate-007",
+      "level": "C1",
+      "topic": "debate",
+      "target": "O que propões é lógico em teoria, mas inviável na prática."
+    },
+    {
+      "id": "3000-c1-debate-008",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Duvido muito que, com esses argumentos, consigas convencer alguém."
+    },
+    {
+      "id": "3000-c1-debate-009",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Vamos ater-nos ao tema, que estamos a divagar."
+    },
+    {
+      "id": "3000-c1-debate-010",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Compreendo o teu ponto de vista, embora eu o veja de forma muito diferente."
+    },
+    {
+      "id": "3000-c1-debate-011",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Embora não pareça, defender essa posição exige bastante mais coragem."
+    },
+    {
+      "id": "3000-c1-debate-012",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Questionar os números não é o mesmo que negar o problema."
+    },
+    {
+      "id": "3000-c1-debate-013",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Parece-me uma falácia apresentar apenas duas opções quando há muitas mais."
+    },
+    {
+      "id": "3000-c1-debate-014",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Se tivesses razão, os resultados teriam sido muito diferentes."
+    },
+    {
+      "id": "3000-c1-debate-015",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Prefiro que discutamos as ideias, e não que nos ataquemos pessoalmente."
+    },
+    {
+      "id": "3000-c1-debate-016",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Esse ponto é discutível, mas não altera o essencial da questão."
+    },
+    {
+      "id": "3000-c1-debate-017",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Não te apercebes de que a tua proposta prejudicaria precisamente quem queres proteger?"
+    },
+    {
+      "id": "3000-c1-debate-018",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Cedo neste ponto, mas mantenho a minha posição em tudo o resto."
+    },
+    {
+      "id": "3000-c1-debate-019",
+      "level": "C1",
+      "topic": "debate",
+      "target": "O que dizes soa bem, mas não responde à minha pergunta."
+    },
+    {
+      "id": "3000-c1-debate-020",
+      "level": "C1",
+      "topic": "debate",
+      "target": "Em última análise, o debate demonstrou que ambas as partes tinham alguma razão."
+    },
+    {
+      "id": "3000-c1-persuasion-001",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Se me deixares explicar-te com calma, vais ver que a minha proposta te convém."
+    },
+    {
+      "id": "3000-c1-persuasion-002",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Não te peço que mudes de opinião, só que ouças os meus argumentos."
+    },
+    {
+      "id": "3000-c1-persuasion-003",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Achas mesmo que vale a pena arriscar tanto por tão pouco?"
+    },
+    {
+      "id": "3000-c1-persuasion-004",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Pensa bem: se não agirmos agora, depois será demasiado tarde."
+    },
+    {
+      "id": "3000-c1-persuasion-005",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Compreendo as tuas reservas, mas deixa-me mostrar-te os dados."
+    },
+    {
+      "id": "3000-c1-persuasion-006",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Com todo o respeito, creio que o senhor está a subestimar os benefícios deste plano."
+    },
+    {
+      "id": "3000-c1-persuasion-007",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "E se experimentarmos a minha ideia durante uma semana e depois decidirmos juntos?"
+    },
+    {
+      "id": "3000-c1-persuasion-008",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Convenceste-me, embora ao princípio não me agradasse nada."
+    },
+    {
+      "id": "3000-c1-persuasion-009",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Não tentes pressionar-me: prefiro tomar a decisão ao meu ritmo."
+    },
+    {
+      "id": "3000-c1-persuasion-010",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Se pensares bem, esta oferta é uma oportunidade que não voltará a repetir-se."
+    },
+    {
+      "id": "3000-c1-persuasion-011",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Agradeço a tua insistência, mas a minha resposta continua a ser a mesma."
+    },
+    {
+      "id": "3000-c1-persuasion-012",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Um bom argumento não precisa de gritos para ser convincente."
+    },
+    {
+      "id": "3000-c1-persuasion-013",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Se assinassem hoje, far-lhes-íamos um desconto que não poderiam recusar."
+    },
+    {
+      "id": "3000-c1-persuasion-014",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "O que me preocupa não é o custo, mas que ninguém assuma a responsabilidade."
+    },
+    {
+      "id": "3000-c1-persuasion-015",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Antes de recusares, põe-te por um momento no meu lugar."
+    },
+    {
+      "id": "3000-c1-persuasion-016",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Ninguém te obriga, mas seria uma pena desperdiçar esta ocasião."
+    },
+    {
+      "id": "3000-c1-persuasion-017",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Quanto mais penso nisso, mais claro tenho que deveríamos aceitar a proposta deles."
+    },
+    {
+      "id": "3000-c1-persuasion-018",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Digo-to como amigo: não deixes passar esta oportunidade por orgulho."
+    },
+    {
+      "id": "3000-c1-persuasion-019",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Podes ter as tuas dúvidas, mas não achas que valeria a pena ouvir-me antes de te fechares a uma solução que nos beneficia a ambos?"
+    },
+    {
+      "id": "3000-c1-persuasion-020",
+      "level": "C1",
+      "topic": "persuasion",
+      "target": "Se conseguirmos convencê-los, o resto da equipa seguirá sem hesitar."
+    },
+    {
+      "id": "3000-c1-malentendidos-001",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Acho que não me percebeste bem: eu não disse que não queria ir."
+    },
+    {
+      "id": "3000-c1-malentendidos-002",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Desculpa, foi um mal-entendido da minha parte; não pretendia ofender-te."
+    },
+    {
+      "id": "3000-c1-malentendidos-003",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Poderias esclarecer-me o que querias dizer exatamente com isso?"
+    },
+    {
+      "id": "3000-c1-malentendidos-004",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Disse isso a brincar, mas vejo que te caiu muito mal."
+    },
+    {
+      "id": "3000-c1-malentendidos-005",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Deve ter-me escapado o pormenor; pensava que a reunião era na quinta-feira."
+    },
+    {
+      "id": "3000-c1-malentendidos-006",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Não é o que parece; deixa-me explicar-te antes de tirares conclusões."
+    },
+    {
+      "id": "3000-c1-malentendidos-007",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Devo ter dado a impressão de que te estava a culpar, mas na verdade só estava a tentar perceber o que tinha falhado."
+    },
+    {
+      "id": "3000-c1-malentendidos-008",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Interpretaste mal o meu silêncio: eu não estava zangado, só estava a pensar."
+    },
+    {
+      "id": "3000-c1-malentendidos-009",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Desculpe, acho que me expressei mal; permita-me reformular."
+    },
+    {
+      "id": "3000-c1-malentendidos-010",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Oxalá me tivesses perguntado antes de supores que eu o tinha feito de propósito."
+    },
+    {
+      "id": "3000-c1-malentendidos-011",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Com o correio eletrónico é fácil que o tom seja mal interpretado."
+    },
+    {
+      "id": "3000-c1-malentendidos-012",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Afinal, os dois percebemos o contrário do que o outro queria dizer."
+    },
+    {
+      "id": "3000-c1-malentendidos-013",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Tem a certeza de que não se trata de uma falha de comunicação entre os dois departamentos?"
+    },
+    {
+      "id": "3000-c1-malentendidos-014",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Não leves a mal, mas acho que estás a exagerar as coisas."
+    },
+    {
+      "id": "3000-c1-malentendidos-015",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Gostaria de esclarecer que as minhas palavras foram tiradas do contexto."
+    },
+    {
+      "id": "3000-c1-malentendidos-016",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Pelos vistos, ninguém se tinha dado ao trabalho de confirmar quem ia avisar o cliente."
+    },
+    {
+      "id": "3000-c1-malentendidos-017",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Se o tivesse sabido, ter-te-ia avisado; foi tudo um mal-entendido."
+    },
+    {
+      "id": "3000-c1-malentendidos-018",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Quando disse que era «interessante», não queria dizer que tinha gostado."
+    },
+    {
+      "id": "3000-c1-malentendidos-019",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "Para evitar confusões, podemos rever por escrito o que acabámos de acordar?"
+    },
+    {
+      "id": "3000-c1-malentendidos-020",
+      "level": "C1",
+      "topic": "malentendidos",
+      "target": "O que aconteceu foi que dei por adquirido que já sabias, e agora vejo que nem sequer te tinha mencionado isso."
+    },
+    {
+      "id": "3000-c1-diplomacia-001",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Agradecemos-lhes a franqueza com que expuseram a sua posição."
+    },
+    {
+      "id": "3000-c1-diplomacia-002",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "O meu governo deseja reafirmar o seu compromisso com uma solução negociada."
+    },
+    {
+      "id": "3000-c1-diplomacia-003",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Seria prematuro fazer declarações antes de as conversações terminarem."
+    },
+    {
+      "id": "3000-c1-diplomacia-004",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Lamentamos profundamente que as negociações tenham chegado a um impasse."
+    },
+    {
+      "id": "3000-c1-diplomacia-005",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "O senhor estaria disposto a considerar uma proposta de compromisso?"
+    },
+    {
+      "id": "3000-c1-diplomacia-006",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Esperamos que ambas as partes deem mostras de boa vontade."
+    },
+    {
+      "id": "3000-c1-diplomacia-007",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Não podemos aceitar essa condição sem consultar previamente o nosso governo."
+    },
+    {
+      "id": "3000-c1-diplomacia-008",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Convocaram o embaixador para lhe expressar o protesto formal do país."
+    },
+    {
+      "id": "3000-c1-diplomacia-009",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Oxalá o diálogo permita reduzir a tensão entre ambos os países."
+    },
+    {
+      "id": "3000-c1-diplomacia-010",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Esse comentário foi pouco diplomático e prejudicou a confiança entre as delegações."
+    },
+    {
+      "id": "3000-c1-diplomacia-011",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Proponho que retomemos a sessão amanhã com um espírito mais construtivo."
+    },
+    {
+      "id": "3000-c1-diplomacia-012",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "A nossa posição não mudou, embora estejamos abertos a matizar alguns pontos."
+    },
+    {
+      "id": "3000-c1-diplomacia-013",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "As sanções só agravarão o conflito em vez de o resolver."
+    },
+    {
+      "id": "3000-c1-diplomacia-014",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "O acordo foi assinado após meses de laboriosas negociações à porta fechada."
+    },
+    {
+      "id": "3000-c1-diplomacia-015",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Permita-me expressar-lhe a nossa mais sincera gratidão pela sua hospitalidade."
+    },
+    {
+      "id": "3000-c1-diplomacia-016",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Poderíamos tratar este assunto de forma discreta, longe dos meios de comunicação?"
+    },
+    {
+      "id": "3000-c1-diplomacia-017",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Respeitamos a vossa soberania, mas exigimos garantias para os nossos cidadãos."
+    },
+    {
+      "id": "3000-c1-diplomacia-018",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "A cimeira terminou com uma declaração conjunta das mais ambíguas."
+    },
+    {
+      "id": "3000-c1-diplomacia-019",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Confiamos em que a mediação consiga aproximar posições aparentemente irreconciliáveis."
+    },
+    {
+      "id": "3000-c1-diplomacia-020",
+      "level": "C1",
+      "topic": "diplomacia",
+      "target": "Agradeceríamos que nos comunicassem a vossa resposta antes do fim de semana."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-001",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Esse jornal fez por merecer a sua fama de sensacionalista."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-002",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Não te parece que os telejornais dramatizam demasiado as notícias?"
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-003",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Se tivesse confirmado o dado, não teria publicado um erro tão grave."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-004",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Parece-me lamentável que a imprensa tenha transformado o acontecimento num espetáculo."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-005",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Oxalá houvesse mais programas que incentivassem o pensamento crítico."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-006",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Poderia conceder-me uma entrevista para o nosso programa de rádio?"
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-007",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "O comunicado oficial não esclarece nada; antes deixa mais perguntas do que respostas."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-008",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "É cada vez mais difícil distinguir a informação rigorosa da propaganda encoberta."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-009",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Subscrevi a newsletter, mas os e-mails chegam-me sempre à pasta de spam."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-010",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "O apresentador teve de se retratar em direto após a avalanche de críticas."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-011",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Antes informava-me pela rádio, mas agora quase nunca a ligo."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-012",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "É um boato, não acredites nisso até que uma fonte fiável o confirme."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-013",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "O canal despediu metade do pessoal para cortar custos."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-014",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Sempre que vejo um título sensacionalista, desconfio do artigo inteiro."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-015",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Os meios de comunicação deviam informar com mais rigor em vez de perseguirem cliques."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-016",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Não sei se me devo fiar nessa conta; tem milhares de seguidores, mas nunca cita as fontes."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-017",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "A polémica reacendeu-se quando o jornal divulgou as gravações."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-018",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Embora o vídeo parecesse autêntico, afinal estava manipulado."
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-019",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Importam-se que gravemos a conversa para a emissão de amanhã?"
+    },
+    {
+      "id": "3000-c1-medios_comunicacion-020",
+      "level": "C1",
+      "topic": "medios_comunicacion",
+      "target": "Se os meios de comunicação não se tivessem feito eco da denúncia, o escândalo teria passado completamente despercebido."
+    }
+  ]
+}

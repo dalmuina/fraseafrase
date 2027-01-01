@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "targetLocale": "es-ES",
+  "phrases": [
+    {
+      "id": "0000-a1-saludos-001",
+      "level": "A1",
+      "topic": "saludos",
+      "target": "Buenos días, ¿qué tal?"
+    }
+  ]
+}

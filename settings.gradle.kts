@@ -28,7 +28,10 @@ enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 include(":app")
 
 include(":feature:session")
+include(":feature:progress")
 include(":feature:settings")
+include(":feature:store")
+include(":feature:welcome")
 
 include(":core:designsystem")
 include(":core:data")

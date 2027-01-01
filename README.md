@@ -1,7 +1,9 @@
-# Frase a Frase
+# Like a parrot
 
-App Android para aprender portugués europeo (pt-PT) desde español repitiendo cada día
-entre 15 y 30 frases con contexto claro, autoevaluación y repetición espaciada.
+(Nombre comercial; el repositorio y el paquete siguen siendo `fraseafrase`.)
+
+App Android para aprender idiomas (es, en, pt-PT, fr, de, it, ru) practicando tandas de
+10 a 30 frases con contexto claro y autoevaluación. El origen es el idioma del dispositivo.
 
 ## Cómo se desarrolla
 

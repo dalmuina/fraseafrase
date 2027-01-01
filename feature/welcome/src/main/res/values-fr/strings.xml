@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_translate_title">Traduis et vérifie</string>
+    <string name="welcome_translate_body">Lis la phrase et traduis-la dans ta tête. Affiche ensuite la traduction et indique si c\'est réussi ou raté.</string>
+    <string name="welcome_level_title">Monte de rang</string>
+    <string name="welcome_level_body">Avec 3 bonnes réponses, une phrase monte de rang. Une erreur n\'en retire qu\'une. Aucun délai quotidien&#160;: c\'est toi qui décides quand générer la session suivante.</string>
+    <string name="welcome_choose_title">Que veux-tu apprendre&#160;?</string>
+    <string name="welcome_choose_body">Tu peux changer cela à tout moment dans Réglages.</string>
+    <string name="welcome_language_label">Langue à apprendre</string>
+    <string name="welcome_language_placeholder">Choisis une langue</string>
+    <string name="welcome_cefr_level_label">Niveau CECRL</string>
+    <string name="welcome_next">Suivant</string>
+    <string name="welcome_skip">Passer</string>
+    <string name="welcome_start">Commencer</string>
+    <string name="welcome_done">Compris</string>
+</resources>

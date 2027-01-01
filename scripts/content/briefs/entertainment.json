@@ -1,0 +1,12 @@
+{
+  "pack": "entertainment",
+  "block": "4000",
+  "relatedTopics": ["cine", "musica", "deportes", "deportes_basico", "ocio", "ocio_cultural", "fiestas", "literatura"],
+  "levels": {
+    "A1": {"cine": 20, "musica": 20, "deportes": 20, "aficiones": 20, "planes": 20},
+    "A2": {"cine": 20, "series": 20, "musica": 20, "deportes": 20, "fiestas": 20},
+    "B1": {"series": 20, "videojuegos": 20, "conciertos": 20, "fiestas": 20, "planes": 20},
+    "B2": {"cine": 20, "videojuegos": 20, "deportes": 20, "teatro_y_espectaculos": 20, "festivales": 20},
+    "C1": {"critica_de_cine": 20, "musica": 20, "teatro_y_espectaculos": 20, "industria_cultural": 20, "deportes": 20}
+  }
+}

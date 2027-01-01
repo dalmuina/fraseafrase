@@ -1,0 +1,12 @@
+{
+  "pack": "business",
+  "block": "2000",
+  "relatedTopics": ["trabajo", "mercado_laboral", "profesiones", "economia", "emprendimiento", "etica_empresarial", "banco", "dinero"],
+  "levels": {
+    "A1": {"oficina": 20, "puesto_de_trabajo": 20, "horario_laboral": 20, "companeros": 20, "llamadas_de_trabajo": 20},
+    "A2": {"reuniones": 20, "correos_de_trabajo": 20, "entrevistas": 20, "clientes": 20, "facturas_y_pagos": 20},
+    "B1": {"reuniones": 20, "entrevistas": 20, "clientes": 20, "proyectos": 20, "finanzas": 20},
+    "B2": {"negociacion": 20, "ventas": 20, "finanzas": 20, "liderazgo": 20, "proyectos": 20},
+    "C1": {"negociacion": 20, "estrategia": 20, "finanzas": 20, "liderazgo": 20, "etica_empresarial": 20}
+  }
+}

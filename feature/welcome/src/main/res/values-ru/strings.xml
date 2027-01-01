@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_translate_title">Переводите и проверяйте</string>
+    <string name="welcome_translate_body">Прочитайте фразу и переведите её в уме. Затем откройте перевод и отметьте, верно вы ответили или ошиблись.</string>
+    <string name="welcome_level_title">Повышайте ранг</string>
+    <string name="welcome_level_body">После 3 верных ответов ранг фразы повышается. Ошибка отнимает только один верный ответ. Ежедневных сроков нет: вы сами решаете, когда создать следующее занятие.</string>
+    <string name="welcome_choose_title">Что вы хотите изучать?</string>
+    <string name="welcome_choose_body">Это можно изменить в любой момент в разделе «Настройки».</string>
+    <string name="welcome_language_label">Изучаемый язык</string>
+    <string name="welcome_language_placeholder">Выберите язык</string>
+    <string name="welcome_cefr_level_label">Уровень CEFR</string>
+    <string name="welcome_next">Далее</string>
+    <string name="welcome_skip">Пропустить</string>
+    <string name="welcome_start">Начать</string>
+    <string name="welcome_done">Понятно</string>
+</resources>

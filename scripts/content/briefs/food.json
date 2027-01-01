@@ -1,0 +1,12 @@
+{
+  "pack": "food",
+  "block": "5000",
+  "relatedTopics": ["comida", "restaurante", "supermercado", "alimentacion_saludable", "compras"],
+  "levels": {
+    "A1": {"comida": 20, "bebidas": 20, "restaurante": 20, "bar": 20, "supermercado": 20},
+    "A2": {"restaurante": 20, "bar": 20, "mercado": 20, "cocina": 20, "alergias": 20},
+    "B1": {"cocina": 20, "recetas": 20, "restaurante": 20, "alergias": 20, "alimentacion_saludable": 20},
+    "B2": {"recetas": 20, "gastronomia": 20, "quejas_en_restaurantes": 20, "nutricion": 20, "mercado": 20},
+    "C1": {"gastronomia": 20, "nutricion": 20, "sostenibilidad_alimentaria": 20, "critica_gastronomica": 20, "industria_alimentaria": 20}
+  }
+}

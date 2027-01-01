@@ -1,0 +1,3006 @@
+{
+  "schemaVersion": 1,
+  "targetLocale": "en-GB",
+  "phrases": [
+    {
+      "id": "5000-a1-comida-001",
+      "level": "A1",
+      "topic": "comida",
+      "target": "I like cheese."
+    },
+    {
+      "id": "5000-a1-comida-002",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Would you like some rice?"
+    },
+    {
+      "id": "5000-a1-comida-003",
+      "level": "A1",
+      "topic": "comida",
+      "target": "I have toast with jam for breakfast."
+    },
+    {
+      "id": "5000-a1-comida-004",
+      "level": "A1",
+      "topic": "comida",
+      "target": "The egg is raw."
+    },
+    {
+      "id": "5000-a1-comida-005",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Are you thirsty?"
+    },
+    {
+      "id": "5000-a1-comida-006",
+      "level": "A1",
+      "topic": "comida",
+      "target": "We have dinner at nine."
+    },
+    {
+      "id": "5000-a1-comida-007",
+      "level": "A1",
+      "topic": "comida",
+      "target": "I love chips."
+    },
+    {
+      "id": "5000-a1-comida-008",
+      "level": "A1",
+      "topic": "comida",
+      "target": "The tea is very sweet."
+    },
+    {
+      "id": "5000-a1-comida-009",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Can I have an apple?"
+    },
+    {
+      "id": "5000-a1-comida-010",
+      "level": "A1",
+      "topic": "comida",
+      "target": "My mother cooks very well."
+    },
+    {
+      "id": "5000-a1-comida-011",
+      "level": "A1",
+      "topic": "comida",
+      "target": "I don't like onion."
+    },
+    {
+      "id": "5000-a1-comida-012",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Today we are having pasta."
+    },
+    {
+      "id": "5000-a1-comida-013",
+      "level": "A1",
+      "topic": "comida",
+      "target": "The chicken is very tasty."
+    },
+    {
+      "id": "5000-a1-comida-014",
+      "level": "A1",
+      "topic": "comida",
+      "target": "I want a glass of milk."
+    },
+    {
+      "id": "5000-a1-comida-015",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Where is the kitchen?"
+    },
+    {
+      "id": "5000-a1-comida-016",
+      "level": "A1",
+      "topic": "comida",
+      "target": "These tomatoes are very red."
+    },
+    {
+      "id": "5000-a1-comida-017",
+      "level": "A1",
+      "topic": "comida",
+      "target": "My brother eats very fast."
+    },
+    {
+      "id": "5000-a1-comida-018",
+      "level": "A1",
+      "topic": "comida",
+      "target": "Do you want chocolate ice cream?"
+    },
+    {
+      "id": "5000-a1-comida-019",
+      "level": "A1",
+      "topic": "comida",
+      "target": "I prefer wholemeal bread."
+    },
+    {
+      "id": "5000-a1-comida-020",
+      "level": "A1",
+      "topic": "comida",
+      "target": "These biscuits are delicious."
+    },
+    {
+      "id": "5000-a1-bebidas-001",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "I would like some water, please."
+    },
+    {
+      "id": "5000-a1-bebidas-002",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "The tea is hot."
+    },
+    {
+      "id": "5000-a1-bebidas-003",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "I like apple juice."
+    },
+    {
+      "id": "5000-a1-bebidas-004",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Do you want some milk?"
+    },
+    {
+      "id": "5000-a1-bebidas-005",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "The water is cold."
+    },
+    {
+      "id": "5000-a1-bebidas-006",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "I am thirsty."
+    },
+    {
+      "id": "5000-a1-bebidas-007",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "A tea with lemon, please."
+    },
+    {
+      "id": "5000-a1-bebidas-008",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "I don't drink alcohol."
+    },
+    {
+      "id": "5000-a1-bebidas-009",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Do you have sparkling water?"
+    },
+    {
+      "id": "5000-a1-bebidas-010",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "My son drinks milk in the morning."
+    },
+    {
+      "id": "5000-a1-bebidas-011",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "A white coffee, please."
+    },
+    {
+      "id": "5000-a1-bebidas-012",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "This beer is very cold."
+    },
+    {
+      "id": "5000-a1-bebidas-013",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Would you like a glass of water?"
+    },
+    {
+      "id": "5000-a1-bebidas-014",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "We drink tea every afternoon."
+    },
+    {
+      "id": "5000-a1-bebidas-015",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "The orange juice is fresh."
+    },
+    {
+      "id": "5000-a1-bebidas-016",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "What do you want to drink?"
+    },
+    {
+      "id": "5000-a1-bebidas-017",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "I like coffee with lots of sugar."
+    },
+    {
+      "id": "5000-a1-bebidas-018",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Two waters and a fizzy drink, please."
+    },
+    {
+      "id": "5000-a1-bebidas-019",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "The white wine is for me."
+    },
+    {
+      "id": "5000-a1-bebidas-020",
+      "level": "A1",
+      "topic": "bebidas",
+      "target": "Is there any lactose-free milk?"
+    },
+    {
+      "id": "5000-a1-restaurante-001",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Do you have a table for three?"
+    },
+    {
+      "id": "5000-a1-restaurante-002",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "I would like a salad, please."
+    },
+    {
+      "id": "5000-a1-restaurante-003",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "I have a reservation for tonight."
+    },
+    {
+      "id": "5000-a1-restaurante-004",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "The soup is good."
+    },
+    {
+      "id": "5000-a1-restaurante-005",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "There are four of us."
+    },
+    {
+      "id": "5000-a1-restaurante-006",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "I want rice with chicken."
+    },
+    {
+      "id": "5000-a1-restaurante-007",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Do you have milk, please?"
+    },
+    {
+      "id": "5000-a1-restaurante-008",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "The salad is for me."
+    },
+    {
+      "id": "5000-a1-restaurante-009",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Do you have any bread?"
+    },
+    {
+      "id": "5000-a1-restaurante-010",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "I don't have a knife."
+    },
+    {
+      "id": "5000-a1-restaurante-011",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Is there a children's menu?"
+    },
+    {
+      "id": "5000-a1-restaurante-012",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "The pizza is very tasty."
+    },
+    {
+      "id": "5000-a1-restaurante-013",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "I want a ham sandwich."
+    },
+    {
+      "id": "5000-a1-restaurante-014",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "I would like a table, please."
+    },
+    {
+      "id": "5000-a1-restaurante-015",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Is this dish vegetarian?"
+    },
+    {
+      "id": "5000-a1-restaurante-016",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "My dish is cold."
+    },
+    {
+      "id": "5000-a1-restaurante-017",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "An omelette and a salad."
+    },
+    {
+      "id": "5000-a1-restaurante-018",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Thank you, everything is perfect."
+    },
+    {
+      "id": "5000-a1-restaurante-019",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "Do you have chocolate ice cream?"
+    },
+    {
+      "id": "5000-a1-restaurante-020",
+      "level": "A1",
+      "topic": "restaurante",
+      "target": "I need another napkin."
+    },
+    {
+      "id": "5000-a1-bar-001",
+      "level": "A1",
+      "topic": "bar",
+      "target": "A small beer, please."
+    },
+    {
+      "id": "5000-a1-bar-002",
+      "level": "A1",
+      "topic": "bar",
+      "target": "A glass of white wine, please."
+    },
+    {
+      "id": "5000-a1-bar-003",
+      "level": "A1",
+      "topic": "bar",
+      "target": "A tomato toast, please."
+    },
+    {
+      "id": "5000-a1-bar-004",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Do you have sandwiches?"
+    },
+    {
+      "id": "5000-a1-bar-005",
+      "level": "A1",
+      "topic": "bar",
+      "target": "A ham sandwich, please."
+    },
+    {
+      "id": "5000-a1-bar-006",
+      "level": "A1",
+      "topic": "bar",
+      "target": "The coffee is very nice."
+    },
+    {
+      "id": "5000-a1-bar-007",
+      "level": "A1",
+      "topic": "bar",
+      "target": "The waiter is very friendly."
+    },
+    {
+      "id": "5000-a1-bar-008",
+      "level": "A1",
+      "topic": "bar",
+      "target": "This one's on me."
+    },
+    {
+      "id": "5000-a1-bar-009",
+      "level": "A1",
+      "topic": "bar",
+      "target": "I like this bar."
+    },
+    {
+      "id": "5000-a1-bar-010",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Here is your order."
+    },
+    {
+      "id": "5000-a1-bar-011",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Do you have chips?"
+    },
+    {
+      "id": "5000-a1-bar-012",
+      "level": "A1",
+      "topic": "bar",
+      "target": "A Spanish omelette, please."
+    },
+    {
+      "id": "5000-a1-bar-013",
+      "level": "A1",
+      "topic": "bar",
+      "target": "You're paying today."
+    },
+    {
+      "id": "5000-a1-bar-014",
+      "level": "A1",
+      "topic": "bar",
+      "target": "The juice is cold."
+    },
+    {
+      "id": "5000-a1-bar-015",
+      "level": "A1",
+      "topic": "bar",
+      "target": "A glass of water, please."
+    },
+    {
+      "id": "5000-a1-bar-016",
+      "level": "A1",
+      "topic": "bar",
+      "target": "The waiter brings the menu."
+    },
+    {
+      "id": "5000-a1-bar-017",
+      "level": "A1",
+      "topic": "bar",
+      "target": "Is this chair free?"
+    },
+    {
+      "id": "5000-a1-bar-018",
+      "level": "A1",
+      "topic": "bar",
+      "target": "A cheese tapa, please."
+    },
+    {
+      "id": "5000-a1-bar-019",
+      "level": "A1",
+      "topic": "bar",
+      "target": "There are lots of people in the bar."
+    },
+    {
+      "id": "5000-a1-bar-020",
+      "level": "A1",
+      "topic": "bar",
+      "target": "We are having two fizzy drinks."
+    },
+    {
+      "id": "5000-a1-supermercado-001",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Where is the milk?"
+    },
+    {
+      "id": "5000-a1-supermercado-002",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "I need a trolley."
+    },
+    {
+      "id": "5000-a1-supermercado-003",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "I want six eggs."
+    },
+    {
+      "id": "5000-a1-supermercado-004",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Do you have rice?"
+    },
+    {
+      "id": "5000-a1-supermercado-005",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "The apples are cheap."
+    },
+    {
+      "id": "5000-a1-supermercado-006",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Where are the tomatoes?"
+    },
+    {
+      "id": "5000-a1-supermercado-007",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "I need a bag, please."
+    },
+    {
+      "id": "5000-a1-supermercado-008",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "The cheese is in the fridge."
+    },
+    {
+      "id": "5000-a1-supermercado-009",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "How much is the chicken?"
+    },
+    {
+      "id": "5000-a1-supermercado-010",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "I buy water and bread."
+    },
+    {
+      "id": "5000-a1-supermercado-011",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Where is the checkout?"
+    },
+    {
+      "id": "5000-a1-supermercado-012",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "I want a kilo of potatoes."
+    },
+    {
+      "id": "5000-a1-supermercado-013",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "This fruit is very expensive."
+    },
+    {
+      "id": "5000-a1-supermercado-014",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Do you have yoghurts?"
+    },
+    {
+      "id": "5000-a1-supermercado-015",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "I haven't got any change."
+    },
+    {
+      "id": "5000-a1-supermercado-016",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "I need toilet paper."
+    },
+    {
+      "id": "5000-a1-supermercado-017",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "The rice is in aisle three."
+    },
+    {
+      "id": "5000-a1-supermercado-018",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "Is this free?"
+    },
+    {
+      "id": "5000-a1-supermercado-019",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "I like this ham."
+    },
+    {
+      "id": "5000-a1-supermercado-020",
+      "level": "A1",
+      "topic": "supermercado",
+      "target": "I am looking for olive oil."
+    },
+    {
+      "id": "5000-a2-restaurante-001",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Do you have a set menu?"
+    },
+    {
+      "id": "5000-a2-restaurante-002",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "I am vegetarian."
+    },
+    {
+      "id": "5000-a2-restaurante-003",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Where is the toilet, please?"
+    },
+    {
+      "id": "5000-a2-restaurante-004",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "My steak is undercooked."
+    },
+    {
+      "id": "5000-a2-restaurante-005",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "I am going to order a salad."
+    },
+    {
+      "id": "5000-a2-restaurante-006",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "What is in this dish?"
+    },
+    {
+      "id": "5000-a2-restaurante-007",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "My glass is dirty."
+    },
+    {
+      "id": "5000-a2-restaurante-008",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Could you bring us more water, please?"
+    },
+    {
+      "id": "5000-a2-restaurante-009",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "We have booked under the name Pérez."
+    },
+    {
+      "id": "5000-a2-restaurante-010",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "The meat is very tough."
+    },
+    {
+      "id": "5000-a2-restaurante-011",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "For dessert I would like an ice cream."
+    },
+    {
+      "id": "5000-a2-restaurante-012",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "How long will the food take?"
+    },
+    {
+      "id": "5000-a2-restaurante-013",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "I did not order this."
+    },
+    {
+      "id": "5000-a2-restaurante-014",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Tomorrow we are having dinner at an Italian restaurant."
+    },
+    {
+      "id": "5000-a2-restaurante-015",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Does this contain nuts?"
+    },
+    {
+      "id": "5000-a2-restaurante-016",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "We would like two set menus, please."
+    },
+    {
+      "id": "5000-a2-restaurante-017",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "The service was very quick."
+    },
+    {
+      "id": "5000-a2-restaurante-018",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "Could you bring me a clean fork?"
+    },
+    {
+      "id": "5000-a2-restaurante-019",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "This restaurant is cheap and close by."
+    },
+    {
+      "id": "5000-a2-restaurante-020",
+      "level": "A2",
+      "topic": "restaurante",
+      "target": "I prefer the chicken with potatoes."
+    },
+    {
+      "id": "5000-a2-bar-001",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Can you bring me the bill, please?"
+    },
+    {
+      "id": "5000-a2-bar-002",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Tonight I want a glass of wine."
+    },
+    {
+      "id": "5000-a2-bar-003",
+      "level": "A2",
+      "topic": "bar",
+      "target": "What tapas do you have?"
+    },
+    {
+      "id": "5000-a2-bar-004",
+      "level": "A2",
+      "topic": "bar",
+      "target": "This round is on me."
+    },
+    {
+      "id": "5000-a2-bar-005",
+      "level": "A2",
+      "topic": "bar",
+      "target": "A portion of squid to share."
+    },
+    {
+      "id": "5000-a2-bar-006",
+      "level": "A2",
+      "topic": "bar",
+      "target": "My tea is too hot."
+    },
+    {
+      "id": "5000-a2-bar-007",
+      "level": "A2",
+      "topic": "bar",
+      "target": "I'm not drinking alcohol today."
+    },
+    {
+      "id": "5000-a2-bar-008",
+      "level": "A2",
+      "topic": "bar",
+      "target": "The bar is very busy tonight."
+    },
+    {
+      "id": "5000-a2-bar-009",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Shall we order some patatas bravas to share?"
+    },
+    {
+      "id": "5000-a2-bar-010",
+      "level": "A2",
+      "topic": "bar",
+      "target": "This coffee is very weak."
+    },
+    {
+      "id": "5000-a2-bar-011",
+      "level": "A2",
+      "topic": "bar",
+      "target": "I prefer to sit at the bar."
+    },
+    {
+      "id": "5000-a2-bar-012",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Have you got a light?"
+    },
+    {
+      "id": "5000-a2-bar-013",
+      "level": "A2",
+      "topic": "bar",
+      "target": "See you at the bar at nine."
+    },
+    {
+      "id": "5000-a2-bar-014",
+      "level": "A2",
+      "topic": "bar",
+      "target": "I'm going to the bar to order the drinks."
+    },
+    {
+      "id": "5000-a2-bar-015",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Do you have live music on Fridays?"
+    },
+    {
+      "id": "5000-a2-bar-016",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Can I have another beer, please?"
+    },
+    {
+      "id": "5000-a2-bar-017",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Excuse me, could you wipe the table?"
+    },
+    {
+      "id": "5000-a2-bar-018",
+      "level": "A2",
+      "topic": "bar",
+      "target": "It's very noisy in here."
+    },
+    {
+      "id": "5000-a2-bar-019",
+      "level": "A2",
+      "topic": "bar",
+      "target": "I'm going to order a coffee with milk."
+    },
+    {
+      "id": "5000-a2-bar-020",
+      "level": "A2",
+      "topic": "bar",
+      "target": "Tomorrow I want to have breakfast in this bar."
+    },
+    {
+      "id": "5000-a2-mercado-001",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "How much is a kilo of tomatoes?"
+    },
+    {
+      "id": "5000-a2-mercado-002",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "I'll have half a kilo of grapes, please."
+    },
+    {
+      "id": "5000-a2-mercado-003",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "The apples at this stall are very good."
+    },
+    {
+      "id": "5000-a2-mercado-004",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Can I try the cheese?"
+    },
+    {
+      "id": "5000-a2-mercado-005",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "I go to the market every Saturday morning."
+    },
+    {
+      "id": "5000-a2-mercado-006",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "These strawberries look very sweet."
+    },
+    {
+      "id": "5000-a2-mercado-007",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "I need a dozen eggs."
+    },
+    {
+      "id": "5000-a2-mercado-008",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Do you have fresh fish today?"
+    },
+    {
+      "id": "5000-a2-mercado-009",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Oranges are on offer, just one euro a kilo."
+    },
+    {
+      "id": "5000-a2-mercado-010",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "I prefer to buy vegetables at the market."
+    },
+    {
+      "id": "5000-a2-mercado-011",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Could you give me a bag, please?"
+    },
+    {
+      "id": "5000-a2-mercado-012",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "These bananas are still green."
+    },
+    {
+      "id": "5000-a2-mercado-013",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Tomorrow I will buy meat and potatoes."
+    },
+    {
+      "id": "5000-a2-mercado-014",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "How much is it all together?"
+    },
+    {
+      "id": "5000-a2-mercado-015",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "I have no change, only a twenty."
+    },
+    {
+      "id": "5000-a2-mercado-016",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "This lettuce is not very fresh."
+    },
+    {
+      "id": "5000-a2-mercado-017",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "Do you sell olives?"
+    },
+    {
+      "id": "5000-a2-mercado-018",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "We are going to buy flowers for Grandma."
+    },
+    {
+      "id": "5000-a2-mercado-019",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "The chicken at this stall is very cheap."
+    },
+    {
+      "id": "5000-a2-mercado-020",
+      "level": "A2",
+      "topic": "mercado",
+      "target": "I would like a bit more ham, thank you."
+    },
+    {
+      "id": "5000-a2-cocina-001",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "I'm going to chop the onions."
+    },
+    {
+      "id": "5000-a2-cocina-002",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Where is the tin opener?"
+    },
+    {
+      "id": "5000-a2-cocina-003",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "I'm cooking today."
+    },
+    {
+      "id": "5000-a2-cocina-004",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "The oven is already hot."
+    },
+    {
+      "id": "5000-a2-cocina-005",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "How many eggs do we need for the omelette?"
+    },
+    {
+      "id": "5000-a2-cocina-006",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Mix the flour with the milk."
+    },
+    {
+      "id": "5000-a2-cocina-007",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "I need two tomatoes for the salad."
+    },
+    {
+      "id": "5000-a2-cocina-008",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "The rice takes twenty minutes."
+    },
+    {
+      "id": "5000-a2-cocina-009",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "The meat is burning!"
+    },
+    {
+      "id": "5000-a2-cocina-010",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Do you want to help me make dinner?"
+    },
+    {
+      "id": "5000-a2-cocina-011",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Wash the vegetables well before cooking them."
+    },
+    {
+      "id": "5000-a2-cocina-012",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "I don't have a knife for the bread."
+    },
+    {
+      "id": "5000-a2-cocina-013",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Add a little oil to the pot."
+    },
+    {
+      "id": "5000-a2-cocina-014",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Yesterday I made an apple tart."
+    },
+    {
+      "id": "5000-a2-cocina-015",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "The recipe is very easy."
+    },
+    {
+      "id": "5000-a2-cocina-016",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Put the plates on the table, please."
+    },
+    {
+      "id": "5000-a2-cocina-017",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "The water is already boiling."
+    },
+    {
+      "id": "5000-a2-cocina-018",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "I like cooking on Sundays."
+    },
+    {
+      "id": "5000-a2-cocina-019",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Can you taste the sauce?"
+    },
+    {
+      "id": "5000-a2-cocina-020",
+      "level": "A2",
+      "topic": "cocina",
+      "target": "Cut the tomato into small pieces."
+    },
+    {
+      "id": "5000-a2-alergias-001",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "I am allergic to nuts."
+    },
+    {
+      "id": "5000-a2-alergias-002",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Does this dish contain egg?"
+    },
+    {
+      "id": "5000-a2-alergias-003",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "My son can't drink milk."
+    },
+    {
+      "id": "5000-a2-alergias-004",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Do you have gluten-free bread?"
+    },
+    {
+      "id": "5000-a2-alergias-005",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "My sister is allergic to fish."
+    },
+    {
+      "id": "5000-a2-alergias-006",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Please, no peanuts in my dish."
+    },
+    {
+      "id": "5000-a2-alergias-007",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "My throat itches after I eat strawberries."
+    },
+    {
+      "id": "5000-a2-alergias-008",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Can you read the ingredients, please?"
+    },
+    {
+      "id": "5000-a2-alergias-009",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "I can't eat anything with soya."
+    },
+    {
+      "id": "5000-a2-alergias-010",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "My friend has a milk allergy."
+    },
+    {
+      "id": "5000-a2-alergias-011",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Yesterday I got a rash after dinner."
+    },
+    {
+      "id": "5000-a2-alergias-012",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Is there a dessert without nuts?"
+    },
+    {
+      "id": "5000-a2-alergias-013",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "I always carry my allergy medicine."
+    },
+    {
+      "id": "5000-a2-alergias-014",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "I need a doctor, it's an allergic reaction."
+    },
+    {
+      "id": "5000-a2-alergias-015",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "My father is lactose intolerant."
+    },
+    {
+      "id": "5000-a2-alergias-016",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Does this sauce have mustard?"
+    },
+    {
+      "id": "5000-a2-alergias-017",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "I'd rather not try the seafood, just in case."
+    },
+    {
+      "id": "5000-a2-alergias-018",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "My allergy gets worse in spring."
+    },
+    {
+      "id": "5000-a2-alergias-019",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "Don't touch that, it has peanuts."
+    },
+    {
+      "id": "5000-a2-alergias-020",
+      "level": "A2",
+      "topic": "alergias",
+      "target": "That cake may contain traces of egg."
+    },
+    {
+      "id": "5000-b1-cocina-001",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Chop the onion before putting it in the frying pan."
+    },
+    {
+      "id": "5000-b1-cocina-002",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "If you let the dough rest for an hour, it will turn out much fluffier."
+    },
+    {
+      "id": "5000-b1-cocina-003",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "I've burnt the rice again."
+    },
+    {
+      "id": "5000-b1-cocina-004",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "If the soup is bland, add a little salt to it."
+    },
+    {
+      "id": "5000-b1-cocina-005",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "My grandmother makes a really great potato omelette."
+    },
+    {
+      "id": "5000-b1-cocina-006",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "If you don't have any eggs, you can use a banana."
+    },
+    {
+      "id": "5000-b1-cocina-007",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "I need a bigger pot for this recipe."
+    },
+    {
+      "id": "5000-b1-cocina-008",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "I prefer to roast the chicken rather than fry it."
+    },
+    {
+      "id": "5000-b1-cocina-009",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Can you keep an eye on the milk while I go to the loo?"
+    },
+    {
+      "id": "5000-b1-cocina-010",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "This recipe is so easy that anyone can make it."
+    },
+    {
+      "id": "5000-b1-cocina-011",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Yesterday I tried making bread at home for the first time."
+    },
+    {
+      "id": "5000-b1-cocina-012",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Add a little oil if the dough is dry."
+    },
+    {
+      "id": "5000-b1-cocina-013",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "The oven takes a long time to heat up."
+    },
+    {
+      "id": "5000-b1-cocina-014",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Do you want me to help you peel the potatoes?"
+    },
+    {
+      "id": "5000-b1-cocina-015",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "I left the meat in the fridge to defrost."
+    },
+    {
+      "id": "5000-b1-cocina-016",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "Mix all the ingredients well before baking."
+    },
+    {
+      "id": "5000-b1-cocina-017",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "This knife doesn't cut at all, it needs sharpening."
+    },
+    {
+      "id": "5000-b1-cocina-018",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "When the sauce boils, turn the heat down."
+    },
+    {
+      "id": "5000-b1-cocina-019",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "I would like to learn to cook dishes from other countries."
+    },
+    {
+      "id": "5000-b1-cocina-020",
+      "level": "B1",
+      "topic": "cocina",
+      "target": "The kitchen smells great, what are you making?"
+    },
+    {
+      "id": "5000-b1-recetas-001",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "First you need to chop the onion very finely."
+    },
+    {
+      "id": "5000-b1-recetas-002",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "How long do you need to boil the pasta?"
+    },
+    {
+      "id": "5000-b1-recetas-003",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "My grandmother taught me how to make this omelette."
+    },
+    {
+      "id": "5000-b1-recetas-004",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "If you don't have butter, you can use oil."
+    },
+    {
+      "id": "5000-b1-recetas-005",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Add a little salt and mix everything well."
+    },
+    {
+      "id": "5000-b1-recetas-006",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Can you give me the recipe for this cake?"
+    },
+    {
+      "id": "5000-b1-recetas-007",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Preheat the oven to two hundred degrees."
+    },
+    {
+      "id": "5000-b1-recetas-008",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "This recipe is very easy and doesn't use eggs."
+    },
+    {
+      "id": "5000-b1-recetas-009",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "I'm missing two ingredients to make the sauce."
+    },
+    {
+      "id": "5000-b1-recetas-010",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Leave the dough to rest for an hour."
+    },
+    {
+      "id": "5000-b1-recetas-011",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "I accidentally put too much pepper in the stew."
+    },
+    {
+      "id": "5000-b1-recetas-012",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Cut the potatoes into small pieces and fry them."
+    },
+    {
+      "id": "5000-b1-recetas-013",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Can this sauce be frozen without any problem?"
+    },
+    {
+      "id": "5000-b1-recetas-014",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "The recipe says you have to whisk the egg whites."
+    },
+    {
+      "id": "5000-b1-recetas-015",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "I prefer to cook on a low heat so it doesn't burn."
+    },
+    {
+      "id": "5000-b1-recetas-016",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Tonight I'm going to try a new recipe."
+    },
+    {
+      "id": "5000-b1-recetas-017",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "When the water boils, add the rice."
+    },
+    {
+      "id": "5000-b1-recetas-018",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "Could you replace the cream with yoghurt?"
+    },
+    {
+      "id": "5000-b1-recetas-019",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "The cake turned out too dry last time."
+    },
+    {
+      "id": "5000-b1-recetas-020",
+      "level": "B1",
+      "topic": "recetas",
+      "target": "We lay the table while dinner finishes cooking."
+    },
+    {
+      "id": "5000-b1-restaurante-001",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Do you have any gluten-free dishes?"
+    },
+    {
+      "id": "5000-b1-restaurante-002",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "I prefer my meat rare, please."
+    },
+    {
+      "id": "5000-b1-restaurante-003",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "If you don't mind, I'd rather we order dishes to share."
+    },
+    {
+      "id": "5000-b1-restaurante-004",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "I didn't order this, I ordered the salad."
+    },
+    {
+      "id": "5000-b1-restaurante-005",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "The steak was a bit tough."
+    },
+    {
+      "id": "5000-b1-restaurante-006",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Could you bring me another fork, please?"
+    },
+    {
+      "id": "5000-b1-restaurante-007",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "I'll have the set menu."
+    },
+    {
+      "id": "5000-b1-restaurante-008",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "We're vegetarians, what would you recommend?"
+    },
+    {
+      "id": "5000-b1-restaurante-009",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Could you bring me the bill when you can?"
+    },
+    {
+      "id": "5000-b1-restaurante-010",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "I think there's a mistake in the bill."
+    },
+    {
+      "id": "5000-b1-restaurante-011",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "We left a tip because the service was excellent."
+    },
+    {
+      "id": "5000-b1-restaurante-012",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "If I had known it was full, I would have booked."
+    },
+    {
+      "id": "5000-b1-restaurante-013",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Does the meat come with a side dish?"
+    },
+    {
+      "id": "5000-b1-restaurante-014",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "We've been waiting for a while and they still haven't brought our drinks."
+    },
+    {
+      "id": "5000-b1-restaurante-015",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "My sister is coeliac, so we have to be careful."
+    },
+    {
+      "id": "5000-b1-restaurante-016",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "I'd rather share the starters."
+    },
+    {
+      "id": "5000-b1-restaurante-017",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "The place is very cosy, but there's too much noise."
+    },
+    {
+      "id": "5000-b1-restaurante-018",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "Could you move us to another table? There's a draught here."
+    },
+    {
+      "id": "5000-b1-restaurante-019",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "We've been told the house dessert is spectacular."
+    },
+    {
+      "id": "5000-b1-restaurante-020",
+      "level": "B1",
+      "topic": "restaurante",
+      "target": "I'm going to order the chicken, although I don't know if I'll like it."
+    },
+    {
+      "id": "5000-b1-alergias-001",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "If I had a reaction, would you know what to do?"
+    },
+    {
+      "id": "5000-b1-alergias-002",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "I'm allergic to milk and eggs."
+    },
+    {
+      "id": "5000-b1-alergias-003",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Could you tell me whether this contains gluten?"
+    },
+    {
+      "id": "5000-b1-alergias-004",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "My son can't eat peanuts."
+    },
+    {
+      "id": "5000-b1-alergias-005",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "If I eat strawberries, I come out in a rash."
+    },
+    {
+      "id": "5000-b1-alergias-006",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "I need a lactose-free meal."
+    },
+    {
+      "id": "5000-b1-alergias-007",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "I always read the labels before buying."
+    },
+    {
+      "id": "5000-b1-alergias-008",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Could you prepare it without soy sauce, please?"
+    },
+    {
+      "id": "5000-b1-alergias-009",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "My sister is coeliac and doesn't have anything with wheat."
+    },
+    {
+      "id": "5000-b1-alergias-010",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "After I ate prawns, my face swelled up."
+    },
+    {
+      "id": "5000-b1-alergias-011",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "I always carry medication in case I have a reaction."
+    },
+    {
+      "id": "5000-b1-alergias-012",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Is this sauce made with egg?"
+    },
+    {
+      "id": "5000-b1-alergias-013",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "I can't try it because it's dangerous for me."
+    },
+    {
+      "id": "5000-b1-alergias-014",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "I found out about my kiwi allergy when I was little."
+    },
+    {
+      "id": "5000-b1-alergias-015",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Is there an option for people who are allergic to fish?"
+    },
+    {
+      "id": "5000-b1-alergias-016",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Please use a different pan to cook my dish."
+    },
+    {
+      "id": "5000-b1-alergias-017",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "My doctor recommended that I avoid soya."
+    },
+    {
+      "id": "5000-b1-alergias-018",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "My throat feels strange, I think it's an allergic reaction."
+    },
+    {
+      "id": "5000-b1-alergias-019",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "Do the desserts on the menu contain traces of nuts?"
+    },
+    {
+      "id": "5000-b1-alergias-020",
+      "level": "B1",
+      "topic": "alergias",
+      "target": "I prefer to ask before eating something I don't know."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-001",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "I'm trying to eat less fat to look after my heart."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-002",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Do you have any ideas for a healthy breakfast?"
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-003",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "If you sleep too little, you crave sweets more."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-004",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "I prefer fresh fruit to packaged juice."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-005",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Does this salad have a lot of calories?"
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-006",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "My doctor told me I should eat more fibre."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-007",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "I really don't fancy a heavy dinner tonight."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-008",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Why don't we try a diet with less sugar?"
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-009",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "I think it's important to have a good breakfast before going to work."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-010",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "My children won't eat vegetables, what can I do?"
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-011",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "I prefer wholemeal bread because it fills me up more."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-012",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Eating dinner late isn't good for sleeping well."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-013",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "When I'm hungry between meals, I eat a handful of nuts."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-014",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Do you know how many pieces of fruit are recommended a day?"
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-015",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "I prefer baking to frying."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-016",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "I always read the labels to see how much sugar products contain."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-017",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "If you eat slowly, you notice sooner when you're full."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-018",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "I have natural yoghurt with honey instead of dessert."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-019",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "It would be better if you didn't skip breakfast."
+    },
+    {
+      "id": "5000-b1-alimentacion_saludable-020",
+      "level": "B1",
+      "topic": "alimentacion_saludable",
+      "target": "Oily fish is very healthy, but I don't eat it often."
+    },
+    {
+      "id": "5000-b2-recetas-001",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "If you add a little cream, the sauce will be much creamier."
+    },
+    {
+      "id": "5000-b2-recetas-002",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "You need to leave the dough to rest for an hour before rolling it out."
+    },
+    {
+      "id": "5000-b2-recetas-003",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Can I replace the butter with olive oil in this recipe?"
+    },
+    {
+      "id": "5000-b2-recetas-004",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "My grandmother's recipe has a hint of cinnamon that changes everything."
+    },
+    {
+      "id": "5000-b2-recetas-005",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "The rice has burnt because I forgot to turn the heat down."
+    },
+    {
+      "id": "5000-b2-recetas-006",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Chop the onion into small pieces and fry it gently over a low heat."
+    },
+    {
+      "id": "5000-b2-recetas-007",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "How long do I have to roast the chicken for it to stay juicy?"
+    },
+    {
+      "id": "5000-b2-recetas-008",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "This recipe is so easy that anyone could make it in twenty minutes."
+    },
+    {
+      "id": "5000-b2-recetas-009",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Don't forget to preheat the oven before putting the tray in."
+    },
+    {
+      "id": "5000-b2-recetas-010",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "If you don't have cream, you can use milk, although the result will be less thick."
+    },
+    {
+      "id": "5000-b2-recetas-011",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "I made such a good omelette that my friends asked me for the recipe."
+    },
+    {
+      "id": "5000-b2-recetas-012",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Mix the eggs and sugar well until you get a thick cream."
+    },
+    {
+      "id": "5000-b2-recetas-013",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "I prefer to follow the recipe to the letter the first time I cook something."
+    },
+    {
+      "id": "5000-b2-recetas-014",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "The sauce was too runny, so I let it boil for ten more minutes."
+    },
+    {
+      "id": "5000-b2-recetas-015",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Could you give me the recipe for that carrot cake you brought yesterday?"
+    },
+    {
+      "id": "5000-b2-recetas-016",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "Add salt to taste and stir until everything is well combined."
+    },
+    {
+      "id": "5000-b2-recetas-017",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "If I had had more time, I would have made a more elaborate dessert."
+    },
+    {
+      "id": "5000-b2-recetas-018",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "For the sponge to rise properly, don't open the oven while it's baking."
+    },
+    {
+      "id": "5000-b2-recetas-019",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "This recipe can easily be adapted for people who can't tolerate gluten."
+    },
+    {
+      "id": "5000-b2-recetas-020",
+      "level": "B2",
+      "topic": "recetas",
+      "target": "The stew turns out better if you prepare it a day in advance."
+    },
+    {
+      "id": "5000-b2-gastronomia-001",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "This restaurant has earned its reputation for the quality of its ingredients."
+    },
+    {
+      "id": "5000-b2-gastronomia-002",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "If I had known it was so spicy, I would have ordered something else."
+    },
+    {
+      "id": "5000-b2-gastronomia-003",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "The meat is cooked to perfection, but I find the side dish bland."
+    },
+    {
+      "id": "5000-b2-gastronomia-004",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Could you tell me whether this dish contains nuts? I'm allergic, you see."
+    },
+    {
+      "id": "5000-b2-gastronomia-005",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "The chef combines traditional flavours with very modern techniques."
+    },
+    {
+      "id": "5000-b2-gastronomia-006",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "For me, a good paella needs time and a good stock."
+    },
+    {
+      "id": "5000-b2-gastronomia-007",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Which wine would you recommend to go with the lamb?"
+    },
+    {
+      "id": "5000-b2-gastronomia-008",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Although the place is simple, the cooking is excellent."
+    },
+    {
+      "id": "5000-b2-gastronomia-009",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "I'd rather have the sauce on the side, if that's no trouble."
+    },
+    {
+      "id": "5000-b2-gastronomia-010",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "The secret of this stew is to simmer it slowly for hours."
+    },
+    {
+      "id": "5000-b2-gastronomia-011",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "I was surprised by how well chocolate and salt go together."
+    },
+    {
+      "id": "5000-b2-gastronomia-012",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "I always buy fish at the market because it's much fresher."
+    },
+    {
+      "id": "5000-b2-gastronomia-013",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Do you fancy trying the tasting menu this weekend?"
+    },
+    {
+      "id": "5000-b2-gastronomia-014",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "I think it's a disgrace that restaurants throw away so much food."
+    },
+    {
+      "id": "5000-b2-gastronomia-015",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "The mature cheese gives the salad a very special touch."
+    },
+    {
+      "id": "5000-b2-gastronomia-016",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "If you don't mind, I'd rather share the starters than order one each."
+    },
+    {
+      "id": "5000-b2-gastronomia-017",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "The base of this pizza is thin and crispy, just as it should be."
+    },
+    {
+      "id": "5000-b2-gastronomia-018",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Every region of the country has its own typical dishes, and it's a pleasure to discover them."
+    },
+    {
+      "id": "5000-b2-gastronomia-019",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "Although I'm not a vegetarian, I enjoy plant-based cooking more and more."
+    },
+    {
+      "id": "5000-b2-gastronomia-020",
+      "level": "B2",
+      "topic": "gastronomia",
+      "target": "What I like most about travelling is trying the street food in each city."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-001",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "I ordered the steak rare and they've brought it completely dry."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-002",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "We've been waiting an hour for the main courses and nobody has given us an explanation."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-003",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Excuse me, this isn't what I ordered. Could you change it, please?"
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-004",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "I can't believe they charge a cover fee without telling you."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-005",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "There's a mistake on the bill: we've been charged for two desserts we didn't have."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-006",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "If we'd known they would take this long, we'd have gone somewhere else."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-007",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "The waiter was quite rude when we asked him to redo the dish."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-008",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "I'd like to speak to the manager, because this is unacceptable."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-009",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "The meat was raw inside and the side dish was stone cold."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-010",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "There was a hair in my salad and they didn't even apologise."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-011",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "The place is so noisy that we can't have a conversation."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-012",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "They said the table would be ready in ten minutes and it's already been nearly an hour."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-013",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "The portion was much smaller than the menu suggested."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-014",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "I asked them not to put onion in and the salad is full of it."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-015",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "This wine tastes corked. Would you mind trying it?"
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-016",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "They've sat us next to the kitchen and the heat is unbearable."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-017",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "For that price, I expected much better service."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-018",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "Nobody has topped up our glasses and the dirty plates have been on the table for twenty minutes."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-019",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "I'm not going to pay for this dish, because it arrived cold and I barely touched it."
+    },
+    {
+      "id": "5000-b2-quejas_en_restaurantes-020",
+      "level": "B2",
+      "topic": "quejas_en_restaurantes",
+      "target": "I was hoping they would at least offer us something for the inconvenience."
+    },
+    {
+      "id": "5000-b2-nutricion-001",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "If you want to lose weight, dieting isn't enough; you also have to get moving."
+    },
+    {
+      "id": "5000-b2-nutricion-002",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Did you know that fibre helps regulate blood sugar?"
+    },
+    {
+      "id": "5000-b2-nutricion-003",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "I've been told my cholesterol is high and I should watch what I eat."
+    },
+    {
+      "id": "5000-b2-nutricion-004",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "If you had more protein for breakfast, you'd be less hungry mid-morning."
+    },
+    {
+      "id": "5000-b2-nutricion-005",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "A saturated fat isn't the same as an unsaturated one, like the fat in avocado."
+    },
+    {
+      "id": "5000-b2-nutricion-006",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "If you had more fibre and less refined sugar, you would notice the difference in your energy."
+    },
+    {
+      "id": "5000-b2-nutricion-007",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "I find it hard to understand why some \"light\" foods are just as fattening as the normal ones."
+    },
+    {
+      "id": "5000-b2-nutricion-008",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Eating a big dinner late isn't a good idea if you want to sleep well."
+    },
+    {
+      "id": "5000-b2-nutricion-009",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "I'm lactose intolerant, so I drink plant-based milk."
+    },
+    {
+      "id": "5000-b2-nutricion-010",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Carbohydrates aren't the enemy; what matters is choosing wholegrain ones."
+    },
+    {
+      "id": "5000-b2-nutricion-011",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Even though I eat healthily, I need to take an iron supplement."
+    },
+    {
+      "id": "5000-b2-nutricion-012",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Do you think it's better to eat five times a day or have three big meals?"
+    },
+    {
+      "id": "5000-b2-nutricion-013",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "I think it's excessive to cut out gluten if you're not coeliac."
+    },
+    {
+      "id": "5000-b2-nutricion-014",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Even if you train a lot, if you don't eat enough protein, you'll struggle to recover."
+    },
+    {
+      "id": "5000-b2-nutricion-015",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "To maintain muscle mass, it's a good idea to eat enough pulses and fish."
+    },
+    {
+      "id": "5000-b2-nutricion-016",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "I don't trust miracle diets that promise results in a week."
+    },
+    {
+      "id": "5000-b2-nutricion-017",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "Eating whole fruit is more filling than drinking the juice."
+    },
+    {
+      "id": "5000-b2-nutricion-018",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "My son is a very fussy eater and hardly eats any vegetables."
+    },
+    {
+      "id": "5000-b2-nutricion-019",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "After exercise, it's important to rehydrate and replace mineral salts."
+    },
+    {
+      "id": "5000-b2-nutricion-020",
+      "level": "B2",
+      "topic": "nutricion",
+      "target": "If I had known what was in this yoghurt, I wouldn't have bought it."
+    },
+    {
+      "id": "5000-b2-mercado-001",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Could you weigh out half a kilo of tomatoes for me, please?"
+    },
+    {
+      "id": "5000-b2-mercado-002",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "The market stalls open very early."
+    },
+    {
+      "id": "5000-b2-mercado-003",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Are these cherries in season?"
+    },
+    {
+      "id": "5000-b2-mercado-004",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "I always haggle a little with the fishmonger."
+    },
+    {
+      "id": "5000-b2-mercado-005",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "These eggs come from free-range hens."
+    },
+    {
+      "id": "5000-b2-mercado-006",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Can I try a piece of this cheese before buying it?"
+    },
+    {
+      "id": "5000-b2-mercado-007",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "If you buy three kilos, I'll give you a better price."
+    },
+    {
+      "id": "5000-b2-mercado-008",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "These peaches are too ripe."
+    },
+    {
+      "id": "5000-b2-mercado-009",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "I prefer to buy vegetables directly from the farmers."
+    },
+    {
+      "id": "5000-b2-mercado-010",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Even if it's more expensive, I'd rather they sold me the fruit unpackaged."
+    },
+    {
+      "id": "5000-b2-mercado-011",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Please don't give me the bruised apples."
+    },
+    {
+      "id": "5000-b2-mercado-012",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Every Saturday we go to the market to do the weekly shop."
+    },
+    {
+      "id": "5000-b2-mercado-013",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "The seller assured me the strawberries were fresh that day."
+    },
+    {
+      "id": "5000-b2-mercado-014",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "If I had arrived earlier, I would have found better avocados."
+    },
+    {
+      "id": "5000-b2-mercado-015",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Could you put it all in a cloth bag for me?"
+    },
+    {
+      "id": "5000-b2-mercado-016",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "This butcher's has been in the market for three generations."
+    },
+    {
+      "id": "5000-b2-mercado-017",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Even though organic produce costs more, I think it's worth paying for."
+    },
+    {
+      "id": "5000-b2-mercado-018",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "What would you recommend for a winter stew?"
+    },
+    {
+      "id": "5000-b2-mercado-019",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Before they close, they lower the fruit prices."
+    },
+    {
+      "id": "5000-b2-mercado-020",
+      "level": "B2",
+      "topic": "mercado",
+      "target": "Those olives are homemade; my neighbour prepares them."
+    },
+    {
+      "id": "5000-c1-gastronomia-001",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "The chef has been reducing the sauce over a low heat for hours to concentrate the flavour."
+    },
+    {
+      "id": "5000-c1-gastronomia-002",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "What sets this cheese apart is that it is matured in natural caves."
+    },
+    {
+      "id": "5000-c1-gastronomia-003",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Could you tell me whether the tasting menu includes wine pairing?"
+    },
+    {
+      "id": "5000-c1-gastronomia-004",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "If I had known the dessert was so generous, I wouldn't have ordered a starter."
+    },
+    {
+      "id": "5000-c1-gastronomia-005",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "The meat was cooked to perfection, juicy inside and crisp outside."
+    },
+    {
+      "id": "5000-c1-gastronomia-006",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "This signature cuisine reinterprets traditional dishes without betraying their essence."
+    },
+    {
+      "id": "5000-c1-gastronomia-007",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "I prefer seasonal ingredients, even if they turn out a bit more expensive."
+    },
+    {
+      "id": "5000-c1-gastronomia-008",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "The sommelier advised us to have a very crisp white wine with the seafood."
+    },
+    {
+      "id": "5000-c1-gastronomia-009",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Would you mind serving the dishes as they come out of the kitchen?"
+    },
+    {
+      "id": "5000-c1-gastronomia-010",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Sourdough takes time, but the result is worth it."
+    },
+    {
+      "id": "5000-c1-gastronomia-011",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "I think it's excessive to charge so much for such a ridiculously small portion."
+    },
+    {
+      "id": "5000-c1-gastronomia-012",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "The secret to a good rice dish lies in respecting the cooking and resting times."
+    },
+    {
+      "id": "5000-c1-gastronomia-013",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Although I'm not a big fan of spicy food, this sauce has a delicious kick."
+    },
+    {
+      "id": "5000-c1-gastronomia-014",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "I hope they open a restaurant like this in my neighbourhood soon."
+    },
+    {
+      "id": "5000-c1-gastronomia-015",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "The chef surprised everyone with a dessert that combined chocolate and olives."
+    },
+    {
+      "id": "5000-c1-gastronomia-016",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "What I value most in a good restaurant is that they know how to keep things simple without giving up on technique."
+    },
+    {
+      "id": "5000-c1-gastronomia-017",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "This extra virgin olive oil has a fruity flavour with a slight bitterness."
+    },
+    {
+      "id": "5000-c1-gastronomia-018",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "Would it be possible to adapt the dish for a coeliac without it losing flavour?"
+    },
+    {
+      "id": "5000-c1-gastronomia-019",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "There's nothing like a long, lingering meal with friends to put the world to rights."
+    },
+    {
+      "id": "5000-c1-gastronomia-020",
+      "level": "C1",
+      "topic": "gastronomia",
+      "target": "This recipe has been handed down from generation to generation in my family."
+    },
+    {
+      "id": "5000-c1-nutricion-001",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "If you want to lose weight, counting calories isn't enough; what matters is the quality of what you eat."
+    },
+    {
+      "id": "5000-c1-nutricion-002",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "My doctor has advised me to limit my salt intake because of my blood pressure."
+    },
+    {
+      "id": "5000-c1-nutricion-003",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "However carefully you watch your diet, if you sleep badly and live under stress, your metabolism will end up suffering."
+    },
+    {
+      "id": "5000-c1-nutricion-004",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Although they claim to be healthy, many breakfast cereals contain a huge amount of added sugar."
+    },
+    {
+      "id": "5000-c1-nutricion-005",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "I prefer unsaturated fats, such as those in olive oil and nuts."
+    },
+    {
+      "id": "5000-c1-nutricion-006",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "I'm not convinced by that miracle diet; I think it only gives short-term results."
+    },
+    {
+      "id": "5000-c1-nutricion-007",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Read the labels carefully, because some low-fat products contain a lot of sugar."
+    },
+    {
+      "id": "5000-c1-nutricion-008",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "If you skip breakfast, you'll probably be starving by mid-morning."
+    },
+    {
+      "id": "5000-c1-nutricion-009",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "My brother follows a high-protein diet because he trains every day."
+    },
+    {
+      "id": "5000-c1-nutricion-010",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "I've been diagnosed with lactose intolerance, so I have to check the ingredients."
+    },
+    {
+      "id": "5000-c1-nutricion-011",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Maybe you should cut down on gluten if it makes you feel so ill."
+    },
+    {
+      "id": "5000-c1-nutricion-012",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "The ideal would be to eat a bit of everything, but in moderation."
+    },
+    {
+      "id": "5000-c1-nutricion-013",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Do you think vitamin supplements are really necessary if you already eat well?"
+    },
+    {
+      "id": "5000-c1-nutricion-014",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "It's essential to spread your food intake throughout the day."
+    },
+    {
+      "id": "5000-c1-nutricion-015",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Ultra-processed foods have become so common that it's hard to avoid them."
+    },
+    {
+      "id": "5000-c1-nutricion-016",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "I find it hard to resist sweets when I'm under a lot of stress."
+    },
+    {
+      "id": "5000-c1-nutricion-017",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "A varied diet provides almost all the nutrients we need without resorting to supplements."
+    },
+    {
+      "id": "5000-c1-nutricion-018",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "It's advisable to limit saturated fats, especially if you have high cholesterol."
+    },
+    {
+      "id": "5000-c1-nutricion-019",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "According to the nutritionist, there are no good or bad foods, only balanced or unbalanced diets."
+    },
+    {
+      "id": "5000-c1-nutricion-020",
+      "level": "C1",
+      "topic": "nutricion",
+      "target": "Having a light, early dinner helps me sleep better."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-001",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "I try to buy seasonal produce to reduce my environmental impact."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-002",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Throwing food away strikes me as an unacceptable waste."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-003",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "If we only bought what we needed, we would waste far less food."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-004",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Did you know that livestock farming produces a large share of greenhouse gas emissions?"
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-005",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "I would rather pay more for food from local producers who look after the land."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-006",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "We use up the leftovers to make another meal the next day."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-007",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Intensive fishing is depleting the oceans faster than they can recover."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-008",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "We have a vegetable patch on the roof and no longer buy fresh herbs."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-009",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "I think it's excessive to wrap every single piece of fruit in plastic."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-010",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Pulses are a cheap source of protein and far more sustainable than meat."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-011",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Supermarkets ought to donate food that is about to go out of date."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-012",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "I compost vegetable peelings and give the compost to my plants."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-013",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "The problem isn't a lack of food, but how badly it is distributed."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-014",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "What if we tried setting up a food co-op with producers from the area?"
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-015",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "I complained because the restaurant served enormous portions and then binned whatever was left."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-016",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Growing avocados in water-scarce regions has an enormous ecological cost."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-017",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Whenever I can, I choose food that has travelled fewer miles."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-018",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Insects could be a viable alternative source of protein, even if it's hard to accept."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-019",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "Before we started freezing leftovers, the fridge was always full of forgotten food."
+    },
+    {
+      "id": "5000-c1-sostenibilidad_alimentaria-020",
+      "level": "C1",
+      "topic": "sostenibilidad_alimentaria",
+      "target": "A more plant-based diet isn't a sacrifice, it's an investment in the planet's future."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-001",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "The meat was cooked to perfection, but the sauce was far too heavy."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-002",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "The tasting menu struck me as a very daring yet balanced proposition."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-003",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "For that price, I expected a more careful presentation and less meagre portions."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-004",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "The rice was overcooked and lacked character, as if it had been prepared in a hurry."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-005",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "The best part of the evening was the dessert: a silky texture and a wonderful contrast of flavours."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-006",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "The fusion of flavours didn't convince me; it seemed more like a whim of the chef than a solid idea."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-007",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "The service was attentive without being overbearing, which is welcome in a place of this standard."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-008",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "The octopus was tender inside and crisp outside; quite simply, flawless."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-009",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "The wine list is extensive, but the pairing suggestions weren't up to scratch."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-010",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "If the produce is that good, why smother it with so much sauce?"
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-011",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "I'll certainly be back, if only to try the lamb that everyone praises so highly."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-012",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "Traditional cooking is reinvented here without ever betraying the essence of each dish."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-013",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "It struck me as an overrated place: lots of noise, lots of show and little substance on the plate."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-014",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "The starters were fine, but none of them left a mark on me."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-015",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "A good broth demands patience, and here you can tell nobody was in a hurry."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-016",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "I would have appreciated being warned that the dish was so spicy."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-017",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "The value for money is excellent: we dined like kings without breaking the bank."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-018",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "The fish arrived at the table lukewarm, which is unforgivable in a restaurant with such pretensions."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-019",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "You can see the hand of a cook who respects the ingredients and doesn't need to over-embellish them."
+    },
+    {
+      "id": "5000-c1-critica_gastronomica-020",
+      "level": "C1",
+      "topic": "critica_gastronomica",
+      "target": "I expected a lot from the restaurant's reputation, but the vegetables were cooked so unevenly that it spoiled the whole dish."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-001",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "The traceability of ingredients is essential to guarantee food safety."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-002",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Our factory has cut the waste of raw materials by twenty per cent."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-003",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "If the batch fails quality control, it will have to be withdrawn from the market."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-004",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "What is the expiry date shown on the packaging of this yoghurt?"
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-005",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Consumers are demanding clearer labels on the origin of products."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-006",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "The company has been investing in biodegradable packaging for years to reduce its environmental footprint."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-007",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "This cheese is made with raw milk and left to mature for eighteen months."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-008",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Artificial additives must, by law, appear in the ingredients list."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-009",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "The agri-food sector is facing an unprecedented rise in energy costs."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-010",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "They withdrew our certification because we weren't complying with the hygiene regulations."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-011",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "We hope the new pasteurisation process will extend the shelf life of the juice."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-012",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Small producers can't compete with the prices of the big distribution chains."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-013",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "An undeclared allergen has been detected, so we have to halt the production line."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-014",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Could you send me the data sheet for the extra virgin olive oil you distribute?"
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-015",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Although the product is handmade, it meets all the health requirements for export."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-016",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "This year's harvest has been so poor that we'll have to import wheat."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-017",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "I wish the rules on nutritional labelling were stricter on advertising aimed at children."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-018",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Before launching the new range, we did a blind tasting with three hundred consumers."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-019",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "The cold chain must not be broken at any point during transport."
+    },
+    {
+      "id": "5000-c1-industria_alimentaria-020",
+      "level": "C1",
+      "topic": "industria_alimentaria",
+      "target": "Our tinned goods contain no preservatives, just salt and oil."
+    }
+  ]
+}

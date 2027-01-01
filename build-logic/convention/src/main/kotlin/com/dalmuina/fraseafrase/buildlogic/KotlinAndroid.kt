@@ -1,6 +1,9 @@
 package com.dalmuina.fraseafrase.buildlogic
 
 import com.android.build.api.dsl.CommonExtension
+import com.android.build.api.variant.AndroidComponentsExtension
+import com.android.build.api.variant.DeviceTestBuilder
+import com.android.build.api.variant.HasDeviceTestsBuilder
 import org.gradle.api.JavaVersion
 import org.gradle.api.Project
 import org.gradle.api.plugins.JavaPluginExtension
@@ -24,7 +27,9 @@ internal val PROJECT_JAVA_VERSION = JavaVersion.VERSION_17
 internal fun Project.configureKotlinAndroid(commonExtension: CommonExtension) {
     commonExtension.apply {
         compileSdk {
-            version = release(libs.version("compileSdk").toInt())
+            version = release(libs.version("compileSdk").toInt()) {
+                minorApiLevel = libs.version("compileSdkMinor").toInt()
+            }
         }
         defaultConfig.apply {
             minSdk {
@@ -41,7 +46,31 @@ internal fun Project.configureKotlinAndroid(commonExtension: CommonExtension) {
     tasks.withType<Test>().configureEach { useJUnitPlatform() }
     configureKotlinCompilerOptions()
     addUnitTestDependencies()
+    addInstrumentationRunnerDependency()
+    disableDeviceTestsWithoutAndroidTestSources()
 }
+
+/**
+ * AGP declara el `AndroidJUnitRunner` por defecto en el manifest de instrumentación aunque
+ * `testInstrumentationRunner` no se asigne (comprobado: sin esta llamada, `:core:data` y
+ * `:core:platform` fallan con `ClassNotFoundException` al no tener la dependencia del runner si
+ * esta se condiciona en su lugar). Por eso el componente `AndroidTest` se desactiva por completo
+ * con la Variant API cuando el módulo no tiene `src/androidTest`, en vez de condicionar el
+ * runner o la dependencia.
+ */
+private fun Project.disableDeviceTestsWithoutAndroidTestSources() {
+    if (hasAndroidTestSources) return
+    extensions.getByType(AndroidComponentsExtension::class.java).beforeVariants { variantBuilder ->
+        (variantBuilder as? HasDeviceTestsBuilder)
+            ?.deviceTests
+            ?.get(DeviceTestBuilder.ANDROID_TEST_TYPE)
+            ?.enable = false
+    }
+}
+
+/** Indica si el módulo tiene tests instrumentados; si no, su componente `androidTest` está desactivado. */
+internal val Project.hasAndroidTestSources: Boolean
+    get() = layout.projectDirectory.dir("src/androidTest").asFile.exists()
 
 /** Configuración común a módulos Kotlin puros (sin Android). */
 internal fun Project.configureKotlinJvm() {
@@ -63,6 +92,19 @@ private fun Project.configureKotlinCompilerOptions() {
         compilerOptions {
             allWarningsAsErrors.set(warningsAsErrors)
         }
+    }
+}
+
+/**
+ * El runner se fija en todos los módulos Android (`defaultConfig`), así que su librería
+ * debe estar en todos ellos; si no, `connectedDebugAndroidTest` falla al arrancar aunque
+ * el módulo no tenga tests instrumentados.
+ */
+private fun Project.addInstrumentationRunnerDependency() {
+    // Sin `src/androidTest` el componente está desactivado y AGP avisa de que la dependencia se ignora.
+    if (!hasAndroidTestSources) return
+    dependencies {
+        add("androidTestImplementation", libs.library("androidx-test-runner"))
     }
 }
 

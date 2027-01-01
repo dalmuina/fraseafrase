@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="practice_title">Pratiquer</string>
+    <string name="practice_reveal">Afficher la traduction</string>
+    <string name="practice_hit">Réussi</string>
+    <string name="practice_miss">Raté</string>
+    <string name="practice_position">%1$d sur %2$d</string>
+    <string name="practice_nothing_to_practice">Il n’y a aucune phrase à pratiquer</string>
+    <string name="practice_catalog_error">Impossible de pratiquer&#160;: le catalogue n’a pas pu être chargé</string>
+    <string name="practice_listen">Écouter</string>
+    <string name="practice_translation_label">Traduction</string>
+    <string name="practice_hide_translation">Masquer</string>
+    <plurals name="practice_remaining_hits">
+        <item quantity="one">Il te manque %1$d bonne réponse pour l’insigne %2$s</item>
+        <item quantity="many">Il te manque %1$d de bonnes réponses pour l’insigne %2$s</item>
+        <item quantity="other">Il te manque %1$d bonnes réponses pour l’insigne %2$s</item>
+    </plurals>
+    <string name="practice_remaining_hits_icon_description">Insigne %1$s</string>
+    <string name="practice_translate_mentally_hint">Traduis la phrase dans ta tête, puis vérifie la traduction.</string>
+    <string name="practice_batch_completed">Tu as terminé la session&#160;!</string>
+    <string name="practice_batch_completed_subtitle">Consulte tes progrès ou continue avec une nouvelle session.</string>
+    <string name="practice_outcome_hits">Réussites</string>
+    <string name="practice_outcome_misses">Erreurs</string>
+    <string name="practice_outcome_level_ups">Montent de rang</string>
+    <string name="practice_generate_session">Générer une nouvelle session</string>
+    <string name="practice_view_progress">Voir mes progrès</string>
+    <string name="practice_revert_last_answer">Annuler la dernière auto-évaluation</string>
+</resources>

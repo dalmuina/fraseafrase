@@ -1,16 +1,22 @@
 schema: spec-driven
 
 context: |
-  Producto: app Android para aprender portugués europeo (pt-PT) desde español mediante la
-  repetición diaria de 15-30 frases con contexto claro, autoevaluación y repetición espaciada.
+  Producto: app Android para aprender portugués europeo (pt-PT) desde español practicando por
+  tandas de 10-30 frases con contexto claro, autoevaluación y repetición espaciada.
 
   Decisiones vigentes: leer docs/adr/ antes de proponer o diseñar. Un cambio que contradiga
-  un ADR aceptado debe incluir un ADR nuevo que lo sustituya. Alcance del MVP: ADR-0009.
+  un ADR aceptado debe incluir un ADR nuevo que lo sustituya.
+  Método de práctica (tandas, rachas, certificación, niveles e intervalos): ADR-0012 con los ADR que lo han
+  ido sustituyendo; la cadena vigente está en docs/adr/README.md (columna Estado). Alcance del MVP: ADR-0018.
+  Idiomas y modelo multivariante: ADR-0003. Persistencia: el ADR vigente que sustituye a ADR-0013 según el índice.
+  Arquitectura de módulos y data sources: ADR-0010. Versión del JDK del daemon de Gradle: ADR-0011.
 
   Stack:
-  - Kotlin, JVM toolchain 17, Gradle con version catalog (gradle/libs.versions.toml) y convention plugins (build-logic/).
+  - Kotlin con target JVM 17. Gradle con version catalog (gradle/libs.versions.toml) y convention plugins (build-logic/).
+    El daemon de Gradle usa JDK 21 (ADR-0011).
   - Android minSdk 26. Jetpack Compose + Material 3. MVVM con flujo unidireccional (UiState + Action).
-  - Hilt para DI. Corrutinas y Flow. Room (progreso), DataStore (ajustes), catálogo de frases precargado.
+  - Hilt para DI. Corrutinas y Flow. Room 3 (estado del usuario: progreso, tanda activa y contador de sesiones),
+    DataStore (ajustes) y catálogo de frases JSON en assets volcado a Room (ADR vigente de persistencia según el índice).
   - Offline-first: sin backend, sin cuentas, sin IA en tiempo de ejecución.
 
   Módulos (Clean Architecture, dependencias solo hacia dentro; ver ADR-0010):
@@ -26,7 +32,7 @@ context: |
   <Estrategia><Entidad>Repository las implementa componiendo data sources.
 
   Calidad: TDD obligatorio (rojo -> verde -> refactor), Clean Code, SOLID.
-  Tests: JUnit 5, Kotest assertions, MockK, Turbine, kotlinx-coroutines-test, Compose UI Test.
+  Tests: JUnit 6 (Jupiter), Kotest assertions, MockK, Turbine, kotlinx-coroutines-test, Compose UI Test.
   Cobertura Kover: dominio 90 %, ViewModels 80 %, global 70 %. ktlint y detekt sin errores.
 
   Idiomas: identificadores BCP-47 (pt-PT, es-ES); nunca valores de idioma fijos en el dominio.
@@ -34,14 +40,15 @@ context: |
 
 rules:
   proposal:
-    - Indicar qué ADR afectan al cambio y confirmar que respeta el alcance del ADR-0009.
+    - Indicar qué ADR afectan al cambio y confirmar que respeta el alcance del MVP (ADR-0018).
     - Incluir una sección "Fuera de alcance" explícita.
     - Si el cambio requiere una nueva decisión de arquitectura, proponer el ADR correspondiente.
     - Mantener la propuesta proporcional al cambio; no rellenar secciones vacías.
   specs:
     - Cada requisito usa SHALL/MUST y tiene al menos un escenario GIVEN / WHEN / THEN.
     - Los escenarios deben ser verificables con un test automático, sin ambigüedad ni términos subjetivos.
-    - Cubrir casos límite y de error (catálogo agotado, sin voz TTS disponible, primer día de uso, cambio de día).
+    - Cubrir casos límite y de error (catálogo agotado, sin voz TTS disponible, primera tanda, cierre de tanda, cambio de fecha).
+    - Usar la terminología vigente (tanda, sesión generada, nivel, racha, certificada, pendiente, repaso adelantado) de forma consistente.
     - Describir comportamiento observable, no detalles de implementación.
     - Los valores numéricos (intervalos, límites, umbrales) se especifican de forma explícita.
   design:
@@ -59,4 +66,6 @@ rules:
     - Cada tarea de implementación va precedida de su tarea de test, que debe fallar antes de implementar.
     - Cada tarea referencia el escenario de la especificación que satisface.
     - Tareas pequeñas, completables y verificables de forma independiente.
-    - La última sección incluye - ejecutar tests, ktlint, detekt y verificación de cobertura Kover.
+    - Cada grupo (sección numerada) tiene como mucho 6 tareas de un único módulo; si una dependencia de compilación obliga a unir más, el tasks.md lo explica en una nota del grupo.
+    - Las tareas de contenido (assets, traducciones, ficheros de ids) van en su propio grupo, sin TDD, y no exigen leer los assets enteros.
+    - La última sección incluye - ejecutar tests, ktlint, detekt y verificación de cobertura Kover; la ejecuta la sesión principal, no un grupo de tdd-implementer.

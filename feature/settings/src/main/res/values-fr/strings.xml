@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Réglages</string>
+    <string name="settings_language_label">Langue à apprendre</string>
+    <string name="settings_cefr_level_label">Niveau CECRL</string>
+    <string name="settings_cefr_level_help">Choisis ton niveau. Tu ne verras que des phrases de ce niveau.</string>
+    <string name="settings_batch_size_label">Taille de la série (N)</string>
+    <string name="settings_batch_size_help">Au moins 10 phrases par session.</string>
+    <string name="settings_batch_size_error">Doit être un nombre entier entre 10 et 30</string>
+    <string name="settings_batch_size_decrease">Réduire la taille de la série</string>
+    <string name="settings_batch_size_increase">Augmenter la taille de la série</string>
+    <string name="settings_sources_title">Sources de phrases</string>
+    <string name="settings_sources_base">Phrases de base</string>
+    <string name="settings_sources_last_active">Au moins une source doit rester active</string>
+    <string name="settings_pack_store">Packs de phrases</string>
+    <string name="settings_privacy_policy">Politique de confidentialité</string>
+    <string name="settings_how_it_works">Comment ça marche</string>
+    <string name="settings_rate_app">Noter l’application</string>
+    <string name="settings_reminder_title">Rappel d’étude</string>
+    <string name="settings_reminder_help">Une fois par jour, seulement si tu n’as pas encore pratiqué.</string>
+    <string name="settings_reminder_time">Heure</string>
+    <string name="settings_reminder_blocked">Les notifications de l’application sont désactivées.</string>
+    <string name="settings_reminder_open_system">Ouvrir les réglages</string>
+    <string name="settings_reminder_accept">OK</string>
+    <string name="settings_reminder_cancel">Annuler</string>
+</resources>

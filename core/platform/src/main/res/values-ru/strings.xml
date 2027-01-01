@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_channel_name">Напоминание об учёбе</string>
+    <string name="reminder_title">Время практики: %1$s</string>
+    <string name="reminder_text">На сегодня достаточно нескольких фраз.</string>
+</resources>

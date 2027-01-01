@@ -1,0 +1,3506 @@
+{
+  "schemaVersion": 1,
+  "targetLocale": "ru-RU",
+  "phrases": [
+    {
+      "id": "2000-a1-oficina-001",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Мой стол здесь.",
+      "romanization": "Moy stol zdes'."
+    },
+    {
+      "id": "2000-a1-oficina-002",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Где принтер?",
+      "romanization": "Gde printer?"
+    },
+    {
+      "id": "2000-a1-oficina-003",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Компьютер не работает.",
+      "romanization": "Komp'yuter ne rabotayet."
+    },
+    {
+      "id": "2000-a1-oficina-004",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Мне нужен степлер.",
+      "romanization": "Mne nuzhen stepler."
+    },
+    {
+      "id": "2000-a1-oficina-005",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Мне нужна бумага для принтера.",
+      "romanization": "Mne nuzhna bumaga dlya printera."
+    },
+    {
+      "id": "2000-a1-oficina-006",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "У тебя есть ручка?",
+      "romanization": "U tebya yest' ruchka?"
+    },
+    {
+      "id": "2000-a1-oficina-007",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Моя коллега в комнате.",
+      "romanization": "Moya kollega v komnate."
+    },
+    {
+      "id": "2000-a1-oficina-008",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Утром я открываю почту.",
+      "romanization": "Utrom ya otkryvayu pochtu."
+    },
+    {
+      "id": "2000-a1-oficina-009",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Ты можешь открыть окно?",
+      "romanization": "Ty mozhesh' otkryt' okno?"
+    },
+    {
+      "id": "2000-a1-oficina-010",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Дверь офиса открыта.",
+      "romanization": "Dver' ofisa otkryta."
+    },
+    {
+      "id": "2000-a1-oficina-011",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "У меня сейчас звонок.",
+      "romanization": "U menya seychas zvonok."
+    },
+    {
+      "id": "2000-a1-oficina-012",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Кофе в офисе плохой.",
+      "romanization": "Kofe v ofise plokhoy."
+    },
+    {
+      "id": "2000-a1-oficina-013",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Моя начальница в своём кабинете.",
+      "romanization": "Moya nachal'nitsa v svoyom kabinete."
+    },
+    {
+      "id": "2000-a1-oficina-014",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Где комната для совещаний?",
+      "romanization": "Gde komnata dlya soveshchaniy?"
+    },
+    {
+      "id": "2000-a1-oficina-015",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Мне нужна новая папка.",
+      "romanization": "Mne nuzhna novaya papka."
+    },
+    {
+      "id": "2000-a1-oficina-016",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Я ухожу из офиса в шесть.",
+      "romanization": "Ya ukhozhu iz ofisa v shest'."
+    },
+    {
+      "id": "2000-a1-oficina-017",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Какой у тебя номер телефона?",
+      "romanization": "Kakoy u tebya nomer telefona?"
+    },
+    {
+      "id": "2000-a1-oficina-018",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Сегодня работы немного.",
+      "romanization": "Segodnya raboty nemnogo."
+    },
+    {
+      "id": "2000-a1-oficina-019",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Офис большой и светлый.",
+      "romanization": "Ofis bol'shoy i svetlyy."
+    },
+    {
+      "id": "2000-a1-oficina-020",
+      "level": "A1",
+      "topic": "oficina",
+      "target": "Я обедаю с коллегами.",
+      "romanization": "Ya obedayu s kollegami."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-001",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Я секретарь в офисе.",
+      "romanization": "Ya sekretar' v ofise."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-002",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Моя должность новая.",
+      "romanization": "Moya dolzhnost' novaya."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-003",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Мой стол стоит у окна.",
+      "romanization": "Moy stol stoit u okna."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-004",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Какая у тебя должность?",
+      "romanization": "Kakaya u tebya dolzhnost'?"
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-005",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Мой стул удобный.",
+      "romanization": "Moy stul udobnyy."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-006",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Моя коллега очень приятная.",
+      "romanization": "Moya kollega ochen' priyatnaya."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-007",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Мой компьютер стоит на моём столе.",
+      "romanization": "Moy komp'yuter stoit na moyom stole."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-008",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Где твой офис?",
+      "romanization": "Gde tvoy ofis?"
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-009",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Мне нужен новый компьютер.",
+      "romanization": "Mne nuzhen novyy komp'yuter."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-010",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Сегодня у меня много работы.",
+      "romanization": "Segodnya u menya mnogo raboty."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-011",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Мой рабочий день заканчивается в пять.",
+      "romanization": "Moy rabochiy den' zakanchivayetsya v pyat'."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-012",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "У тебя новая работа?",
+      "romanization": "U tebya novaya rabota?"
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-013",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Мы небольшая команда.",
+      "romanization": "My nebol'shaya komanda."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-014",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Директор в своём кабинете.",
+      "romanization": "Direktor v svoyom kabinete."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-015",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Мне нравится моя работа.",
+      "romanization": "Mne nravitsya moya rabota."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-016",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Я ищу место администратора.",
+      "romanization": "Ya ishchu mesto administratora."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-017",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Моя смена начинается после обеда.",
+      "romanization": "Moya smena nachinayetsya posle obeda."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-018",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Я не работаю по воскресеньям.",
+      "romanization": "Ya ne rabotayu po voskresen'yam."
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-019",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Можно поговорить с начальником?",
+      "romanization": "Mozhno pogovorit' s nachal'nikom?"
+    },
+    {
+      "id": "2000-a1-puesto_de_trabajo-020",
+      "level": "A1",
+      "topic": "puesto_de_trabajo",
+      "target": "Мой новый начальник добрый.",
+      "romanization": "Moy novyy nachal'nik dobryy."
+    },
+    {
+      "id": "2000-a1-horario_laboral-001",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Я начинаю работать в восемь.",
+      "romanization": "Ya nachinayu rabotat' v vosem'."
+    },
+    {
+      "id": "2000-a1-horario_laboral-002",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Я заканчиваю в пять.",
+      "romanization": "Ya zakanchivayu v pyat'."
+    },
+    {
+      "id": "2000-a1-horario_laboral-003",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Во сколько открывается офис?",
+      "romanization": "Vo skol'ko otkryvayetsya ofis?"
+    },
+    {
+      "id": "2000-a1-horario_laboral-004",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Во сколько вы закрываетесь?",
+      "romanization": "Vo skol'ko vy zakryvayetes'?"
+    },
+    {
+      "id": "2000-a1-horario_laboral-005",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Ты работаешь по понедельникам?",
+      "romanization": "Ty rabotayesh' po ponedel'nikam?"
+    },
+    {
+      "id": "2000-a1-horario_laboral-006",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "По субботам я не работаю.",
+      "romanization": "Po subbotam ya ne rabotayu."
+    },
+    {
+      "id": "2000-a1-horario_laboral-007",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Мы обедаем в час.",
+      "romanization": "My obedayem v chas."
+    },
+    {
+      "id": "2000-a1-horario_laboral-008",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "У меня есть час на обед.",
+      "romanization": "U menya yest' chas na obed."
+    },
+    {
+      "id": "2000-a1-horario_laboral-009",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Сегодня я опаздываю.",
+      "romanization": "Segodnya ya opazdyvayu."
+    },
+    {
+      "id": "2000-a1-horario_laboral-010",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Ты работаешь завтра?",
+      "romanization": "Ty rabotayesh' zavtra?"
+    },
+    {
+      "id": "2000-a1-horario_laboral-011",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Мой график — с девяти до шести.",
+      "romanization": "Moy grafik — s devyati do shesti."
+    },
+    {
+      "id": "2000-a1-horario_laboral-012",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Сегодня я ухожу рано.",
+      "romanization": "Segodnya ya ukhozhu rano."
+    },
+    {
+      "id": "2000-a1-horario_laboral-013",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Мы работаем по утрам.",
+      "romanization": "My rabotayem po utram."
+    },
+    {
+      "id": "2000-a1-horario_laboral-014",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Завтра праздник.",
+      "romanization": "Zavtra prazdnik."
+    },
+    {
+      "id": "2000-a1-horario_laboral-015",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "В воскресенье я отдыхаю.",
+      "romanization": "V voskresen'ye ya otdykhayu."
+    },
+    {
+      "id": "2000-a1-horario_laboral-016",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Сколько часов в день ты работаешь?",
+      "romanization": "Skol'ko chasov v den' ty rabotayesh'?"
+    },
+    {
+      "id": "2000-a1-horario_laboral-017",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Я работаю восемь часов в день.",
+      "romanization": "Ya rabotayu vosem' chasov v den'."
+    },
+    {
+      "id": "2000-a1-horario_laboral-018",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Сегодня вечером я работаю до десяти.",
+      "romanization": "Segodnya vecherom ya rabotayu do desyati."
+    },
+    {
+      "id": "2000-a1-horario_laboral-019",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "У нас перерыв в одиннадцать.",
+      "romanization": "U nas pereryv v odinnadtsat'."
+    },
+    {
+      "id": "2000-a1-horario_laboral-020",
+      "level": "A1",
+      "topic": "horario_laboral",
+      "target": "Можно мне уйти в четыре?",
+      "romanization": "Mozhno mne uyti v chetyre?"
+    },
+    {
+      "id": "2000-a1-companeros-001",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Она моя коллега.",
+      "romanization": "Ona moya kollega."
+    },
+    {
+      "id": "2000-a1-companeros-002",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Моего коллегу зовут Пабло.",
+      "romanization": "Moyego kollegu zovut Pablo."
+    },
+    {
+      "id": "2000-a1-companeros-003",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Где мой коллега?",
+      "romanization": "Gde moy kollega?"
+    },
+    {
+      "id": "2000-a1-companeros-004",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Мои коллеги — приятные люди.",
+      "romanization": "Moi kollegi — priyatnyye lyudi."
+    },
+    {
+      "id": "2000-a1-companeros-005",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Мы обедаем вместе каждый день.",
+      "romanization": "My obedayem vmeste kazhdyy den'."
+    },
+    {
+      "id": "2000-a1-companeros-006",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Хочешь кофе, коллега?",
+      "romanization": "Khochesh' kofe, kollega?"
+    },
+    {
+      "id": "2000-a1-companeros-007",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Моя коллега говорит по-английски.",
+      "romanization": "Moya kollega govorit po-angliyski."
+    },
+    {
+      "id": "2000-a1-companeros-008",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Мы хорошая команда.",
+      "romanization": "My khoroshaya komanda."
+    },
+    {
+      "id": "2000-a1-companeros-009",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Мой коллега опаздывает.",
+      "romanization": "Moy kollega opazdyvayet."
+    },
+    {
+      "id": "2000-a1-companeros-010",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Поможешь мне, пожалуйста?",
+      "romanization": "Pomozhesh' mne, pozhaluysta?"
+    },
+    {
+      "id": "2000-a1-companeros-011",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Мои коллеги много работают.",
+      "romanization": "Moi kollegi mnogo rabotayut."
+    },
+    {
+      "id": "2000-a1-companeros-012",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Сегодня мой коллега не придёт.",
+      "romanization": "Segodnya moy kollega ne pridyot."
+    },
+    {
+      "id": "2000-a1-companeros-013",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Она сидит рядом со мной.",
+      "romanization": "Ona sidit ryadom so mnoy."
+    },
+    {
+      "id": "2000-a1-companeros-014",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Мой коллега очень добрый.",
+      "romanization": "Moy kollega ochen' dobryy."
+    },
+    {
+      "id": "2000-a1-companeros-015",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Как зовут твою коллегу?",
+      "romanization": "Kak zovut tvoyu kollegu?"
+    },
+    {
+      "id": "2000-a1-companeros-016",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Я разговариваю со своим коллегой.",
+      "romanization": "Ya razgovarivayu so svoim kollegoy."
+    },
+    {
+      "id": "2000-a1-companeros-017",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Мои коллеги в офисе.",
+      "romanization": "Moi kollegi v ofise."
+    },
+    {
+      "id": "2000-a1-companeros-018",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Спасибо за помощь, коллега.",
+      "romanization": "Spasibo za pomoshch', kollega."
+    },
+    {
+      "id": "2000-a1-companeros-019",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "В нашей команде пять человек.",
+      "romanization": "V nashey komande pyat' chelovek."
+    },
+    {
+      "id": "2000-a1-companeros-020",
+      "level": "A1",
+      "topic": "companeros",
+      "target": "Мой коллега звонит мне по телефону.",
+      "romanization": "Moy kollega zvonit mne po telefonu."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-001",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Здравствуйте, можно поговорить с Аной?",
+      "romanization": "Zdravstvuyte, mozhno pogovorit' s Anoy?"
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-002",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Минуточку, пожалуйста.",
+      "romanization": "Minutochku, pozhaluysta."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-003",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Сейчас я не могу говорить.",
+      "romanization": "Seychas ya ne mogu govorit'."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-004",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Я позвоню тебе позже.",
+      "romanization": "Ya pozvonyu tebe pozzhe."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-005",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Скажите, пожалуйста, кто звонит?",
+      "romanization": "Skazhite, pozhaluysta, kto zvonit?"
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-006",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Я плохо слышу.",
+      "romanization": "Ya plokho slyshu."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-007",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Вы можете повторить, пожалуйста?",
+      "romanization": "Vy mozhete povtorit', pozhaluysta?"
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-008",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Говори медленнее, пожалуйста.",
+      "romanization": "Govori medlenneye, pozhaluysta."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-009",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Господина Гарсии нет.",
+      "romanization": "Gospodina Garsii net."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-010",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Хотите оставить сообщение?",
+      "romanization": "Khotite ostavit' soobshcheniye?"
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-011",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Мой номер — шесть, один, два.",
+      "romanization": "Moy nomer — shest', odin, dva."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-012",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Я на совещании.",
+      "romanization": "Ya na soveshchanii."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-013",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Я звоню по поводу заказа.",
+      "romanization": "Ya zvonyu po povodu zakaza."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-014",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Спасибо за ваш звонок.",
+      "romanization": "Spasibo za vash zvonok."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-015",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Какой у тебя адрес электронной почты?",
+      "romanization": "Kakoy u tebya adres elektronnoy pochty?"
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-016",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Соединяю вас с начальником.",
+      "romanization": "Soyedinyayu vas s nachal'nikom."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-017",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Линия занята.",
+      "romanization": "Liniya zanyata."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-018",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Завтра я позвоню тебе снова.",
+      "romanization": "Zavtra ya pozvonyu tebe snova."
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-019",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Вы можете позвонить мне завтра?",
+      "romanization": "Vy mozhete pozvonit' mne zavtra?"
+    },
+    {
+      "id": "2000-a1-llamadas_de_trabajo-020",
+      "level": "A1",
+      "topic": "llamadas_de_trabajo",
+      "target": "Мой телефон не работает.",
+      "romanization": "Moy telefon ne rabotayet."
+    },
+    {
+      "id": "2000-a2-reuniones-001",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Ты можешь выключить микрофон, пожалуйста?",
+      "romanization": "Ty mozhesh' vyklyuchit' mikrofon, pozhaluysta?"
+    },
+    {
+      "id": "2000-a2-reuniones-002",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Где завтра встреча?",
+      "romanization": "Gde zavtra vstrecha?"
+    },
+    {
+      "id": "2000-a2-reuniones-003",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Я опаздываю на встречу.",
+      "romanization": "Ya opazdyvayu na vstrechu."
+    },
+    {
+      "id": "2000-a2-reuniones-004",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Можем перенести встречу на четверг?",
+      "romanization": "Mozhem perenesti vstrechu na chetverg?"
+    },
+    {
+      "id": "2000-a2-reuniones-005",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Сегодня после обеда у меня нет встреч.",
+      "romanization": "Segodnya posle obeda u menya net vstrech."
+    },
+    {
+      "id": "2000-a2-reuniones-006",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Мне нужна комната на двенадцать человек.",
+      "romanization": "Mne nuzhna komnata na dvenadtsat' chelovek."
+    },
+    {
+      "id": "2000-a2-reuniones-007",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Кто будет делать записи?",
+      "romanization": "Kto budet delat' zapisi?"
+    },
+    {
+      "id": "2000-a2-reuniones-008",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Проектор не работает.",
+      "romanization": "Proyektor ne rabotayet."
+    },
+    {
+      "id": "2000-a2-reuniones-009",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Я отправлю тебе повестку по электронной почте.",
+      "romanization": "Ya otpravlyu tebe povestku po elektronnoy pochte."
+    },
+    {
+      "id": "2000-a2-reuniones-010",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Извините, мне не удалось расслышать ваше имя.",
+      "romanization": "Izvinite, mne ne udalos' rasslyshat' vashe imya."
+    },
+    {
+      "id": "2000-a2-reuniones-011",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Я поддерживаю твою идею.",
+      "romanization": "Ya podderzhivayu tvoyu ideyu."
+    },
+    {
+      "id": "2000-a2-reuniones-012",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Меня не устраивает эта цена.",
+      "romanization": "Menya ne ustraivayet eta tsena."
+    },
+    {
+      "id": "2000-a2-reuniones-013",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Сделаем перерыв на десять минут?",
+      "romanization": "Sdelayem pereryv na desyat' minut?"
+    },
+    {
+      "id": "2000-a2-reuniones-014",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Завтра я дам тебе ответ.",
+      "romanization": "Zavtra ya dam tebe otvet."
+    },
+    {
+      "id": "2000-a2-reuniones-015",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Кого ещё нет?",
+      "romanization": "Kogo yeshchyo net?"
+    },
+    {
+      "id": "2000-a2-reuniones-016",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Сегодняшняя встреча была очень долгой.",
+      "romanization": "Segodnyashnyaya vstrecha byla ochen' dolgoy."
+    },
+    {
+      "id": "2000-a2-reuniones-017",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Начнём с первого пункта повестки.",
+      "romanization": "Nachnyom s pervogo punkta povestki."
+    },
+    {
+      "id": "2000-a2-reuniones-018",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Можешь говорить помедленнее, пожалуйста?",
+      "romanization": "Mozhesh' govorit' pomedlenneye, pozhaluysta?"
+    },
+    {
+      "id": "2000-a2-reuniones-019",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Мой коллега сейчас представляет отчёт.",
+      "romanization": "Moy kollega seychas predstavlyayet otchyot."
+    },
+    {
+      "id": "2000-a2-reuniones-020",
+      "level": "A2",
+      "topic": "reuniones",
+      "target": "Увидимся в переговорной.",
+      "romanization": "Uvidimsya v peregovornoy."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-001",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Доброе утро, пишу вам, чтобы запросить информацию.",
+      "romanization": "Dobroye utro, pishu vam, chtoby zaprosit' informatsiyu."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-002",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Отправляю тебе документ во вложении.",
+      "romanization": "Otpravlyayu tebe dokument vo vlozhenii."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-003",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Спасибо за твой быстрый ответ.",
+      "romanization": "Spasibo za tvoy bystryy otvet."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-004",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Вы можете прислать мне отчёт завтра?",
+      "romanization": "Vy mozhete prislat' mne otchyot zavtra?"
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-005",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Извините, совсем вылетело из головы приложить файл.",
+      "romanization": "Izvinite, sovsem vyletelo iz golovy prilozhit' fayl."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-006",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Меня не будет в офисе до понедельника.",
+      "romanization": "Menya ne budet v ofise do ponedel'nika."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-007",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "С уважением и до скорой встречи.",
+      "romanization": "S uvazheniyem i do skoroy vstrechi."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-008",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Тебе пришло моё вчерашнее письмо?",
+      "romanization": "Tebe prishlo moyo vcherashneye pis'mo?"
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-009",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Прилагаю счёт за этот месяц.",
+      "romanization": "Prilagayu schyot za etot mesyats."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-010",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Я не могу прийти на встречу в четверг.",
+      "romanization": "Ya ne mogu priyti na vstrechu v chetverg."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-011",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Пожалуйста, подтвердите ваше участие.",
+      "romanization": "Pozhaluysta, podtverdite vashe uchastiye."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-012",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Я ставлю в копию всю команду.",
+      "romanization": "Ya stavlyu v kopiyu vsyu komandu."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-013",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Извините, я не совсем понимаю ваш вопрос.",
+      "romanization": "Izvinite, ya ne sovsem ponimayu vash vopros."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-014",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Я отвечу вам как можно скорее.",
+      "romanization": "Ya otvechu vam kak mozhno skoreye."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-015",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Можем ли мы перенести встречу на вторник?",
+      "romanization": "Mozhem li my perenesti vstrechu na vtornik?"
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-016",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Мой адрес электронной почты изменился.",
+      "romanization": "Moy adres elektronnoy pochty izmenilsya."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-017",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Спасибо за вашу помощь с заказом.",
+      "romanization": "Spasibo za vashu pomoshch' s zakazom."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-018",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Мне ещё не пришёл платёж.",
+      "romanization": "Mne yeshchyo ne prishyol platyozh."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-019",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Отправляю вам своё резюме на эту должность.",
+      "romanization": "Otpravlyayu vam svoyo rezyume na etu dolzhnost'."
+    },
+    {
+      "id": "2000-a2-correos_de_trabajo-020",
+      "level": "A2",
+      "topic": "correos_de_trabajo",
+      "target": "Можешь прислать мне адрес офиса?",
+      "romanization": "Mozhesh' prislat' mne adres ofisa?"
+    },
+    {
+      "id": "2000-a2-entrevistas-001",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Завтра у меня собеседование.",
+      "romanization": "Zavtra u menya sobesedovaniye."
+    },
+    {
+      "id": "2000-a2-entrevistas-002",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Во сколько собеседование?",
+      "romanization": "Vo skol'ko sobesedovaniye?"
+    },
+    {
+      "id": "2000-a2-entrevistas-003",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Доброе утро, я кандидат на эту должность.",
+      "romanization": "Dobroye utro, ya kandidat na etu dolzhnost'."
+    },
+    {
+      "id": "2000-a2-entrevistas-004",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Я пришлю вам своё резюме по электронной почте, хорошо?",
+      "romanization": "Ya prishlyu vam svoyo rezyume po elektronnoy pochte, khorosho?"
+    },
+    {
+      "id": "2000-a2-entrevistas-005",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Я говорю по-английски и немного по-французски.",
+      "romanization": "Ya govoryu po-angliyski i nemnogo po-frantsuzski."
+    },
+    {
+      "id": "2000-a2-entrevistas-006",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "У меня два года опыта в продажах.",
+      "romanization": "U menya dva goda opyta v prodazhakh."
+    },
+    {
+      "id": "2000-a2-entrevistas-007",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Можно задать вам вопрос о вакансии?",
+      "romanization": "Mozhno zadat' vam vopros o vakansii?"
+    },
+    {
+      "id": "2000-a2-entrevistas-008",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Мне нравится работать в команде.",
+      "romanization": "Mne nravitsya rabotat' v komande."
+    },
+    {
+      "id": "2000-a2-entrevistas-009",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Какой график работы?",
+      "romanization": "Kakoy grafik raboty?"
+    },
+    {
+      "id": "2000-a2-entrevistas-010",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Какая зарплата?",
+      "romanization": "Kakaya zarplata?"
+    },
+    {
+      "id": "2000-a2-entrevistas-011",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Я могу начать в следующий понедельник.",
+      "romanization": "Ya mogu nachat' v sleduyushchiy ponedel'nik."
+    },
+    {
+      "id": "2000-a2-entrevistas-012",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Я немного нервничаю из-за собеседования.",
+      "romanization": "Ya nemnogo nervnichayu iz-za sobesedovaniya."
+    },
+    {
+      "id": "2000-a2-entrevistas-013",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Простите, вы можете повторить вопрос, пожалуйста?",
+      "romanization": "Prostite, vy mozhete povtorit' vopros, pozhaluysta?"
+    },
+    {
+      "id": "2000-a2-entrevistas-014",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Моё главное достоинство — пунктуальность.",
+      "romanization": "Moyo glavnoye dostoinstvo — punktual'nost'."
+    },
+    {
+      "id": "2000-a2-entrevistas-015",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Спасибо за собеседование. До скорой встречи!",
+      "romanization": "Spasibo za sobesedovaniye. Do skoroy vstrechi!"
+    },
+    {
+      "id": "2000-a2-entrevistas-016",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Когда вы дадите мне ответ?",
+      "romanization": "Kogda vy dadite mne otvet?"
+    },
+    {
+      "id": "2000-a2-entrevistas-017",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Я приду в офис в девять часов.",
+      "romanization": "Ya pridu v ofis v devyat' chasov."
+    },
+    {
+      "id": "2000-a2-entrevistas-018",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Завтра у тебя собеседование. Удачи!",
+      "romanization": "Zavtra u tebya sobesedovaniye. Udachi!"
+    },
+    {
+      "id": "2000-a2-entrevistas-019",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Мне довелось три года работать в гостинице.",
+      "romanization": "Mne dovelos' tri goda rabotat' v gostinitse."
+    },
+    {
+      "id": "2000-a2-entrevistas-020",
+      "level": "A2",
+      "topic": "entrevistas",
+      "target": "Какие обязанности у меня будут на этой должности?",
+      "romanization": "Kakiye obyazannosti u menya budut na etoy dolzhnosti?"
+    },
+    {
+      "id": "2000-a2-clientes-001",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Чем я могу вам помочь?",
+      "romanization": "Chem ya mogu vam pomoch'?"
+    },
+    {
+      "id": "2000-a2-clientes-002",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Клиент приедет в четыре часа.",
+      "romanization": "Kliyent priyedet v chetyre chasa."
+    },
+    {
+      "id": "2000-a2-clientes-003",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Извините, этого товара нет в наличии.",
+      "romanization": "Izvinite, etogo tovara net v nalichii."
+    },
+    {
+      "id": "2000-a2-clientes-004",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Я хочу подать жалобу.",
+      "romanization": "Ya khochu podat' zhalobu."
+    },
+    {
+      "id": "2000-a2-clientes-005",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Вы не могли бы немного подождать, пожалуйста?",
+      "romanization": "Vy ne mogli by nemnogo podozhdat', pozhaluysta?"
+    },
+    {
+      "id": "2000-a2-clientes-006",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Мы пришлём вам смету завтра.",
+      "romanization": "My prishlyom vam smetu zavtra."
+    },
+    {
+      "id": "2000-a2-clientes-007",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Эта клиентка всегда много покупает.",
+      "romanization": "Eta kliyentka vsegda mnogo pokupayet."
+    },
+    {
+      "id": "2000-a2-clientes-008",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Вы хотите оплатить картой?",
+      "romanization": "Vy khotite oplatit' kartoy?"
+    },
+    {
+      "id": "2000-a2-clientes-009",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "В этом месяце у нас много новых клиентов.",
+      "romanization": "V etom mesyatse u nas mnogo novykh kliyentov."
+    },
+    {
+      "id": "2000-a2-clientes-010",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Клиент недоволен обслуживанием.",
+      "romanization": "Kliyent nedovolen obsluzhivaniyem."
+    },
+    {
+      "id": "2000-a2-clientes-011",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Я позвоню вам сегодня после обеда.",
+      "romanization": "Ya pozvonyu vam segodnya posle obeda."
+    },
+    {
+      "id": "2000-a2-clientes-012",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Вы записаны к нам?",
+      "romanization": "Vy zapisany k nam?"
+    },
+    {
+      "id": "2000-a2-clientes-013",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Я хочу вернуть этот товар.",
+      "romanization": "Ya khochu vernut' etot tovar."
+    },
+    {
+      "id": "2000-a2-clientes-014",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Спасибо за ваше терпение.",
+      "romanization": "Spasibo za vashe terpeniye."
+    },
+    {
+      "id": "2000-a2-clientes-015",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Когда я могу забрать свой заказ?",
+      "romanization": "Kogda ya mogu zabrat' svoy zakaz?"
+    },
+    {
+      "id": "2000-a2-clientes-016",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Наши клиенты предпочитают заказывать через интернет.",
+      "romanization": "Nashi kliyenty predpochitayut zakazyvat' cherez internet."
+    },
+    {
+      "id": "2000-a2-clientes-017",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "У меня встреча с важным клиентом.",
+      "romanization": "U menya vstrecha s vazhnym kliyentom."
+    },
+    {
+      "id": "2000-a2-clientes-018",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Не дадите мне, пожалуйста, ваш номер телефона?",
+      "romanization": "Ne dadite mne, pozhaluysta, vash nomer telefona?"
+    },
+    {
+      "id": "2000-a2-clientes-019",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "В счёте клиента есть ошибка.",
+      "romanization": "V schyote kliyenta yest' oshibka."
+    },
+    {
+      "id": "2000-a2-clientes-020",
+      "level": "A2",
+      "topic": "clientes",
+      "target": "Мы хотим, чтобы наши клиенты были довольны.",
+      "romanization": "My khotim, chtoby nashi kliyenty byli dovol'ny."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-001",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Вы можете отправить мне счёт по электронной почте?",
+      "romanization": "Vy mozhete otpravit' mne schyot po elektronnoy pochte?"
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-002",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Счёт за электричество уже оплачен.",
+      "romanization": "Schyot za elektrichestvo uzhe oplachen."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-003",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Вы принимаете оплату картой?",
+      "romanization": "Vy prinimayete oplatu kartoy?"
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-004",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "В этом счёте есть ошибка.",
+      "romanization": "V etom schyote yest' oshibka."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-005",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Мне нужна квитанция, пожалуйста.",
+      "romanization": "Mne nuzhna kvitantsiya, pozhaluysta."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-006",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Когда срок оплаты этого счёта?",
+      "romanization": "Kogda srok oplaty etogo schyota?"
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-007",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Мы оплатим счёт завтра.",
+      "romanization": "My oplatim schyot zavtra."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-008",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Счёт за этот месяц мне не пришёл.",
+      "romanization": "Schyot za etot mesyats mne ne prishyol."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-009",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "НДС включён в цену?",
+      "romanization": "NDS vklyuchyon v tsenu?"
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-010",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Я предпочитаю платить в два этапа.",
+      "romanization": "Ya predpochitayu platit' v dva etapa."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-011",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Платёж был сделан вчера, но его не видно.",
+      "romanization": "Platyozh byl sdelan vchera, no yego ne vidno."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-012",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Я отправлю вам платёж в пятницу.",
+      "romanization": "Ya otpravlyu vam platyozh v pyatnitsu."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-013",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Мне нужен счёт на имя моей компании.",
+      "romanization": "Mne nuzhen schyot na imya moyey kompanii."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-014",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Клиент всё ещё не заплатил.",
+      "romanization": "Kliyent vsyo yeshchyo ne zaplatil."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-015",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Отправляю вам напоминание об оплате.",
+      "romanization": "Otpravlyayu vam napominaniye ob oplate."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-016",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Какова общая сумма счёта?",
+      "romanization": "Kakova obshchaya summa schyota?"
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-017",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Мы платим за аренду в первый день месяца.",
+      "romanization": "My platim za arendu v pervyy den' mesyatsa."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-018",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Я хочу оплатить счёт, пожалуйста.",
+      "romanization": "Ya khochu oplatit' schyot, pozhaluysta."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-019",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "С меня дважды взяли деньги за одну и ту же услугу.",
+      "romanization": "S menya dvazhdy vzyali den'gi za odnu i tu zhe uslugu."
+    },
+    {
+      "id": "2000-a2-facturas_y_pagos-020",
+      "level": "A2",
+      "topic": "facturas_y_pagos",
+      "target": "Могу я оплатить счёт в офисе?",
+      "romanization": "Mogu ya oplatit' schyot v ofise?"
+    },
+    {
+      "id": "2000-b1-reuniones-001",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Ты можешь отправить мне повестку дня собрания?",
+      "romanization": "Ty mozhesh' otpravit' mne povestku dnya sobraniya?"
+    },
+    {
+      "id": "2000-b1-reuniones-002",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Извини, я опоздаю на десять минут.",
+      "romanization": "Izvini, ya opozdayu na desyat' minut."
+    },
+    {
+      "id": "2000-b1-reuniones-003",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Можем ли мы перенести встречу на завтра?",
+      "romanization": "Mozhem li my perenesti vstrechu na zavtra?"
+    },
+    {
+      "id": "2000-b1-reuniones-004",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Давайте начнём с первого пункта.",
+      "romanization": "Davayte nachnyom s pervogo punkta."
+    },
+    {
+      "id": "2000-b1-reuniones-005",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Я не могу согласиться с этим предложением.",
+      "romanization": "Ya ne mogu soglasit'sya s etim predlozheniyem."
+    },
+    {
+      "id": "2000-b1-reuniones-006",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Вы хорошо меня слышите оттуда?",
+      "romanization": "Vy khorosho menya slyshite ottuda?"
+    },
+    {
+      "id": "2000-b1-reuniones-007",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "У меня есть вопрос по бюджету.",
+      "romanization": "U menya yest' vopros po byudzhetu."
+    },
+    {
+      "id": "2000-b1-reuniones-008",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Предлагаю сделать перерыв на пять минут.",
+      "romanization": "Predlagayu sdelat' pereryv na pyat' minut."
+    },
+    {
+      "id": "2000-b1-reuniones-009",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Кто сегодня будет писать протокол?",
+      "romanization": "Kto segodnya budet pisat' protokol?"
+    },
+    {
+      "id": "2000-b1-reuniones-010",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Эта встреча могла бы быть просто письмом.",
+      "romanization": "Eta vstrecha mogla by byt' prosto pis'mom."
+    },
+    {
+      "id": "2000-b1-reuniones-011",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Можешь показать свой экран, пожалуйста?",
+      "romanization": "Mozhesh' pokazat' svoy ekran, pozhaluysta?"
+    },
+    {
+      "id": "2000-b1-reuniones-012",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Если больше нет вопросов, на этом закончим.",
+      "romanization": "Yesli bol'she net voprosov, na etom zakonchim."
+    },
+    {
+      "id": "2000-b1-reuniones-013",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Извини, можешь повторить последнюю фразу?",
+      "romanization": "Izvini, mozhesh' povtorit' poslednyuyu frazu?"
+    },
+    {
+      "id": "2000-b1-reuniones-014",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Мне кажется, нам нужно больше времени, чтобы принять решение.",
+      "romanization": "Mne kazhetsya, nam nuzhno bol'she vremeni, chtoby prinyat' resheniye."
+    },
+    {
+      "id": "2000-b1-reuniones-015",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Я отправлю вам краткое содержание после встречи.",
+      "romanization": "Ya otpravlyu vam kratkoye soderzhaniye posle vstrechi."
+    },
+    {
+      "id": "2000-b1-reuniones-016",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "У меня забронирована переговорная на три часа.",
+      "romanization": "U menya zabronirovana peregovornaya na tri chasa."
+    },
+    {
+      "id": "2000-b1-reuniones-017",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Нам стоит назначить следующую встречу, прежде чем мы уйдём.",
+      "romanization": "Nam stoit naznachit' sleduyushchuyu vstrechu, prezhde chem my uydyom."
+    },
+    {
+      "id": "2000-b1-reuniones-018",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Я поддерживаю это, но у меня есть сомнение.",
+      "romanization": "Ya podderzhivayu eto, no u menya yest' somneniye."
+    },
+    {
+      "id": "2000-b1-reuniones-019",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Кто займётся связью с клиентом?",
+      "romanization": "Kto zaymyotsya svyaz'yu s kliyentom?"
+    },
+    {
+      "id": "2000-b1-reuniones-020",
+      "level": "B1",
+      "topic": "reuniones",
+      "target": "Сегодня встреча проходит по видеосвязи.",
+      "romanization": "Segodnya vstrecha prokhodit po videosvyazi."
+    },
+    {
+      "id": "2000-b1-entrevistas-001",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Не могли бы вы немного рассказать о своём профессиональном опыте?",
+      "romanization": "Ne mogli by vy nemnogo rasskazat' o svoyom professional'nom opyte?"
+    },
+    {
+      "id": "2000-b1-entrevistas-002",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Я нервничаю, потому что завтра у меня важное собеседование.",
+      "romanization": "Ya nervnichayu, potomu chto zavtra u menya vazhnoye sobesedovaniye."
+    },
+    {
+      "id": "2000-b1-entrevistas-003",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Почему вы хотите работать в нашей компании?",
+      "romanization": "Pochemu vy khotite rabotat' v nashey kompanii?"
+    },
+    {
+      "id": "2000-b1-entrevistas-004",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Моя главная сильная сторона в том, что я хорошо работаю в команде.",
+      "romanization": "Moya glavnaya sil'naya storona v tom, chto ya khorosho rabotayu v komande."
+    },
+    {
+      "id": "2000-b1-entrevistas-005",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Когда можно будет приступить к работе, если вы выберете меня?",
+      "romanization": "Kogda mozhno budet pristupit' k rabote, yesli vy vyberete menya?"
+    },
+    {
+      "id": "2000-b1-entrevistas-006",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Если меня спросят о зарплате, я скажу, что хочу чего-то разумного.",
+      "romanization": "Yesli menya sprosyat o zarplate, ya skazhu, chto khochu chego-to razumnogo."
+    },
+    {
+      "id": "2000-b1-entrevistas-007",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Я предпочитаю работать с чёткими целями и реалистичными сроками.",
+      "romanization": "Ya predpochitayu rabotat' s chyotkimi tselyami i realistichnymi srokami."
+    },
+    {
+      "id": "2000-b1-entrevistas-008",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Сколько человек в команде, которой я буду руководить?",
+      "romanization": "Skol'ko chelovek v komande, kotoroy ya budu rukovodit'?"
+    },
+    {
+      "id": "2000-b1-entrevistas-009",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Я пришёл за десять минут до начала, чтобы не опоздать на собеседование.",
+      "romanization": "Ya prishyol za desyat' minut do nachala, chtoby ne opozdat' na sobesedovaniye."
+    },
+    {
+      "id": "2000-b1-entrevistas-010",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Мне хотелось бы узнать, какими были бы мои основные обязанности.",
+      "romanization": "Mne khotelos' by uznat', kakimi byli by moi osnovnyye obyazannosti."
+    },
+    {
+      "id": "2000-b1-entrevistas-011",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Спасибо, что приняли меня, было приятно с вами познакомиться.",
+      "romanization": "Spasibo, chto prinyali menya, bylo priyatno s vami poznakomit'sya."
+    },
+    {
+      "id": "2000-b1-entrevistas-012",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Какую зарплату ты ожидаешь на этой должности?",
+      "romanization": "Kakuyu zarplatu ty ozhidayesh' na etoy dolzhnosti?"
+    },
+    {
+      "id": "2000-b1-entrevistas-013",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "У меня не очень много опыта, но я очень быстро учусь.",
+      "romanization": "U menya ne ochen' mnogo opyta, no ya ochen' bystro uchus'."
+    },
+    {
+      "id": "2000-b1-entrevistas-014",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Если меня наймут, мне хотелось бы расти внутри компании.",
+      "romanization": "Yesli menya naymut, mne khotelos' by rasti vnutri kompanii."
+    },
+    {
+      "id": "2000-b1-entrevistas-015",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Когда вы дадите нам ответ по поводу отбора кандидатов?",
+      "romanization": "Kogda vy dadite nam otvet po povodu otbora kandidatov?"
+    },
+    {
+      "id": "2000-b1-entrevistas-016",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Несколько вопросов для интервьюера у меня уже подготовлено.",
+      "romanization": "Neskol'ko voprosov dlya interv'yuyera u menya uzhe podgotovleno."
+    },
+    {
+      "id": "2000-b1-entrevistas-017",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "На прежнем месте работы в мои обязанности входила обработка заказов.",
+      "romanization": "Na prezhnem meste raboty v moi obyazannosti vkhodila obrabotka zakazov."
+    },
+    {
+      "id": "2000-b1-entrevistas-018",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Что бы вы сделали, если бы у вас был конфликт с коллегой?",
+      "romanization": "Chto by vy sdelali, yesli by u vas byl konflikt s kollegoy?"
+    },
+    {
+      "id": "2000-b1-entrevistas-019",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Отправляю вам своё резюме во вложении к этому сообщению.",
+      "romanization": "Otpravlyayu vam svoyo rezyume vo vlozhenii k etomu soobshcheniyu."
+    },
+    {
+      "id": "2000-b1-entrevistas-020",
+      "level": "B1",
+      "topic": "entrevistas",
+      "target": "Мне кажется, это отличная возможность, и я очень заинтересован.",
+      "romanization": "Mne kazhetsya, eto otlichnaya vozmozhnost', i ya ochen' zainteresovan."
+    },
+    {
+      "id": "2000-b1-clientes-001",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Вы не могли бы сказать, когда придёт мой заказ?",
+      "romanization": "Vy ne mogli by skazat', kogda pridyot moy zakaz?"
+    },
+    {
+      "id": "2000-b1-clientes-002",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Вчера один клиент пожаловался на обслуживание.",
+      "romanization": "Vchera odin kliyent pozhalovalsya na obsluzhivaniye."
+    },
+    {
+      "id": "2000-b1-clientes-003",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Если вам нужна помощь с заказом, звоните нам, когда захотите.",
+      "romanization": "Yesli vam nuzhna pomoshch' s zakazom, zvonite nam, kogda zakhotite."
+    },
+    {
+      "id": "2000-b1-clientes-004",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Вы хотите заплатить картой или наличными?",
+      "romanization": "Vy khotite zaplatit' kartoy ili nalichnymi?"
+    },
+    {
+      "id": "2000-b1-clientes-005",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Мы сожалеем о неудобствах, сейчас же всё исправим.",
+      "romanization": "My sozhaleyem o neudobstvakh, seychas zhe vsyo ispravim."
+    },
+    {
+      "id": "2000-b1-clientes-006",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "У меня встреча с клиентом в четыре часа.",
+      "romanization": "U menya vstrecha s kliyentom v chetyre chasa."
+    },
+    {
+      "id": "2000-b1-clientes-007",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Вам понравилось наше обслуживание?",
+      "romanization": "Vam ponravilos' nashe obsluzhivaniye?"
+    },
+    {
+      "id": "2000-b1-clientes-008",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Если вы не удовлетворены, мы вернём вам деньги.",
+      "romanization": "Yesli vy ne udovletvoreny, my vernyom vam den'gi."
+    },
+    {
+      "id": "2000-b1-clientes-009",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Нам нужно больше клиентов, чтобы расти в этом году.",
+      "romanization": "Nam nuzhno bol'she kliyentov, chtoby rasti v etom godu."
+    },
+    {
+      "id": "2000-b1-clientes-010",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Эта клиентка всегда приходит на встречи вовремя.",
+      "romanization": "Eta kliyentka vsegda prikhodit na vstrechi vovremya."
+    },
+    {
+      "id": "2000-b1-clientes-011",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Извините, у вас есть бронь на ваше имя?",
+      "romanization": "Izvinite, u vas yest' bron' na vashe imya?"
+    },
+    {
+      "id": "2000-b1-clientes-012",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Я хочу, чтобы наши клиенты чувствовали, что о них хорошо заботятся.",
+      "romanization": "Ya khochu, chtoby nashi kliyenty chuvstvovali, chto o nikh khorosho zabotyatsya."
+    },
+    {
+      "id": "2000-b1-clientes-013",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Советую вам позвонить клиенту, прежде чем отправлять счёт.",
+      "romanization": "Sovetuyu vam pozvonit' kliyentu, prezhde chem otpravlyat' schyot."
+    },
+    {
+      "id": "2000-b1-clientes-014",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Ты можешь обслужить эту клиентку, пожалуйста?",
+      "romanization": "Ty mozhesh' obsluzhit' etu kliyentku, pozhaluysta?"
+    },
+    {
+      "id": "2000-b1-clientes-015",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Мы потеряли важного клиента из-за ошибки в счёте.",
+      "romanization": "My poteryali vazhnogo kliyenta iz-za oshibki v schyote."
+    },
+    {
+      "id": "2000-b1-clientes-016",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Прежде чем купить, клиент хочет попробовать товар.",
+      "romanization": "Prezhde chem kupit', kliyent khochet poprobovat' tovar."
+    },
+    {
+      "id": "2000-b1-clientes-017",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Я не могу сделать вам скидку, мне очень жаль.",
+      "romanization": "Ya ne mogu sdelat' vam skidku, mne ochen' zhal'."
+    },
+    {
+      "id": "2000-b1-clientes-018",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Наши клиенты обычно спрашивают о сроках доставки.",
+      "romanization": "Nashi kliyenty obychno sprashivayut o srokakh dostavki."
+    },
+    {
+      "id": "2000-b1-clientes-019",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Я думаю, нам стоит позвонить нашим самым давним клиентам.",
+      "romanization": "Ya dumayu, nam stoit pozvonit' nashim samym davnim kliyentam."
+    },
+    {
+      "id": "2000-b1-clientes-020",
+      "level": "B1",
+      "topic": "clientes",
+      "target": "Спасибо за ваше терпение, теперь у меня есть ваш отчёт.",
+      "romanization": "Spasibo za vashe terpeniye, teper' u menya yest' vash otchyot."
+    },
+    {
+      "id": "2000-b1-proyectos-001",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Когда мы начинаем новый проект?",
+      "romanization": "Kogda my nachinayem novyy proyekt?"
+    },
+    {
+      "id": "2000-b1-proyectos-002",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Нам нужно больше времени, чтобы закончить проект.",
+      "romanization": "Nam nuzhno bol'she vremeni, chtoby zakonchit' proyekt."
+    },
+    {
+      "id": "2000-b1-proyectos-003",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Кто отвечает за этот проект?",
+      "romanization": "Kto otvechayet za etot proyekt?"
+    },
+    {
+      "id": "2000-b1-proyectos-004",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Если у нас будет достаточно бюджета, мы сможем нанять ещё одного человека.",
+      "romanization": "Yesli u nas budet dostatochno byudzheta, my smozhem nanyat' yeshchyo odnogo cheloveka."
+    },
+    {
+      "id": "2000-b1-proyectos-005",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Я отправлю тебе график проекта сегодня днём.",
+      "romanization": "Ya otpravlyu tebe grafik proyekta segodnya dnyom."
+    },
+    {
+      "id": "2000-b1-proyectos-006",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Проект отстаёт от графика из-за технической проблемы.",
+      "romanization": "Proyekt otstayot ot grafika iz-za tekhnicheskoy problemy."
+    },
+    {
+      "id": "2000-b1-proyectos-007",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Можешь объяснить мне, какова моя роль в команде?",
+      "romanization": "Mozhesh' ob\"yasnit' mne, kakova moya rol' v komande?"
+    },
+    {
+      "id": "2000-b1-proyectos-008",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Я думаю, нам стоит разделить работу на три этапа.",
+      "romanization": "Ya dumayu, nam stoit razdelit' rabotu na tri etapa."
+    },
+    {
+      "id": "2000-b1-proyectos-009",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Сегодня мы закончили первую фазу проекта.",
+      "romanization": "Segodnya my zakonchili pervuyu fazu proyekta."
+    },
+    {
+      "id": "2000-b1-proyectos-010",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Мне хотелось бы представить своё предложение клиенту на следующей неделе.",
+      "romanization": "Mne khotelos' by predstavit' svoyo predlozheniye kliyentu na sleduyushchey nedele."
+    },
+    {
+      "id": "2000-b1-proyectos-011",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Клиент хочет изменить некоторые детали проекта.",
+      "romanization": "Kliyent khochet izmenit' nekotoryye detali proyekta."
+    },
+    {
+      "id": "2000-b1-proyectos-012",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Можем ли мы вместе просмотреть цели проекта?",
+      "romanization": "Mozhem li my vmeste prosmotret' tseli proyekta?"
+    },
+    {
+      "id": "2000-b1-proyectos-013",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Я очень доволен результатами проекта.",
+      "romanization": "Ya ochen' dovolen rezul'tatami proyekta."
+    },
+    {
+      "id": "2000-b1-proyectos-014",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Нас никто не предупредил об изменении планов.",
+      "romanization": "Nas nikto ne predupredil ob izmenenii planov."
+    },
+    {
+      "id": "2000-b1-proyectos-015",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Мы работаем над этим проектом в команде из пяти человек.",
+      "romanization": "My rabotayem nad etim proyektom v komande iz pyati chelovek."
+    },
+    {
+      "id": "2000-b1-proyectos-016",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Я предпочитаю провести небольшой тест перед началом проекта.",
+      "romanization": "Ya predpochitayu provesti nebol'shoy test pered nachalom proyekta."
+    },
+    {
+      "id": "2000-b1-proyectos-017",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Тебе удалось прочитать итоговый отчёт по проекту?",
+      "romanization": "Tebe udalos' prochitat' itogovyy otchyot po proyektu?"
+    },
+    {
+      "id": "2000-b1-proyectos-018",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Мы собираемся каждый понедельник, чтобы обсудить ход проекта.",
+      "romanization": "My sobirayemsya kazhdyy ponedel'nik, chtoby obsudit' khod proyekta."
+    },
+    {
+      "id": "2000-b1-proyectos-019",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Эта идея хорошая, но нам нужно больше информации.",
+      "romanization": "Eta ideya khoroshaya, no nam nuzhno bol'she informatsii."
+    },
+    {
+      "id": "2000-b1-proyectos-020",
+      "level": "B1",
+      "topic": "proyectos",
+      "target": "Спасибо за твою помощь с проектом.",
+      "romanization": "Spasibo za tvoyu pomoshch' s proyektom."
+    },
+    {
+      "id": "2000-b1-finanzas-001",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Могу я оплатить счёт в два платежа?",
+      "romanization": "Mogu ya oplatit' schyot v dva platezha?"
+    },
+    {
+      "id": "2000-b1-finanzas-002",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Если мы повысим цены, мы потеряем клиентов.",
+      "romanization": "Yesli my povysim tseny, my poteryayem kliyentov."
+    },
+    {
+      "id": "2000-b1-finanzas-003",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Мне нужно подать налоговую декларацию до июня.",
+      "romanization": "Mne nuzhno podat' nalogovuyu deklaratsiyu do iyunya."
+    },
+    {
+      "id": "2000-b1-finanzas-004",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Не мог бы ты прислать мне смету по электронной почте?",
+      "romanization": "Ne mog by ty prislat' mne smetu po elektronnoy pochte?"
+    },
+    {
+      "id": "2000-b1-finanzas-005",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Расходы в этом месяце были выше обычного.",
+      "romanization": "Raskhody v etom mesyatse byli vyshe obychnogo."
+    },
+    {
+      "id": "2000-b1-finanzas-006",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Я предпочитаю вкладывать понемногу, а не рисковать всеми своими деньгами.",
+      "romanization": "Ya predpochitayu vkladyvat' ponemnogu, a ne riskovat' vsemi svoimi den'gami."
+    },
+    {
+      "id": "2000-b1-finanzas-007",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "В счёте ошибка в общей сумме.",
+      "romanization": "V schyote oshibka v obshchey summe."
+    },
+    {
+      "id": "2000-b1-finanzas-008",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "В этом году наша выручка выросла на десять процентов.",
+      "romanization": "V etom godu nasha vyruchka vyrosla na desyat' protsentov."
+    },
+    {
+      "id": "2000-b1-finanzas-009",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Есть ли скидка, если мы купим пятьдесят штук?",
+      "romanization": "Yest' li skidka, yesli my kupim pyat'desyat shtuk?"
+    },
+    {
+      "id": "2000-b1-finanzas-010",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Мне кажется, нам стоит сократить расходы, прежде чем кого-то нанимать.",
+      "romanization": "Mne kazhetsya, nam stoit sokratit' raskhody, prezhde chem kogo-to nanimat'."
+    },
+    {
+      "id": "2000-b1-finanzas-011",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Клиент до сих пор не оплатил мартовский счёт.",
+      "romanization": "Kliyent do sikh por ne oplatil martovskiy schyot."
+    },
+    {
+      "id": "2000-b1-finanzas-012",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Если бы мы больше откладывали, мы могли бы купить квартиру.",
+      "romanization": "Yesli by my bol'she otkladyvali, my mogli by kupit' kvartiru."
+    },
+    {
+      "id": "2000-b1-finanzas-013",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Какая процентная ставка по этой ипотеке?",
+      "romanization": "Kakaya protsentnaya stavka po etoy ipoteke?"
+    },
+    {
+      "id": "2000-b1-finanzas-014",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Мне кажется, налоги слишком высоки для индивидуальных предпринимателей.",
+      "romanization": "Mne kazhetsya, nalogi slishkom vysoki dlya individual'nykh predprinimateley."
+    },
+    {
+      "id": "2000-b1-finanzas-015",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Давай потребуем возврат денег, потому что услуга оказалась не такой, как обещали.",
+      "romanization": "Davay potrebuyem vozvrat deneg, potomu chto usluga okazalas' ne takoy, kak obeshchali."
+    },
+    {
+      "id": "2000-b1-finanzas-016",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Каждый месяц я проверяю свои расходы, чтобы не тратить лишнего.",
+      "romanization": "Kazhdyy mesyats ya proveryayu svoi raskhody, chtoby ne tratit' lishnego."
+    },
+    {
+      "id": "2000-b1-finanzas-017",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "В прошлом году у компании были убытки, но в этом году она ждёт прибыль.",
+      "romanization": "V proshlom godu u kompanii byli ubytki, no v etom godu ona zhdyot pribyl'."
+    },
+    {
+      "id": "2000-b1-finanzas-018",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Не могли бы вы, пожалуйста, объяснить мне, что включает эта страховка?",
+      "romanization": "Ne mogli by vy, pozhaluysta, ob\"yasnit' mne, chto vklyuchayet eta strakhovka?"
+    },
+    {
+      "id": "2000-b1-finanzas-019",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Я собираюсь попросить повышение зарплаты на следующей аттестации.",
+      "romanization": "Ya sobirayus' poprosit' povysheniye zarplaty na sleduyushchey attestatsii."
+    },
+    {
+      "id": "2000-b1-finanzas-020",
+      "level": "B1",
+      "topic": "finanzas",
+      "target": "Мы не можем позволить себе эту покупку без кредита.",
+      "romanization": "My ne mozhem pozvolit' sebe etu pokupku bez kredita."
+    },
+    {
+      "id": "2000-b2-negociacion-001",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Если вы повысите цену, нам придётся пересмотреть контракт.",
+      "romanization": "Yesli vy povysite tsenu, nam pridyotsya peresmotret' kontrakt."
+    },
+    {
+      "id": "2000-b2-negociacion-002",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Согласились бы вы предоставить нам скидку за объём?",
+      "romanization": "Soglasilis' by vy predostavit' nam skidku za ob\"yom?"
+    },
+    {
+      "id": "2000-b2-negociacion-003",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Это предложение нас не убеждает, но мы можем поискать компромисс.",
+      "romanization": "Eto predlozheniye nas ne ubezhdayet, no my mozhem poiskat' kompromiss."
+    },
+    {
+      "id": "2000-b2-negociacion-004",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Мы не можем принять такие сроки оплаты.",
+      "romanization": "My ne mozhem prinyat' takiye sroki oplaty."
+    },
+    {
+      "id": "2000-b2-negociacion-005",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Если мы заключим сделку сегодня, мы сделаем вам более выгодное предложение.",
+      "romanization": "Yesli my zaklyuchim sdelku segodnya, my sdelayem vam boleye vygodnoye predlozheniye."
+    },
+    {
+      "id": "2000-b2-negociacion-006",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Нам нужно немного больше времени, чтобы изучить ваше встречное предложение.",
+      "romanization": "Nam nuzhno nemnogo bol'she vremeni, chtoby izuchit' vashe vstrechnoye predlozheniye."
+    },
+    {
+      "id": "2000-b2-negociacion-007",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Я готов уступить по срокам, но не по цене.",
+      "romanization": "Ya gotov ustupit' po srokam, no ne po tsene."
+    },
+    {
+      "id": "2000-b2-negociacion-008",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Как насчёт того, чтобы разделить расходы поровну?",
+      "romanization": "Kak naschyot togo, chtoby razdelit' raskhody porovnu?"
+    },
+    {
+      "id": "2000-b2-negociacion-009",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Наше предложение — лучшее, что мы можем предложить в этих обстоятельствах.",
+      "romanization": "Nashe predlozheniye — luchsheye, chto my mozhem predlozhit' v etikh obstoyatel'stvakh."
+    },
+    {
+      "id": "2000-b2-negociacion-010",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Прежде чем продолжить, я хочу убедиться, что мы согласны в главном.",
+      "romanization": "Prezhde chem prodolzhit', ya khochu ubedit'sya, chto my soglasny v glavnom."
+    },
+    {
+      "id": "2000-b2-negociacion-011",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Нас попросили о скидке, которую невозможно потянуть.",
+      "romanization": "Nas poprosili o skidke, kotoruyu nevozmozhno potyanut'."
+    },
+    {
+      "id": "2000-b2-negociacion-012",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Я предпочитаю, чтобы мы зафиксировали это письменно, чтобы избежать недоразумений.",
+      "romanization": "Ya predpochitayu, chtoby my zafiksirovali eto pis'menno, chtoby izbezhat' nedorazumeniy."
+    },
+    {
+      "id": "2000-b2-negociacion-013",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Если условия не улучшатся, нам придётся выйти из переговоров.",
+      "romanization": "Yesli usloviya ne uluchshatsya, nam pridyotsya vyyti iz peregovorov."
+    },
+    {
+      "id": "2000-b2-negociacion-014",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Не могли бы вы объяснить, почему вы изменили свою позицию со вчерашнего дня?",
+      "romanization": "Ne mogli by vy ob\"yasnit', pochemu vy izmenili svoyu pozitsiyu so vcherashnego dnya?"
+    },
+    {
+      "id": "2000-b2-negociacion-015",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Предлагаю вам контракт на два года с пунктом о пересмотре.",
+      "romanization": "Predlagayu vam kontrakt na dva goda s punktom o peresmotre."
+    },
+    {
+      "id": "2000-b2-negociacion-016",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Мы достигли соглашения, выгодного для обеих сторон.",
+      "romanization": "My dostigli soglasheniya, vygodnogo dlya obeikh storon."
+    },
+    {
+      "id": "2000-b2-negociacion-017",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Дело не только в цене, качество обслуживания тоже важно.",
+      "romanization": "Delo ne tol'ko v tsene, kachestvo obsluzhivaniya tozhe vazhno."
+    },
+    {
+      "id": "2000-b2-negociacion-018",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Мы могли бы принять ваше предложение, если вы включите обслуживание без дополнительной платы.",
+      "romanization": "My mogli by prinyat' vashe predlozheniye, yesli vy vklyuchite obsluzhivaniye bez dopolnitel'noy platy."
+    },
+    {
+      "id": "2000-b2-negociacion-019",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "Простите, что перебиваю, но эта сумма не совпадает с тем, о чём мы договорились.",
+      "romanization": "Prostite, chto perebivayu, no eta summa ne sovpadayet s tem, o chyom my dogovorilis'."
+    },
+    {
+      "id": "2000-b2-negociacion-020",
+      "level": "B2",
+      "topic": "negociacion",
+      "target": "У нас есть пространство для переговоров, но не для отказа от эксклюзивности.",
+      "romanization": "U nas yest' prostranstvo dlya peregovorov, no ne dlya otkaza ot eksklyuzivnosti."
+    },
+    {
+      "id": "2000-b2-ventas-001",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Если вы сделаете более крупный заказ, мы можем предложить вам скидку в десять процентов.",
+      "romanization": "Yesli vy sdelayete boleye krupnyy zakaz, my mozhem predlozhit' vam skidku v desyat' protsentov."
+    },
+    {
+      "id": "2000-b2-ventas-002",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "В этом месяце мы не выполнили план продаж.",
+      "romanization": "V etom mesyatse my ne vypolnili plan prodazh."
+    },
+    {
+      "id": "2000-b2-ventas-003",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Не могли бы вы прислать мне подробное предложение до пятницы?",
+      "romanization": "Ne mogli by vy prislat' mne podrobnoye predlozheniye do pyatnitsy?"
+    },
+    {
+      "id": "2000-b2-ventas-004",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Наш продукт отличается от конкурентов своей долговечностью.",
+      "romanization": "Nash produkt otlichayetsya ot konkurentov svoyey dolgovechnost'yu."
+    },
+    {
+      "id": "2000-b2-ventas-005",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Боюсь, эта цена превышает наш бюджет.",
+      "romanization": "Boyus', eta tsena prevyshayet nash byudzhet."
+    },
+    {
+      "id": "2000-b2-ventas-006",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Что мешает вам заключить сделку уже сегодня?",
+      "romanization": "Chto meshayet vam zaklyuchit' sdelku uzhe segodnya?"
+    },
+    {
+      "id": "2000-b2-ventas-007",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Клиенты жалуются, что послепродажное обслуживание работает медленно.",
+      "romanization": "Kliyenty zhaluyutsya, chto posleprodazhnoye obsluzhivaniye rabotayet medlenno."
+    },
+    {
+      "id": "2000-b2-ventas-008",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Если вы не снизите цену, нам придётся искать другого поставщика.",
+      "romanization": "Yesli vy ne snizite tsenu, nam pridyotsya iskat' drugogo postavshchika."
+    },
+    {
+      "id": "2000-b2-ventas-009",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Продажи через интернет обогнали продажи обычных магазинов.",
+      "romanization": "Prodazhi cherez internet obognali prodazhi obychnykh magazinov."
+    },
+    {
+      "id": "2000-b2-ventas-010",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Прежде чем что-либо предлагать, стоит выяснить, что на самом деле нужно клиенту.",
+      "romanization": "Prezhde chem chto-libo predlagat', stoit vyyasnit', chto na samom dele nuzhno kliyentu."
+    },
+    {
+      "id": "2000-b2-ventas-011",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Мы можем продлить гарантию до трёх лет без дополнительной платы.",
+      "romanization": "My mozhem prodlit' garantiyu do tryokh let bez dopolnitel'noy platy."
+    },
+    {
+      "id": "2000-b2-ventas-012",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Моя комиссия зависит от того, сколько контрактов я подпишу в этом квартале.",
+      "romanization": "Moya komissiya zavisit ot togo, skol'ko kontraktov ya podpishu v etom kvartale."
+    },
+    {
+      "id": "2000-b2-ventas-013",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Мы пришлём вам бесплатный образец, чтобы вы могли его попробовать.",
+      "romanization": "My prishlyom vam besplatnyy obrazets, chtoby vy mogli yego poprobovat'."
+    },
+    {
+      "id": "2000-b2-ventas-014",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Конкуренты запустили предложение, которое отбило у нас много клиентов.",
+      "romanization": "Konkurenty zapustili predlozheniye, kotoroye otbilo u nas mnogo kliyentov."
+    },
+    {
+      "id": "2000-b2-ventas-015",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Вас заинтересовала бы демонстрация продукта на следующей неделе?",
+      "romanization": "Vas zainteresovala by demonstratsiya produkta na sleduyushchey nedele?"
+    },
+    {
+      "id": "2000-b2-ventas-016",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Мы закрыли квартал с ростом продаж на двенадцать процентов.",
+      "romanization": "My zakryli kvartal s rostom prodazh na dvenadtsat' protsentov."
+    },
+    {
+      "id": "2000-b2-ventas-017",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Не хочу на вас давить, но предложение истекает в конце месяца.",
+      "romanization": "Ne khochu na vas davit', no predlozheniye istekayet v kontse mesyatsa."
+    },
+    {
+      "id": "2000-b2-ventas-018",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Мы потеряли продажу, потому что слишком долго отвечали клиенту.",
+      "romanization": "My poteryali prodazhu, potomu chto slishkom dolgo otvechali kliyentu."
+    },
+    {
+      "id": "2000-b2-ventas-019",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Сомневаюсь, что они примут эти условия оплаты без торга.",
+      "romanization": "Somnevayus', chto oni primut eti usloviya oplaty bez torga."
+    },
+    {
+      "id": "2000-b2-ventas-020",
+      "level": "B2",
+      "topic": "ventas",
+      "target": "Удержать клиента стоит гораздо дешевле, чем привлечь нового.",
+      "romanization": "Uderzhat' kliyenta stoit gorazdo deshevle, chem privlech' novogo."
+    },
+    {
+      "id": "2000-b2-finanzas-001",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Если процентные ставки продолжат расти, нам придётся пересмотреть условия ипотеки.",
+      "romanization": "Yesli protsentnyye stavki prodolzhat rasti, nam pridyotsya peresmotret' usloviya ipoteki."
+    },
+    {
+      "id": "2000-b2-finanzas-002",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Не могли бы вы прислать мне разбивку расходов за последний квартал?",
+      "romanization": "Ne mogli by vy prislat' mne razbivku raskhodov za posledniy kvartal?"
+    },
+    {
+      "id": "2000-b2-finanzas-003",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Наша выручка упала на десять процентов, но нам удалось сократить долг.",
+      "romanization": "Nasha vyruchka upala na desyat' protsentov, no nam udalos' sokratit' dolg."
+    },
+    {
+      "id": "2000-b2-finanzas-004",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Мне кажется неразумным вкладывать все наши сбережения в один актив.",
+      "romanization": "Mne kazhetsya nerazumnym vkladyvat' vse nashi sberezheniya v odin aktiv."
+    },
+    {
+      "id": "2000-b2-finanzas-005",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Какую норму прибыли вы рассчитываете получить с этого продукта?",
+      "romanization": "Kakuyu normu pribyli vy rasschityvayete poluchit' s etogo produkta?"
+    },
+    {
+      "id": "2000-b2-finanzas-006",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Аудит выявил нарушения в счетах отдела.",
+      "romanization": "Audit vyyavil narusheniya v schetakh otdela."
+    },
+    {
+      "id": "2000-b2-finanzas-007",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Если бы мы оплатили счёт раньше, нам сделали бы скидку.",
+      "romanization": "Yesli by my oplatili schyot ran'she, nam sdelali by skidku."
+    },
+    {
+      "id": "2000-b2-finanzas-008",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "У нас проблема с ликвидностью, и мы не можем вовремя расплатиться с поставщиками.",
+      "romanization": "U nas problema s likvidnost'yu, i my ne mozhem vovremya rasplatit'sya s postavshchikami."
+    },
+    {
+      "id": "2000-b2-finanzas-009",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Мне хотелось бы, чтобы ты расписал расходы до утверждения бюджета.",
+      "romanization": "Mne khotelos' by, chtoby ty raspisal raskhody do utverzhdeniya byudzheta."
+    },
+    {
+      "id": "2000-b2-finanzas-010",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Вчера биржа резко упала после публикации данных по безработице.",
+      "romanization": "Vchera birzha rezko upala posle publikatsii dannykh po bezrabotitse."
+    },
+    {
+      "id": "2000-b2-finanzas-011",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Мне хотелось бы объединить свои долги в один кредит с меньшим ежемесячным платежом.",
+      "romanization": "Mne khotelos' by ob\"yedinit' svoi dolgi v odin kredit s men'shim yezhemesyachnym platezhom."
+    },
+    {
+      "id": "2000-b2-finanzas-012",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Акционеры требуют выплатить дивиденды, несмотря на убытки.",
+      "romanization": "Aktsionery trebuyut vyplatit' dividendy, nesmotrya na ubytki."
+    },
+    {
+      "id": "2000-b2-finanzas-013",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Ты проверил, включён ли этот расход в налоговую декларацию?",
+      "romanization": "Ty proveril, vklyuchyon li etot raskhod v nalogovuyu deklaratsiyu?"
+    },
+    {
+      "id": "2000-b2-finanzas-014",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Нам стоит подстраховаться от роста валютного курса.",
+      "romanization": "Nam stoit podstrakhovat'sya ot rosta valyutnogo kursa."
+    },
+    {
+      "id": "2000-b2-finanzas-015",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Хотя фонд предлагает высокую доходность, риск кажется мне чрезмерным.",
+      "romanization": "Khotya fond predlagayet vysokuyu dokhodnost', risk kazhetsya mne chrezmernym."
+    },
+    {
+      "id": "2000-b2-finanzas-016",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Нам следовало с самого начала отложить средства на непредвиденные расходы.",
+      "romanization": "Nam sledovalo s samogo nachala otlozhit' sredstva na nepredvidennyye raskhody."
+    },
+    {
+      "id": "2000-b2-finanzas-017",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Банк отклонил заявку, потому что наш уровень задолженности был слишком высоким.",
+      "romanization": "Bank otklonil zayavku, potomu chto nash uroven' zadolzhennosti byl slishkom vysokim."
+    },
+    {
+      "id": "2000-b2-finanzas-018",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Необходимо, чтобы бухгалтерский учёт достоверно отражал положение компании.",
+      "romanization": "Neobkhodimo, chtoby bukhgalterskiy uchyot dostoverno otrazhal polozheniye kompanii."
+    },
+    {
+      "id": "2000-b2-finanzas-019",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Как вы думаете, стоит ли рефинансировать долг теперь, когда ставки снизились?",
+      "romanization": "Kak vy dumayete, stoit li refinansirovat' dolg teper', kogda stavki snizilis'?"
+    },
+    {
+      "id": "2000-b2-finanzas-020",
+      "level": "B2",
+      "topic": "finanzas",
+      "target": "Мы задержим платёж, если клиент не подтвердит перевод сегодня.",
+      "romanization": "My zaderzhim platyozh, yesli kliyent ne podtverdit perevod segodnya."
+    },
+    {
+      "id": "2000-b2-liderazgo-001",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Хороший руководитель выслушивает, прежде чем принять важное решение.",
+      "romanization": "Khoroshiy rukovoditel' vyslushivayet, prezhde chem prinyat' vazhnoye resheniye."
+    },
+    {
+      "id": "2000-b2-liderazgo-002",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Как ты собираешься мотивировать команду после таких плохих результатов?",
+      "romanization": "Kak ty sobirayesh'sya motivirovat' komandu posle takikh plokhikh rezul'tatov?"
+    },
+    {
+      "id": "2000-b2-liderazgo-003",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Если хочешь, чтобы тебе доверяли, тебе нужно подавать пример.",
+      "romanization": "Yesli khochesh', chtoby tebe doveryali, tebe nuzhno podavat' primer."
+    },
+    {
+      "id": "2000-b2-liderazgo-004",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Я предпочитаю делегировать задачи и сосредоточиться на стратегии.",
+      "romanization": "Ya predpochitayu delegirovat' zadachi i sosredotochit'sya na strategii."
+    },
+    {
+      "id": "2000-b2-liderazgo-005",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Я беру на себя всю ответственность за ошибку команды.",
+      "romanization": "Ya beru na sebya vsyu otvetstvennost' za oshibku komandy."
+    },
+    {
+      "id": "2000-b2-liderazgo-006",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Нам не хватало чёткого видения со стороны руководства.",
+      "romanization": "Nam ne khvatalo chyotkogo videniya so storony rukovodstva."
+    },
+    {
+      "id": "2000-b2-liderazgo-007",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Не мог бы ты честно сказать, что ты думаешь о моём стиле руководства?",
+      "romanization": "Ne mog by ty chestno skazat', chto ty dumayesh' o moyom stile rukovodstva?"
+    },
+    {
+      "id": "2000-b2-liderazgo-008",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Начальник, который не признаёт достижений команды, теряет её уважение.",
+      "romanization": "Nachal'nik, kotoryy ne priznayot dostizheniy komandy, teryayet yeyo uvazheniye."
+    },
+    {
+      "id": "2000-b2-liderazgo-009",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Предлагаю, чтобы каждый взял на себя проект и каждую неделю отчитывался.",
+      "romanization": "Predlagayu, chtoby kazhdyy vzyal na sebya proyekt i kazhduyu nedelyu otchityvalsya."
+    },
+    {
+      "id": "2000-b2-liderazgo-010",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Меня раздражает, что у директора никогда нет времени нас выслушать.",
+      "romanization": "Menya razdrazhayet, chto u direktora nikogda net vremeni nas vyslushat'."
+    },
+    {
+      "id": "2000-b2-liderazgo-011",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Руководить людьми, которые опытнее тебя, требует большой скромности.",
+      "romanization": "Rukovodit' lyud'mi, kotoryye opytneye tebya, trebuyet bol'shoy skromnosti."
+    },
+    {
+      "id": "2000-b2-liderazgo-012",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Когда возник конфликт, мне удалось вмешаться до того, как он обострился.",
+      "romanization": "Kogda voznik konflikt, mne udalos' vmeshat'sya do togo, kak on obostrilsya."
+    },
+    {
+      "id": "2000-b2-liderazgo-013",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Если бы мы лучше донесли цели, команда работала бы эффективнее.",
+      "romanization": "Yesli by my luchshe donesli tseli, komanda rabotala by effektivneye."
+    },
+    {
+      "id": "2000-b2-liderazgo-014",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Недостаточно отдавать приказы; нужно вдохновлять людей.",
+      "romanization": "Nedostatochno otdavat' prikazy; nuzhno vdokhnovlyat' lyudey."
+    },
+    {
+      "id": "2000-b2-liderazgo-015",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Прежде чем критиковать её публично, поговори с ней наедине.",
+      "romanization": "Prezhde chem kritikovat' yeyo publichno, pogovori s ney nayedine."
+    },
+    {
+      "id": "2000-b2-liderazgo-016",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Наша директриса поощряет нас подвергать сомнению её решения.",
+      "romanization": "Nasha direktrisa pooshchryayet nas podvergat' somneniyu yeyo resheniya."
+    },
+    {
+      "id": "2000-b2-liderazgo-017",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Что бы вы сделали, если бы команда отказалась следовать вашему плану?",
+      "romanization": "Chto by vy sdelali, yesli by komanda otkazalas' sledovat' vashemu planu?"
+    },
+    {
+      "id": "2000-b2-liderazgo-018",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Больше всего я ценю в руководителе последовательность.",
+      "romanization": "Bol'she vsego ya tsenyu v rukovoditele posledovatel'nost'."
+    },
+    {
+      "id": "2000-b2-liderazgo-019",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Мне бы хотелось получить от тебя больше самостоятельности в принятии решений.",
+      "romanization": "Mne by khotelos' poluchit' ot tebya bol'she samostoyatel'nosti v prinyatii resheniy."
+    },
+    {
+      "id": "2000-b2-liderazgo-020",
+      "level": "B2",
+      "topic": "liderazgo",
+      "target": "Когда всё усложняется, спокойствие начальника успокаивает всех.",
+      "romanization": "Kogda vsyo uslozhnyayetsya, spokoystviye nachal'nika uspokaivayet vsekh."
+    },
+    {
+      "id": "2000-b2-proyectos-001",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Если мы не продлим срок, проект не получится таким качественным, как мы обещали.",
+      "romanization": "Yesli my ne prodlim srok, proyekt ne poluchitsya takim kachestvennym, kak my obeshchali."
+    },
+    {
+      "id": "2000-b2-proyectos-002",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Не мог бы ты прислать мне обновлённый график до встречи с клиентом?",
+      "romanization": "Ne mog by ty prislat' mne obnovlyonnyy grafik do vstrechi s kliyentom?"
+    },
+    {
+      "id": "2000-b2-proyectos-003",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Предлагаю разделить проект на три этапа, чтобы лучше контролировать риски.",
+      "romanization": "Predlagayu razdelit' proyekt na tri etapa, chtoby luchshe kontrolirovat' riski."
+    },
+    {
+      "id": "2000-b2-proyectos-004",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Объём проекта менялся так много раз, что мы потеряли контроль над бюджетом.",
+      "romanization": "Ob\"yom proyekta menyalsya tak mnogo raz, chto my poteryali kontrol' nad byudzhetom."
+    },
+    {
+      "id": "2000-b2-proyectos-005",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Нам нужен руководитель, который будет координировать все задействованные команды.",
+      "romanization": "Nam nuzhen rukovoditel', kotoryy budet koordinirovat' vse zadeystvovannyye komandy."
+    },
+    {
+      "id": "2000-b2-proyectos-006",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Боюсь, что проект отстаёт от графика из-за нехватки ресурсов.",
+      "romanization": "Boyus', chto proyekt otstayot ot grafika iz-za nekhvatki resursov."
+    },
+    {
+      "id": "2000-b2-proyectos-007",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Кто отвечает за отслеживание невыполненных задач?",
+      "romanization": "Kto otvechayet za otslezhivaniye nevypolnennykh zadach?"
+    },
+    {
+      "id": "2000-b2-proyectos-008",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Лучше было бы чётко определить цели с самого начала.",
+      "romanization": "Luchshe bylo by chyotko opredelit' tseli s samogo nachala."
+    },
+    {
+      "id": "2000-b2-proyectos-009",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "На следующей неделе мы представим предварительные результаты руководящему комитету.",
+      "romanization": "Na sleduyushchey nedele my predstavim predvaritel'nyye rezul'taty rukovodyashchemu komitetu."
+    },
+    {
+      "id": "2000-b2-proyectos-010",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Я против такого подхода; по-моему, он слишком рискованный.",
+      "romanization": "Ya protiv takogo podkhoda; po-moyemu, on slishkom riskovannyy."
+    },
+    {
+      "id": "2000-b2-proyectos-011",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Благодаря тому, что все работали вместе, мы сдали проект на неделю раньше срока.",
+      "romanization": "Blagodarya tomu, chto vse rabotali vmeste, my sdali proyekt na nedelyu ran'she sroka."
+    },
+    {
+      "id": "2000-b2-proyectos-012",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Нам нужно перераспределить задачи, потому что два коллеги на больничном.",
+      "romanization": "Nam nuzhno pereraspredelit' zadachi, potomu chto dva kollegi na bol'nichnom."
+    },
+    {
+      "id": "2000-b2-proyectos-013",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Вы сделали реалистичную оценку затрат до утверждения проекта?",
+      "romanization": "Vy sdelali realistichnuyu otsenku zatrat do utverzhdeniya proyekta?"
+    },
+    {
+      "id": "2000-b2-proyectos-014",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Если клиент одобрит предложение, мы начнём работу в следующем месяце.",
+      "romanization": "Yesli kliyent odobrit predlozheniye, my nachnyom rabotu v sleduyushchem mesyatse."
+    },
+    {
+      "id": "2000-b2-proyectos-015",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Вам следовало бы проверить итоговый отчёт, прежде чем мы отправим его клиенту.",
+      "romanization": "Vam sledovalo by proverit' itogovyy otchyot, prezhde chem my otpravim yego kliyentu."
+    },
+    {
+      "id": "2000-b2-proyectos-016",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Главным препятствием было отсутствие общения между отделами.",
+      "romanization": "Glavnym prepyatstviyem bylo otsutstviye obshcheniya mezhdu otdelami."
+    },
+    {
+      "id": "2000-b2-proyectos-017",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Прежде чем продолжать, нам стоит провести пилотный тест на небольшой группе.",
+      "romanization": "Prezhde chem prodolzhat', nam stoit provesti pilotnyy test na nebol'shoy gruppe."
+    },
+    {
+      "id": "2000-b2-proyectos-018",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Больше всего меня беспокоит, что никто не берёт на себя окончательную ответственность за проект.",
+      "romanization": "Bol'she vsego menya bespokoit, chto nikto ne beryot na sebya okonchatel'nuyu otvetstvennost' za proyekt."
+    },
+    {
+      "id": "2000-b2-proyectos-019",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Мы многому научились на этом проекте и не повторим те же ошибки.",
+      "romanization": "My mnogomu nauchilis' na etom proyekte i ne povtorim te zhe oshibki."
+    },
+    {
+      "id": "2000-b2-proyectos-020",
+      "level": "B2",
+      "topic": "proyectos",
+      "target": "Можем ли мы отложить запуск до окончания тестирования?",
+      "romanization": "Mozhem li my otlozhit' zapusk do okonchaniya testirovaniya?"
+    },
+    {
+      "id": "2000-c1-negociacion-001",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Если вы согласитесь на более длительный срок оплаты, мы были бы готовы снизить цену.",
+      "romanization": "Yesli vy soglasites' na boleye dlitel'nyy srok oplaty, my byli by gotovy snizit' tsenu."
+    },
+    {
+      "id": "2000-c1-negociacion-002",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Этот пункт для нас красная линия; в этом вопросе мы уступить не можем.",
+      "romanization": "Etot punkt dlya nas krasnaya liniya; v etom voprose my ustupit' ne mozhem."
+    },
+    {
+      "id": "2000-c1-negociacion-003",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Были бы вы готовы пересмотреть условия контракта, если мы скорректируем объём заказов?",
+      "romanization": "Byli by vy gotovy peresmotret' usloviya kontrakta, yesli my skorrektiruyem ob\"yom zakazov?"
+    },
+    {
+      "id": "2000-c1-negociacion-004",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Нам кажется, что ваше предложение не отражает реальную ценность того, что мы предлагаем.",
+      "romanization": "Nam kazhetsya, chto vashe predlozheniye ne otrazhayet real'nuyu tsennost' togo, chto my predlagayem."
+    },
+    {
+      "id": "2000-c1-negociacion-005",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Предлагаю встретиться на полпути: вы снижаете цену на пять процентов, а мы увеличиваем заказ.",
+      "romanization": "Predlagayu vstretit'sya na polputi: vy snizhayete tsenu na pyat' protsentov, a my uvelichivayem zakaz."
+    },
+    {
+      "id": "2000-c1-negociacion-006",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Прежде чем продолжить, мне нужно посоветоваться с руководством; прямо сейчас я не могу ничего обещать.",
+      "romanization": "Prezhde chem prodolzhit', mne nuzhno posovetovat'sya s rukovodstvom; pryamo seychas ya ne mogu nichego obeshchat'."
+    },
+    {
+      "id": "2000-c1-negociacion-007",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "У нас есть другие предложения, поэтому нам нужен ответ до пятницы.",
+      "romanization": "U nas yest' drugiye predlozheniya, poetomu nam nuzhen otvet do pyatnitsy."
+    },
+    {
+      "id": "2000-c1-negociacion-008",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Дело не только в цене; мы также ценим надёжность и послепродажное обслуживание.",
+      "romanization": "Delo ne tol'ko v tsene; my takzhe tsenim nadyozhnost' i posleprodazhnoye obsluzhivaniye."
+    },
+    {
+      "id": "2000-c1-negociacion-009",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Если сегодня мы не придём к соглашению, нам придётся пересмотреть всё сотрудничество.",
+      "romanization": "Yesli segodnya my ne pridyom k soglasheniyu, nam pridyotsya peresmotret' vsyo sotrudnichestvo."
+    },
+    {
+      "id": "2000-c1-negociacion-010",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Мы готовы сделать сроки поставки более гибкими в обмен на долгосрочное обязательство по закупкам.",
+      "romanization": "My gotovy sdelat' sroki postavki boleye gibkimi v obmen na dolgosrochnoye obyazatel'stvo po zakupkam."
+    },
+    {
+      "id": "2000-c1-negociacion-011",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Давайте оставим этот вопрос на конец и продвинемся по тем аспектам, по которым мы уже согласны.",
+      "romanization": "Davayte ostavim etot vopros na konets i prodvinemsya po tem aspektam, po kotorym my uzhe soglasny."
+    },
+    {
+      "id": "2000-c1-negociacion-012",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Я понимаю вашу позицию, но, боюсь, мы не можем взять на себя этот риск без дополнительных гарантий.",
+      "romanization": "Ya ponimayu vashu pozitsiyu, no, boyus', my ne mozhem vzyat' na sebya etot risk bez dopolnitel'nykh garantiy."
+    },
+    {
+      "id": "2000-c1-negociacion-013",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Какое у вас поле для манёвра по условиям оплаты?",
+      "romanization": "Kakoye u vas pole dlya manyovra po usloviyam oplaty?"
+    },
+    {
+      "id": "2000-c1-negociacion-014",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Мы благодарим вас за предложение, но будем вынуждены от него отказаться, так как оно намного превышает наш бюджет.",
+      "romanization": "My blagodarim vas za predlozheniye, no budem vynuzhdeny ot nego otkazat'sya, tak kak ono namnogo prevyshayet nash byudzhet."
+    },
+    {
+      "id": "2000-c1-negociacion-015",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Чтобы заключить сделку, нам осталось бы только договориться о том, кто берёт на себя транспортные расходы.",
+      "romanization": "Chtoby zaklyuchit' sdelku, nam ostalos' by tol'ko dogovorit'sya o tom, kto beryot na sebya transportnyye raskhody."
+    },
+    {
+      "id": "2000-c1-negociacion-016",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Прошу вас прислать нам в письменном виде то, что мы обсудили, чтобы избежать недоразумений.",
+      "romanization": "Proshu vas prislat' nam v pis'mennom vide to, chto my obsudili, chtoby izbezhat' nedorazumeniy."
+    },
+    {
+      "id": "2000-c1-negociacion-017",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Вы загнали нас в угол, но мы всё же предпочитаем не подписывать то, что не сможем выполнить.",
+      "romanization": "Vy zagnali nas v ugol, no my vsyo zhe predpochitayem ne podpisyvat' to, chto ne smozhem vypolnit'."
+    },
+    {
+      "id": "2000-c1-negociacion-018",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Если бы нам удалось получить скидку за объём, мы могли бы заключить соглашение уже на этой неделе.",
+      "romanization": "Yesli by nam udalos' poluchit' skidku za ob\"yom, my mogli by zaklyuchit' soglasheniye uzhe na etoy nedele."
+    },
+    {
+      "id": "2000-c1-negociacion-019",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Мы не хотим выиграть за ваш счёт; мы ищем соглашение, в котором выгоду получат обе стороны.",
+      "romanization": "My ne khotim vyigrat' za vash schyot; my ishchem soglasheniye, v kotorom vygodu poluchat obe storony."
+    },
+    {
+      "id": "2000-c1-negociacion-020",
+      "level": "C1",
+      "topic": "negociacion",
+      "target": "Прежде чем что-либо считать решённым, было бы разумно вместе изучить штрафы за неисполнение обязательств.",
+      "romanization": "Prezhde chem chto-libo schitat' reshyonnym, bylo by razumno vmeste izuchit' shtrafy za neispolneniye obyazatel'stv."
+    },
+    {
+      "id": "2000-c1-estrategia-001",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Нам следует пересмотреть нашу стратегию расширения, прежде чем вкладывать ещё больше ресурсов.",
+      "romanization": "Nam sleduyet peresmotret' nashu strategiyu rasshireniya, prezhde chem vkladyvat' yeshchyo bol'she resursov."
+    },
+    {
+      "id": "2000-c1-estrategia-002",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "В чём наше конкурентное преимущество по сравнению с новыми игроками на рынке?",
+      "romanization": "V chyom nashe konkurentnoye preimushchestvo po sravneniyu s novymi igrokami na rynke?"
+    },
+    {
+      "id": "2000-c1-estrategia-003",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Если мы хотим выделиться, нам придётся сделать ставку на нишу, которую никто не занимает.",
+      "romanization": "Yesli my khotim vydelit'sya, nam pridyotsya sdelat' stavku na nishu, kotoruyu nikto ne zanimayet."
+    },
+    {
+      "id": "2000-c1-estrategia-004",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Нет смысла конкурировать по цене, когда наша маржа и так очень низкая.",
+      "romanization": "Net smysla konkurirovat' po tsene, kogda nasha marzha i tak ochen' nizkaya."
+    },
+    {
+      "id": "2000-c1-estrategia-005",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Предлагаю диверсифицировать клиентский портфель, чтобы не зависеть только от одного клиента.",
+      "romanization": "Predlagayu diversifitsirovat' kliyentskiy portfel', chtoby ne zaviset' tol'ko ot odnogo kliyenta."
+    },
+    {
+      "id": "2000-c1-estrategia-006",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Это слияние позволило бы нам увеличить масштаб, но ценой потери гибкости.",
+      "romanization": "Eto sliyaniye pozvolilo by nam uvelichit' masshtab, no tsenoy poteri gibkosti."
+    },
+    {
+      "id": "2000-c1-estrategia-007",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Важно не прийти первыми, а прийти с убедительным предложением.",
+      "romanization": "Vazhno ne priyti pervymi, a priyti s ubeditel'nym predlozheniyem."
+    },
+    {
+      "id": "2000-c1-estrategia-008",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Прежде чем начинать, было бы разумно провести более тщательный анализ рисков.",
+      "romanization": "Prezhde chem nachinat', bylo by razumno provesti boleye tshchatel'nyy analiz riskov."
+    },
+    {
+      "id": "2000-c1-estrategia-009",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Руководство решило отдать приоритет долгосрочной рентабельности, а не сиюминутной прибыли.",
+      "romanization": "Rukovodstvo reshilo otdat' prioritet dolgosrochnoy rentabel'nosti, a ne siyuminutnoy pribyli."
+    },
+    {
+      "id": "2000-c1-estrategia-010",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Вы оценили, что произойдёт, если наш главный поставщик повысит цены?",
+      "romanization": "Vy otsenili, chto proizoydyot, yesli nash glavnyy postavshchik povysit tseny?"
+    },
+    {
+      "id": "2000-c1-estrategia-011",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Наша цифровая стратегия оказалась недостаточной, и теперь мы плетёмся в хвосте у конкурентов.",
+      "romanization": "Nasha tsifrovaya strategiya okazalas' nedostatochnoy, i teper' my pletyomsya v khvoste u konkurentov."
+    },
+    {
+      "id": "2000-c1-estrategia-012",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Необходимо согласовать цели каждого отдела с общим видением компании.",
+      "romanization": "Neobkhodimo soglasovat' tseli kazhdogo otdela s obshchim videniyem kompanii."
+    },
+    {
+      "id": "2000-c1-estrategia-013",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Если бы мы предвидели смену тенденции, сейчас мы возглавляли бы отрасль.",
+      "romanization": "Yesli by my predvideli smenu tendentsii, seychas my vozglavlyali by otrasl'."
+    },
+    {
+      "id": "2000-c1-estrategia-014",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Давайте не будем складывать все яйца в одну корзину: нам нужен запасной план.",
+      "romanization": "Davayte ne budem skladyvat' vse yaytsa v odnu korzinu: nam nuzhen zapasnoy plan."
+    },
+    {
+      "id": "2000-c1-estrategia-015",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Настоящая задача не в том, чтобы определить стратегию, а в том, чтобы вся организация её реализовала.",
+      "romanization": "Nastoyashchaya zadacha ne v tom, chtoby opredelit' strategiyu, a v tom, chtoby vsya organizatsiya yeyo realizovala."
+    },
+    {
+      "id": "2000-c1-estrategia-016",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Нам выгодно выйти на этот рынок через местный альянс, а не самостоятельно.",
+      "romanization": "Nam vygodno vyyti na etot rynok cherez mestnyy al'yans, a ne samostoyatel'no."
+    },
+    {
+      "id": "2000-c1-estrategia-017",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Пока мы не определим приоритеты, любые усилия будут распыляться на слишком многих фронтах.",
+      "romanization": "Poka my ne opredelim prioritety, lyubyye usiliya budut raspylyat'sya na slishkom mnogikh frontakh."
+    },
+    {
+      "id": "2000-c1-estrategia-018",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Я сомневаюсь, что это направление бизнеса по-прежнему остаётся для нас стратегическим.",
+      "romanization": "Ya somnevayus', chto eto napravleniye biznesa po-prezhnemu ostayotsya dlya nas strategicheskim."
+    },
+    {
+      "id": "2000-c1-estrategia-019",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Перед следующим заседанием совета мне нужно, чтобы вы представили оптимистичный и пессимистичный сценарии.",
+      "romanization": "Pered sleduyushchim zasedaniyem soveta mne nuzhno, chtoby vy predstavili optimistichnyy i pessimistichnyy stsenarii."
+    },
+    {
+      "id": "2000-c1-estrategia-020",
+      "level": "C1",
+      "topic": "estrategia",
+      "target": "Уход с этого рынка был болезненным решением, но он позволил нам сосредоточить силы.",
+      "romanization": "Ukhod s etogo rynka byl boleznennym resheniyem, no on pozvolil nam sosredotochit' sily."
+    },
+    {
+      "id": "2000-c1-finanzas-001",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Нам следует диверсифицировать портфель, пока процентные ставки снова не выросли.",
+      "romanization": "Nam sleduyet diversifitsirovat' portfel', poka protsentnyye stavki snova ne vyrosli."
+    },
+    {
+      "id": "2000-c1-finanzas-002",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Не могли бы вы объяснить мне, какие комиссии взимаются за управление этим фондом?",
+      "romanization": "Ne mogli by vy ob\"yasnit' mne, kakiye komissii vzimayutsya za upravleniye etim fondom?"
+    },
+    {
+      "id": "2000-c1-finanzas-003",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Если дефицит продолжит расти, нам придётся сократить государственные расходы.",
+      "romanization": "Yesli defitsit prodolzhit rasti, nam pridyotsya sokratit' gosudarstvennyye raskhody."
+    },
+    {
+      "id": "2000-c1-finanzas-004",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Баланс за квартал отражает заметное падение ликвидности.",
+      "romanization": "Balans za kvartal otrazhayet zametnoye padeniye likvidnosti."
+    },
+    {
+      "id": "2000-c1-finanzas-005",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Этот прогноз доходов меня не убеждает; он кажется слишком оптимистичным.",
+      "romanization": "Etot prognoz dokhodov menya ne ubezhdayet; on kazhetsya slishkom optimistichnym."
+    },
+    {
+      "id": "2000-c1-finanzas-006",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Рефинансирование долга позволило бы нам снизить давление на денежные потоки.",
+      "romanization": "Refinansirovaniye dolga pozvolilo by nam snizit' davleniye na denezhnyye potoki."
+    },
+    {
+      "id": "2000-c1-finanzas-007",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Волатильность биржи лишает меня сна с момента вложения моих сбережений.",
+      "romanization": "Volatil'nost' birzhi lishayet menya sna s momenta vlozheniya moikh sberezheniy."
+    },
+    {
+      "id": "2000-c1-finanzas-008",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Какую доходность можно ожидать от этой долгосрочной облигации?",
+      "romanization": "Kakuyu dokhodnost' mozhno ozhidat' ot etoy dolgosrochnoy obligatsii?"
+    },
+    {
+      "id": "2000-c1-finanzas-009",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Перед закрытием финансового года нужно сверить все неурегулированные счета.",
+      "romanization": "Pered zakrytiyem finansovogo goda nuzhno sverit' vse neuregulirovannyye scheta."
+    },
+    {
+      "id": "2000-c1-finanzas-010",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Нам отказали в ипотеке, потому что наши доходы недостаточно стабильны.",
+      "romanization": "Nam otkazali v ipoteke, potomu chto nashi dokhody nedostatochno stabil'ny."
+    },
+    {
+      "id": "2000-c1-finanzas-011",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Постоянные издержки съедают маржу прибыли.",
+      "romanization": "Postoyannyye izderzhki s\"yedayut marzhu pribyli."
+    },
+    {
+      "id": "2000-c1-finanzas-012",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Если бы мы застраховали валютный риск, мы бы не потеряли так много.",
+      "romanization": "Yesli by my zastrakhovali valyutnyy risk, my by ne poteryali tak mnogo."
+    },
+    {
+      "id": "2000-c1-finanzas-013",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Прошу вас прислать мне счёт до закрытия месяца, заранее благодарю.",
+      "romanization": "Proshu vas prislat' mne schyot do zakrytiya mesyatsa, zaraneye blagodaryu."
+    },
+    {
+      "id": "2000-c1-finanzas-014",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Центральный банк повысил ставки, чтобы сдержать рост цен.",
+      "romanization": "Tsentral'nyy bank povysil stavki, chtoby sderzhat' rost tsen."
+    },
+    {
+      "id": "2000-c1-finanzas-015",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Я предпочитаю как можно скорее погасить долг, чем рисковать на рынке.",
+      "romanization": "Ya predpochitayu kak mozhno skoreye pogasit' dolg, chem riskovat' na rynke."
+    },
+    {
+      "id": "2000-c1-finanzas-016",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Аудит выявил нарушения в бухгалтерском учёте за последний финансовый год.",
+      "romanization": "Audit vyyavil narusheniya v bukhgalterskom uchyote za posledniy finansovyy god."
+    },
+    {
+      "id": "2000-c1-finanzas-017",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Как вы думаете, стоит ли платить более высокую страховую премию за более широкое покрытие?",
+      "romanization": "Kak vy dumayete, stoit li platit' boleye vysokuyu strakhovuyu premiyu za boleye shirokoye pokrytiye?"
+    },
+    {
+      "id": "2000-c1-finanzas-018",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Наши акционеры ожидают, что мы выплатим дивиденды, несмотря на плохие результаты.",
+      "romanization": "Nashi aktsionery ozhidayut, chto my vyplatim dividendy, nesmotrya na plokhiye rezul'taty."
+    },
+    {
+      "id": "2000-c1-finanzas-019",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "После слияния нам удалось сократить накладные расходы почти на двадцать процентов.",
+      "romanization": "Posle sliyaniya nam udalos' sokratit' nakladnyye raskhody pochti na dvadtsat' protsentov."
+    },
+    {
+      "id": "2000-c1-finanzas-020",
+      "level": "C1",
+      "topic": "finanzas",
+      "target": "Жаль, что мне не довелось начать копить на пенсию двадцать лет назад.",
+      "romanization": "Zhal', chto mne ne dovelos' nachat' kopit' na pensiyu dvadtsat' let nazad."
+    },
+    {
+      "id": "2000-c1-liderazgo-001",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Вместо того чтобы навязывать своё мнение, я стараюсь создать атмосферу, в которой никто не боится высказывать сомнения.",
+      "romanization": "Vmesto togo chtoby navyazyvat' svoyo mneniye, ya starayus' sozdat' atmosferu, v kotoroy nikto ne boitsya vyskazyvat' somneniya."
+    },
+    {
+      "id": "2000-c1-liderazgo-002",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Как думаешь, нам стоит уступить давлению команды или сохранить решение, даже если оно непопулярно?",
+      "romanization": "Kak dumayesh', nam stoit ustupit' davleniyu komandy ili sokhranit' resheniye, dazhe yesli ono nepopulyarno?"
+    },
+    {
+      "id": "2000-c1-liderazgo-003",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Делегировать не значит самоустраняться; я по-прежнему отвечаю за конечный результат.",
+      "romanization": "Delegirovat' ne znachit samoustranyat'sya; ya po-prezhnemu otvechayu za konechnyy rezul'tat."
+    },
+    {
+      "id": "2000-c1-liderazgo-004",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Хороший руководитель умеет окружать себя людьми, более способными, чем он сам, и не считает, что это умаляет его авторитет.",
+      "romanization": "Khoroshiy rukovoditel' umeyet okruzhat' sebya lyud'mi, boleye sposobnymi, chem on sam, i ne schitayet, chto eto umalyayet yego avtoritet."
+    },
+    {
+      "id": "2000-c1-liderazgo-005",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Хотелось бы попросить вас объяснить нам, какими критериями вы руководствовались при выборе нового директора.",
+      "romanization": "Khotelos' by poprosit' vas ob\"yasnit' nam, kakimi kriteriyami vy rukovodstvovalis' pri vybore novogo direktora."
+    },
+    {
+      "id": "2000-c1-liderazgo-006",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Я предпочитаю, чтобы мне приносили решения, а не только проблемы.",
+      "romanization": "Ya predpochitayu, chtoby mne prinosili resheniya, a ne tol'ko problemy."
+    },
+    {
+      "id": "2000-c1-liderazgo-007",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Конфликты внутри команды нужно гасить сразу, пока они не обострились.",
+      "romanization": "Konflikty vnutri komandy nuzhno gasit' srazu, poka oni ne obostrilis'."
+    },
+    {
+      "id": "2000-c1-liderazgo-008",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Наша директор умеет вдохновлять людей даже в самые трудные моменты.",
+      "romanization": "Nasha direktor umeyet vdokhnovlyat' lyudey dazhe v samyye trudnyye momenty."
+    },
+    {
+      "id": "2000-c1-liderazgo-009",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Я не могу принять это решение один; сначала мне нужно проконсультироваться с комитетом.",
+      "romanization": "Ya ne mogu prinyat' eto resheniye odin; snachala mne nuzhno prokonsul'tirovat'sya s komitetom."
+    },
+    {
+      "id": "2000-c1-liderazgo-010",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Поздравляю всех! Без ваших усилий мы бы не добились таких результатов.",
+      "romanization": "Pozdravlyayu vsekh! Bez vashikh usiliy my by ne dobilis' takikh rezul'tatov."
+    },
+    {
+      "id": "2000-c1-liderazgo-011",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Лидер должен признавать свои ошибки, не ища оправданий.",
+      "romanization": "Lider dolzhen priznavat' svoi oshibki, ne ishcha opravdaniy."
+    },
+    {
+      "id": "2000-c1-liderazgo-012",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Почему бы тебе не дать им самим предложить, как организовать проект?",
+      "romanization": "Pochemu by tebe ne dat' im samim predlozhit', kak organizovat' proyekt?"
+    },
+    {
+      "id": "2000-c1-liderazgo-013",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Мне кажется, твой стиль руководства слишком авторитарный для такой молодой команды.",
+      "romanization": "Mne kazhetsya, tvoy stil' rukovodstva slishkom avtoritarnyy dlya takoy molodoy komandy."
+    },
+    {
+      "id": "2000-c1-liderazgo-014",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "После вступления в должность моим первым шагом был разговор с каждым членом команды.",
+      "romanization": "Posle vstupleniya v dolzhnost' moim pervym shagom byl razgovor s kazhdym chlenom komandy."
+    },
+    {
+      "id": "2000-c1-liderazgo-015",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Главное — ставить амбициозные, но реалистичные цели и вовремя отмечать достижения.",
+      "romanization": "Glavnoye — stavit' ambitsioznyye, no realistichnyye tseli i vovremya otmechat' dostizheniya."
+    },
+    {
+      "id": "2000-c1-liderazgo-016",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Знай я, насколько команда была демотивирована, моё вмешательство случилось бы раньше.",
+      "romanization": "Znay ya, naskol'ko komanda byla demotivirovana, moyo vmeshatel'stvo sluchilos' by ran'she."
+    },
+    {
+      "id": "2000-c1-liderazgo-017",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Твоя задача — следить за тем, чтобы каждый в команде мог раскрыть свой потенциал.",
+      "romanization": "Tvoya zadacha — sledit' za tem, chtoby kazhdyy v komande mog raskryt' svoy potentsial."
+    },
+    {
+      "id": "2000-c1-liderazgo-018",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "В кризисные времена чёткая и честная коммуникация успокаивает сотрудников больше всего.",
+      "romanization": "V krizisnyye vremena chyotkaya i chestnaya kommunikatsiya uspokaivayet sotrudnikov bol'she vsego."
+    },
+    {
+      "id": "2000-c1-liderazgo-019",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Недостаточно отдавать приказы; нужно добиться того, чтобы люди хотели идти за тобой.",
+      "romanization": "Nedostatochno otdavat' prikazy; nuzhno dobit'sya togo, chtoby lyudi khoteli idti za toboy."
+    },
+    {
+      "id": "2000-c1-liderazgo-020",
+      "level": "C1",
+      "topic": "liderazgo",
+      "target": "Я предпочитаю команду, которая возражает мне аргументами, а не ту, что соглашается из страха.",
+      "romanization": "Ya predpochitayu komandu, kotoraya vozrazhayet mne argumentami, a ne tu, chto soglashayetsya iz strakha."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-001",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Если бы ты узнал, что коллега подделывает цифры, ты бы на него донёс?",
+      "romanization": "Yesli by ty uznal, chto kollega poddelyvayet tsifry, ty by na nego donyos?"
+    },
+    {
+      "id": "2000-c1-etica_empresarial-002",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Я не могу принять этот подарок, потому что его могут расценить как взятку.",
+      "romanization": "Ya ne mogu prinyat' etot podarok, potomu chto yego mogut rastsenit' kak vzyatku."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-003",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Мы должны сообщать о любом конфликте интересов, прежде чем участвовать в принятии решения.",
+      "romanization": "My dolzhny soobshchat' o lyubom konflikte interesov, prezhde chem uchastvovat' v prinyatii resheniya."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-004",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Мне кажется недопустимым, что от клиентов скрывают риски, связанные с продуктом.",
+      "romanization": "Mne kazhetsya nedopustimym, chto ot kliyentov skryvayut riski, svyazannyye s produktom."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-005",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Есть ли конфиденциальный канал, чтобы сообщать о нарушениях, не опасаясь преследования?",
+      "romanization": "Yest' li konfidentsial'nyy kanal, chtoby soobshchat' o narusheniyakh, ne opasayas' presledovaniya?"
+    },
+    {
+      "id": "2000-c1-etica_empresarial-006",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Я лучше потеряю контракт, чем заключу его сомнительными методами.",
+      "romanization": "Ya luchshe poteryayu kontrakt, chem zaklyuchu yego somnitel'nymi metodami."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-007",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Руководство знало, что происходит, и закрыло на это глаза.",
+      "romanization": "Rukovodstvo znalo, chto proiskhodit, i zakrylo na eto glaza."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-008",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Нам обещали независимый аудит, но его так и не провели.",
+      "romanization": "Nam obeshchali nezavisimyy audit, no yego tak i ne proveli."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-009",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Заработок не оправдывает любые средства, и это нам нужно чётко понимать.",
+      "romanization": "Zarabotok ne opravdyvayet lyubyye sredstva, i eto nam nuzhno chyotko ponimat'."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-010",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Произошла утечка конфиденциальной информации о клиентах, и никто не взял на себя ответственность.",
+      "romanization": "Proizoshla utechka konfidentsial'noy informatsii o kliyentakh, i nikto ne vzyal na sebya otvetstvennost'."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-011",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Компания, которая хорошо относится к своим поставщикам, со временем завоёвывает доверие.",
+      "romanization": "Kompaniya, kotoraya khorosho otnositsya k svoim postavshchikam, so vremenem zavoyovyvayet doveriye."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-012",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Тебе не кажется, что эта реклама намеренно вводит потребителя в заблуждение?",
+      "romanization": "Tebe ne kazhetsya, chto eta reklama namerenno vvodit potrebitelya v zabluzhdeniye?"
+    },
+    {
+      "id": "2000-c1-etica_empresarial-013",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Мы просим вас соблюдать правила защиты данных без исключений.",
+      "romanization": "My prosim vas soblyudat' pravila zashchity dannykh bez isklyucheniy."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-014",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Начальница давила на меня, требуя изменить отчёт, но в ответ получила отказ.",
+      "romanization": "Nachal'nitsa davila na menya, trebuya izmenit' otchyot, no v otvet poluchila otkaz."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-015",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Закон соблюдается, но это не значит, что наши действия этичны.",
+      "romanization": "Zakon soblyudayetsya, no eto ne znachit, chto nashi deystviya etichny."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-016",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Если бы мы только проверили отчётность до того, как разразился скандал.",
+      "romanization": "Yesli by my tol'ko proverili otchyotnost' do togo, kak razrazilsya skandal."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-017",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Нескольких сотрудников уволили без объяснений, и это неуважение.",
+      "romanization": "Neskol'kikh sotrudnikov uvolili bez ob\"yasneniy, i eto neuvazheniye."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-018",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Принимать скрытые комиссии от поставщиков противоречит нашим основным принципам.",
+      "romanization": "Prinimat' skrytyye komissii ot postavshchikov protivorechit nashim osnovnym printsipam."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-019",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Если мы хотим, чтобы нас уважали, мы должны подавать пример, начиная с руководства.",
+      "romanization": "Yesli my khotim, chtoby nas uvazhali, my dolzhny podavat' primer, nachinaya s rukovodstva."
+    },
+    {
+      "id": "2000-c1-etica_empresarial-020",
+      "level": "C1",
+      "topic": "etica_empresarial",
+      "target": "Никто в этой компании не должен подвергаться преследованиям за то, что сказал правду.",
+      "romanization": "Nikto v etoy kompanii ne dolzhen podvergat'sya presledovaniyam za to, chto skazal pravdu."
+    }
+  ]
+}

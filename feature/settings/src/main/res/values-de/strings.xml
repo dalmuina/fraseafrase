@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_language_label">Zu lernende Sprache</string>
+    <string name="settings_cefr_level_label">GER-Niveau</string>
+    <string name="settings_cefr_level_help">Wähle dein Niveau. Du siehst nur Sätze dieses Niveaus.</string>
+    <string name="settings_batch_size_label">Rundengröße (N)</string>
+    <string name="settings_batch_size_help">Mindestens 10 Sätze pro Sitzung.</string>
+    <string name="settings_batch_size_error">Muss eine ganze Zahl zwischen 10 und 30 sein</string>
+    <string name="settings_batch_size_decrease">Rundengröße verringern</string>
+    <string name="settings_batch_size_increase">Rundengröße erhöhen</string>
+    <string name="settings_sources_title">Satzquellen</string>
+    <string name="settings_sources_base">Basissätze</string>
+    <string name="settings_sources_last_active">Mindestens eine Quelle muss aktiv bleiben</string>
+    <string name="settings_pack_store">Satzpakete</string>
+    <string name="settings_privacy_policy">Datenschutzerklärung</string>
+    <string name="settings_how_it_works">So funktioniert\'s</string>
+    <string name="settings_rate_app">App bewerten</string>
+    <string name="settings_reminder_title">Lernerinnerung</string>
+    <string name="settings_reminder_help">Einmal am Tag, nur wenn du noch nicht geübt hast.</string>
+    <string name="settings_reminder_time">Uhrzeit</string>
+    <string name="settings_reminder_blocked">Die Benachrichtigungen der App sind deaktiviert.</string>
+    <string name="settings_reminder_open_system">Einstellungen öffnen</string>
+    <string name="settings_reminder_accept">OK</string>
+    <string name="settings_reminder_cancel">Abbrechen</string>
+</resources>

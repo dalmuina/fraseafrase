@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_language_label">Изучаемый язык</string>
+    <string name="settings_cefr_level_label">Уровень CEFR</string>
+    <string name="settings_cefr_level_help">Выберите свой уровень. Вы будете видеть только фразы этого уровня.</string>
+    <string name="settings_batch_size_label">Размер набора (N)</string>
+    <string name="settings_batch_size_help">Минимум 10 фраз за занятие.</string>
+    <string name="settings_batch_size_error">Должно быть целое число от 10 до 30</string>
+    <string name="settings_batch_size_decrease">Уменьшить размер набора</string>
+    <string name="settings_batch_size_increase">Увеличить размер набора</string>
+    <string name="settings_sources_title">Источники фраз</string>
+    <string name="settings_sources_base">Базовые фразы</string>
+    <string name="settings_sources_last_active">Хотя бы один источник должен оставаться активным</string>
+    <string name="settings_pack_store">Наборы фраз</string>
+    <string name="settings_privacy_policy">Политика конфиденциальности</string>
+    <string name="settings_how_it_works">Как это работает</string>
+    <string name="settings_rate_app">Оценить приложение</string>
+    <string name="settings_reminder_title">Напоминание об учёбе</string>
+    <string name="settings_reminder_help">Раз в день, только если вы ещё не занимались.</string>
+    <string name="settings_reminder_time">Время</string>
+    <string name="settings_reminder_blocked">Уведомления приложения отключены.</string>
+    <string name="settings_reminder_open_system">Открыть настройки</string>
+    <string name="settings_reminder_accept">ОК</string>
+    <string name="settings_reminder_cancel">Отмена</string>
+</resources>
