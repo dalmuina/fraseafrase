@@ -96,9 +96,9 @@ Nota: los textos van en este grupo porque la tarjeta no compila sin ellos.
 
 ## 7. :app: ajustes de notificaciones del sistema (tdd-implementer)
 
-- [ ] 7.1 Test rojo instrumentado `NotificationSettingsNavigationTest`, como `AppRatingNavigationTest`, e implementación de
+- [x] 7.1 Test rojo instrumentado `NotificationSettingsNavigationTest`, como `AppRatingNavigationTest`, e implementación de
   `openNotificationSettings()` conectada en `FraseAFraseApp`. Escenario SS: "Abrir los ajustes del sistema".
-- [ ] 7.2 `./gradlew :app:check :app:compileDebugAndroidTestKotlin -q --console=plain` en verde.
+- [x] 7.2 `./gradlew :app:check :app:compileDebugAndroidTestKotlin -q --console=plain` en verde.
 
 ## 8. Verificación (sesión principal)
 
