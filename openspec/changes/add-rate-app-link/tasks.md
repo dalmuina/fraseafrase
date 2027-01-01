@@ -36,6 +36,6 @@ Nota: las 7 cadenas de `settings_rate_app` van en este grupo, y no en uno de con
 
 ## 3. Verificación (sesión principal)
 
-- [ ] 3.1 `./gradlew koverVerify -q --console=plain` en verde (tests, ktlint, detekt y lint los ejecuta `check` en el hook
+- [x] 3.1 `./gradlew koverVerify -q --console=plain` en verde (tests, ktlint, detekt y lint los ejecuta `check` en el hook
   de cada commit).
-- [ ] 3.2 En el emulador, tocar la fila abre Google Play o el navegador, y "atrás" vuelve a Ajustes.
+- [x] 3.2 En el emulador, tocar la fila abre Google Play o el navegador, y "atrás" vuelve a Ajustes.
