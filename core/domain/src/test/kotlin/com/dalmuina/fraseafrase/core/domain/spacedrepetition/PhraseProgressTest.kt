@@ -132,6 +132,7 @@ class PhraseProgressTest {
     }
 
     // Scenario: Fallo con racha 0 en nivel 5 baja a nivel 4 con racha 2 (spec: Resolución de la autoevaluación)
+    // The scenario title predates ADR-0037: the top level is now 4.
     @Test
     fun `given a level 4 phrase with streak 0 when recording a miss then it is level 3 streak 2 due at 11`() {
         missed(level = 4, streak = 0) shouldBe expected(level = 3, streak = 2)
@@ -251,6 +252,7 @@ class PhraseProgressTest {
 
     // Scenario: Acierto que no certifica en nivel 5 espera ocho sesiones
     // (spec: Acierto que no certifica en nivel 5 espera ocho sesiones)
+    // The scenario title predates ADR-0037: level 4 waits 4 sessions within the level.
     @Test
     fun `given a level 4 phrase with streak 0 when a hit is recorded at session 10 then dueAtSession is 14`() {
         // Given
