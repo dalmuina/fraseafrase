@@ -106,7 +106,9 @@ Nota: los textos van en este grupo porque la tarjeta no compila sin ellos.
   commit).
 - [x] 8.2 En el emulador, con la alarma comprobada en `adb shell dumpsys alarm`: llega la notificación sin haber practicado, no
   llega tras practicar, y sigue programada tras reiniciar y tras cambiar la zona horaria.
+  Evidencia: verificación manual en emulador API 37 (2027-01-01).
 - [x] 8.3 En el emulador, tocar la notificación. Escenarios SR: "App cerrada" y "App en segundo plano".
+  Evidencia: verificación manual en emulador API 37 (2027-01-01).
 - [x] 8.4 El manifiesto combinado de `release` solo añade `POST_NOTIFICATIONS` y `RECEIVE_BOOT_COMPLETED`, sin `INTERNET` ni
   alarmas exactas (`:app:processReleaseMainManifest`).
 - [x] 8.5 ADR-0038 a `Aceptado` en el propio ADR y en `docs/adr/README.md`, y citarlo en la regla 4 de `CLAUDE.md`.

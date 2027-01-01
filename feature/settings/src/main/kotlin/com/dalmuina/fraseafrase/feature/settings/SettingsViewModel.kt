@@ -101,7 +101,7 @@ class SettingsViewModel @Inject constructor(
         }
     }
 
-    /** Muestra el cambio de inmediato, lo guarda y relee si el sistema deja notificar. */
+    /** Shows the change at once, saves it and reads again whether the system allows notifications. */
     private fun changeReminder(change: (StudyReminder) -> StudyReminder) {
         val state = _uiState.value as? SettingsUiState.Loaded ?: return
         val reminder = change(state.reminder)
@@ -163,8 +163,8 @@ private fun String.isValidBatchSize(): Boolean =
     toIntOrNull()?.let { it in BatchSize.MIN..BatchSize.MAX } ?: false
 
 /**
- * Actualiza solo el aviso. El recordatorio no se sustituye: solo cambia en esta pantalla y el leído podría ser el
- * anterior a un guardado en curso (design D7 de `add-study-reminder`).
+ * Updates only the warning. The reminder is not replaced: it only changes on this screen, and the one read back could
+ * predate a save still in progress (design D7 of `add-study-reminder`).
  */
 private fun MutableStateFlow<SettingsUiState>.updateNotificationsBlocked(canNotify: Boolean) {
     val current = value as? SettingsUiState.Loaded ?: return

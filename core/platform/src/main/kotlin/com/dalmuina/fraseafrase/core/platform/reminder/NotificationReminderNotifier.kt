@@ -52,7 +52,7 @@ class NotificationReminderNotifier @Inject constructor(
             launchIntent.flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP
             PendingIntent.getActivity(
                 context,
-                0,
+                REQUEST_CODE,
                 launchIntent,
                 PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
             )
@@ -61,5 +61,6 @@ class NotificationReminderNotifier @Inject constructor(
     private companion object {
         const val CHANNEL_ID = "study_reminder"
         const val NOTIFICATION_ID = 1
+        const val REQUEST_CODE = 0
     }
 }

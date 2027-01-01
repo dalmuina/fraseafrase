@@ -16,7 +16,7 @@ import javax.inject.Inject
  * frase que no está en ella, es un error de programación: lanza [IllegalArgumentException] desde la
  * invariante de la tanda.
  *
- * Una autoevaluación registrada deja la fecha local de hoy como día de la última práctica.
+ * A recorded self-assessment stores today's local date as the last practice day.
  */
 class AnswerPhrase @Inject constructor(
     private val practiceRepository: PracticeRepository,
