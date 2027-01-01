@@ -6,14 +6,17 @@ import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.SelfAssessment
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
+import com.dalmuina.fraseafrase.core.testing.FakePracticeDayRepository
 import com.dalmuina.fraseafrase.core.testing.FakePracticeRepository
 import com.dalmuina.fraseafrase.core.testing.aPhraseProgress
 import com.dalmuina.fraseafrase.core.testing.anAnswerHistory
+import com.dalmuina.fraseafrase.core.testing.anAnswerPhrase
 import io.kotest.assertions.throwables.shouldThrow
 import io.kotest.matchers.collections.shouldContainExactly
 import io.kotest.matchers.shouldBe
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Test
+import java.time.LocalDate
 
 class RevertLastAnswerTest {
 
@@ -31,7 +34,7 @@ class RevertLastAnswerTest {
                     sessionCount = 10,
                 ),
             )
-            val outcome = AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
+            val outcome = anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
 
             // When
             RevertLastAnswer(practice).invoke(LanguageTag("pt-PT"), outcome.undo)
@@ -41,6 +44,28 @@ class RevertLastAnswerTest {
             snapshot.activeBatch?.order shouldContainExactly listOf(PhraseId("A"), PhraseId("B"))
             snapshot.progress.first { it.id.value == "A" } shouldBe progressBefore
         }
+
+    // Scenario: Revertir no borra la fecha (spec: study-reminder)
+    @Test
+    fun `given an answer recorded on 2027-01-10 when reverting it then the practice day is kept`() = runTest {
+        // Given
+        val practice = FakePracticeRepository(
+            PracticeSnapshot(
+                progress = listOf(aPhraseProgress(id = "A")),
+                activeBatch = ActiveBatch(order = listOf(PhraseId("A")), capacity = BatchSize(10)),
+                sessionCount = 10,
+            ),
+        )
+        val practiceDays = FakePracticeDayRepository()
+        val outcome = anAnswerPhrase(practice, practiceDays)
+            .invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
+
+        // When
+        RevertLastAnswer(practice).invoke(LanguageTag("pt-PT"), outcome.undo)
+
+        // Then
+        practiceDays.lastPracticeDay() shouldBe LocalDate.of(2027, 1, 10)
+    }
 
     // Scenario: Revertir un fallo restaura el registro de respuestas (spec: spaced-repetition)
     @Test
@@ -54,7 +79,7 @@ class RevertLastAnswerTest {
                 sessionCount = 10,
             ),
         )
-        val outcome = AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.MISS)
+        val outcome = anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.MISS)
         practice.read().progress.single().answerHistory shouldBe
             anAnswerHistory(10, consecutiveSessions = 3, lastMissSession = 10)
 
@@ -76,7 +101,7 @@ class RevertLastAnswerTest {
                 sessionCount = 10,
             ),
         )
-        val outcome = AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
+        val outcome = anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
 
         // When: se revierte esa autoevaluación
         RevertLastAnswer(practice).invoke(LanguageTag("pt-PT"), outcome.undo)
@@ -100,7 +125,7 @@ class RevertLastAnswerTest {
                     sessionCount = 10,
                 ),
             )
-            val answerPhrase = AnswerPhrase(practice)
+            val answerPhrase = anAnswerPhrase(practice)
             val firstOutcome = answerPhrase.invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
             RevertLastAnswer(practice).invoke(LanguageTag("pt-PT"), firstOutcome.undo)
             answerPhrase.invoke(LanguageTag("pt-PT"), PhraseId("B"), SelfAssessment.MISS)
@@ -124,7 +149,7 @@ class RevertLastAnswerTest {
                 sessionCount = 10,
             ),
         )
-        val outcome = AnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
+        val outcome = anAnswerPhrase(practice).invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
 
         // When
         RevertLastAnswer(practice).invoke(LanguageTag("pt-PT"), outcome.undo)
@@ -144,7 +169,7 @@ class RevertLastAnswerTest {
                 sessionCount = 10,
             ),
         )
-        val answerPhrase = AnswerPhrase(practice)
+        val answerPhrase = anAnswerPhrase(practice)
         val outcomeA = answerPhrase.invoke(LanguageTag("pt-PT"), PhraseId("A"), SelfAssessment.HIT)
         answerPhrase.invoke(LanguageTag("pt-PT"), PhraseId("B"), SelfAssessment.HIT)
 

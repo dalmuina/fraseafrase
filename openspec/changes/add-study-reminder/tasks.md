@@ -65,13 +65,13 @@ Nota: cambia el constructor de `AnswerPhrase`, así que incluye el builder de `:
 `:feature:session` que lo construyen: `PracticeSessionFixtures.kt` usa el builder y `PracticeSessionRouteTest.kt`, instrumentado,
 fakes locales de `PracticeDayRepository` y `Clock` (design D2).
 
-- [ ] 5.1 Refactor en verde: crear `anAnswerPhrase` en `PracticeUseCaseBuilders.kt` y usarlo en los tests JVM que
+- [x] 5.1 Refactor en verde: crear `anAnswerPhrase` en `PracticeUseCaseBuilders.kt` y usarlo en los tests JVM que
   construyen `AnswerPhrase`. Verificar: `./gradlew :core:domain:test :feature:session:testDebugUnitTest -q --console=plain`.
-- [ ] 5.2 Añadir al constructor `PracticeDayRepository` y `Clock` sin usarlos, actualizar `PracticeSessionRouteTest`, y tests rojos en `AnswerPhraseTest` y
+- [x] 5.2 Añadir al constructor `PracticeDayRepository` y `Clock` sin usarlos, actualizar `PracticeSessionRouteTest`, y tests rojos en `AnswerPhraseTest` y
   `RevertLastAnswerTest`. Escenarios SR: "Un fallo cuenta como práctica", "Autoevaluación rechazada" y "Revertir no borra la
   fecha".
-- [ ] 5.3 Registrar la fecha tras `transact` (design D2). Tests en verde.
-- [ ] 5.4 `./gradlew :core:domain:check :feature:session:check :feature:session:compileDebugAndroidTestKotlin -q --console=plain`
+- [x] 5.3 Registrar la fecha tras `transact` (design D2). Tests en verde.
+- [x] 5.4 `./gradlew :core:domain:check :feature:session:check :feature:session:compileDebugAndroidTestKotlin -q --console=plain`
   en verde.
 
 ## 6. :feature:settings: tarjeta del recordatorio (tdd-implementer)

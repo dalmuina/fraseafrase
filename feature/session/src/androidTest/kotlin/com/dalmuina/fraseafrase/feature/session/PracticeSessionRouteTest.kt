@@ -38,6 +38,7 @@ import com.dalmuina.fraseafrase.core.domain.purchases.EntitlementRepository
 import com.dalmuina.fraseafrase.core.domain.purchases.Entitlements
 import com.dalmuina.fraseafrase.core.domain.purchases.Pack
 import com.dalmuina.fraseafrase.core.domain.purchases.PackRepository
+import com.dalmuina.fraseafrase.core.domain.reminder.PracticeDayRepository
 import com.dalmuina.fraseafrase.core.domain.settings.AppliedSettings
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainActiveLanguage
 import com.dalmuina.fraseafrase.core.domain.settings.ObtainEffectiveSources
@@ -50,6 +51,7 @@ import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Level
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseId
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.PhraseProgress
 import com.dalmuina.fraseafrase.core.domain.spacedrepetition.Streak
+import com.dalmuina.fraseafrase.core.domain.time.Clock
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.runBlocking
@@ -58,6 +60,9 @@ import kotlinx.coroutines.sync.withLock
 import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test
+import java.time.LocalDate
+import java.time.ZoneOffset
+import java.time.ZonedDateTime
 
 /**
  * Tests instrumentados de [PracticeSessionRoute] (ADR-0007, design D4 de `add-settings-apply-flow`). Construye un
@@ -240,7 +245,7 @@ class PracticeSessionRouteTest {
                 practice,
                 TestPackRepository(),
             ),
-            answerPhrase = AnswerPhrase(practice),
+            answerPhrase = AnswerPhrase(practice, TestPracticeDayRepository(), TestClock),
             generateSession = GenerateSession(
                 practiceRepository = practice,
                 composeNextBatch = composeNextBatch,
@@ -324,6 +329,18 @@ class PracticeSessionRouteTest {
         override suspend fun recordAppliedSettings(targetLocale: LanguageTag, applied: AppliedSettings) {
             this.applied = applied
         }
+    }
+
+    private class TestPracticeDayRepository : PracticeDayRepository {
+        private var day: LocalDate? = null
+        override suspend fun lastPracticeDay(): LocalDate? = day
+        override suspend fun record(day: LocalDate) {
+            this.day = day
+        }
+    }
+
+    private object TestClock : Clock {
+        override fun now(): ZonedDateTime = ZonedDateTime.of(2027, 1, 10, 12, 0, 0, 0, ZoneOffset.UTC)
     }
 
     private class TestPhrasePlayer : PhrasePlayer {
