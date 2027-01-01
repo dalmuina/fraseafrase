@@ -44,7 +44,7 @@ android {
 
     defaultConfig {
         applicationId = PRODUCTION_APP_ID
-        versionCode = 2
+        versionCode = 3
         versionName = "1.0.0"
         // Hilt exige un runner que devuelva HiltTestApplication (design.md D2). Solo :app lo sobrescribe.
         testInstrumentationRunner = "com.dalmuina.fraseafrase.HiltTestRunner"
