@@ -8,18 +8,18 @@ mantiene válido el grafo de Hilt en cada commit (design, Context).
 
 Nota: los fakes de `:core:testing` van en este grupo porque los tests del dominio no compilan sin ellos.
 
-- [ ] 1.1 Crear los puertos y modelos de design D1, con `nextAfter` sin implementar, y los cinco fakes en `:core:testing`.
+- [x] 1.1 Crear los puertos y modelos de design D1, con `nextAfter` sin implementar, y los cinco fakes en `:core:testing`.
   Verificar: `./gradlew :core:testing:check -q --console=plain`.
-- [ ] 1.2 Test rojo `StudyReminderTest` e implementación de `nextAfter`. Escenarios SR: "La hora aún no ha llegado", "La hora ya
+- [x] 1.2 Test rojo `StudyReminderTest` e implementación de `nextAfter`. Escenarios SR: "La hora aún no ha llegado", "La hora ya
   ha pasado", "Justo a la hora elegida", "Hora inexistente por el cambio de horario" y "Cambio de zona horaria".
-- [ ] 1.3 Tests rojos `SaveStudyReminderTest` y `ScheduleStudyReminderTest`, e implementación. Escenarios SR: "Cambiar la hora
+- [x] 1.3 Tests rojos `SaveStudyReminderTest` y `ScheduleStudyReminderTest`, e implementación. Escenarios SR: "Cambiar la hora
   sustituye al programado", "Desactivar cancela", "Desactivar conserva la hora", "Reinicio del móvil", "Móvil apagado a la hora
   elegida" y "Desactivado no se programa".
-- [ ] 1.4 Test rojo `DeliverStudyReminderTest` e implementación en el orden de design D3. Escenarios SR: los siete del requisito
+- [x] 1.4 Test rojo `DeliverStudyReminderTest` e implementación en el orden de design D3. Escenarios SR: los siete del requisito
   "Recordar solo si no se ha practicado". Incluir que, si falla la lectura del idioma activo, el siguiente ya está programado.
-- [ ] 1.5 Test rojo `ObtainStudyReminderTest` e implementación: devuelve el ajuste y `canNotify`. Escenario SS: "Notificaciones
+- [x] 1.5 Test rojo `ObtainStudyReminderTest` e implementación: devuelve el ajuste y `canNotify`. Escenario SS: "Notificaciones
   bloqueadas".
-- [ ] 1.6 `./gradlew :core:domain:check :core:testing:check -q --console=plain` en verde.
+- [x] 1.6 `./gradlew :core:domain:check :core:testing:check -q --console=plain` en verde.
 
 ## 2. :core:data: persistencia (tdd-implementer)
 
