@@ -340,13 +340,11 @@ private fun nextLevelBadgeIcon(level: Level): ImageVector {
 private const val LEVEL_BRONCE = 1
 private const val LEVEL_PLATA = 2
 private const val LEVEL_ORO = 3
-private const val LEVEL_PLATINO = 4
 
-/** Icono multicolor de la insignia de rango de 1 (Bronce) a 5 (Diamante), sin tinte (ADR-0010). */
+/** Icono multicolor de la insignia de rango de 1 (Bronce) a 4 (Diamante), sin tinte (ADR-0010). */
 private fun nextLevelBadgeIconRes(nextLevel: Int): Int = when (nextLevel) {
     LEVEL_BRONCE -> DesignSystemR.drawable.ic_rank_bronce
     LEVEL_PLATA -> DesignSystemR.drawable.ic_rank_plata
     LEVEL_ORO -> DesignSystemR.drawable.ic_rank_oro
-    LEVEL_PLATINO -> DesignSystemR.drawable.ic_rank_platino
     else -> DesignSystemR.drawable.ic_rank_diamante
 }

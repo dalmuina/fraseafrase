@@ -363,7 +363,7 @@ class PracticeSessionScreenTest {
 
     // Scenario: Insignia visible al revelar (spec: practice-session)
     @Test
-    fun givenPhraseWithConsolidationLevel4_whenRevealing_thenPlatinumBadgeIsStillDisplayed() {
+    fun givenPhraseWithConsolidationLevel4_whenRevealing_thenDiamondBadgeIsStillDisplayed() {
         // Given: una frase de nivel de consolidación 4 sin revelar; el estado se actualiza con Reveal
         var uiState: PracticeSessionUiState by mutableStateOf(
             practicing(current = item().copy(level = Level(4)), revealed = false),
@@ -384,14 +384,14 @@ class PracticeSessionScreenTest {
         // When: el usuario revela la frase
         composeTestRule.onNodeWithText("Mostrar traducción").performClick()
 
-        // Then: la pantalla sigue mostrando la insignia "Platino"
-        composeTestRule.onNodeWithText("Platino").assertIsDisplayed()
+        // Then: la pantalla sigue mostrando la insignia "Diamante"
+        composeTestRule.onNodeWithText("Diamante").assertIsDisplayed()
     }
 
     // Scenario: La insignia cambia con la frase mostrada (spec: practice-session)
     @Test
     fun givenPhraseAShown_whenAssessingAndMovingToPhraseB_thenBadgeChangesWithIt() {
-        // Given: una tanda con la frase A de nivel de consolidación 1 y la frase B de nivel de consolidación 5
+        // Given: una tanda con la frase A de nivel de consolidación 1 y la frase B de nivel de consolidación 4
         var uiState: PracticeSessionUiState by mutableStateOf(
             practicing(current = item().copy(level = Level(1)), revealed = true),
         )
@@ -401,7 +401,7 @@ class PracticeSessionScreenTest {
                     uiState = uiState,
                     onAction = { action ->
                         if (action is PracticeSessionAction.Answer) {
-                            uiState = practicing(current = item().copy(level = Level(5)), revealed = false)
+                            uiState = practicing(current = item().copy(level = Level(4)), revealed = false)
                         }
                     },
                 )
@@ -458,7 +458,6 @@ class PracticeSessionScreenTest {
         composeTestRule.onNodeWithText("Bronce").assertDoesNotExist()
         composeTestRule.onNodeWithText("Plata").assertDoesNotExist()
         composeTestRule.onNodeWithText("Oro").assertDoesNotExist()
-        composeTestRule.onNodeWithText("Platino").assertDoesNotExist()
         composeTestRule.onNodeWithText("Diamante").assertDoesNotExist()
     }
 
@@ -589,9 +588,10 @@ class PracticeSessionScreenTest {
     // Scenario: Nivel máximo sigue mostrando el contador (spec: practice-session)
     @Test
     fun givenPhraseAtMaxLevelWhenShowingItThenTheCounterStillShows() {
-        // Given: una frase de nivel 5 con racha 3, le faltan 0 aciertos para la insignia "Diamante"
+        // Given: una frase de nivel 4 con racha 3, le faltan 0 aciertos para la insignia "Diamante"
         composeTestRule.setScreen(
-            practicing(current = item()).copy(remainingHitsForNextLevel = 0, nextLevel = 5),
+            practicing(current = item().copy(level = Level(4)))
+                .copy(remainingHitsForNextLevel = 0, nextLevel = 4),
         )
 
         // When: la pantalla la muestra (estado dado)

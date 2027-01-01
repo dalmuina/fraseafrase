@@ -65,7 +65,7 @@ class ProgressScreenTest {
             aContent(
                 totalAvailable = 10,
                 cefrLevel = CefrLevel.B1,
-                byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(5) to 1),
+                byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(4) to 1),
             ),
         )
 
@@ -73,6 +73,30 @@ class ProgressScreenTest {
         composeTestRule.onNodeWithText("Frases disponibles").assertIsDisplayed()
         composeTestRule.onNodeWithText("10").assertIsDisplayed()
         composeTestRule.onNodeWithText("Nivel actual: B1").assertIsDisplayed()
+    }
+
+    // Scenario: Catálogo con frases en varios niveles (spec: progress-overview)
+    @Test
+    fun givenACatalogWithPhrasesInSeveralLevels_whenShowingTheScreen_thenThereIsOneRowPerLevelUpToDiamond() {
+        // Given/When: diez frases B1: tres en nivel 2, una en nivel 4 y seis sin progreso
+        setScreen(
+            aContent(
+                totalAvailable = 10,
+                cefrLevel = CefrLevel.B1,
+                byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(4) to 1),
+            ),
+        )
+
+        // Then: cinco filas, de "Sin rango" a "Diamante", con sus recuentos
+        listOf("Sin rango", "Bronce", "Plata", "Oro", "Diamante").forEach { badge ->
+            composeTestRule.onNodeWithText(badge).assertIsDisplayed()
+        }
+        composeTestRule.onNodeWithText("6 frases").assertIsDisplayed()
+        composeTestRule.onNodeWithText("3 frases").assertIsDisplayed()
+        composeTestRule.onNodeWithText("1 frase").assertIsDisplayed()
+        composeTestRule.onAllNodesWithText("0 frases").assertCountEquals(2)
+        composeTestRule.onNodeWithTag("progress_level_bar_4").assertIsDisplayed()
+        composeTestRule.onNodeWithTag("progress_level_bar_5").assertDoesNotExist()
     }
 
     // Scenario: tarjeta destacada reestilizada con DsHeroStat (design D3, fix-redesign-ui-mismatches
@@ -150,7 +174,7 @@ class ProgressScreenTest {
             aContent(
                 totalAvailable = 10,
                 cefrLevel = CefrLevel.B1,
-                byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(5) to 1),
+                byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(4) to 1),
             ),
         )
 
@@ -180,7 +204,7 @@ class ProgressScreenTest {
             aContent(
                 totalAvailable = 10,
                 cefrLevel = CefrLevel.B1,
-                byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(5) to 1),
+                byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(4) to 1),
             ),
         )
 
@@ -284,7 +308,7 @@ class ProgressScreenTest {
             aContent(
                 totalAvailable = 10,
                 cefrLevel = CefrLevel.B1,
-                byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(5) to 1),
+                byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(4) to 1),
             ),
         )
 
@@ -297,12 +321,12 @@ class ProgressScreenTest {
     // también la del nivel 0, sea cual sea la longitud de la etiqueta de su insignia
     @Test
     fun givenACatalogWithPhrasesInSeveralLevels_whenShowingTheScreen_thenAllLevelBarsHaveTheSameWidth() {
-        // Given/When: frases en los niveles 0, 2 y 5
+        // Given/When: frases en los niveles 0, 2 y 4
         setScreen(
             aContent(
                 totalAvailable = 10,
                 cefrLevel = CefrLevel.B1,
-                byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(5) to 1),
+                byLevel = allLevels(levelZero = 6) + mapOf(Level(2) to 3, Level(4) to 1),
             ),
         )
 

@@ -31,9 +31,9 @@
 > `ic_rank_platino.xml` de `:core:designsystem`, que no puede quitarse en el grupo 3 porque `PracticeSessionPhraseCard`
 > aún lo usa (design D5).
 
-- [ ] 4.1 Adaptar `PracticeSessionScreenTest` a Diamante en el nivel 4 (`practice-session`: "Insignia visible al revelar", "La insignia cambia con la frase mostrada", "Nivel máximo sigue mostrando el contador") y comprobar en el emulador qué casos fallan antes de 4.2
-- [ ] 4.2 Quitar Platino de `nextLevelBadgeIconRes` en `PracticeSessionPhraseCard`, con Diamante como nivel 4 y su KDoc al día, y borrar `ic_rank_platino.xml` de `:core:designsystem`; `:feature:session:check` y `:core:designsystem:check` en verde y la clase 4.1 en verde en el emulador
-- [ ] 4.3 Adaptar `ProgressScreenTest` a cinco filas (`progress-overview`: "Catálogo con frases en varios niveles", "El total coincide con la suma de los niveles"); clase en verde en el emulador y `:feature:progress:check` en verde
+- [x] 4.1 Adaptar `PracticeSessionScreenTest` a Diamante en el nivel 4 (`practice-session`: "Insignia visible al revelar", "La insignia cambia con la frase mostrada", "Nivel máximo sigue mostrando el contador") y comprobar en el emulador qué casos fallan antes de 4.2
+- [x] 4.2 Quitar Platino de `nextLevelBadgeIconRes` en `PracticeSessionPhraseCard`, con Diamante como nivel 4 y su KDoc al día, y borrar `ic_rank_platino.xml` de `:core:designsystem`; `:feature:session:check` y `:core:designsystem:check` en verde y la clase 4.1 en verde en el emulador
+- [x] 4.3 Adaptar `ProgressScreenTest` a cinco filas (`progress-overview`: "Catálogo con frases en varios niveles", "El total coincide con la suma de los niveles"); clase en verde en el emulador y `:feature:progress:check` en verde
 
 ## 5. Documentación y verificación final (sesión principal)
 
